@@ -1,0 +1,400 @@
+{
+ "date": "2026-12-01",
+ "generated": "2026-12-01T09:25Z",
+ "round": 15,
+ "budget": {
+  "total": 112.4,
+  "bank": 2.9
+ },
+ "window": "R15 (3–4 Dec): 4 trades, locked at Thursday 3 Dec 19:30 Athens (Efes–Valencia). FIBA window over; official R15 prices.",
+ "bottom_line": "Same plan for the third day: get out of Zvezda and into Olympiacos v ASVEL with Koloko → Perrin, Navarro → Bartzokas, Nwora → Hayes-Davis and Carter → Fournier, and captain Vezenkov. About 29% for 200 (6% if you stand still), 0.0 left. Nothing new today changes it; trades lock Thursday 19:30 Athens.",
+ "current_fix": "With no trades: captain Vezenkov, Maledon in the five, Ward 6th, Koloko to the bench.",
+ "variations": [
+  {
+   "key": "A",
+   "name": "Olympiacos core + Hayes-Davis",
+   "recommended": true,
+   "risk": "Medium",
+   "tagline": "Perrin, Bartzokas, Fournier and Hayes-Davis in; Vezenkov captain. 0.0 left.",
+   "trades": [
+    {
+     "out": "Christian Koloko (10.2)",
+     "in": "Zacharie Perrin (8.2)",
+     "credits": "+2.0",
+     "why": "Koloko's minutes shrank with Moneke and Motley back (12' in R14); Perrin had 20 PIR on debut and covers Kamenjas' knee. [dom: unverified after 2 searches (last Lleida game)]"
+    },
+    {
+     "out": "Coach Navarro (CZV) (6.1)",
+     "in": "Coach Bartzokas (OLY) (10.6)",
+     "credits": "−4.5",
+     "why": "Olympiacos 94% at home to ASVEL (site +18) vs Zvezda 31% at Fenerbahçe: about +16 coach points of difference."
+    },
+    {
+     "out": "Jordan Nwora (14.0)",
+     "in": "Nigel Hayes-Davis (12.5)",
+     "credits": "+1.5",
+     "why": "With Mitoglou torn (out until 11 Dec), Hayes-Davis plays the 4 almost alone: 29.2' and 16 PIR over his last three. Panathinaikos 63% at Besiktas. [dom: GBL unverified after 2 searches]"
+    },
+    {
+     "out": "Tyson Carter (8.5)",
+     "in": "Evan Fournier (10.4)",
+     "credits": "−1.9",
+     "why": "Fournier 31.7' over his last three as Olympiacos' lead creator with Montero out until May; home to ASVEL. [dom: GBL unverified after 2 searches]"
+    }
+   ],
+   "bank_after": 0.0,
+   "formation": "1-2-2",
+   "starters": [
+    "Justin Robinson",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Evan Fournier",
+    "Vanja Marinkovic",
+    "Nigel Hayes-Davis",
+    "Tyson Ward"
+   ],
+   "coach": "Olympiacos",
+   "captain": "Sasha Vezenkov",
+   "vice": "Theo Maledon",
+   "captain_note": "Vezenkov at home to ASVEL (25.2); he plays Friday, so Maledon (Thursday) is the vice only for a late scratch.",
+   "reasoning": [
+    "Still the optimiser's top plan (about 29%), unchanged for the third day.",
+    "Mitoglou's hamstring tear (out until at least 11 Dec) makes Hayes-Davis the better use of Nwora's money than Grigonis: he plays the 4 at Besiktas with Rogkavopoulos as his only cover.",
+    "Thursday starters (Robinson, Frisch, Kamenjas, Perrin) are the cheaper ones; Friday's Fournier, Hayes-Davis and Ward come in for any quiet Thursday player.",
+    "Cheap upside watch: Kamenjas (Faried out) and Ward (Konchar out) are already in; Frisch moves up if Kamenjas sits.",
+    "Coach lens: Zvezda are 31% at the league's 3rd-best defence, so selling Nwora, Carter, Koloko and Navarro takes you out of a bad game entirely.",
+    "Risk: three Baskonia players in a coin-flip game (Perrin, Kamenjas, Frisch); Team 2 has no per-game rule, but it's the biggest correlation after Olympiacos."
+   ],
+   "cancel_if": [
+    "If Kamenjas is ruled out, keep the trades: Perrin starts alone and Hayes-Davis or Ward replaces Kamenjas' 0 after Thursday.",
+    "If Dorsey is back in Olympiacos' rotation, swap trade 4 to Marinkovic → Grigonis (Variation B's money works).",
+    "If Vezenkov is listed doubtful on Wednesday (Bulgaria load), keep the trades and captain Maledon on Thursday instead."
+   ]
+  },
+  {
+   "key": "B",
+   "name": "Yesterday's plan (Grigonis)",
+   "recommended": false,
+   "risk": "Medium",
+   "tagline": "Perrin, Bartzokas, Grigonis and Fournier; Carter stays as a Thursday starter. 0.3 left.",
+   "trades": [
+    {
+     "out": "Christian Koloko (10.2)",
+     "in": "Zacharie Perrin (8.2)",
+     "credits": "+2.0",
+     "why": "Koloko's minutes shrank with Moneke and Motley back (12' in R14); Perrin had 20 PIR on debut and covers Kamenjas' knee. [dom: unverified after 2 searches (last Lleida game)]"
+    },
+    {
+     "out": "Coach Navarro (CZV) (6.1)",
+     "in": "Coach Bartzokas (OLY) (10.6)",
+     "credits": "−4.5",
+     "why": "Olympiacos 94% at home to ASVEL (site +18) vs Zvezda 31% at Fenerbahçe: about +16 coach points of difference."
+    },
+    {
+     "out": "Jordan Nwora (14.0)",
+     "in": "Marius Grigonis (8.0)",
+     "credits": "+6.0",
+     "why": "15.7 PIR over his last three with 22.7'; Zalgiris 59% at home to Dubai. [dom: LKL unverified after 2 searches]"
+    },
+    {
+     "out": "Vanja Marinkovic (4.3)",
+     "in": "Evan Fournier (10.4)",
+     "credits": "−6.1",
+     "why": "Marinkovic is 4.4 PIR a game; Fournier is the lead creator at home to ASVEL. [dom: GBL unverified after 2 searches]"
+    }
+   ],
+   "bank_after": 0.3,
+   "formation": "2-1-2",
+   "starters": [
+    "Justin Robinson",
+    "Tyson Carter",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Evan Fournier",
+    "Marius Grigonis",
+    "Tyson Ward",
+    "Clement Frisch"
+   ],
+   "coach": "Olympiacos",
+   "captain": "Sasha Vezenkov",
+   "vice": "Theo Maledon",
+   "captain_note": "Vezenkov at home to ASVEL; Maledon the Thursday option.",
+   "reasoning": [
+    "Within a point of A (about 29%), and sells the weakest player (Marinkovic) instead of Carter.",
+    "Grigonis plays Friday, so he is a second late cover with Fournier and Ward.",
+    "Keeps Carter's Thursday ceiling (30 at Barcelona in R13) but also his 0-PIR nights.",
+    "No Hayes-Davis, so you don't gain from Mitoglou's injury."
+   ],
+   "cancel_if": [
+    "If Kamenjas is out, Frisch starts at forward-centre and Perrin plays centre alone."
+   ]
+  },
+  {
+   "key": "C",
+   "name": "Tubelis for Robinson",
+   "recommended": false,
+   "risk": "High",
+   "tagline": "Sell Robinson for Fournier and Nwora for Tubelis; keep 3.2 in the bank for R16.",
+   "trades": [
+    {
+     "out": "Christian Koloko (10.2)",
+     "in": "Zacharie Perrin (8.2)",
+     "credits": "+2.0",
+     "why": "Koloko's minutes shrank with Moneke and Motley back (12' in R14); Perrin had 20 PIR on debut and covers Kamenjas' knee. [dom: unverified after 2 searches (last Lleida game)]"
+    },
+    {
+     "out": "Coach Navarro (CZV) (6.1)",
+     "in": "Coach Bartzokas (OLY) (10.6)",
+     "credits": "−4.5",
+     "why": "Olympiacos 94% at home to ASVEL (site +18) vs Zvezda 31% at Fenerbahçe: about +16 coach points of difference."
+    },
+    {
+     "out": "Jordan Nwora (14.0)",
+     "in": "Azuolas Tubelis (13.5)",
+     "credits": "+0.5",
+     "why": "19 PIR and 28' over his last three; Zalgiris at home to Dubai, Valanciunas questionable after the window. [dom: LKL unverified after 2 searches]"
+    },
+    {
+     "out": "Justin Robinson (12.7)",
+     "in": "Evan Fournier (10.4)",
+     "credits": "+2.3",
+     "why": "Robinson has 11 PIR over his last three and Barcelona are 27% in the Clásico; Killian Hayes is coming for his minutes. [dom: ACB 22 Nov at Tenerife 24.1' PIR −3, acb.com]"
+    }
+   ],
+   "bank_after": 3.2,
+   "formation": "1-2-2",
+   "starters": [
+    "Tyson Carter",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Evan Fournier",
+    "Vanja Marinkovic",
+    "Azuolas Tubelis",
+    "Tyson Ward"
+   ],
+   "coach": "Olympiacos",
+   "captain": "Sasha Vezenkov",
+   "vice": "Theo Maledon",
+   "captain_note": "Vezenkov; Tubelis (Friday) is a second high-ceiling forward if Vezenkov gets an early rest.",
+   "reasoning": [
+    "About 28%: higher variance from Tubelis' ceiling and 3.2 left to upgrade in R16.",
+    "Sells Robinson before Killian Hayes eats his minutes; the risk is that Robinson has a big Clásico.",
+    "Carter becomes the only Thursday guard starter: boom or bust at Fenerbahçe."
+   ],
+   "cancel_if": [
+    "If Valanciunas is ruled out for Dubai, Tubelis' ceiling goes up: keep C in mind."
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "",
+   "text": "No change since yesterday's 10:55 run: the optimiser picks the same four trades (29%). New today: Hifi did not play for France (ankle rest, he isn't in Team 2); Montero now targets March/April; Mitoglou out 2–3 weeks. Inbox empty and R15 not started, so team.json is unchanged."
+  },
+  {
+   "level": "high",
+   "text": "Kamenjas is still unconfirmed for Thursday (R14 knock; Bosnian press says it stopped him playing at full strength, no Baskonia update). Perrin covers him in every variation."
+  },
+  {
+   "level": "",
+   "text": "You haven't made the R15 trades yet (team.json still shows Koloko, Nwora, Carter and Zvezda's coach): make them before Thursday 3 Dec 19:30 Athens."
+  },
+  {
+   "level": "",
+   "text": "Team value at the official R15 prices is 109.5 + 2.9 bank = 112.4. Budgets use 112.4."
+  },
+  {
+   "level": "",
+   "text": "Team 2 has no per-game rule, so A stacks Vezenkov, Fournier, Ward and Bartzokas in one game (site 89%, +18), plus three Baskonia players in a coin flip. That is the main risk."
+  },
+  {
+   "level": "",
+   "text": "Web search was thin again (most results are old seasons); news sites read directly. Domestic leagues have been off since 22–23 Nov, so last week's domestic lines still stand."
+  }
+ ],
+ "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Paris",
+   "text": "Hifi withdrew from France's two November qualifiers (Estonia 27 Nov, Sweden 30 Nov) to rest his left ankle, hurt in early October; a joint decision by the France and Paris medical staffs. Sylvain Francisco replaced him (32 pts v Sweden). Hifi has asked to talk it through with France coach Fauthoux.",
+   "impact": "Two weeks off before Bayern on Thursday. Low risk he misses R15, but watch Paris' injury report; Fournier is the switch (Variation B).",
+   "source": "https://www.bebasket.fr/equipe-de-france-hifi-et-lessort-forfaits-deux-remplacants-appeles"
+  },
+  {
+   "kind": "report",
+   "team": "Olympiacos",
+   "text": "Montero (left knee surgery) is now targeting a March or April return, earlier than the May estimate.",
+   "impact": "No effect on R15–R18: Vezenkov and Fournier keep the usage, Miller-Mcintyre keeps the point guard minutes.",
+   "source": "https://sportando.basketball/en/"
+  },
+  {
+   "kind": "report",
+   "team": "Panathinaikos",
+   "text": "Mitoglou's left hamstring injury: 2–3 weeks out, so he misses Besiktas and the 11 Dec derby with Olympiacos.",
+   "impact": "Rogkavopoulos keeps the backup-4 minutes in R15 and R16.",
+   "source": "https://sportando.basketball/en/"
+  },
+  {
+   "kind": "report",
+   "team": "Hapoel Tel Aviv",
+   "text": "Hapoel are reportedly unhappy with Elijah Bryant's form and with him not moving back to Israel; they could release him.",
+   "impact": "Hapoel–Milano on Thursday: Tonut is only bench cover; no coach pick affected (Itoudis not in any variation).",
+   "source": "https://sportando.basketball/en/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Real Madrid",
+   "text": "Spain beat Greece 83-74 in Santiago de Compostela (29 Nov) and almost seal the World Cup; Juancho Hernangómez led with 18 valoración. Abalde played; no injury reported on either side.",
+   "impact": "Abalde and Dorsey come back healthy for R15. No change.",
+   "source": "https://www.solobasket.com/selecciones/espana-gana-grecia-mundial-catar-chus-mateo-victoria-de-todos"
+  },
+  {
+   "kind": "report",
+   "team": "Baskonia",
+   "text": "Bosnian press: Kamenjas' R14 knock 'prevented him from playing at full strength' afterwards; a Basque report calls it an ankle twist. No club statement.",
+   "impact": "Kamenjas stays a Thursday doubt; Perrin gains minutes if he's limited.",
+   "source": "https://www.times.ba/25/11/2026/236561/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Real Madrid",
+   "text": "Abalde is back in Spain's 12 for the Greece qualifier today (29 Nov, Santiago de Compostela), with Pradilla and Justa added from EuroLeague clubs.",
+   "impact": "Small load risk for a Thursday Clásico starter; he plays 18–24' for Madrid anyway. No change.",
+   "source": "https://www.eurohoops.net/el/fibawc-el/2042392/ispania-me-chouantso-ke-tris-prosthikes-apo-evroligka-i-12ada-gia-tin-ellada/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Olympiacos",
+   "text": "Greece, without Mitoglou, Kalaitzakis, Kostas Antetokounmpo and Hougaz (all hurt v Georgia), take Dorsey and Netzipoglou to Spain today.",
+   "impact": "Dorsey is physically fit; whether he plays R15 is Bartzokas' decision. If he returns, Joseph and Miller-McIntyre lose minutes first; Vezenkov and Fournier are safe.",
+   "source": "https://www.eurohoops.net/el/fibawc-el/2042256/ethniki-me-tesseris-allages-i-12ada-gia-to-mats-me-ispania/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Panathinaikos",
+   "text": "Mitoglou tore his left hamstring in Greece's 88–92 OT loss to Georgia (26 Nov); out at least until the 11 Dec derby with Olympiacos. Kalaitzakis has a sprained left ankle and is the only one of the two who might make Besiktas.",
+   "impact": "Rogkavopoulos and Hayes-Davis pick up the 4-spot minutes at Besiktas on Friday.",
+   "source": "https://www.eurohoops.net/el/euroleague-el-2/2041840/ethniki-panathinaikos-thlasi-o-mitoglou-off-ki-o-kalaitzakis-me-diastremma/"
+  },
+  {
+   "kind": "report",
+   "team": "Olympiacos",
+   "text": "Panathinaikos filed two new complaints against Olympiacos and Bartzokas (fan banners and chants; Bartzokas' comments on his fine).",
+   "impact": "None for R15: a ban would not change Bartzokas' coach points, which follow the result.",
+   "source": "https://www.eurohoops.net/en/euroleague/2042044/panathinaikos-has-filed-two-complaints-against-olympiacos-and-bartzokas/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Paris",
+   "text": "Hifi named EuroLeague MVP of November and says he won't leave Paris this season despite Olympiacos talk.",
+   "impact": "No role change; he stays your Thursday captain.",
+   "source": "https://www.eurohoops.net/en/euroleague/2041828/pariss-nadir-hifi-named-euroleague-mvp-of-november/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Hapoel Tel Aviv",
+   "text": "Hapoel move daily operations back to Israel in December but keep hosting EuroLeague games in Sofia.",
+   "impact": "Milano's game (Tonut) stays in Bulgaria; no effect.",
+   "source": "https://www.eurohoops.net/en/euroleague/2041004/hapoel-tel-aviv-relocates-team-operations-to-israel-euroleague/"
+  },
+  {
+   "kind": "report",
+   "team": "Real Madrid",
+   "text": "Procida left Italy's camp with a physical problem (27 Nov). Campazzo (hamstring) was targeting the 3 Dec Clásico; no update today.",
+   "impact": "A Campazzo return would trim Maledon's minutes a little; Abalde is unaffected.",
+   "source": "https://sportando.basketball/italbasket-serbia-pajola-procida-petrucelli/"
+  },
+  {
+   "kind": "report",
+   "team": "Paris",
+   "text": "Hifi (BeIn interview, 28 Nov) says a summer move is 'possible' but he's in no hurry, and that his numbers would drop next to Fournier.",
+   "impact": "None for this season's role: he stays Paris' first option and your Thursday captain.",
+   "source": "https://www.eurohoops.net/el/euroleague-el-2/2042269/chifi-an-pezo-dipla-ston-fournie-xero-oti-i-arithmi-den-tha-ine-idii/"
+  }
+ ],
+ "players": [
+  {
+   "name": "Sasha Vezenkov",
+   "verdict": "KEEP/CAPTAIN",
+   "read": "23 PIR v Hapoel, 26.3 over his last three, 27 pts for Bulgaria v Denmark (26 Nov). Home to ASVEL (site 89%, +18) with Montero and Konchar out: I agree with 25, and he's the captain. [dom: GBL 22 Nov 30.8' PIR 5, esake.gr]"
+  },
+  {
+   "name": "Theo Maledon",
+   "verdict": "KEEP",
+   "read": "17 PIR v Zalgiris in 19.5'. Clásico at home (73%) against a Barcelona without Nebo and Punter; a Campazzo return would cost him a few minutes, so I'm slightly under the site's 17.3. [dom: ACB 22 Nov v Joventut 19.8' PIR 15, acb.com]"
+  },
+  {
+   "name": "Justin Robinson",
+   "verdict": "KEEP",
+   "read": "5 PIR (12 pts) v Fenerbahçe and −3 in the ACB; 11 over his last three. Barcelona are 31% at Madrid, and Sekulic says Killian Hayes 'can play next to any of our point guards', so his minutes are at risk. Kept in A because the money is better spent elsewhere; sold in C. [dom: ACB 22 Nov at Tenerife 24.1' PIR −3, acb.com]"
+  },
+  {
+   "name": "Kenan Kamenjas",
+   "verdict": "WATCH",
+   "read": "19 and 25 PIR before a knee knock in R14 (5 in 15'); left out of Bosnia's window. Bosnian press says the knock stopped him playing at full strength; one Basque outlet says ankle. If fit he starts v Maccabi (~14.5); still no club update after 3 more searches today. [dom: ACB 22 Nov at Bilbao 33' PIR 39, acb.com]"
+  },
+  {
+   "name": "Jordan Nwora",
+   "verdict": "SELL",
+   "read": "17 PIR in the loss to Virtus; Zvezda are 31% at Fenerbahçe (3rd-best defence). At 14.0 he funds Hayes-Davis and part of Bartzokas. [dom: ABA 22 Nov v Cibona 15' PIR 14, aba-liga.com]"
+  },
+  {
+   "name": "Christian Koloko",
+   "verdict": "SELL",
+   "read": "6 PIR in 12' v Virtus with Moneke and Motley back; DNP in the ABA on 22 Nov, and twice this season his visa paperwork has held up away trips (eurohoops, 11 Nov). Sold for Perrin. [dom: ABA 22 Nov v Cibona DNP, aba-liga.com]"
+  },
+  {
+   "name": "Tyson Carter",
+   "verdict": "SELL",
+   "read": "0 PIR in 15.7' a week after 30 at Barcelona; minutes swing with Navarro and he's at Fenerbahçe. Sold for Fournier in A; kept in B and C. [dom: ABA 22 Nov v Cibona DNP (rest), aba-liga.com]"
+  },
+  {
+   "name": "Tyson Ward",
+   "verdict": "KEEP",
+   "read": "3 PIR in 23.5' v Hapoel; 9 a game. Keeps Konchar's wing minutes (McKissic not coming). Friday bench cover, a bit under the site's 10.7. [dom: GBL unverified after 2 searches]"
+  },
+  {
+   "name": "Vanja Marinkovic",
+   "verdict": "KEEP",
+   "read": "0 PIR in 11.7' at Dubai; 4.4 a game. Partizan still miss Vildoza and Thompson, so the minutes are there; kept in A as the cheap Thursday bench player, sold in B. [dom: ABA 22 Nov v Dubai, absent per aba-liga.com box score]"
+  },
+  {
+   "name": "Clement Frisch",
+   "verdict": "KEEP",
+   "read": "2.7' in R14 as Perrin took the frontcourt minutes; 11 pts in the ACB at Bilbao. A cheap Thursday starter who moves up if Kamenjas is out. [dom: ACB 22 Nov at Bilbao 20.3' PIR 10, acb.com]"
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Moses Wright (MIL, 15.1)",
+   "why": "Back-to-back Round MVP (29.3 PIR over his last three). Buy for R16 (home v Bayern)."
+  },
+  {
+   "name": "Aliou Diarra (VIR, 12.1)",
+   "why": "22 PIR over his last three. Buy for R16 (home v Maccabi)."
+  },
+  {
+   "name": "Nikolaos Rogkavopoulos (PAN, 4.7)",
+   "why": "Cheap Friday forward with Mitoglou out to 11 Dec: a Marinkovic replacement if you need money."
+  },
+  {
+   "name": "Lonnie Walker Iv (BES, 11.9)",
+   "why": "20.7 PIR over his last three as Besiktas' main scorer with Nowell out; home to Panathinaikos."
+  }
+ ],
+ "review": "Scorecard: no new round to score (FIBA window). Lessons kept from R14 (54.8 vs 176 predicted, captain Robinson 5 vs Vezenkov 23): the default captain is the Olympiacos home star, and no coach on a slumping team. Since yesterday: no new evidence for Team 2's players, so the plan stays (yesterday's note that Hifi would play for France was wrong; it doesn't touch this team). Research (shared with the main team): 31 searches, 9 pages read, 6 Team 2 players unverified (Perrin, Ward, Fournier, Hayes-Davis, Grigonis, Tubelis domestic lines)."
+}
