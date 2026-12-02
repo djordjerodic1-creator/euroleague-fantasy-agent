@@ -1,0 +1,1170 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 140.9,
+  "p90": 188.2,
+  "p10": 94.4,
+  "p_target": 0.054
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Will Clyburn",
+     "in_price": 10.6
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Christian Koloko",
+     "out_price": 10.2,
+     "in": "Donta Hall",
+     "in_price": 10.0
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.1,
+   "formation": "2-2-1",
+   "starters": [
+    "Justin Robinson",
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Will Clyburn",
+   "bench": [
+    "Evan Fournier",
+    "Vanja Marinkovic",
+    "Tyson Ward",
+    "Donta Hall"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 174.5,
+   "p90": 221.5,
+   "p10": 124.2,
+   "p_target": 0.265,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Will Clyburn",
+      "Donta Hall",
+      12.4
+     ],
+     [
+      "Justin Robinson",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.7,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Azuolas Tubelis",
+     "in_price": 13.5
+    },
+    {
+     "out": "Christian Koloko",
+     "out_price": 10.2,
+     "in": "Johannes Thiemann",
+     "in_price": 11.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": -0.0,
+   "formation": "1-2-2",
+   "starters": [
+    "Tyson Carter",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Johannes Thiemann",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Evan Fournier",
+    "Vanja Marinkovic",
+    "Azuolas Tubelis",
+    "Tyson Ward"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 175.4,
+   "p90": 223.1,
+   "p10": 126.5,
+   "p_target": 0.262,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Tyson Carter",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Johannes Thiemann",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Christian Koloko",
+     "out_price": 10.2,
+     "in": "Zacharie Perrin",
+     "in_price": 8.2
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Nigel Hayes-Davis",
+     "in_price": 12.5
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.0,
+   "formation": "1-2-2",
+   "starters": [
+    "Justin Robinson",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Zacharie Perrin",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Evan Fournier",
+    "Vanja Marinkovic",
+    "Nigel Hayes-Davis",
+    "Tyson Ward"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 175.8,
+   "p90": 222.4,
+   "p10": 127.2,
+   "p_target": 0.261,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Zacharie Perrin",
+      "Nigel Hayes-Davis",
+      13.7
+     ],
+     [
+      "Justin Robinson",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.7,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Azuolas Tubelis",
+     "in_price": 13.5
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Andreas Obst",
+     "in_price": 9.0
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.7,
+   "formation": "1-2-2",
+   "starters": [
+    "Andreas Obst",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Christian Koloko",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Evan Fournier",
+    "Vanja Marinkovic",
+    "Azuolas Tubelis",
+    "Tyson Ward"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 174.0,
+   "p90": 220.7,
+   "p10": 125.4,
+   "p_target": 0.249,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Christian Koloko",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Andreas Obst",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.7,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Nigel Hayes-Davis",
+     "in_price": 12.5
+    },
+    {
+     "out": "Christian Koloko",
+     "out_price": 10.2,
+     "in": "Aliou Diarra",
+     "in_price": 12.1
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.3,
+   "formation": "1-2-2",
+   "starters": [
+    "Tyson Carter",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Aliou Diarra",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Evan Fournier",
+    "Vanja Marinkovic",
+    "Nigel Hayes-Davis",
+    "Tyson Ward"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 174.3,
+   "p90": 221.6,
+   "p10": 125.4,
+   "p_target": 0.248,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Tyson Carter",
+      "Nigel Hayes-Davis",
+      13.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Christian Koloko",
+     "out_price": 10.2,
+     "in": "Zacharie Perrin",
+     "in_price": 8.2
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Zach Leday",
+     "in_price": 12.5
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Evan Fournier",
+    "Sasha Vezenkov",
+    "Zach Leday",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Justin Robinson",
+   "bench": [
+    "Zacharie Perrin",
+    "Tyson Ward",
+    "Clement Frisch",
+    "Vanja Marinkovic"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 173.4,
+   "p90": 219.9,
+   "p10": 125.2,
+   "p_target": 0.245,
+   "nights": {
+    "count": {
+     "1": 7,
+     "2": 3
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 2",
+     "no later-night bench player to replace Kamenjas"
+    ],
+    "plan": [
+     [
+      "Zach Leday",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Christian Koloko",
+     "out_price": 10.2,
+     "in": "Nikola Tanaskovic",
+     "in_price": 8.2
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Nigel Hayes-Davis",
+     "in_price": 12.5
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.0,
+   "formation": "1-2-2",
+   "starters": [
+    "Justin Robinson",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Nikola Tanaskovic",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Evan Fournier",
+    "Vanja Marinkovic",
+    "Nigel Hayes-Davis",
+    "Tyson Ward"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 173.3,
+   "p90": 219.5,
+   "p10": 124.6,
+   "p_target": 0.238,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Nikola Tanaskovic",
+      "Nigel Hayes-Davis",
+      13.7
+     ],
+     [
+      "Justin Robinson",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.7,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Shavon Shields",
+     "in_price": 12.8
+    },
+    {
+     "out": "Christian Koloko",
+     "out_price": 10.2,
+     "in": "Aliou Diarra",
+     "in_price": 12.1
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Evan Fournier",
+    "Sasha Vezenkov",
+    "Shavon Shields",
+    "Aliou Diarra"
+   ],
+   "sixth": "Kenan Kamenjas",
+   "bench": [
+    "Tyson Ward",
+    "Tyson Carter",
+    "Clement Frisch",
+    "Vanja Marinkovic"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 173.0,
+   "p90": 219.5,
+   "p10": 124.8,
+   "p_target": 0.238,
+   "nights": {
+    "count": {
+     "1": 7,
+     "2": 3
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 2",
+     "no later-night bench player to replace Diarra"
+    ],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Christian Koloko",
+     "out_price": 10.2,
+     "in": "Zacharie Perrin",
+     "in_price": 8.2
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Will Clyburn",
+     "in_price": 10.6
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 1.9,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Evan Fournier",
+    "Sasha Vezenkov",
+    "Will Clyburn",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Justin Robinson",
+   "bench": [
+    "Zacharie Perrin",
+    "Tyson Ward",
+    "Clement Frisch",
+    "Vanja Marinkovic"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 172.6,
+   "p90": 219.2,
+   "p10": 123.8,
+   "p_target": 0.236,
+   "nights": {
+    "count": {
+     "1": 7,
+     "2": 3
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 2",
+     "no later-night bench player to replace Kamenjas"
+    ],
+    "plan": [
+     [
+      "Will Clyburn",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.7,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Zach Leday",
+     "in_price": 12.5
+    },
+    {
+     "out": "Christian Koloko",
+     "out_price": 10.2,
+     "in": "Aliou Diarra",
+     "in_price": 12.1
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Evan Fournier",
+    "Sasha Vezenkov",
+    "Zach Leday",
+    "Aliou Diarra"
+   ],
+   "sixth": "Kenan Kamenjas",
+   "bench": [
+    "Tyson Ward",
+    "Tyson Carter",
+    "Clement Frisch",
+    "Vanja Marinkovic"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 172.4,
+   "p90": 218.8,
+   "p10": 123.9,
+   "p_target": 0.231,
+   "nights": {
+    "count": {
+     "1": 7,
+     "2": 3
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 2",
+     "no later-night bench player to replace Diarra"
+    ],
+    "plan": [
+     [
+      "Zach Leday",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Will Clyburn",
+     "in_price": 10.6
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Christian Koloko",
+     "out_price": 10.2,
+     "in": "Donta Hall",
+     "in_price": 10.0
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.1,
+   "formation": "2-2-1",
+   "starters": [
+    "Justin Robinson",
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Will Clyburn",
+   "bench": [
+    "Evan Fournier",
+    "Vanja Marinkovic",
+    "Tyson Ward",
+    "Donta Hall"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 174.5,
+   "p90": 221.5,
+   "p10": 124.2,
+   "p_target": 0.265,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Will Clyburn",
+      "Donta Hall",
+      12.4
+     ],
+     [
+      "Justin Robinson",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.7,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Azuolas Tubelis",
+     "in_price": 13.5
+    },
+    {
+     "out": "Christian Koloko",
+     "out_price": 10.2,
+     "in": "Johannes Thiemann",
+     "in_price": 11.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": -0.0,
+   "formation": "1-2-2",
+   "starters": [
+    "Tyson Carter",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Johannes Thiemann",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Evan Fournier",
+    "Vanja Marinkovic",
+    "Azuolas Tubelis",
+    "Tyson Ward"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 175.4,
+   "p90": 223.1,
+   "p10": 126.5,
+   "p_target": 0.262,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Tyson Carter",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Johannes Thiemann",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Christian Koloko",
+     "out_price": 10.2,
+     "in": "Zacharie Perrin",
+     "in_price": 8.2
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Nigel Hayes-Davis",
+     "in_price": 12.5
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.0,
+   "formation": "1-2-2",
+   "starters": [
+    "Justin Robinson",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Zacharie Perrin",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Evan Fournier",
+    "Vanja Marinkovic",
+    "Nigel Hayes-Davis",
+    "Tyson Ward"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 175.8,
+   "p90": 222.4,
+   "p10": 127.2,
+   "p_target": 0.261,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Zacharie Perrin",
+      "Nigel Hayes-Davis",
+      13.7
+     ],
+     [
+      "Justin Robinson",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.7,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Azuolas Tubelis",
+     "in_price": 13.5
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Andreas Obst",
+     "in_price": 9.0
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.7,
+   "formation": "1-2-2",
+   "starters": [
+    "Andreas Obst",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Christian Koloko",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Evan Fournier",
+    "Vanja Marinkovic",
+    "Azuolas Tubelis",
+    "Tyson Ward"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 174.0,
+   "p90": 220.7,
+   "p10": 125.4,
+   "p_target": 0.249,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Christian Koloko",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Andreas Obst",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.7,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Jordan Nwora",
+     "out_price": 14.0,
+     "in": "Nigel Hayes-Davis",
+     "in_price": 12.5
+    },
+    {
+     "out": "Christian Koloko",
+     "out_price": 10.2,
+     "in": "Aliou Diarra",
+     "in_price": 12.1
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.3,
+   "formation": "1-2-2",
+   "starters": [
+    "Tyson Carter",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Aliou Diarra",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Evan Fournier",
+    "Vanja Marinkovic",
+    "Nigel Hayes-Davis",
+    "Tyson Ward"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 174.3,
+   "p90": 221.6,
+   "p10": 125.4,
+   "p_target": 0.248,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Tyson Carter",
+      "Nigel Hayes-Davis",
+      13.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Tyson Ward",
+      11.6
+     ]
+    ]
+   }
+  }
+ ]
+}

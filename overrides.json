@@ -5,9 +5,9 @@
    "club": "BAS",
    "pos": "Center",
    "status": "ok",
-   "pir": 14.5,
+   "pir": 13.0,
    "until_round": 17,
-   "why": "On loan from Dubai at Baskonia (the site still lists him at Dubai). R12 31' PIR 19, R13 30' PIR 25, R14 v Efes only 15' PIR 5: knee knock near half-time (helped off, returned; klix.ba, gasteizhoy.com) and Zaccharie Perrin's debut (11 pts 12 reb, PIR 20) took the big minutes. Faried and Santos still out. 14.5 = shared frontcourt with Perrin plus a small knee risk. 27 Nov: left out of Bosnia's game in Iceland (26 Nov) with the knee knock from R14 (tuzlalive.ba, times.ba); a week of rest before R15, status still to confirm. 30 Nov: still no Baskonia update; times.ba says the knock stopped him playing at full strength, naiz.eus calls it an ankle twist. Kept at 14.5."
+   "why": "On loan from Dubai at Baskonia (the site still lists him at Dubai). R12 31' PIR 19, R13 30' PIR 25, R14 v Efes only 15' PIR 5: knee knock near half-time (helped off, returned; klix.ba, gasteizhoy.com) and Zaccharie Perrin's debut (11 pts 12 reb, PIR 20) took the big minutes. Faried and Santos still out. 14.5 = shared frontcourt with Perrin plus a small knee risk. 27 Nov: left out of Bosnia's game in Iceland (26 Nov) with the knee knock from R14 (tuzlalive.ba, times.ba); a week of rest before R15, status still to confirm. 30 Nov: still no Baskonia update; times.ba says the knock stopped him playing at full strength, naiz.eus calls it an ankle twist. Kept at 14.5. 2 Dec: Marcio Santos is back from his calf strain and expected to play v Maccabi (Baskonia via sportando, 1 Dec), so three centres share 40 minutes; knee still unconfirmed. 14.5 -> 13.0."
   },
   "Tyler Dorsey": {
    "status": "doubtful",
@@ -32,6 +32,28 @@
    "pir": 8.0,
    "until_round": 16,
    "why": "Mitoglou tore his left hamstring for Greece v Georgia (26 Nov) and is out until at least the 11 Dec derby; Kalaitzakis has a sprained ankle (eurohoops.net/el, 27 Nov). Rogkavopoulos played 17' (PIR 15) in R14, the last game without a full frontcourt. 8.0 = about 16' at his career PIR per minute (site/model 6.1)."
+  },
+  "Zacharie Perrin": {
+   "club": "BAS",
+   "pos": "Center",
+   "status": "ok",
+   "pir": 12.0,
+   "until_round": 15,
+   "why": "2 Dec: Marcio Santos (16' a game before his calf strain) returns v Maccabi (sportando, 1 Dec, citing Baskonia), cutting into Perrin's 24' from his R14 debut. Model 14.0 -> 12.0 for R15; review after the game."
+  },
+  "Marcio Santos": {
+   "club": "BAS",
+   "pos": "Center",
+   "status": "ok",
+   "pir": 5.0,
+   "until_round": 15,
+   "why": "Recovered from the left calf strain, could play v Maccabi (sportando 1 Dec). First game back behind Kamenjas and Perrin: about 10'."
+  },
+  "Codi Miller-Mcintyre": {
+   "status": "doubtful",
+   "pir": 7.0,
+   "until_round": 15,
+   "why": "basketballsphere.com's injury tracker (1 Dec 23:32) lists him out with illness; no club or Greek-press confirmation found (rumour). 11.4 -> 7.0 to reflect the risk."
   }
  }
 }
