@@ -1,0 +1,1179 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 140.6,
+  "p90": 186.1,
+  "p10": 95.7,
+  "p_target": 0.049
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Collin Malcolm",
+     "out_price": 10.2,
+     "in": "Azuolas Tubelis",
+     "in_price": 13.5
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.3,
+   "formation": "2-1-2",
+   "starters": [
+    "Matthew Strazel",
+    "Dario Brizuela",
+    "Sasha Vezenkov",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Duane Washington",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Evan Fournier",
+    "Azuolas Tubelis",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 174.4,
+   "p90": 220.0,
+   "p10": 128.0,
+   "p_target": 0.238,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Dario Brizuela",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Duane Washington",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Duane Washington",
+     "out_price": 10.8,
+     "in": "Lonnie Walker IV",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 2.5,
+   "formation": "1-2-2",
+   "starters": [
+    "Matthew Strazel",
+    "Sasha Vezenkov",
+    "Collin Malcolm",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Brizuela",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Evan Fournier",
+    "Lonnie Walker IV",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 173.5,
+   "p90": 218.8,
+   "p10": 127.5,
+   "p_target": 0.235,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Dario Brizuela",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Collin Malcolm",
+      "Lonnie Walker IV",
+      14.8
+     ],
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Duane Washington",
+     "out_price": 10.8,
+     "in": "Sylvain Francisco",
+     "in_price": 13.0
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 1.4,
+   "formation": "1-2-2",
+   "starters": [
+    "Matthew Strazel",
+    "Sasha Vezenkov",
+    "Collin Malcolm",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Brizuela",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Evan Fournier",
+    "Sylvain Francisco",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 172.6,
+   "p90": 217.9,
+   "p10": 125.8,
+   "p_target": 0.231,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Dario Brizuela",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Collin Malcolm",
+      "Sylvain Francisco",
+      14.1
+     ],
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Andreas Obst",
+     "in_price": 9.0
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Duane Washington",
+     "out_price": 10.8,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Leopold Cavaliere",
+     "out_price": 4.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.4,
+   "formation": "1-2-2",
+   "starters": [
+    "Andreas Obst",
+    "Sasha Vezenkov",
+    "Collin Malcolm",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Matthew Strazel",
+   "bench": [
+    "Both Gach",
+    "Dario Brizuela",
+    "Evan Fournier",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 173.2,
+   "p90": 217.2,
+   "p10": 127.5,
+   "p_target": 0.23,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Collin Malcolm",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Andreas Obst",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Both Gach",
+      9.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Marc-Owen Fodzo Dada",
+     "in_price": 5.1
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Both Gach",
+     "out_price": 9.2,
+     "in": "Azuolas Tubelis",
+     "in_price": 13.5
+    },
+    {
+     "out": "Duane Washington",
+     "out_price": 10.8,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.5,
+   "formation": "1-2-2",
+   "starters": [
+    "Matthew Strazel",
+    "Sasha Vezenkov",
+    "Collin Malcolm",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Brizuela",
+   "bench": [
+    "Azuolas Tubelis",
+    "Marc-Owen Fodzo Dada",
+    "Evan Fournier",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 172.5,
+   "p90": 217.2,
+   "p10": 126.9,
+   "p_target": 0.222,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Dario Brizuela",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Collin Malcolm",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Kenan Kamenjas",
+      "Marc-Owen Fodzo Dada",
+      6.2
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Marc-Owen Fodzo Dada",
+     "in_price": 5.1
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Dario Brizuela",
+     "out_price": 6.9,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Leopold Cavaliere",
+     "out_price": 4.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.4,
+   "formation": "1-2-2",
+   "starters": [
+    "Matthew Strazel",
+    "Sasha Vezenkov",
+    "Collin Malcolm",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Duane Washington",
+   "bench": [
+    "Both Gach",
+    "Marc-Owen Fodzo Dada",
+    "Evan Fournier",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 172.8,
+   "p90": 216.1,
+   "p10": 128.3,
+   "p_target": 0.219,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Collin Malcolm",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Duane Washington",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Both Gach",
+      9.4
+     ],
+     [
+      "Matthew Strazel",
+      "Marc-Owen Fodzo Dada",
+      6.2
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Collin Malcolm",
+     "out_price": 10.2,
+     "in": "Nigel Hayes-Davis",
+     "in_price": 12.5
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 1.3,
+   "formation": "2-1-2",
+   "starters": [
+    "Matthew Strazel",
+    "Dario Brizuela",
+    "Sasha Vezenkov",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Duane Washington",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Evan Fournier",
+    "Nigel Hayes-Davis",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 172.0,
+   "p90": 218.0,
+   "p10": 124.8,
+   "p_target": 0.213,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Dario Brizuela",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Duane Washington",
+      "Nigel Hayes-Davis",
+      13.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Matthew Strazel",
+     "out_price": 11.7,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": -0.0,
+   "formation": "2-1-2",
+   "starters": [
+    "Carlik Jones",
+    "Evan Fournier",
+    "Sasha Vezenkov",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Duane Washington",
+   "bench": [
+    "Collin Malcolm",
+    "Nikolaos Rogkavopoulos",
+    "Dario Brizuela",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 170.8,
+   "p90": 215.1,
+   "p10": 124.4,
+   "p_target": 0.211,
+   "nights": {
+    "count": {
+     "1": 7,
+     "2": 3
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 2"
+    ],
+    "plan": [
+     [
+      "Duane Washington",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Duane Washington",
+     "out_price": 10.8,
+     "in": "Wade Baldwin IV",
+     "in_price": 13.3
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 1.1,
+   "formation": "2-1-2",
+   "starters": [
+    "Evan Fournier",
+    "Wade Baldwin IV",
+    "Sasha Vezenkov",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Matthew Strazel",
+   "bench": [
+    "Collin Malcolm",
+    "Nikolaos Rogkavopoulos",
+    "Dario Brizuela",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 170.6,
+   "p90": 215.4,
+   "p10": 124.0,
+   "p_target": 0.21,
+   "nights": {
+    "count": {
+     "1": 7,
+     "2": 3
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 2"
+    ],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Leopold Cavaliere",
+     "out_price": 4.2,
+     "in": "Robert Franks",
+     "in_price": 7.6
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.2,
+   "formation": "2-1-2",
+   "starters": [
+    "Evan Fournier",
+    "Matthew Strazel",
+    "Sasha Vezenkov",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Duane Washington",
+   "bench": [
+    "Collin Malcolm",
+    "Nikolaos Rogkavopoulos",
+    "Robert Franks",
+    "Dario Brizuela"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 170.2,
+   "p90": 215.1,
+   "p10": 123.1,
+   "p_target": 0.206,
+   "nights": {
+    "count": {
+     "1": 7,
+     "2": 3
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 2"
+    ],
+    "plan": [
+     [
+      "Duane Washington",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Collin Malcolm",
+     "out_price": 10.2,
+     "in": "Azuolas Tubelis",
+     "in_price": 13.5
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.3,
+   "formation": "2-1-2",
+   "starters": [
+    "Matthew Strazel",
+    "Dario Brizuela",
+    "Sasha Vezenkov",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Duane Washington",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Evan Fournier",
+    "Azuolas Tubelis",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 174.4,
+   "p90": 220.0,
+   "p10": 128.0,
+   "p_target": 0.238,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Dario Brizuela",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Duane Washington",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Duane Washington",
+     "out_price": 10.8,
+     "in": "Lonnie Walker IV",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 2.5,
+   "formation": "1-2-2",
+   "starters": [
+    "Matthew Strazel",
+    "Sasha Vezenkov",
+    "Collin Malcolm",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Brizuela",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Evan Fournier",
+    "Lonnie Walker IV",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 173.5,
+   "p90": 218.8,
+   "p10": 127.5,
+   "p_target": 0.235,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Dario Brizuela",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Collin Malcolm",
+      "Lonnie Walker IV",
+      14.8
+     ],
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Duane Washington",
+     "out_price": 10.8,
+     "in": "Sylvain Francisco",
+     "in_price": 13.0
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 1.4,
+   "formation": "1-2-2",
+   "starters": [
+    "Matthew Strazel",
+    "Sasha Vezenkov",
+    "Collin Malcolm",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Brizuela",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Evan Fournier",
+    "Sylvain Francisco",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 172.6,
+   "p90": 217.9,
+   "p10": 125.8,
+   "p_target": 0.231,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Dario Brizuela",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Collin Malcolm",
+      "Sylvain Francisco",
+      14.1
+     ],
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Dario Brizuela",
+     "out_price": 6.9,
+     "in": "Scottie Wilbekin",
+     "in_price": 9.5
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 1.0,
+   "formation": "1-2-2",
+   "starters": [
+    "Matthew Strazel",
+    "Sasha Vezenkov",
+    "Collin Malcolm",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Duane Washington",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Evan Fournier",
+    "Scottie Wilbekin",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 173.3,
+   "p90": 218.5,
+   "p10": 126.9,
+   "p_target": 0.23,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Collin Malcolm",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Duane Washington",
+      "Scottie Wilbekin",
+      10.2
+     ],
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Andreas Obst",
+     "in_price": 9.0
+    },
+    {
+     "out": "Coach IST",
+     "out_price": 6.2,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Duane Washington",
+     "out_price": 10.8,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Leopold Cavaliere",
+     "out_price": 4.2,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.4,
+   "formation": "1-2-2",
+   "starters": [
+    "Andreas Obst",
+    "Sasha Vezenkov",
+    "Collin Malcolm",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Matthew Strazel",
+   "bench": [
+    "Both Gach",
+    "Dario Brizuela",
+    "Evan Fournier",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 173.2,
+   "p90": 217.2,
+   "p10": 127.5,
+   "p_target": 0.23,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Collin Malcolm",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Andreas Obst",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Both Gach",
+      9.4
+     ]
+    ]
+   }
+  }
+ ]
+}

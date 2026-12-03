@@ -1,0 +1,1211 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 127.3,
+  "p90": 172.4,
+  "p10": 83.3,
+  "p_target": 0.021
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Andreas Obst",
+     "in_price": 9.0
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.8,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Andreas Obst",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Tyson Carter",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Evan Fournier"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 170.2,
+   "p90": 215.0,
+   "p10": 123.3,
+   "p_target": 0.212,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Carter",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Olek Balcerowski",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Andreas Obst",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   },
+   "kept_your_trades": 2
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Rokas Jokubaitis",
+     "in_price": 8.3
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 1.5,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Rokas Jokubaitis",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Tyson Carter",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Evan Fournier"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 169.6,
+   "p90": 214.5,
+   "p10": 122.7,
+   "p_target": 0.207,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Carter",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Olek Balcerowski",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Rokas Jokubaitis",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   },
+   "kept_your_trades": 2
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Kobi Simmons",
+     "in_price": 8.4
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 1.4,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Kobi Simmons",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Tyson Carter",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Evan Fournier"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 169.4,
+   "p90": 214.7,
+   "p10": 122.0,
+   "p_target": 0.207,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Carter",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Olek Balcerowski",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Kobi Simmons",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   },
+   "kept_your_trades": 2
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Rokas Jokubaitis",
+     "in_price": 8.3
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Gabriele Procida",
+     "in_price": 4.9
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.3,
+   "formation": "1-2-2",
+   "starters": [
+    "Nadir Hifi",
+    "Sasha Vezenkov",
+    "Gabriele Procida",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Rokas Jokubaitis",
+   "bench": [
+    "Tyson Ward",
+    "Dejan Davidovac",
+    "Evan Fournier",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.5,
+   "p90": 215.3,
+   "p10": 120.1,
+   "p_target": 0.202,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Gabriele Procida",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Olek Balcerowski",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Rokas Jokubaitis",
+      "Scottie Wilbekin",
+      10.2
+     ]
+    ]
+   },
+   "kept_your_trades": 1
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Kobi Simmons",
+     "in_price": 8.4
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Gabriele Procida",
+     "in_price": 4.9
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.2,
+   "formation": "1-2-2",
+   "starters": [
+    "Nadir Hifi",
+    "Sasha Vezenkov",
+    "Gabriele Procida",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Kobi Simmons",
+   "bench": [
+    "Tyson Ward",
+    "Dejan Davidovac",
+    "Evan Fournier",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.5,
+   "p90": 215.6,
+   "p10": 119.3,
+   "p_target": 0.2,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Gabriele Procida",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Olek Balcerowski",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Kobi Simmons",
+      "Scottie Wilbekin",
+      10.2
+     ]
+    ]
+   },
+   "kept_your_trades": 1
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Kobi Simmons",
+     "in_price": 8.4
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.4,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Kobi Simmons",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Evan Fournier",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.7,
+   "p90": 214.8,
+   "p10": 120.8,
+   "p_target": 0.199,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olek Balcerowski",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Kobi Simmons",
+      "Scottie Wilbekin",
+      10.2
+     ],
+     [
+      "Nadir Hifi",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   },
+   "kept_your_trades": 2
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Rokas Jokubaitis",
+     "in_price": 8.3
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Clement Frisch",
+     "in_price": 5.2
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.0,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Rokas Jokubaitis",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Evan Fournier",
+   "bench": [
+    "Tyson Ward",
+    "Clement Frisch",
+    "Dejan Davidovac",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.6,
+   "p90": 214.6,
+   "p10": 120.6,
+   "p_target": 0.199,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olek Balcerowski",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Rokas Jokubaitis",
+      "Scottie Wilbekin",
+      10.2
+     ]
+    ]
+   },
+   "kept_your_trades": 1
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Rokas Jokubaitis",
+     "in_price": 8.3
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.5,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Rokas Jokubaitis",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Evan Fournier",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.9,
+   "p90": 214.6,
+   "p10": 120.9,
+   "p_target": 0.198,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olek Balcerowski",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Rokas Jokubaitis",
+      "Scottie Wilbekin",
+      10.2
+     ],
+     [
+      "Nadir Hifi",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   },
+   "kept_your_trades": 2
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Andreas Obst",
+     "in_price": 9.0
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Andreas Obst",
+     "out_price": 9.0,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.3,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Evan Fournier",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Tyson Carter",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 167.7,
+   "p90": 213.0,
+   "p10": 120.2,
+   "p_target": 0.192,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Carter",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Olek Balcerowski",
+      "Scottie Wilbekin",
+      10.2
+     ],
+     [
+      "Nadir Hifi",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   },
+   "kept_your_trades": 2
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Marko Guduric",
+     "in_price": 8.6
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.2,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Marko Guduric",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Evan Fournier",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 167.3,
+   "p90": 213.9,
+   "p10": 119.6,
+   "p_target": 0.189,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Marko Guduric",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Olek Balcerowski",
+      "Scottie Wilbekin",
+      10.2
+     ],
+     [
+      "Nadir Hifi",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   },
+   "kept_your_trades": 2
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Andreas Obst",
+     "in_price": 9.0
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.8,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Andreas Obst",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Tyson Carter",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Evan Fournier"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 170.2,
+   "p90": 215.0,
+   "p10": 123.3,
+   "p_target": 0.212,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Carter",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Olek Balcerowski",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Andreas Obst",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Rokas Jokubaitis",
+     "in_price": 8.3
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 1.5,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Rokas Jokubaitis",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Tyson Carter",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Evan Fournier"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 169.6,
+   "p90": 214.5,
+   "p10": 122.7,
+   "p_target": 0.207,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Carter",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Olek Balcerowski",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Rokas Jokubaitis",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Kobi Simmons",
+     "in_price": 8.4
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Nikolaos Rogkavopoulos",
+     "in_price": 4.7
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 1.4,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Kobi Simmons",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Tyson Carter",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Evan Fournier"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 169.4,
+   "p90": 214.7,
+   "p10": 122.0,
+   "p_target": 0.207,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Carter",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Olek Balcerowski",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Kobi Simmons",
+      "Nikolaos Rogkavopoulos",
+      9.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Rokas Jokubaitis",
+     "in_price": 8.3
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Gabriele Procida",
+     "in_price": 4.9
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.3,
+   "formation": "1-2-2",
+   "starters": [
+    "Nadir Hifi",
+    "Sasha Vezenkov",
+    "Gabriele Procida",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Rokas Jokubaitis",
+   "bench": [
+    "Tyson Ward",
+    "Dejan Davidovac",
+    "Evan Fournier",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.5,
+   "p90": 215.3,
+   "p10": 120.1,
+   "p_target": 0.202,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Gabriele Procida",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Olek Balcerowski",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Rokas Jokubaitis",
+      "Scottie Wilbekin",
+      10.2
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 13.9,
+     "in": "Kobi Simmons",
+     "in_price": 8.4
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 6.1,
+     "in": "Coach OLY",
+     "in_price": 10.6
+    },
+    {
+     "out": "Alberto Abalde",
+     "out_price": 6.0,
+     "in": "Gabriele Procida",
+     "in_price": 4.9
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Evan Fournier",
+     "in_price": 10.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.2,
+   "formation": "1-2-2",
+   "starters": [
+    "Nadir Hifi",
+    "Sasha Vezenkov",
+    "Gabriele Procida",
+    "Kenan Kamenjas",
+    "Olek Balcerowski"
+   ],
+   "sixth": "Kobi Simmons",
+   "bench": [
+    "Tyson Ward",
+    "Dejan Davidovac",
+    "Evan Fournier",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.5,
+   "p90": 215.6,
+   "p10": 119.3,
+   "p_target": 0.2,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Gabriele Procida",
+      "Evan Fournier",
+      16.7
+     ],
+     [
+      "Olek Balcerowski",
+      "Tyson Ward",
+      11.6
+     ],
+     [
+      "Kobi Simmons",
+      "Scottie Wilbekin",
+      10.2
+     ]
+    ]
+   }
+  }
+ ],
+ "pre_round_squad": true,
+ "with_your_trades": {
+  "mean": 152.3,
+  "p90": 197.1,
+  "p10": 106.6,
+  "p_target": 0.086,
+  "captain": "Sasha Vezenkov"
+ }
+}

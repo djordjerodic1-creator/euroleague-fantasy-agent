@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-03T09:50Z",
+ "round": 15,
+ "budget": {
+  "total": 114.5,
+  "bank": 0.0
+ },
+ "window": "R15 (3–4 Dec): 4 trades, locked at Thursday 3 Dec 19:30 Athens (Efes–Valencia). Official R15 prices.",
+ "bottom_line": "This is the first report on your real squad (the 30 Nov screenshot): Maledon is injured, and you hold both sides of Olympiacos–ASVEL. Sell Maledon for Fournier, Gach for Rogkavopoulos, Malcolm for Tubelis, and swap Laso for Bartzokas, then captain Vezenkov. That's about 1 in 4 (24%), vs 5% if you stand still.",
+ "current_fix": "If you make no trades: Kamenjas into the five for Maledon (out), and captain Vezenkov instead of Wright.",
+ "variations": [
+  {
+   "key": "A",
+   "name": "Olympiacos core + Tubelis",
+   "recommended": true,
+   "risk": "Medium",
+   "tagline": "Fournier, Rogkavopoulos, Tubelis and Bartzokas in; Maledon, Gach, Malcolm and Laso out. Vezenkov captain. 0.3 left.",
+   "trades": [
+    {
+     "out": "Theo Maledon (13.9)",
+     "in": "Evan Fournier (10.4)",
+     "credits": "+3.5",
+     "why": "Maledon is out (hamstring-tendon tendinosis, realmadrid.com; media say 3–6 weeks). Fournier runs Olympiacos with Montero out for months: 23 pts and 11 ast in R14, 15.3 projected v ASVEL. [dom: GBL 22 Nov @Karditsa 15 pts, tanea.gr]"
+    },
+    {
+     "out": "Coach Laso (IST) (6.2)",
+     "in": "Coach Bartzokas (OLY) (10.6)",
+     "credits": "−4.4",
+     "why": "Efes are 44% at home to Valencia (about +1 for Laso); Olympiacos are 90% at home to ASVEL (site +18, about +16)."
+    },
+    {
+     "out": "Both Gach (9.2)",
+     "in": "Nikolaos Rogkavopoulos (4.7)",
+     "credits": "+4.5",
+     "why": "Gach plays at Olympiacos, the other side of your Vezenkov/Bartzokas game. Rogkavopoulos is Panathinaikos' backup 4 with Mitoglou, Kalaitzakis and Lessort out, and frees the coach money. [dom: GBL 21 Nov v Maroussi 15 pts, ethnos.gr]"
+    },
+    {
+     "out": "Collin Malcolm (10.2)",
+     "in": "Azuolas Tubelis (13.5)",
+     "credits": "−3.3",
+     "why": "Malcolm's minutes fell (21.6' over his last three, from 27.5) and he plays the 56% favourite Valencia. Tubelis averages 19 over his last three at home to Dubai on Friday, with Giedraitis and Williams-Goss out. He plays through a sore right knee (about 70%, 15min.lt) and skipped Lithuania's window to rest it. [dom: LKL 22 Nov @Lietkabelis 15' eff 11, lkl.lt]"
+    }
+   ],
+   "bank_after": 0.3,
+   "formation": "2-1-2",
+   "starters": [
+    "Matthew Strazel",
+    "Dario Brizuela",
+    "Sasha Vezenkov",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Duane Washington",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Evan Fournier",
+    "Azuolas Tubelis",
+    "Leopold Cavaliere"
+   ],
+   "coach": "Olympiacos",
+   "captain": "Sasha Vezenkov",
+   "vice": "Moses Wright",
+   "captain_note": "Vezenkov (25 projected at home to ASVEL) on the round's biggest favourite. Wright (35 and 36 PIR in the last two rounds) at Hapoel on Thursday is the alternative.",
+   "reasoning": [
+    "Standing still is 5% for 200 (Maledon 0, Laso's coin flip, Gach against your own captain). This plan gets to about 24%, the best I tested.",
+    "Cheap Thursday starters, strong Friday bench: Strazel, Brizuela, Wright, Kamenjas and Washington play on Thursday; Fournier, Tubelis and Rogkavopoulos come in on Friday for any quiet Thursday starter.",
+    "Coach lens: Efes lost Fatts Russell (left 26 Nov) and Mike James, so Strazel runs the offence (19 over his last three). Wright is Milano's only healthy big with Booker and Peters out.",
+    "Olympiacos stack (Vezenkov, Fournier, Bartzokas) in a 90% home game; Gach, who played against it, is gone.",
+    "Cheap upside watch: Kamenjas is already yours and Rogkavopoulos gets Mitoglou's minutes. Brizuela starts with Punter out, but Killian Hayes' debut is a risk to his minutes.",
+    "All 4 trades used, 0.3 left."
+   ],
+   "cancel_if": [
+    "If Zalgiris rule Tubelis out (knee), swap trade 4 to Duane Washington → Lonnie Walker IV (Variation B).",
+    "If Olympiacos rule Fournier out, swap trade 1 to Maledon → Cory Joseph (7.2)."
+   ]
+  },
+  {
+   "key": "B",
+   "name": "Walker IV instead of Tubelis",
+   "recommended": false,
+   "risk": "Low",
+   "tagline": "Same core, but Washington → Walker IV keeps Malcolm and leaves 2.5 in the bank.",
+   "trades": [
+    {
+     "out": "Theo Maledon (13.9)",
+     "in": "Evan Fournier (10.4)",
+     "credits": "+3.5",
+     "why": "Maledon is out (hamstring-tendon tendinosis, realmadrid.com; media say 3–6 weeks). Fournier runs Olympiacos with Montero out for months: 23 pts and 11 ast in R14, 15.3 projected v ASVEL. [dom: GBL 22 Nov @Karditsa 15 pts, tanea.gr]"
+    },
+    {
+     "out": "Coach Laso (IST) (6.2)",
+     "in": "Coach Bartzokas (OLY) (10.6)",
+     "credits": "−4.4",
+     "why": "Efes are 44% at home to Valencia (about +1 for Laso); Olympiacos are 90% at home to ASVEL (site +18, about +16)."
+    },
+    {
+     "out": "Both Gach (9.2)",
+     "in": "Nikolaos Rogkavopoulos (4.7)",
+     "credits": "+4.5",
+     "why": "Gach plays at Olympiacos, the other side of your Vezenkov/Bartzokas game. Rogkavopoulos is Panathinaikos' backup 4 with Mitoglou, Kalaitzakis and Lessort out, and frees the coach money. [dom: GBL 21 Nov v Maroussi 15 pts, ethnos.gr]"
+    },
+    {
+     "out": "Duane Washington (10.8)",
+     "in": "Lonnie Walker IV (11.9)",
+     "credits": "−1.1",
+     "why": "Walker leads Besiktas with Nowell out and Gabriel's ACL tear (24 pts v Paris in R14, 20.7 over his last three). Washington comes off Bayern's bench v Paris. [dom: BSL 22 Nov v Fenerbahçe 12 pts, star.com.tr]"
+    }
+   ],
+   "bank_after": 2.5,
+   "formation": "1-2-2",
+   "starters": [
+    "Matthew Strazel",
+    "Sasha Vezenkov",
+    "Collin Malcolm",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Brizuela",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Evan Fournier",
+    "Lonnie Walker IV",
+    "Leopold Cavaliere"
+   ],
+   "coach": "Olympiacos",
+   "captain": "Sasha Vezenkov",
+   "vice": "Moses Wright",
+   "captain_note": "Same as A.",
+   "reasoning": [
+    "Almost the same chance (about 23%) with no knee risk (Tubelis), and 2.5 in the bank to fund an R16 upgrade.",
+    "Walker and Rogkavopoulos are on opposite sides of Besiktas–Panathinaikos, but both sit on the bench as Friday cover, so the clash costs little.",
+    "Thursday: Strazel, Malcolm, Wright, Kamenjas, Brizuela; Friday: Vezenkov, Fournier, Walker, Rogkavopoulos.",
+    "Cheap upside watch: same as A."
+   ],
+   "cancel_if": [
+    "If Besiktas list Walker IV as doubtful, swap trade 4 to Collin Malcolm → Azuolas Tubelis (Variation A)."
+   ]
+  },
+  {
+   "key": "C",
+   "name": "Olympiacos all-in, Wright armband",
+   "recommended": false,
+   "risk": "High",
+   "tagline": "Fournier, Ward and Joseph plus Bartzokas: four Olympiacos pieces. Wright captain on Thursday. 3.6 left.",
+   "trades": [
+    {
+     "out": "Theo Maledon (13.9)",
+     "in": "Evan Fournier (10.4)",
+     "credits": "+3.5",
+     "why": "Maledon is out (hamstring-tendon tendinosis, realmadrid.com; media say 3–6 weeks). Fournier runs Olympiacos with Montero out for months: 23 pts and 11 ast in R14, 15.3 projected v ASVEL. [dom: GBL 22 Nov @Karditsa 15 pts, tanea.gr]"
+    },
+    {
+     "out": "Coach Laso (IST) (6.2)",
+     "in": "Coach Bartzokas (OLY) (10.6)",
+     "credits": "−4.4",
+     "why": "Efes are 44% at home to Valencia (about +1 for Laso); Olympiacos are 90% at home to ASVEL (site +18, about +16)."
+    },
+    {
+     "out": "Both Gach (9.2)",
+     "in": "Tyson Ward (8.3)",
+     "credits": "+0.9",
+     "why": "Swap sides of the Olympiacos–ASVEL game: Ward starts for the 90% favourite. [dom: GBL 22 Nov @Karditsa 9 pts 6 ast, tanea.gr]"
+    },
+    {
+     "out": "Duane Washington (10.8)",
+     "in": "Cory Joseph (7.2)",
+     "credits": "+3.6",
+     "why": "27 PIR v Hapoel in R14 and 16.3 over his last three as Olympiacos' second creator; Washington is a streaky Bayern bench scorer. [dom: GBL 22 Nov @Karditsa 15 pts, tanea.gr]"
+    }
+   ],
+   "bank_after": 3.6,
+   "formation": "1-2-2",
+   "starters": [
+    "Matthew Strazel",
+    "Sasha Vezenkov",
+    "Collin Malcolm",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Brizuela",
+   "bench": [
+    "Tyson Ward",
+    "Evan Fournier",
+    "Cory Joseph",
+    "Leopold Cavaliere"
+   ],
+   "coach": "Olympiacos",
+   "captain": "Moses Wright",
+   "vice": "Sasha Vezenkov",
+   "captain_note": "Differential: Wright (round MVP in R13 and R14) at Hapoel on Thursday. If he's under ~25, the armband goes to Vezenkov on Friday.",
+   "captain_plan": "Captain Wright on Thursday. If he scores under ~25, give the armband to Vezenkov before Friday's games.",
+   "reasoning": [
+    "Moonshot: four Olympiacos players plus the coach is over your 3-player rule. A 20+ point win booms the lot; a close game sinks it (about 22%).",
+    "Leaves 3.6 in the bank for R16 and keeps Malcolm.",
+    "Wright captain is the differential most managers won't take.",
+    "Cheap upside watch: Joseph and Ward are the cheap role players who rise with the blowout."
+   ],
+   "cancel_if": [
+    "If Bartzokas recalls Dorsey, swap trade 4 to Duane Washington → Lonnie Walker IV."
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "high",
+   "text": "Since yesterday's report: your squad was corrected to the 30 Nov screenshot (Wright, Gach, Strazel, Malcolm, Brizuela, Washington, Cavaliere; coach Laso). Yesterday's trades (Koloko, Nwora, Carter) were for players you don't own: ignore them."
+  },
+  {
+   "level": "high",
+   "text": "Maledon is out for the Clasico and likely R16 (hamstring-tendon tendinosis, realmadrid.com; media say 3–6 weeks). Sell him this round."
+  },
+  {
+   "level": "",
+   "text": "Tubelis plays through a sore right knee (about 70%, ices it after every game; 15min.lt, 18 Nov). He is not on Zalgiris' R15 injury list. B avoids him."
+  },
+  {
+   "level": "",
+   "text": "Bank 0.0 is from your 30 Nov screenshot; prices are official R15."
+  }
+ ],
+ "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Anadolu Efes",
+   "text": "Fatts Russell left on 26 Nov (to Roma); Mike James (Achilles) and Cordinier out v Valencia; Bruno Fernando a game-time decision.",
+   "impact": "More on-ball minutes for Strazel. Laso (IST) is only 44% to win, so drop him.",
+   "source": "https://basketnews.com"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Olimpia Milano",
+   "text": "Booker (thigh tendon) and Peters (psoas) out; new signing Ze'Rik Onyema may debut; Bolmaro reported both available and out.",
+   "impact": "Wright keeps big minutes; Onyema takes a few backup-centre minutes.",
+   "source": "https://www.eurohoops.net"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Zalgiris",
+   "text": "Giedraitis needs knee surgery (out for months); Williams-Goss doubtful (hamstring).",
+   "impact": "More wing minutes for Sirvydis and Brown; Tubelis stays the main forward option.",
+   "source": ""
+  },
+  {
+   "kind": "report",
+   "team": "ASVEL",
+   "text": "Tony Parker (coach) said 'maybe I will have to change some things' after five straight losses; Myles Cale released.",
+   "impact": "Gach's role could change either way; ASVEL remain big underdogs at Olympiacos.",
+   "source": "https://www.eurohoops.net"
+  },
+  {
+   "kind": "report",
+   "team": "Hapoel Tel Aviv",
+   "text": "Bryant reportedly refuses to move with the team to Israel; Hapoel may release him.",
+   "impact": "Wright's opponent may be weaker on the wing, but Itoudis (HTA) is still 70% to win.",
+   "source": ""
+  }
+ ],
+ "players": [
+  {
+   "name": "Sasha Vezenkov",
+   "verdict": "KEEP/CAPTAIN",
+   "read": "26.3 over his last three, 27 pts for Bulgaria with no knock. At home to ASVEL (site 90%, +18): I agree with 25. Captain. [dom: GBL 22 Nov @Karditsa 13 pts, min n/a, tanea.gr]"
+  },
+  {
+   "name": "Moses Wright",
+   "verdict": "KEEP",
+   "read": "36 and 35 PIR in R13–R14 (round MVP twice), 28.5' over his last three. Milano's only healthy big with Booker and Peters out. At Hapoel (69% favourite) I'm slightly under the site's 18, at 16.8. Vice captain. [dom: LBA 22 Nov @Tortona 9 pts 7 reb, min n/a, realolimpiamilano.com]"
+  },
+  {
+   "name": "Kenan Kamenjas",
+   "verdict": "KEEP",
+   "read": "19 and 25 PIR before the R14 knee knock; only Kurucs is listed out for Baskonia, so he very likely starts v Maccabi. I agree with 13. [dom: ACB 22 Nov @Bilbao 33' val 39, acb.com]"
+  },
+  {
+   "name": "Theo Maledon",
+   "verdict": "SELL",
+   "read": "Out: right hamstring-tendon tendinosis, no official timeline, media say 3–6 weeks. Sell before the price drop. [dom: unverified after 2 searches; injured, realmadrid.com]"
+  },
+  {
+   "name": "Both Gach",
+   "verdict": "SELL",
+   "read": "12 over his last three in 21.7'; 14 pts in the French Cup on 2 Dec. He plays at Olympiacos, against your captain and the coach you're buying, in a game ASVEL are 10% to win. [dom: LNB 22 Nov v Bourg 12:54' 3 pts, bebasket.fr]"
+  },
+  {
+   "name": "Matthew Strazel",
+   "verdict": "KEEP",
+   "read": "19 over his last three off the bench; with Fatts Russell gone and Mike James out, he's Efes' main guard v Valencia. I agree with the site's 13–14. Thursday starter. [dom: BSL 22 Nov @Trabzonspor 10 pts, min n/a, sozcu.com.tr]"
+  },
+  {
+   "name": "Collin Malcolm",
+   "verdict": "SELL",
+   "read": "Minutes down (21.6' over his last three, from 27.5), off the bench in R14, and Basketnews lists him as an 'avoid'. Sell for Tubelis in A; kept in B. [dom: unverified after 2 searches; not in the 22 Nov scorer list, sozcu.com.tr]"
+  },
+  {
+   "name": "Dario Brizuela",
+   "verdict": "KEEP",
+   "read": "14 over his last three, up to 25' with Punter out. Killian Hayes' debut is a threat to that role, so he's a Thursday starter with Friday cover. [dom: ACB 22 Nov @Tenerife 24.6' val 9, acb.com]"
+  },
+  {
+   "name": "Duane Washington",
+   "verdict": "KEEP",
+   "read": "Streaky bench scorer (33 and 5 PIR in R13–R14) at home to Paris on Thursday. Fine as the 6th man in A; sold for Walker IV in B. [dom: BBL 22 Nov @Alba line unverified after 2 searches]"
+  },
+  {
+   "name": "Leopold Cavaliere",
+   "verdict": "KEEP",
+   "read": "4.2 bench filler (3 over his last five). Only scores at half rate; not worth a trade this round. [dom: LNB 22 Nov v Gravelines 20' 5 pts, bebasket.fr]"
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Nadir Hifi (PRS, 16.6)",
+   "why": "22.7 over his last three; buy when Wright's or Strazel's form drops and the bank allows."
+  },
+  {
+   "name": "Cory Joseph (OLY, 7.2)",
+   "why": "Cheap Olympiacos creator (27 PIR in R14); buy before the R17–R18 double week."
+  },
+  {
+   "name": "Olek Balcerowski (BAR, 8.1)",
+   "why": "Barcelona's only fit centre; buy if he plays 28'+ v Real Madrid."
+  }
+ ],
+ "review": "Scorecard: no newly finished round (FIBA window). Calls since: the reports from 28 Nov to 2 Dec planned on the wrong squad (the earlier assumed Variation A); the user corrected it on 2 Dec. This is the first plan on the real squad. Lesson: Team 2's tracking drifted for a week, so ask for a screenshot after every unlimited window. Model check: no new round. Research: 129 searches, 82 pages read, 4 players unverified (domestic lines for Maledon, Malcolm, Washington; Wright's minutes)."
+}
