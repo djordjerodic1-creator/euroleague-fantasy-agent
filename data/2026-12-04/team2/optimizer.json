@@ -1,10 +1,10 @@
 {
  "target": 200.0,
  "current_best_lineup": {
-  "mean": 140.3,
-  "p90": 183.5,
-  "p10": 97.7,
-  "p_target": 0.036
+  "mean": 137.1,
+  "p90": 180.3,
+  "p10": 94.1,
+  "p_target": 0.031
  },
  "plans": [
   {
@@ -28,14 +28,14 @@
      "in_price": 10.2
     },
     {
-     "out": "Dario Brizuela",
-     "out_price": 7.0,
-     "in": "Kyle Allman",
-     "in_price": 8.2
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Elie Okobo",
+     "in_price": 11.7
     }
    ],
    "coach": "MIL",
-   "bank_after": 0.3,
+   "bank_after": 0.4,
    "formation": "1-2-2",
    "starters": [
     "Elijah Bryant",
@@ -47,15 +47,15 @@
    "sixth": "Andres Feliz",
    "bench": [
     "Nikolaos Rogkavopoulos",
-    "Evan Fournier",
-    "Kyle Allman",
+    "Elie Okobo",
+    "Dario Brizuela",
     "Leopold Cavaliere"
    ],
    "captain": "Elijah Bryant",
-   "mean": 163.7,
-   "p90": 203.7,
-   "p10": 123.1,
-   "p_target": 0.126,
+   "mean": 160.7,
+   "p90": 200.9,
+   "p10": 120.7,
+   "p_target": 0.105,
    "nights": {
     "count": {
      "1": 6,
@@ -70,18 +70,97 @@
     "plan": [
      [
       "Kenan Kamenjas",
+      "Elie Okobo",
+      13.1
+     ],
+     [
+      "Andres Feliz",
+      "Nikolaos Rogkavopoulos",
+      7.9
+     ],
+     [
+      "Azuolas Tubelis",
+      "Dario Brizuela",
+      7.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Matthew Strazel",
+     "out_price": 11.8,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Kenan Kamenjas",
+     "out_price": 6.5,
+     "in": "Zacharie Perrin",
+     "in_price": 8.4
+    },
+    {
+     "out": "Duane Washington",
+     "out_price": 10.8,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 1.4,
+   "formation": "1-2-2",
+   "starters": [
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Azuolas Tubelis",
+    "Moses Wright",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Evan Fournier",
+    "Dario Brizuela",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Moses Wright",
+   "mean": 160.3,
+   "p90": 200.8,
+   "p10": 119.0,
+   "p_target": 0.105,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
       "Evan Fournier",
       11.2
      ],
      [
-      "Andres Feliz",
-      "Kyle Allman",
-      10.1
+      "Zacharie Perrin",
+      "Nikolaos Rogkavopoulos",
+      7.9
      ],
      [
       "Azuolas Tubelis",
-      "Nikolaos Rogkavopoulos",
-      9.6
+      "Dario Brizuela",
+      7.8
      ]
     ]
    }
@@ -131,10 +210,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Moses Wright",
-   "mean": 163.7,
-   "p90": 202.9,
-   "p10": 122.4,
-   "p_target": 0.12,
+   "mean": 160.5,
+   "p90": 199.8,
+   "p10": 119.3,
+   "p_target": 0.099,
    "nights": {
     "count": {
      "1": 6,
@@ -155,7 +234,7 @@
      [
       "Andres Feliz",
       "Nikolaos Rogkavopoulos",
-      9.6
+      7.9
      ],
      [
       "Vasilije Micic",
@@ -174,203 +253,50 @@
      "in_price": 4.7
     },
     {
-     "out": "Matthew Strazel",
-     "out_price": 11.8,
-     "in": "Elijah Bryant",
-     "in_price": 17.1
-    },
-    {
      "out": "Duane Washington",
      "out_price": 10.8,
-     "in": "Andres Feliz",
-     "in_price": 10.2
-    },
-    {
-     "out": "Azuolas Tubelis",
-     "out_price": 13.6,
-     "in": "Dwayne Bacon",
-     "in_price": 14.5
-    }
-   ],
-   "coach": "MIL",
-   "bank_after": 0.6,
-   "formation": "1-2-2",
-   "starters": [
-    "Elijah Bryant",
-    "Sasha Vezenkov",
-    "Dwayne Bacon",
-    "Moses Wright",
-    "Kenan Kamenjas"
-   ],
-   "sixth": "Andres Feliz",
-   "bench": [
-    "Nikolaos Rogkavopoulos",
-    "Evan Fournier",
-    "Dario Brizuela",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Elijah Bryant",
-   "mean": 162.7,
-   "p90": 203.9,
-   "p10": 122.0,
-   "p_target": 0.12,
-   "nights": {
-    "count": {
-     "1": 5,
-     "2": 5
-    },
-    "starters": {
-     "1": 3,
-     "2": 2
-    },
-    "balanced": true,
-    "reasons": [],
-    "plan": [
-     [
-      "Kenan Kamenjas",
-      "Evan Fournier",
-      11.2
-     ],
-     [
-      "Andres Feliz",
-      "Nikolaos Rogkavopoulos",
-      9.6
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Coach OLY",
-     "out_price": 10.6,
-     "in": "Coach MIL",
-     "in_price": 4.7
-    },
-    {
-     "out": "Matthew Strazel",
-     "out_price": 11.8,
-     "in": "Elijah Bryant",
-     "in_price": 17.1
-    },
-    {
-     "out": "Evan Fournier",
-     "out_price": 10.6,
-     "in": "Andres Feliz",
-     "in_price": 10.2
-    },
-    {
-     "out": "Azuolas Tubelis",
-     "out_price": 13.6,
-     "in": "Dwayne Bacon",
-     "in_price": 14.5
-    }
-   ],
-   "coach": "MIL",
-   "bank_after": 0.4,
-   "formation": "2-1-2",
-   "starters": [
-    "Andres Feliz",
-    "Elijah Bryant",
-    "Sasha Vezenkov",
-    "Moses Wright",
-    "Kenan Kamenjas"
-   ],
-   "sixth": "Duane Washington",
-   "bench": [
-    "Nikolaos Rogkavopoulos",
-    "Dwayne Bacon",
-    "Dario Brizuela",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Elijah Bryant",
-   "mean": 162.9,
-   "p90": 201.9,
-   "p10": 123.9,
-   "p_target": 0.116,
-   "nights": {
-    "count": {
-     "1": 6,
-     "2": 4
-    },
-    "starters": {
-     "1": 4,
-     "2": 1
-    },
-    "balanced": true,
-    "reasons": [],
-    "plan": [
-     [
-      "Duane Washington",
-      "Dwayne Bacon",
-      17.5
-     ],
-     [
-      "Kenan Kamenjas",
-      "Nikolaos Rogkavopoulos",
-      9.6
-     ],
-     [
-      "Andres Feliz",
-      "Dario Brizuela",
-      7.8
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Coach OLY",
-     "out_price": 10.6,
-     "in": "Coach ZAL",
-     "in_price": 6.7
-    },
-    {
-     "out": "Matthew Strazel",
-     "out_price": 11.8,
      "in": "Carlik Jones",
      "in_price": 15.3
     },
     {
      "out": "Evan Fournier",
      "out_price": 10.6,
-     "in": "Antonio Blakeney",
-     "in_price": 9.9
+     "in": "Vasilije Micic",
+     "in_price": 11.9
     },
     {
-     "out": "Duane Washington",
-     "out_price": 10.8,
-     "in": "Vasilije Micic",
+     "out": "Matthew Strazel",
+     "out_price": 11.8,
+     "in": "Dzanan Musa",
      "in_price": 11.9
     }
    ],
-   "coach": "ZAL",
+   "coach": "MIL",
    "bank_after": 0.3,
    "formation": "1-2-2",
    "starters": [
-    "Antonio Blakeney",
+    "Vasilije Micic",
     "Sasha Vezenkov",
     "Azuolas Tubelis",
     "Moses Wright",
     "Kenan Kamenjas"
    ],
-   "sixth": "Vasilije Micic",
+   "sixth": "Carlik Jones",
    "bench": [
     "Nikolaos Rogkavopoulos",
-    "Carlik Jones",
+    "Dzanan Musa",
     "Dario Brizuela",
     "Leopold Cavaliere"
    ],
    "captain": "Moses Wright",
-   "mean": 164.3,
-   "p90": 201.7,
-   "p10": 126.4,
-   "p_target": 0.115,
+   "mean": 159.4,
+   "p90": 199.5,
+   "p10": 119.2,
+   "p_target": 0.098,
    "nights": {
     "count": {
-     "1": 6,
-     "2": 4
+     "1": 5,
+     "2": 5
     },
     "starters": {
      "1": 4,
@@ -380,17 +306,17 @@
     "reasons": [],
     "plan": [
      [
-      "Antonio Blakeney",
-      "Carlik Jones",
-      18.6
-     ],
-     [
       "Kenan Kamenjas",
-      "Nikolaos Rogkavopoulos",
-      9.6
+      "Dzanan Musa",
+      13.5
      ],
      [
       "Vasilije Micic",
+      "Nikolaos Rogkavopoulos",
+      7.9
+     ],
+     [
+      "Azuolas Tubelis",
       "Dario Brizuela",
       7.8
      ]
@@ -442,10 +368,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Moses Wright",
-   "mean": 163.8,
-   "p90": 202.4,
-   "p10": 124.8,
-   "p_target": 0.115,
+   "mean": 160.6,
+   "p90": 199.3,
+   "p10": 121.0,
+   "p_target": 0.097,
    "nights": {
     "count": {
      "1": 6,
@@ -459,14 +385,14 @@
     "reasons": [],
     "plan": [
      [
-      "Carsen Edwards",
+      "Kenan Kamenjas",
       "Carlik Jones",
       18.6
      ],
      [
-      "Kenan Kamenjas",
+      "Carsen Edwards",
       "Nikolaos Rogkavopoulos",
-      9.6
+      7.9
      ],
      [
       "Andres Feliz",
@@ -491,29 +417,29 @@
      "in_price": 15.3
     },
     {
-     "out": "Evan Fournier",
-     "out_price": 10.6,
-     "in": "Jared Rhoden",
-     "in_price": 9.5
-    },
-    {
      "out": "Duane Washington",
      "out_price": 10.8,
+     "in": "Antonio Blakeney",
+     "in_price": 9.9
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
      "in": "Vasilije Micic",
      "in_price": 11.9
     }
    ],
    "coach": "ZAL",
-   "bank_after": 0.7,
+   "bank_after": 0.3,
    "formation": "1-2-2",
    "starters": [
-    "Jared Rhoden",
+    "Vasilije Micic",
     "Sasha Vezenkov",
     "Azuolas Tubelis",
     "Moses Wright",
     "Kenan Kamenjas"
    ],
-   "sixth": "Vasilije Micic",
+   "sixth": "Antonio Blakeney",
    "bench": [
     "Nikolaos Rogkavopoulos",
     "Carlik Jones",
@@ -521,10 +447,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Moses Wright",
-   "mean": 164.0,
-   "p90": 201.6,
-   "p10": 126.4,
-   "p_target": 0.109,
+   "mean": 161.2,
+   "p90": 198.9,
+   "p10": 123.0,
+   "p_target": 0.091,
    "nights": {
     "count": {
      "1": 6,
@@ -538,17 +464,96 @@
     "reasons": [],
     "plan": [
      [
-      "Jared Rhoden",
+      "Kenan Kamenjas",
       "Carlik Jones",
       18.6
      ],
      [
-      "Kenan Kamenjas",
+      "Antonio Blakeney",
       "Nikolaos Rogkavopoulos",
-      9.6
+      7.9
      ],
      [
       "Vasilije Micic",
+      "Dario Brizuela",
+      7.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach VIR",
+     "in_price": 4.5
+    },
+    {
+     "out": "Matthew Strazel",
+     "out_price": 11.8,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    },
+    {
+     "out": "Duane Washington",
+     "out_price": 10.8,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Dzanan Musa",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 0.4,
+   "formation": "1-2-2",
+   "starters": [
+    "Elijah Bryant",
+    "Sasha Vezenkov",
+    "Azuolas Tubelis",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Dzanan Musa",
+    "Dario Brizuela",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Elijah Bryant",
+   "mean": 159.9,
+   "p90": 198.6,
+   "p10": 121.2,
+   "p_target": 0.091,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Dzanan Musa",
+      13.5
+     ],
+     [
+      "Andres Feliz",
+      "Nikolaos Rogkavopoulos",
+      7.9
+     ],
+     [
+      "Azuolas Tubelis",
       "Dario Brizuela",
       7.8
      ]
@@ -572,8 +577,8 @@
     {
      "out": "Matthew Strazel",
      "out_price": 11.8,
-     "in": "Sylvain Francisco",
-     "in_price": 13.0
+     "in": "Justin Robinson",
+     "in_price": 12.8
     },
     {
      "out": "Evan Fournier",
@@ -583,7 +588,7 @@
     }
    ],
    "coach": "MIL",
-   "bank_after": 0.9,
+   "bank_after": 1.1,
    "formation": "1-2-2",
    "starters": [
     "Andres Feliz",
@@ -595,15 +600,15 @@
    "sixth": "Carlik Jones",
    "bench": [
     "Nikolaos Rogkavopoulos",
-    "Sylvain Francisco",
+    "Justin Robinson",
     "Dario Brizuela",
     "Leopold Cavaliere"
    ],
    "captain": "Moses Wright",
-   "mean": 161.5,
-   "p90": 200.9,
-   "p10": 122.0,
-   "p_target": 0.108,
+   "mean": 158.9,
+   "p90": 198.3,
+   "p10": 118.4,
+   "p_target": 0.089,
    "nights": {
     "count": {
      "1": 5,
@@ -618,13 +623,13 @@
     "plan": [
      [
       "Kenan Kamenjas",
-      "Sylvain Francisco",
-      13.9
+      "Justin Robinson",
+      14.4
      ],
      [
       "Andres Feliz",
       "Nikolaos Rogkavopoulos",
-      9.6
+      7.9
      ],
      [
       "Azuolas Tubelis",
@@ -651,86 +656,7 @@
     {
      "out": "Duane Washington",
      "out_price": 10.8,
-     "in": "Andres Feliz",
-     "in_price": 10.2
-    },
-    {
-     "out": "Leopold Cavaliere",
-     "out_price": 4.2,
-     "in": "Gabriele Procida",
-     "in_price": 5.0
-    }
-   ],
-   "coach": "ZAL",
-   "bank_after": 0.5,
-   "formation": "1-2-2",
-   "starters": [
-    "Carlik Jones",
-    "Sasha Vezenkov",
-    "Azuolas Tubelis",
-    "Moses Wright",
-    "Kenan Kamenjas"
-   ],
-   "sixth": "Andres Feliz",
-   "bench": [
-    "Nikolaos Rogkavopoulos",
-    "Evan Fournier",
-    "Dario Brizuela",
-    "Gabriele Procida"
-   ],
-   "captain": "Moses Wright",
-   "mean": 162.6,
-   "p90": 199.9,
-   "p10": 123.5,
-   "p_target": 0.099,
-   "nights": {
-    "count": {
-     "1": 5,
-     "2": 5
-    },
-    "starters": {
-     "1": 3,
-     "2": 2
-    },
-    "balanced": true,
-    "reasons": [],
-    "plan": [
-     [
-      "Kenan Kamenjas",
-      "Evan Fournier",
-      11.2
-     ],
-     [
-      "Andres Feliz",
-      "Nikolaos Rogkavopoulos",
-      9.6
-     ],
-     [
-      "Azuolas Tubelis",
-      "Dario Brizuela",
-      7.8
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Coach OLY",
-     "out_price": 10.6,
-     "in": "Coach ZAL",
-     "in_price": 6.7
-    },
-    {
-     "out": "Matthew Strazel",
-     "out_price": 11.8,
-     "in": "Carlik Jones",
-     "in_price": 15.3
-    },
-    {
-     "out": "Duane Washington",
-     "out_price": 10.8,
-     "in": "Wendell Moore",
+     "in": "Jared Rhoden",
      "in_price": 9.5
     },
     {
@@ -750,22 +676,22 @@
     "Moses Wright",
     "Kenan Kamenjas"
    ],
-   "sixth": "Carlik Jones",
+   "sixth": "Jared Rhoden",
    "bench": [
     "Nikolaos Rogkavopoulos",
+    "Carlik Jones",
     "Dario Brizuela",
-    "Wendell Moore",
     "Leopold Cavaliere"
    ],
    "captain": "Moses Wright",
-   "mean": 162.2,
-   "p90": 199.8,
-   "p10": 123.6,
-   "p_target": 0.099,
+   "mean": 160.8,
+   "p90": 198.1,
+   "p10": 123.1,
+   "p_target": 0.088,
    "nights": {
     "count": {
-     "1": 5,
-     "2": 5
+     "1": 6,
+     "2": 4
     },
     "starters": {
      "1": 4,
@@ -776,16 +702,95 @@
     "plan": [
      [
       "Kenan Kamenjas",
-      "Wendell Moore",
-      10.3
+      "Carlik Jones",
+      18.6
+     ],
+     [
+      "Jared Rhoden",
+      "Nikolaos Rogkavopoulos",
+      7.9
      ],
      [
       "Vasilije Micic",
-      "Nikolaos Rogkavopoulos",
-      9.6
+      "Dario Brizuela",
+      7.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Matthew Strazel",
+     "out_price": 11.8,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Kenan Kamenjas",
+     "out_price": 6.5,
+     "in": "Zacharie Perrin",
+     "in_price": 8.4
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 1.2,
+   "formation": "1-2-2",
+   "starters": [
+    "Duane Washington",
+    "Sasha Vezenkov",
+    "Azuolas Tubelis",
+    "Moses Wright",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Carlik Jones",
+    "Dario Brizuela",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Moses Wright",
+   "mean": 160.4,
+   "p90": 197.9,
+   "p10": 121.3,
+   "p_target": 0.086,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Duane Washington",
+      "Carlik Jones",
+      18.6
      ],
      [
-      "Azuolas Tubelis",
+      "Andres Feliz",
+      "Nikolaos Rogkavopoulos",
+      7.9
+     ],
+     [
+      "Zacharie Perrin",
       "Dario Brizuela",
       7.8
      ]
@@ -794,6 +799,85 @@
   }
  ],
  "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Matthew Strazel",
+     "out_price": 11.8,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    },
+    {
+     "out": "Duane Washington",
+     "out_price": 10.8,
+     "in": "Jared Rhoden",
+     "in_price": 9.5
+    },
+    {
+     "out": "Kenan Kamenjas",
+     "out_price": 6.5,
+     "in": "Zacharie Perrin",
+     "in_price": 8.4
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 0.3,
+   "formation": "1-2-2",
+   "starters": [
+    "Elijah Bryant",
+    "Sasha Vezenkov",
+    "Azuolas Tubelis",
+    "Moses Wright",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Jared Rhoden",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Evan Fournier",
+    "Dario Brizuela",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Elijah Bryant",
+   "mean": 161.1,
+   "p90": 201.7,
+   "p10": 120.6,
+   "p_target": 0.109,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Jared Rhoden",
+      "Evan Fournier",
+      11.2
+     ],
+     [
+      "Zacharie Perrin",
+      "Nikolaos Rogkavopoulos",
+      7.9
+     ],
+     [
+      "Azuolas Tubelis",
+      "Dario Brizuela",
+      7.8
+     ]
+    ]
+   }
+  },
   {
    "trades": [
     {
@@ -839,10 +923,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Elijah Bryant",
-   "mean": 163.7,
-   "p90": 203.7,
-   "p10": 123.1,
-   "p_target": 0.126,
+   "mean": 160.7,
+   "p90": 201.3,
+   "p10": 119.8,
+   "p_target": 0.108,
    "nights": {
     "count": {
      "1": 6,
@@ -868,7 +952,7 @@
      [
       "Azuolas Tubelis",
       "Nikolaos Rogkavopoulos",
-      9.6
+      7.9
      ]
     ]
    }
@@ -918,10 +1002,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Elijah Bryant",
-   "mean": 163.8,
-   "p90": 203.6,
-   "p10": 124.2,
-   "p_target": 0.124,
+   "mean": 160.7,
+   "p90": 200.9,
+   "p10": 120.7,
+   "p_target": 0.105,
    "nights": {
     "count": {
      "1": 6,
@@ -942,7 +1026,7 @@
      [
       "Andres Feliz",
       "Nikolaos Rogkavopoulos",
-      9.6
+      7.9
      ],
      [
       "Azuolas Tubelis",
@@ -963,189 +1047,31 @@
     {
      "out": "Matthew Strazel",
      "out_price": 11.8,
-     "in": "Elijah Bryant",
-     "in_price": 17.1
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Kenan Kamenjas",
+     "out_price": 6.5,
+     "in": "Zacharie Perrin",
+     "in_price": 8.4
     },
     {
      "out": "Duane Washington",
      "out_price": 10.8,
      "in": "Andres Feliz",
      "in_price": 10.2
-    },
-    {
-     "out": "Dario Brizuela",
-     "out_price": 7.0,
-     "in": "Cory Joseph",
-     "in_price": 7.3
     }
    ],
    "coach": "MIL",
-   "bank_after": 1.2,
+   "bank_after": 1.4,
    "formation": "1-2-2",
    "starters": [
-    "Elijah Bryant",
+    "Carlik Jones",
     "Sasha Vezenkov",
     "Azuolas Tubelis",
     "Moses Wright",
-    "Kenan Kamenjas"
-   ],
-   "sixth": "Andres Feliz",
-   "bench": [
-    "Nikolaos Rogkavopoulos",
-    "Evan Fournier",
-    "Cory Joseph",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Elijah Bryant",
-   "mean": 163.0,
-   "p90": 203.6,
-   "p10": 121.9,
-   "p_target": 0.123,
-   "nights": {
-    "count": {
-     "1": 6,
-     "2": 4
-    },
-    "starters": {
-     "1": 4,
-     "2": 1
-    },
-    "balanced": true,
-    "reasons": [],
-    "plan": [
-     [
-      "Kenan Kamenjas",
-      "Evan Fournier",
-      11.2
-     ],
-     [
-      "Andres Feliz",
-      "Nikolaos Rogkavopoulos",
-      9.6
-     ],
-     [
-      "Azuolas Tubelis",
-      "Cory Joseph",
-      9.0
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Coach OLY",
-     "out_price": 10.6,
-     "in": "Coach MIL",
-     "in_price": 4.7
-    },
-    {
-     "out": "Matthew Strazel",
-     "out_price": 11.8,
-     "in": "Elijah Bryant",
-     "in_price": 17.1
-    },
-    {
-     "out": "Duane Washington",
-     "out_price": 10.8,
-     "in": "Andres Feliz",
-     "in_price": 10.2
-    },
-    {
-     "out": "Evan Fournier",
-     "out_price": 10.6,
-     "in": "Mckinley Wright IV",
-     "in_price": 11.1
-    }
-   ],
-   "coach": "MIL",
-   "bank_after": 1.0,
-   "formation": "1-2-2",
-   "starters": [
-    "Elijah Bryant",
-    "Sasha Vezenkov",
-    "Azuolas Tubelis",
-    "Moses Wright",
-    "Kenan Kamenjas"
-   ],
-   "sixth": "Andres Feliz",
-   "bench": [
-    "Nikolaos Rogkavopoulos",
-    "Mckinley Wright IV",
-    "Dario Brizuela",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Elijah Bryant",
-   "mean": 163.2,
-   "p90": 203.0,
-   "p10": 123.5,
-   "p_target": 0.121,
-   "nights": {
-    "count": {
-     "1": 6,
-     "2": 4
-    },
-    "starters": {
-     "1": 4,
-     "2": 1
-    },
-    "balanced": true,
-    "reasons": [],
-    "plan": [
-     [
-      "Kenan Kamenjas",
-      "Mckinley Wright IV",
-      12.5
-     ],
-     [
-      "Andres Feliz",
-      "Nikolaos Rogkavopoulos",
-      9.6
-     ],
-     [
-      "Azuolas Tubelis",
-      "Dario Brizuela",
-      7.8
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Coach OLY",
-     "out_price": 10.6,
-     "in": "Coach MIL",
-     "in_price": 4.7
-    },
-    {
-     "out": "Matthew Strazel",
-     "out_price": 11.8,
-     "in": "Elijah Bryant",
-     "in_price": 17.1
-    },
-    {
-     "out": "Duane Washington",
-     "out_price": 10.8,
-     "in": "Andres Feliz",
-     "in_price": 10.2
-    },
-    {
-     "out": "Azuolas Tubelis",
-     "out_price": 13.6,
-     "in": "Dwayne Bacon",
-     "in_price": 14.5
-    }
-   ],
-   "coach": "MIL",
-   "bank_after": 0.6,
-   "formation": "1-2-2",
-   "starters": [
-    "Elijah Bryant",
-    "Sasha Vezenkov",
-    "Dwayne Bacon",
-    "Moses Wright",
-    "Kenan Kamenjas"
+    "Zacharie Perrin"
    ],
    "sixth": "Andres Feliz",
    "bench": [
@@ -1154,11 +1080,11 @@
     "Dario Brizuela",
     "Leopold Cavaliere"
    ],
-   "captain": "Elijah Bryant",
-   "mean": 162.7,
-   "p90": 203.9,
-   "p10": 122.0,
-   "p_target": 0.12,
+   "captain": "Moses Wright",
+   "mean": 160.3,
+   "p90": 200.8,
+   "p10": 119.0,
+   "p_target": 0.105,
    "nights": {
     "count": {
      "1": 5,
@@ -1172,6 +1098,85 @@
     "reasons": [],
     "plan": [
      [
+      "Andres Feliz",
+      "Evan Fournier",
+      11.2
+     ],
+     [
+      "Zacharie Perrin",
+      "Nikolaos Rogkavopoulos",
+      7.9
+     ],
+     [
+      "Azuolas Tubelis",
+      "Dario Brizuela",
+      7.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Matthew Strazel",
+     "out_price": 11.8,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    },
+    {
+     "out": "Duane Washington",
+     "out_price": 10.8,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Leopold Cavaliere",
+     "out_price": 4.2,
+     "in": "Gabriele Procida",
+     "in_price": 5.0
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 0.7,
+   "formation": "1-2-2",
+   "starters": [
+    "Elijah Bryant",
+    "Sasha Vezenkov",
+    "Azuolas Tubelis",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Evan Fournier",
+    "Dario Brizuela",
+    "Gabriele Procida"
+   ],
+   "captain": "Elijah Bryant",
+   "mean": 159.9,
+   "p90": 200.7,
+   "p10": 119.3,
+   "p_target": 0.104,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
       "Kenan Kamenjas",
       "Evan Fournier",
       11.2
@@ -1179,7 +1184,12 @@
      [
       "Andres Feliz",
       "Nikolaos Rogkavopoulos",
-      9.6
+      7.9
+     ],
+     [
+      "Azuolas Tubelis",
+      "Dario Brizuela",
+      7.8
      ]
     ]
    }

@@ -43,8 +43,8 @@ Cost 115.4 · bank 0.3 · coach OLY · captain Sasha Vezenkov · clubs {'MIL': 1
 - Domestic last game: not auto-covered (research it)
 - Last 5 games: R2 vs ASV W 102-79: 18 PIR, 19.3 min, 12p 3r 3a (bench) · R4 vs ULK W 92-74: 13 PIR, 9.7 min, 10p 2r 0a (bench) · R5 @ PAR W 72-55: 0 PIR, 9.0 min, 3p 1r 1a (bench) · R12 @ VIR L 79-84: -1 PIR, 6.4 min, 0p 1r 0a (bench) · R14 @ PAM W 86-83: 15 PIR, 17.2 min, 10p 3r 2a (bench)
 - Price Δ last 3/5/10 rounds: 0.2/0.0/-0.6 · since start 0.2 · projected change after round None · PIR≥price 3/5
-- Schedule: R16 vsOLY 9.1 (diff 2/5) | R17 vsRED 9.2 (diff 3/5) | R18 @MUN 9.4 (diff 2/5, B2B)
-- Window score (site proj, weighted): 20.15 · P10–P90 this round 3.1–15.8 · win prob 0.583
+- Schedule: R16 vsOLY 7.5 (diff 2/5) | R17 vsRED 7.6 (diff 3/5) | R18 @MUN 7.9 (diff 2/5, B2B)
+- Window score (site proj, weighted): 16.69 · P10–P90 this round 2.6–13.1 · win prob 0.583
 - When Eleftherios Mantzoukas, Konstantinos Mitoglou out (1 games): minutes +2.6, PIR +1.2 (avg min then 17.2)
 - Domestic league: GBL (Greece)
   - news [return] 2026-11-16:  
@@ -82,8 +82,8 @@ Cost 115.4 · bank 0.3 · coach OLY · captain Sasha Vezenkov · clubs {'MIL': 1
 - Domestic last game (auto, ACB): 2026-11-22 @ Surne Bilbao: 33.0' 24 pts 12 reb 1 ast, league PIR 39 · https://live.acb.com/partidos/surne-bilbao-vs-kosner-baskonia-105451/estadisticas
 - Last 5 games: R12 vs HTA L 82-85: 19 PIR, 30.8 min, 12p 12r 1a (start) · R13 @ MUN L 81-100: 25 PIR, 30.2 min, 16p 13r 1a (start) · R14 vs IST W 86-81: 5 PIR, 15.3 min, 8p 2r 0a (start) · R15 vs TEL W 89-64: 12 PIR, 17.8 min, 3p 5r 4a (bench)
 - Price Δ last 3/5/10 rounds: 1.4/1.2/0.7 · since start 0.3 · projected change after round None · PIR≥price 3/4
-- Schedule: R16 @ZAL 12.2 (diff 5/5) | R17 vsBAR 13.6 (diff 5/5) | R18 vsPRS 13.6 (diff 3/5, B2B)
-- Window score (site proj, weighted): 28.38 · P10–P90 this round 4.5–22.8 · win prob 0.236
+- Schedule: R16 @ZAL 9.9 (diff 5/5) | R17 vsBAR 11.0 (diff 5/5) | R18 vsPRS 11.0 (diff 3/5, B2B)
+- Window score (site proj, weighted): 22.99 · P10–P90 this round 3.7–18.4 · win prob 0.236
 - When Kenneth Faried out (4 games): minutes +2.4, PIR +1.3 (avg min then 23.5)
 - Domestic league: Liga ACB (Spain)
   - news [transfer] 2026-11-23:  {"from": "DUB", "to": "BAS"}
@@ -138,11 +138,11 @@ Cost 115.4 · bank 0.3 · coach OLY · captain Sasha Vezenkov · clubs {'MIL': 1
 
 ## Mechanical swap baseline (same position, budget & 6-per-club feasible — NOT advice)
 - OUT Moses Wright (score 37.55): Aliou Diarra (VIR, 12.2cr, score 35.84, gain -1.7, own None%); Zacharie Perrin (BAS, 8.4cr, score 33.27, gain -4.3, own None%); Dan Oturu (HTA, 13.3cr, score 31.89, gain -5.7, own None%); Mathias Lessort (PAN, 15.2cr, score 30.39, gain -7.2, own None%)
-- OUT Sasha Vezenkov (score 47.27): Dwayne Bacon (DUB, 14.5cr, score 34.01, gain -13.3, own None%); Jordan Nwora (RED, 14.0cr, score 29.46, gain -17.8, own None%); Shavon Shields (ULK, 12.9cr, score 29.23, gain -18.0, own None%); Chima Moneke (RED, 14.1cr, score 28.54, gain -18.7, own None%)
-- OUT Nikolaos Rogkavopoulos (score 20.15): Gabriele Procida (MAD, 5.0cr, score 14.06, gain -6.1, own None%); Stefan Joksimovic (BAS, 4.7cr, score 13.01, gain -7.1, own None%); Dejan Davidovac (RED, 5.0cr, score 9.37, gain -10.8, own None%); Ognjen Dobric (RED, 4.5cr, score 9.24, gain -10.9, own None%)
+- OUT Sasha Vezenkov (score 47.27): Dwayne Bacon (DUB, 14.5cr, score 34.01, gain -13.3, own None%); Jordan Nwora (RED, 14.0cr, score 29.46, gain -17.8, own None%); Shavon Shields (ULK, 12.9cr, score 29.23, gain -18.0, own None%); Nigel Hayes-Davis (PAN, 12.5cr, score 28.13, gain -19.1, own None%)
+- OUT Nikolaos Rogkavopoulos (score 16.69): Gabriele Procida (MAD, 5.0cr, score 14.06, gain -2.6, own None%); Stefan Joksimovic (BAS, 4.7cr, score 13.01, gain -3.7, own None%); Dejan Davidovac (RED, 5.0cr, score 9.37, gain -7.3, own None%); Ognjen Dobric (RED, 4.5cr, score 9.24, gain -7.5, own None%)
 - OUT Evan Fournier (score 25.75): Andres Feliz (MAD, 10.2cr, score 27.53, gain +1.8, own None%); Chris Duarte (BAS, 9.5cr, score 23.77, gain -2.0, own None%); Scottie Wilbekin (BES, 9.5cr, score 22.63, gain -3.1, own None%); Armoni Brooks (PAM, 10.9cr, score 22.29, gain -3.5, own None%)
 - OUT Matthew Strazel (score 25.86): Lonnie Walker IV (BES, 12.0cr, score 29.54, gain +3.7, own None%); Vasilije Micic (HTA, 11.9cr, score 28.83, gain +3.0, own None%); Andres Feliz (MAD, 10.2cr, score 27.53, gain +1.7, own None%); Dzanan Musa (DUB, 11.9cr, score 25.83, gain -0.0, own None%)
-- OUT Kenan Kamenjas (score 28.38): Ousmane Diop (MIL, 5.3cr, score 14.55, gain -13.8, own None%); Moustapha Fall (PAN, 6.4cr, score 13.49, gain -14.9, own None%); Kevin Kokila (VIR, 6.7cr, score 12.85, gain -15.5, own None%); Georgios Papagiannis (IST, 6.0cr, score 12.33, gain -16.0, own None%)
+- OUT Kenan Kamenjas (score 22.99): Ousmane Diop (MIL, 5.3cr, score 14.55, gain -8.4, own None%); Moustapha Fall (PAN, 6.4cr, score 13.49, gain -9.5, own None%); Kevin Kokila (VIR, 6.7cr, score 12.85, gain -10.1, own None%); Georgios Papagiannis (IST, 6.0cr, score 12.33, gain -10.7, own None%)
 - OUT Azuolas Tubelis (score 32.38): Shavon Shields (ULK, 12.9cr, score 29.23, gain -3.2, own None%); Nigel Hayes-Davis (PAN, 12.5cr, score 28.13, gain -4.3, own None%); Zach Leday (HTA, 12.5cr, score 26.66, gain -5.7, own None%); Will Clyburn (ULK, 10.6cr, score 26.51, gain -5.9, own None%)
 - OUT Dario Brizuela (score 17.62): Cory Joseph (OLY, 7.3cr, score 19.86, gain +2.2, own None%); Sebastian Herrera (PRS, 6.6cr, score 15.0, gain -2.6, own None%); Kamar Baldwin (TEL, 6.3cr, score 14.33, gain -3.3, own None%); Marc-Owen Fodzo Dada (ASV, 5.1cr, score 13.88, gain -3.7, own None%)
 - OUT Duane Washington (score 22.43): Andres Feliz (MAD, 10.2cr, score 27.53, gain +5.1, own None%); Mckinley Wright IV (DUB, 11.1cr, score 23.78, gain +1.4, own None%); Chris Duarte (BAS, 9.5cr, score 23.77, gain +1.3, own None%); Jordan Loyd (IST, 11.1cr, score 23.18, gain +0.8, own None%)
@@ -180,15 +180,15 @@ Cost 115.4 · bank 0.3 · coach OLY · captain Sasha Vezenkov · clubs {'MIL': 1
 - Azuolas Tubelis (ZAL) 13.6cr own None% · playing · Δ3 0.7 · L3/L10 19/15.4 · min 28.3/23.7 · R16 vsBAS 15.2 (diff 5/5) | R17 @TEL 14.6 (diff 2/5) | R18 @HTA 14.2 (diff 5/5, B2B) · Δprice None · sig hold
 - Jordan Nwora (RED) 14.0cr own None% · playing · Δ3 0.0 · L3/L10 14/15.8 · min 25.8/24.4 · R16 @PAM 13.2 (diff 1/5) | R17 @PAN 12.8 (diff 1/5) | R18 vsBES 14.9 (diff 2/5, B2B) · Δprice None · sig buy
 - Shavon Shields (ULK) 12.9cr own None% · playing · Δ3 0.1 · L3/L10 16.3/15.6 · min 28.2/25.5 · R16 vsIST 13.1 (diff 5/5) | R17 vsHTA 12.9 (diff 5/5) | R18 vsTEL 14.5 (diff 2/5, B2B) · Δprice None · sig hold
-- Chima Moneke (RED) 14.1cr own None% · playing · Δ3 0.0 · L3/L10 14.3/13.5 · min 21.1/20.1 · R16 @PAM 13.1 (diff 1/5) | R17 @PAN 12.4 (diff 1/5) | R18 vsBES 13.8 (diff 2/5, B2B) · Δprice None · sig hold
 - Nigel Hayes-Davis (PAN) 12.5cr own None% · playing · Δ3 0.4 · L3/L10 16/10.9 · min 29.2/28 · R16 vsOLY 12.0 (diff 3/5) | R17 vsRED 13.8 (diff 1/5) | R18 @MUN 13.2 (diff 5/5, B2B) · Δprice None · sig hold
 - Dario Saric (IST) 14.5cr own None% · playing · Δ3 0.1 · L3/L10 13/13.8 · min 21.8/25.2 · R16 @ULK 12.2 (diff 3/5) | R17 vsPAR 13.0 (diff 2/5) | R18 vsMIL 13.4 (diff 4/5) · Δprice None · sig hold
 - Zach Leday (HTA) 12.5cr own None% · playing · Δ3 -0.2 · L3/L10 10.3/11.8 · min 18.3/22.5 · R16 vsASV 13.4 (diff 3/5) | R17 @ULK 10.2 (diff 3/5) | R18 vsZAL 12.5 (diff 1/5, B2B) · Δprice None · sig hold
 - Will Clyburn (ULK) 10.6cr own None% · playing · Δ3 -0.7 · L3/L10 13.7/12.4 · min 20.9/21.9 · R16 vsIST 11.4 (diff 5/5) | R17 vsHTA 12.7 (diff 5/5) | R18 vsTEL 12.7 (diff 2/5, B2B) · Δprice None · sig hold
 - Kameron Taylor (PAM) 11.8cr own None% · playing · Δ3 -0.1 · L3/L10 10.7/10 · min 24.8/23.4 · R16 vsRED 12.5 (diff 1/5) | R17 vsDUB 12.2 (diff 5/5) | R18 @MAD 11.1 (diff 1/5, B2B) · Δprice None · sig hold
 - Jaylen Hoard (TEL) 12.4cr own None% · playing · Δ3 -0.2 · L3/L10 10.3/10.3 · min 23/24.7 · R16 @VIR 11.6 (diff 3/5) | R17 vsZAL 12.4 (diff 1/5) | R18 @ULK 11.0 (diff 3/5, B2B) · Δprice None · sig hold
+- Nikola Mirotic (PAM) 11.6cr own None% · playing · Δ3 -0.5 · L3/L10 9/13 · min 17.9/17.2 · R16 vsRED 11.8 (diff 1/5) | R17 vsDUB 12.1 (diff 5/5) | R18 @MAD 10.5 (diff 1/5, B2B) · Δprice None · sig hold
 **Cheap value (≤9 cr):**
-- Nikolaos Rogkavopoulos (PAN) 4.8cr own None% · None · Δ3 0.2 · L3/L10 4.7/9 · min 10.8/12.3 · R16 vsOLY 9.1 (diff 2/5) | R17 vsRED 9.2 (diff 3/5) | R18 @MUN 9.4 (diff 2/5, B2B) · Δprice None · sig buy
+- Nikolaos Rogkavopoulos (PAN) 4.8cr own None% · None · Δ3 0.2 · L3/L10 4.7/9 · min 10.8/12.3 · R16 vsOLY 7.5 (diff 2/5) | R17 vsRED 7.6 (diff 3/5) | R18 @MUN 7.9 (diff 2/5, B2B) · Δprice None · sig buy
 - Gabriele Procida (MAD) 5.0cr own None% · playing · Δ3 -0.4 · L3/L10 6.3/7 · min 15.9/14.5 · R16 @PRS 6.3 (diff 1/5) | R17 vsMUN 6.6 (diff 5/5) | R18 vsPAM 6.4 (diff 1/5, B2B) · Δprice None · sig buy
 - Stefan Joksimovic (BAS) 4.7cr own None% · playing · Δ3 0.6 · L3/L10 10.3/6.1 · min 19.3/16.9 · R16 @ZAL 5.6 (diff 1/5) | R17 vsBAR 6.1 (diff 4/5) | R18 vsPRS 6.4 (diff 1/5, B2B) · Δprice None · sig hold
 - Joel Parra (BAR) 7.6cr own None% · playing · Δ3 0.5 · L3/L10 15/10.7 · min 26.8/24.1 · R16 @PAR 8.2 (diff 2/5) | R17 @BAS 9.9 (diff 5/5) | R18 vsVIR 9.3 (diff 3/5, B2B) · Δprice None · sig buy
@@ -208,13 +208,13 @@ Cost 115.4 · bank 0.3 · coach OLY · captain Sasha Vezenkov · clubs {'MIL': 1
 - Dan Oturu (HTA) 13.3cr own None% · playing · Δ3 -0.9 · L3/L10 9.7/14.4 · min 21.2/21.5 · R16 vsASV 15.1 (diff 2/5) | R17 @ULK 13.9 (diff 1/5) | R18 vsZAL 14.4 (diff 5/5, B2B) · Δprice None · sig buy
 - Mathias Lessort (PAN) 15.2cr own None% · playing · Δ3 -1.0 · L3/L10 9/15.1 · min 17.8/22.7 · R16 vsOLY 13.3 (diff 4/5) | R17 vsRED 14.4 (diff 3/5) | R18 @MUN 14.3 (diff 3/5, B2B) · Δprice None · sig hold
 - Walter Tavares (MAD) 14.5cr own None% · playing · Δ3 -0.4 · L3/L10 13/14 · min 17.8/19.9 · R16 @PRS 13.3 (diff 3/5) | R17 vsMUN 14.0 (diff 3/5) | R18 vsPAM 13.3 (diff 4/5, B2B) · Δprice None · sig hold
-- Kenan Kamenjas (BAS) 6.5cr own None% · None · Δ3 1.4 · L3/L10 14/15.2 · min 21.1/23.5 · R16 @ZAL 12.2 (diff 5/5) | R17 vsBAR 13.6 (diff 5/5) | R18 vsPRS 13.6 (diff 3/5, B2B) · Δprice None · sig hold
 - Tonye Jekiri (PAR) 9.9cr own None% · playing · Δ3 0.1 · L3/L10 8.7/13.5 · min 17.8/17.9 · R16 vsBAR 11.3 (diff 5/5) | R17 @IST 10.2 (diff 4/5) | R18 @OLY 10.1 (diff 4/5) · Δprice None · sig hold
 - Christian Koloko (RED) 10.2cr own None% · playing · Δ3 0.4 · L3/L10 11.3/11.8 · min 21.7/19.6 · R16 @PAM 10.2 (diff 4/5) | R17 @PAN 10.4 (diff 1/5) | R18 vsBES 11.9 (diff 5/5, B2B) · Δprice None · sig buy
+- Kenan Kamenjas (BAS) 6.5cr own None% · None · Δ3 1.4 · L3/L10 14/15.2 · min 21.1/23.5 · R16 @ZAL 9.9 (diff 5/5) | R17 vsBAR 11.0 (diff 5/5) | R18 vsPRS 11.0 (diff 3/5, B2B) · Δprice None · sig hold
 - Johannes Thiemann (MUN) 11.4cr own None% · playing · Δ3 0.8 · L3/L10 5/10.4 · min 16.6/19.5 · R16 @MIL 10.3 (diff 5/5) | R17 @MAD 10.2 (diff 4/5) | R18 vsPAN 10.9 (diff 1/5) · Δprice None · sig hold
 **Cheap value (≤9 cr):**
-- Kenan Kamenjas (BAS) 6.5cr own None% · None · Δ3 1.4 · L3/L10 14/15.2 · min 21.1/23.5 · R16 @ZAL 12.2 (diff 5/5) | R17 vsBAR 13.6 (diff 5/5) | R18 vsPRS 13.6 (diff 3/5, B2B) · Δprice None · sig hold
 - Zacharie Perrin (BAS) 8.4cr own None% · playing · Δ3 None · L3/L10 21.5/21.5 · min 24.4/24.4 · R16 @ZAL 14.3 (diff 5/5) | R17 vsBAR 15.9 (diff 5/5) | R18 vsPRS 16.0 (diff 3/5, B2B) · Δprice None · sig buy
+- Kenan Kamenjas (BAS) 6.5cr own None% · None · Δ3 1.4 · L3/L10 14/15.2 · min 21.1/23.5 · R16 @ZAL 9.9 (diff 5/5) | R17 vsBAR 11.0 (diff 5/5) | R18 vsPRS 11.0 (diff 3/5, B2B) · Δprice None · sig hold
 - Ousmane Diop (MIL) 5.3cr own None% · playing · Δ3 0.4 · L3/L10 8.3/7.7 · min 11.7/11.9 · R16 vsMUN 6.7 (diff 3/5) | R17 @BES 6.8 (diff 5/5) | R18 @IST 6.3 (diff 4/5, B2B) · Δprice None · sig buy
 - Dwight Powell (ULK) 8.2cr own None% · playing · Δ3 -0.1 · L3/L10 7/7.8 · min 23.7/18.7 · R16 vsIST 9.2 (diff 4/5) | R17 vsHTA 9.3 (diff 1/5) | R18 vsTEL 9.3 (diff 5/5, B2B) · Δprice None · sig buy
 - Olek Balcerowski (BAR) 8.1cr own None% · playing · Δ3 0.7 · L3/L10 10.7/8.5 · min 18.5/14.5 · R16 @PAR 8.8 (diff 1/5) | R17 @BAS 8.7 (diff 2/5) | R18 vsVIR 10.0 (diff 5/5, B2B) · Δprice None · sig buy
@@ -312,7 +312,7 @@ Projections lag role changes; these are the likeliest upside misses. Consider th
 - Olek Balcerowski (BAR, Center, 8.1 cr, owned None%): Josh Nebo (injured) was playing 24 min at center · PIR last 2: 8.5 · 0.56 PIR/min → ~9.6 if the role holds
 - Johannes Voigtmann (MUN, Center, 6.8 cr, owned None%): minutes 13 → 21 over the last 2 games · PIR last 2: 12.5 · 0.44 PIR/min → ~9.2 if the role holds
 - Kamar Baldwin (TEL, Guard, 6.3 cr, owned None%): minutes 14 → 26 over the last 2 games; Iffe Lundberg (injured) was playing 23 min at guard · PIR last 2: 4.5 · 0.36 PIR/min → ~9.2 if the role holds
-- Cory Joseph (OLY, Guard, 7.3 cr, owned None%): Jean Montero (injured) was playing 24 min at guard; Tyler Dorsey (injured) was playing 18 min at guard · PIR last 2: 17.5 · 0.34 PIR/min → ~9.0 if the role holds
+- Cory Joseph (OLY, Guard, 7.3 cr, owned None%): Jean Montero (injured) was playing 24 min at guard; Tyler Dorsey (out) was playing 18 min at guard · PIR last 2: 17.5 · 0.34 PIR/min → ~9.0 if the role holds
 
 ## Minutes / role changes flagged by site model
 - FERNANDO, BRUNO (IST) return: 3.1 → 10.7

@@ -8,17 +8,17 @@
  "current": [
   {
    "rd": 19,
-   "mean": 152.6,
-   "p90": 198.8,
-   "p10": 105.6,
-   "p_target": 0.094
+   "mean": 150.2,
+   "p90": 196.1,
+   "p10": 104.3,
+   "p_target": 0.078
   },
   {
    "rd": 20,
-   "mean": 153.8,
-   "p90": 200.6,
-   "p10": 105.2,
-   "p_target": 0.104
+   "mean": 151.3,
+   "p90": 198.1,
+   "p10": 102.7,
+   "p_target": 0.093
   },
   {
    "rd": 21,
@@ -31,87 +31,89 @@
  "plans": [
   {
    "players": [
+    "Aliou Diarra",
     "Carlik Jones",
     "Cory Joseph",
     "Elijah Bryant",
     "Gabriele Procida",
-    "Kenan Kamenjas",
-    "Nadir Hifi",
+    "Justin Robinson",
     "Nikolaos Rogkavopoulos",
-    "Olivier Nkamhoua",
     "Sasha Vezenkov",
+    "Stefan Joksimovic",
     "Zacharie Perrin"
    ],
    "coach": "RED",
-   "cost": 114.1,
-   "bank_after": 0.1,
+   "cost": 114.0,
+   "bank_after": 0.2,
    "sell": [
     "Moses Wright",
     "Evan Fournier",
     "Matthew Strazel",
+    "Kenan Kamenjas",
     "Azuolas Tubelis",
     "Dario Brizuela",
     "Duane Washington",
     "Leopold Cavaliere"
    ],
    "buy": [
+    "Aliou Diarra",
     "Carlik Jones",
     "Cory Joseph",
     "Elijah Bryant",
     "Gabriele Procida",
-    "Nadir Hifi",
-    "Olivier Nkamhoua",
+    "Justin Robinson",
+    "Stefan Joksimovic",
     "Zacharie Perrin"
    ],
    "coach_change": true,
-   "avg_p_target": 0.078,
-   "avg_mean": 112.2,
+   "avg_p_target": 0.072,
+   "avg_mean": 110.5,
    "rounds": [
     {
      "rd": 19,
      "formation": "2-1-2",
      "starters": [
       "Elijah Bryant",
-      "Nadir Hifi",
+      "Carlik Jones",
       "Sasha Vezenkov",
-      "Zacharie Perrin",
-      "Kenan Kamenjas"
+      "Aliou Diarra",
+      "Zacharie Perrin"
      ],
-     "sixth": "Carlik Jones",
+     "sixth": "Justin Robinson",
      "bench": [
       "Cory Joseph",
       "Nikolaos Rogkavopoulos",
-      "Olivier Nkamhoua",
-      "Gabriele Procida"
+      "Gabriele Procida",
+      "Stefan Joksimovic"
      ],
      "captain": "Sasha Vezenkov",
-     "mean": 164.8,
-     "p90": 203.9,
-     "p10": 125.4,
-     "p_target": 0.125
+     "mean": 163.4,
+     "p90": 203.5,
+     "p10": 123.1,
+     "p_target": 0.12
     },
     {
      "rd": 20,
      "formation": "2-1-2",
      "starters": [
       "Elijah Bryant",
-      "Nadir Hifi",
+      "Carlik Jones",
       "Sasha Vezenkov",
-      "Zacharie Perrin",
-      "Kenan Kamenjas"
+      "Aliou Diarra",
+      "Zacharie Perrin"
      ],
-     "sixth": "Carlik Jones",
+     "sixth": "Justin Robinson",
      "bench": [
       "Cory Joseph",
       "Nikolaos Rogkavopoulos",
-      "Olivier Nkamhoua",
+      "Stefan Joksimovic",
       "Gabriele Procida"
      ],
      "captain": "Sasha Vezenkov",
-     "mean": 160.0,
-     "p90": 201.7,
-     "p10": 117.1,
-     "p_target": 0.11
+     "mean": 156.1,
+     "p90": 198.9,
+     "p10": 113.2,
+     "p_target": 0.096
     },
     {
      "rd": 21,
@@ -121,17 +123,17 @@
       "Cory Joseph",
       "Gabriele Procida",
       "Nikolaos Rogkavopoulos",
-      "Kenan Kamenjas"
+      "Aliou Diarra"
      ],
      "sixth": "Elijah Bryant",
      "bench": [
-      "Nadir Hifi",
-      "Olivier Nkamhoua",
+      "Justin Robinson",
       "Sasha Vezenkov",
+      "Stefan Joksimovic",
       "Zacharie Perrin"
      ],
      "captain": "Carlik Jones",
-     "mean": 11.8,
+     "mean": 11.9,
      "p90": 24.7,
      "p10": -5.6,
      "p_target": 0.0
@@ -140,208 +142,212 @@
   },
   {
    "players": [
+    "Alvaro Cardenas",
     "Carlik Jones",
     "Elijah Bryant",
     "Gabriele Procida",
-    "Kenan Kamenjas",
-    "Marc-Owen Fodzo Dada",
-    "Nadir Hifi",
+    "Justin Robinson",
+    "Moses Wright",
     "Nikolaos Rogkavopoulos",
     "Sasha Vezenkov",
-    "Tyson Ward",
+    "Stefan Joksimovic",
     "Zacharie Perrin"
    ],
    "coach": "RED",
-   "cost": 113.7,
-   "bank_after": 0.5,
+   "cost": 114.1,
+   "bank_after": 0.1,
    "sell": [
-    "Moses Wright",
     "Evan Fournier",
     "Matthew Strazel",
+    "Kenan Kamenjas",
     "Azuolas Tubelis",
     "Dario Brizuela",
     "Duane Washington",
     "Leopold Cavaliere"
    ],
    "buy": [
+    "Alvaro Cardenas",
     "Carlik Jones",
     "Elijah Bryant",
     "Gabriele Procida",
-    "Marc-Owen Fodzo Dada",
-    "Nadir Hifi",
-    "Tyson Ward",
+    "Justin Robinson",
+    "Stefan Joksimovic",
     "Zacharie Perrin"
    ],
    "coach_change": true,
-   "avg_p_target": 0.077,
-   "avg_mean": 112.0,
+   "avg_p_target": 0.068,
+   "avg_mean": 110.2,
    "rounds": [
     {
      "rd": 19,
      "formation": "2-1-2",
      "starters": [
       "Elijah Bryant",
-      "Nadir Hifi",
+      "Carlik Jones",
       "Sasha Vezenkov",
-      "Zacharie Perrin",
-      "Kenan Kamenjas"
+      "Moses Wright",
+      "Zacharie Perrin"
      ],
-     "sixth": "Carlik Jones",
+     "sixth": "Justin Robinson",
      "bench": [
-      "Tyson Ward",
       "Nikolaos Rogkavopoulos",
-      "Marc-Owen Fodzo Dada",
-      "Gabriele Procida"
+      "Gabriele Procida",
+      "Stefan Joksimovic",
+      "Alvaro Cardenas"
      ],
      "captain": "Sasha Vezenkov",
-     "mean": 164.5,
-     "p90": 204.3,
-     "p10": 125.3,
-     "p_target": 0.123
+     "mean": 164.9,
+     "p90": 204.0,
+     "p10": 126.3,
+     "p_target": 0.128
     },
     {
      "rd": 20,
      "formation": "2-1-2",
      "starters": [
       "Elijah Bryant",
-      "Nadir Hifi",
+      "Carlik Jones",
       "Sasha Vezenkov",
-      "Zacharie Perrin",
-      "Kenan Kamenjas"
+      "Moses Wright",
+      "Zacharie Perrin"
      ],
-     "sixth": "Carlik Jones",
+     "sixth": "Justin Robinson",
      "bench": [
-      "Tyson Ward",
       "Nikolaos Rogkavopoulos",
-      "Marc-Owen Fodzo Dada",
-      "Gabriele Procida"
+      "Stefan Joksimovic",
+      "Gabriele Procida",
+      "Alvaro Cardenas"
      ],
      "captain": "Sasha Vezenkov",
-     "mean": 159.7,
-     "p90": 200.9,
-     "p10": 118.2,
-     "p_target": 0.108
+     "mean": 153.7,
+     "p90": 195.0,
+     "p10": 111.7,
+     "p_target": 0.076
     },
     {
      "rd": 21,
      "formation": "2-2-1",
      "starters": [
+      "Alvaro Cardenas",
       "Carlik Jones",
-      "Elijah Bryant",
       "Gabriele Procida",
       "Nikolaos Rogkavopoulos",
-      "Kenan Kamenjas"
+      "Moses Wright"
      ],
-     "sixth": "Marc-Owen Fodzo Dada",
+     "sixth": "Elijah Bryant",
      "bench": [
-      "Nadir Hifi",
+      "Justin Robinson",
       "Sasha Vezenkov",
-      "Tyson Ward",
+      "Stefan Joksimovic",
       "Zacharie Perrin"
      ],
-     "captain": "Carlik Jones",
-     "mean": 11.9,
-     "p90": 24.6,
-     "p10": -5.3,
+     "captain": "Alvaro Cardenas",
+     "mean": 12.1,
+     "p90": 25.1,
+     "p10": -5.4,
      "p_target": 0.0
     }
    ]
   },
   {
    "players": [
+    "Aliou Diarra",
     "Carlik Jones",
-    "Dario Brizuela",
     "Elijah Bryant",
     "Gabriele Procida",
-    "Kenan Kamenjas",
-    "Nadir Hifi",
+    "Justin Robinson",
+    "Marc-Owen Fodzo Dada",
     "Nikolaos Rogkavopoulos",
     "Sasha Vezenkov",
     "Stefan Joksimovic",
     "Zacharie Perrin"
    ],
    "coach": "PAM",
-   "cost": 114.1,
-   "bank_after": 0.1,
+   "cost": 114.0,
+   "bank_after": 0.2,
    "sell": [
     "Moses Wright",
     "Evan Fournier",
     "Matthew Strazel",
+    "Kenan Kamenjas",
     "Azuolas Tubelis",
+    "Dario Brizuela",
     "Duane Washington",
     "Leopold Cavaliere"
    ],
    "buy": [
+    "Aliou Diarra",
     "Carlik Jones",
     "Elijah Bryant",
     "Gabriele Procida",
-    "Nadir Hifi",
+    "Justin Robinson",
+    "Marc-Owen Fodzo Dada",
     "Stefan Joksimovic",
     "Zacharie Perrin"
    ],
    "coach_change": true,
-   "avg_p_target": 0.075,
-   "avg_mean": 110.3,
+   "avg_p_target": 0.062,
+   "avg_mean": 108.2,
    "rounds": [
     {
      "rd": 19,
      "formation": "2-1-2",
      "starters": [
       "Elijah Bryant",
-      "Nadir Hifi",
+      "Carlik Jones",
       "Sasha Vezenkov",
-      "Zacharie Perrin",
-      "Kenan Kamenjas"
+      "Aliou Diarra",
+      "Zacharie Perrin"
      ],
-     "sixth": "Carlik Jones",
+     "sixth": "Justin Robinson",
      "bench": [
       "Nikolaos Rogkavopoulos",
-      "Dario Brizuela",
+      "Marc-Owen Fodzo Dada",
       "Gabriele Procida",
       "Stefan Joksimovic"
      ],
      "captain": "Sasha Vezenkov",
-     "mean": 155.4,
-     "p90": 197.2,
-     "p10": 114.8,
-     "p_target": 0.087
+     "mean": 154.0,
+     "p90": 195.6,
+     "p10": 113.0,
+     "p_target": 0.076
     },
     {
      "rd": 20,
      "formation": "2-1-2",
      "starters": [
       "Elijah Bryant",
-      "Nadir Hifi",
+      "Carlik Jones",
       "Sasha Vezenkov",
-      "Zacharie Perrin",
-      "Kenan Kamenjas"
+      "Aliou Diarra",
+      "Zacharie Perrin"
      ],
-     "sixth": "Carlik Jones",
+     "sixth": "Justin Robinson",
      "bench": [
-      "Dario Brizuela",
       "Nikolaos Rogkavopoulos",
+      "Marc-Owen Fodzo Dada",
       "Stefan Joksimovic",
       "Gabriele Procida"
      ],
      "captain": "Sasha Vezenkov",
-     "mean": 166.0,
-     "p90": 205.7,
-     "p10": 127.0,
-     "p_target": 0.137
+     "mean": 161.3,
+     "p90": 201.6,
+     "p10": 121.6,
+     "p_target": 0.11
     },
     {
      "rd": 21,
      "formation": "2-2-1",
      "starters": [
       "Carlik Jones",
-      "Dario Brizuela",
+      "Elijah Bryant",
       "Gabriele Procida",
       "Nikolaos Rogkavopoulos",
-      "Kenan Kamenjas"
+      "Aliou Diarra"
      ],
-     "sixth": "Elijah Bryant",
+     "sixth": "Justin Robinson",
      "bench": [
-      "Nadir Hifi",
+      "Marc-Owen Fodzo Dada",
       "Sasha Vezenkov",
       "Stefan Joksimovic",
       "Zacharie Perrin"

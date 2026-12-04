@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:16",
+ "generated": "2026-12-04T09:25",
  "today": "2026-12-04",
  "source_round": 16,
  "rounds_in_progress": [
@@ -162,33 +162,33 @@
      "owned": null
     },
     {
-     "name": "Chima Moneke",
-     "team": "RED",
-     "price": 14.1,
-     "score": 28.54,
-     "gain": -18.7,
-     "owned": null
-    },
-    {
      "name": "Nigel Hayes-Davis",
      "team": "PAN",
      "price": 12.5,
      "score": 28.13,
      "gain": -19.1,
      "owned": null
+    },
+    {
+     "name": "Dario Saric",
+     "team": "IST",
+     "price": 14.5,
+     "score": 27.87,
+     "gain": -19.4,
+     "owned": null
     }
    ]
   },
   {
    "out": "Nikolaos Rogkavopoulos",
-   "out_score": 20.15,
+   "out_score": 16.69,
    "options": [
     {
      "name": "Gabriele Procida",
      "team": "MAD",
      "price": 5.0,
      "score": 14.06,
-     "gain": -6.1,
+     "gain": -2.6,
      "owned": null
     },
     {
@@ -196,7 +196,7 @@
      "team": "BAS",
      "price": 4.7,
      "score": 13.01,
-     "gain": -7.1,
+     "gain": -3.7,
      "owned": null
     },
     {
@@ -204,7 +204,7 @@
      "team": "RED",
      "price": 5.0,
      "score": 9.37,
-     "gain": -10.8,
+     "gain": -7.3,
      "owned": null
     },
     {
@@ -212,7 +212,7 @@
      "team": "RED",
      "price": 4.5,
      "score": 9.24,
-     "gain": -10.9,
+     "gain": -7.5,
      "owned": null
     },
     {
@@ -220,7 +220,7 @@
      "team": "ASV",
      "price": 4.1,
      "score": 8.99,
-     "gain": -11.2,
+     "gain": -7.7,
      "owned": null
     }
    ]
@@ -319,14 +319,14 @@
   },
   {
    "out": "Kenan Kamenjas",
-   "out_score": 28.38,
+   "out_score": 22.99,
    "options": [
     {
      "name": "Ousmane Diop",
      "team": "MIL",
      "price": 5.3,
      "score": 14.55,
-     "gain": -13.8,
+     "gain": -8.4,
      "owned": null
     },
     {
@@ -334,7 +334,7 @@
      "team": "PAN",
      "price": 6.4,
      "score": 13.49,
-     "gain": -14.9,
+     "gain": -9.5,
      "owned": null
     },
     {
@@ -342,7 +342,7 @@
      "team": "VIR",
      "price": 6.7,
      "score": 12.85,
-     "gain": -15.5,
+     "gain": -10.1,
      "owned": null
     },
     {
@@ -350,7 +350,7 @@
      "team": "IST",
      "price": 6.0,
      "score": 12.33,
-     "gain": -16.0,
+     "gain": -10.7,
      "owned": null
     },
     {
@@ -358,7 +358,7 @@
      "team": "MUN",
      "price": 6.8,
      "score": 11.78,
-     "gain": -16.6,
+     "gain": -11.2,
      "owned": null
     }
    ]
@@ -1051,7 +1051,7 @@
    "est_pir_if_role_holds": 9.0,
    "reasons": [
     "Jean Montero (injured) was playing 24 min at guard",
-    "Tyler Dorsey (injured) was playing 18 min at guard"
+    "Tyler Dorsey (out) was playing 18 min at guard"
    ]
   }
  ],
@@ -2931,9 +2931,9 @@
    "pm0": 10.7,
    "ppm": 0.456,
    "pp": 6.1,
-   "p10": 3.1,
+   "p10": 2.6,
    "p50": 7,
-   "p90": 15.8,
+   "p90": 13.1,
    "conf": 55,
    "opp": "OLY",
    "home": 1,
@@ -2977,7 +2977,7 @@
      19,
      "DUB",
      0,
-     9.1,
+     7.6,
      4,
      0
     ],
@@ -2985,7 +2985,7 @@
      20,
      "ULK",
      0,
-     8.2,
+     6.9,
      3,
      0
     ]
@@ -2995,7 +2995,7 @@
      16,
      "OLY",
      1,
-     9.1,
+     7.5,
      2,
      0
     ],
@@ -3003,7 +3003,7 @@
      17,
      "RED",
      1,
-     9.2,
+     7.6,
      3,
      0
     ],
@@ -3011,7 +3011,7 @@
      18,
      "MUN",
      0,
-     9.4,
+     7.9,
      2,
      1
     ]
@@ -3096,8 +3096,8 @@
    "price_d5": 0.0,
    "price_d10": -0.6,
    "price_official": 4.7,
-   "override": "Mitoglou tore his left hamstring for Greece v Georgia (26 Nov) and is out until at least the 11 Dec derby; Kalaitzakis has a sprained ankle (eurohoops.net/el, 27 Nov). Rogkavopoulos played 17' (PIR 15) in R14, the last game without a full frontcourt. 8.0 = about 16' at his career PIR per minute (site/model 6.1). 3 Dec: Lessort is also out (paternity leave, novasports.gr 30 Nov) and Kalaitzakis still not training, so more frontcourt minutes at Besiktas. 8.0 -> 9.0.",
-   "score": 20.15,
+   "override": "Mitoglou tore his left hamstring for Greece v Georgia (26 Nov) and is out until at least the 11 Dec derby; Kalaitzakis has a sprained ankle (eurohoops.net/el, 27 Nov). Rogkavopoulos played 17' (PIR 15) in R14, the last game without a full frontcourt. 8.0 = about 16' at his career PIR per minute (site/model 6.1). 3 Dec: Lessort is also out (paternity leave, novasports.gr 30 Nov) and Kalaitzakis still not training, so more frontcourt minutes at Besiktas. 8.0 -> 9.0. 4 Dec: no source confirms Lessort missed time (son born 30 Nov, not on the R15 injury list); Kalaitzakis travelled to Besiktas but doubtful; Mitoglou still out. 9.0 -> 7.5 for the derby v Olympiacos.",
+   "score": 16.69,
    "fresh": true,
    "g5": [
     [
@@ -3259,7 +3259,7 @@
      16,
      "OLY",
      1,
-     9.0,
+     7.5,
      2,
      0
     ],
@@ -3267,7 +3267,7 @@
      17,
      "RED",
      1,
-     9.3,
+     7.7,
      3,
      0
     ],
@@ -3275,7 +3275,7 @@
      18,
      "MUN",
      0,
-     9.3,
+     7.7,
      2,
      1
     ]
@@ -3286,25 +3286,25 @@
     "tm": [],
     "rate": 0.475,
     "min": 12.5,
-    "base": 6.6,
+    "base": 6.3,
     "def": 0.928,
     "h2h": 1.021,
     "h2h_n": 5,
     "h2h_avg": 7.4,
     "home": 1.043,
     "rest": 1.0,
-    "pure": 6.5,
+    "pure": 6.2,
     "mates": [],
     "opp": "OLY",
-    "site": 9.0,
-    "ours": 7.1
+    "site": 7.5,
+    "ours": 6.5
    },
    "nxe_site": [
     [
      19,
      "DUB",
      0,
-     9.0,
+     7.5,
      4,
      0
     ],
@@ -3312,7 +3312,7 @@
      20,
      "ULK",
      0,
-     8.5,
+     7.1,
      3,
      0
     ]
@@ -5147,9 +5147,9 @@
    "pm0": 19.8,
    "ppm": 0.535,
    "pp": 11.9,
-   "p10": 4.5,
+   "p10": 3.7,
    "p50": 11.4,
-   "p90": 22.8,
+   "p90": 18.4,
    "conf": 48,
    "opp": "ZAL",
    "home": 0,
@@ -5191,7 +5191,7 @@
      19,
      "RED",
      0,
-     12.3,
+     9.9,
      2,
      0
     ],
@@ -5199,7 +5199,7 @@
      20,
      "PAM",
      1,
-     13.3,
+     10.7,
      4,
      0
     ]
@@ -5209,7 +5209,7 @@
      16,
      "ZAL",
      0,
-     12.2,
+     9.9,
      5,
      0
     ],
@@ -5217,7 +5217,7 @@
      17,
      "BAR",
      1,
-     13.6,
+     11.0,
      5,
      0
     ],
@@ -5225,7 +5225,7 @@
      18,
      "PRS",
      1,
-     13.6,
+     11.0,
      3,
      1
     ]
@@ -5302,8 +5302,8 @@
    "price_d5": 1.2,
    "price_d10": 0.7,
    "price_official": 6.2,
-   "override": "On loan from Dubai at Baskonia (the site still lists him at Dubai). R12 31' PIR 19, R13 30' PIR 25, R14 v Efes only 15' PIR 5: knee knock near half-time (helped off, returned; klix.ba, gasteizhoy.com) and Zaccharie Perrin's debut (11 pts 12 reb, PIR 20) took the big minutes. Faried and Santos still out. 14.5 = shared frontcourt with Perrin plus a small knee risk. 27 Nov: left out of Bosnia's game in Iceland (26 Nov) with the knee knock from R14 (tuzlalive.ba, times.ba); a week of rest before R15, status still to confirm. 30 Nov: still no Baskonia update; times.ba says the knock stopped him playing at full strength, naiz.eus calls it an ankle twist. Kept at 14.5. 2 Dec: Marcio Santos is back from his calf strain and expected to play v Maccabi (Baskonia via sportando, 1 Dec), so three centres share 40 minutes; knee still unconfirmed. 14.5 -> 13.0.",
-   "score": 28.38,
+   "override": "On loan from Dubai at Baskonia (the site still lists him at Dubai). R12 31' PIR 19, R13 30' PIR 25, R14 v Efes only 15' PIR 5: knee knock near half-time (helped off, returned; klix.ba, gasteizhoy.com) and Zaccharie Perrin's debut (11 pts 12 reb, PIR 20) took the big minutes. Faried and Santos still out. 14.5 = shared frontcourt with Perrin plus a small knee risk. 27 Nov: left out of Bosnia's game in Iceland (26 Nov) with the knee knock from R14 (tuzlalive.ba, times.ba); a week of rest before R15, status still to confirm. 30 Nov: still no Baskonia update; times.ba says the knock stopped him playing at full strength, naiz.eus calls it an ankle twist. Kept at 14.5. 2 Dec: Marcio Santos is back from his calf strain and expected to play v Maccabi (Baskonia via sportando, 1 Dec), so three centres share 40 minutes; knee still unconfirmed. 14.5 -> 13.0. 4 Dec: came off the bench v Maccabi (17.8', PIR 12) behind Perrin (24.7', PIR 23) with Santos back at the 4; listed day-to-day with the knee before the game (n1info.ba). 13.0 -> 10.5 for R16 @Zalgiris.",
+   "score": 22.99,
    "fresh": true,
    "g5": [
     [
@@ -5436,7 +5436,7 @@
      16,
      "ZAL",
      0,
-     12.3,
+     10.0,
      5,
      0
     ],
@@ -5444,7 +5444,7 @@
      17,
      "BAR",
      1,
-     13.7,
+     11.0,
      5,
      0
     ],
@@ -5452,7 +5452,7 @@
      18,
      "PRS",
      1,
-     13.3,
+     10.8,
      3,
      1
     ]
@@ -5463,25 +5463,25 @@
     "tm": [],
     "rate": 0.561,
     "min": 18.4,
-    "base": 11.0,
+    "base": 10.4,
     "def": 0.97,
     "h2h": 0.951,
     "h2h_n": 2,
     "h2h_avg": 1.5,
     "home": 0.957,
     "rest": 1.0,
-    "pure": 9.7,
+    "pure": 9.2,
     "mates": [],
     "opp": "ZAL",
-    "site": 12.3,
-    "ours": 10.4
+    "site": 10.0,
+    "ours": 9.4
    },
    "nxe_site": [
     [
      19,
      "RED",
      0,
-     12.3,
+     10.0,
      2,
      0
     ],
@@ -5489,7 +5489,7 @@
      20,
      "PAM",
      1,
-     13.3,
+     10.8,
      4,
      0
     ]
