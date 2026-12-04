@@ -1,0 +1,1143 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 136.1,
+  "p90": 182.5,
+  "p10": 90.9,
+  "p_target": 0.038
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Leandro Bolmaro",
+     "in_price": 8.7
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 0.5,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Leandro Bolmaro",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Carlik Jones"
+   ],
+   "captain": "Nadir Hifi",
+   "mean": 157.7,
+   "p90": 196.1,
+   "p10": 118.7,
+   "p_target": 0.075,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Leandro Bolmaro",
+      "Carlik Jones",
+      18.6
+     ],
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ],
+     [
+      "Andres Feliz",
+      "Tyson Ward",
+      9.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.7,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 0.3,
+   "formation": "2-1-2",
+   "starters": [
+    "Elijah Bryant",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Tyson Carter"
+   ],
+   "captain": "Elijah Bryant",
+   "mean": 157.5,
+   "p90": 195.4,
+   "p10": 118.6,
+   "p_target": 0.073,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ],
+     [
+      "Andres Feliz",
+      "Tyson Ward",
+      9.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach VIR",
+     "in_price": 4.5
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.7,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 0.5,
+   "formation": "2-1-2",
+   "starters": [
+    "Elijah Bryant",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Tyson Carter"
+   ],
+   "captain": "Elijah Bryant",
+   "mean": 156.4,
+   "p90": 194.1,
+   "p10": 117.6,
+   "p_target": 0.07,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ],
+     [
+      "Andres Feliz",
+      "Tyson Ward",
+      9.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.0,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.1
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 0.6,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Giampaolo Ricci",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Nadir Hifi",
+   "mean": 156.3,
+   "p90": 193.9,
+   "p10": 117.7,
+   "p_target": 0.068,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Scottie Wilbekin",
+      9.9
+     ],
+     [
+      "Andres Feliz",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach ZAL",
+     "in_price": 6.7
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Vasilije Micic",
+     "in_price": 11.9
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.7,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "ZAL",
+   "bank_after": 0.7,
+   "formation": "2-1-2",
+   "starters": [
+    "Elijah Bryant",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Vasilije Micic",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Elijah Bryant",
+   "mean": 157.8,
+   "p90": 193.8,
+   "p10": 120.7,
+   "p_target": 0.067,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Scottie Wilbekin",
+      9.9
+     ],
+     [
+      "Andres Feliz",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ],
+     [
+      "Vasilije Micic",
+      "Tyson Ward",
+      9.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.0,
+     "in": "Leopold Cavaliere",
+     "in_price": 4.2
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 0.5,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Leopold Cavaliere",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Nadir Hifi",
+   "mean": 156.3,
+   "p90": 193.6,
+   "p10": 118.3,
+   "p_target": 0.066,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Scottie Wilbekin",
+      9.9
+     ],
+     [
+      "Andres Feliz",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Devon Hall",
+     "in_price": 8.6
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 0.6,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Devon Hall"
+   ],
+   "captain": "Nadir Hifi",
+   "mean": 156.3,
+   "p90": 193.4,
+   "p10": 117.6,
+   "p_target": 0.064,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ],
+     [
+      "Andres Feliz",
+      "Tyson Ward",
+      9.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Kyle Allman",
+     "in_price": 8.2
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 1.0,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kyle Allman"
+   ],
+   "captain": "Nadir Hifi",
+   "mean": 156.0,
+   "p90": 193.1,
+   "p10": 118.6,
+   "p_target": 0.063,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Kyle Allman",
+      10.1
+     ],
+     [
+      "Andres Feliz",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.0,
+     "in": "Stefan Joksimovic",
+     "in_price": 4.7
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 1.0,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Stefan Joksimovic",
+    "Tyson Carter"
+   ],
+   "captain": "Nadir Hifi",
+   "mean": 155.7,
+   "p90": 192.9,
+   "p10": 117.9,
+   "p_target": 0.062,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ],
+     [
+      "Andres Feliz",
+      "Tyson Ward",
+      9.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.0,
+     "in": "Gabriele Procida",
+     "in_price": 5.0
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 0.7,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Gabriele Procida",
+    "Tyson Carter"
+   ],
+   "captain": "Nadir Hifi",
+   "mean": 156.2,
+   "p90": 192.9,
+   "p10": 118.4,
+   "p_target": 0.061,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ],
+     [
+      "Andres Feliz",
+      "Tyson Ward",
+      9.4
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach HTA",
+     "in_price": 6.7
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Vasilije Micic",
+     "in_price": 11.9
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.7,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "HTA",
+   "bank_after": 0.7,
+   "formation": "2-1-2",
+   "starters": [
+    "Elijah Bryant",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Vasilije Micic",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Elijah Bryant",
+   "mean": 157.3,
+   "p90": 199.0,
+   "p10": 113.3,
+   "p_target": 0.095,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Scottie Wilbekin",
+      9.9
+     ],
+     [
+      "Andres Feliz",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ],
+     [
+      "Vasilije Micic",
+      "Tyson Ward",
+      9.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Leandro Bolmaro",
+     "in_price": 8.7
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 0.5,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Leandro Bolmaro",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Carlik Jones"
+   ],
+   "captain": "Nadir Hifi",
+   "mean": 157.7,
+   "p90": 196.1,
+   "p10": 118.7,
+   "p_target": 0.075,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Leandro Bolmaro",
+      "Carlik Jones",
+      18.6
+     ],
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ],
+     [
+      "Andres Feliz",
+      "Tyson Ward",
+      9.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.7,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 0.3,
+   "formation": "2-1-2",
+   "starters": [
+    "Elijah Bryant",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Tyson Carter"
+   ],
+   "captain": "Elijah Bryant",
+   "mean": 157.5,
+   "p90": 195.4,
+   "p10": 118.6,
+   "p_target": 0.073,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ],
+     [
+      "Andres Feliz",
+      "Tyson Ward",
+      9.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach VIR",
+     "in_price": 4.5
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.5,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.7,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 0.5,
+   "formation": "2-1-2",
+   "starters": [
+    "Elijah Bryant",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Tyson Carter"
+   ],
+   "captain": "Elijah Bryant",
+   "mean": 156.4,
+   "p90": 194.1,
+   "p10": 117.6,
+   "p_target": 0.07,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ],
+     [
+      "Andres Feliz",
+      "Tyson Ward",
+      9.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach OLY",
+     "out_price": 10.6,
+     "in": "Coach MIL",
+     "in_price": 4.7
+    },
+    {
+     "out": "Evan Fournier",
+     "out_price": 10.6,
+     "in": "Carlik Jones",
+     "in_price": 15.3
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.0,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.1
+    },
+    {
+     "out": "Tyson Carter",
+     "out_price": 8.5,
+     "in": "Andres Feliz",
+     "in_price": 10.2
+    }
+   ],
+   "coach": "MIL",
+   "bank_after": 0.6,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Tyson Ward",
+    "Nikolaos Rogkavopoulos",
+    "Giampaolo Ricci",
+    "Scottie Wilbekin"
+   ],
+   "captain": "Nadir Hifi",
+   "mean": 156.3,
+   "p90": 193.9,
+   "p10": 117.7,
+   "p_target": 0.068,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Scottie Wilbekin",
+      9.9
+     ],
+     [
+      "Andres Feliz",
+      "Nikolaos Rogkavopoulos",
+      9.6
+     ]
+    ]
+   }
+  }
+ ]
+}
