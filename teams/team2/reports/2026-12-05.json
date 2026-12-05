@@ -1,0 +1,359 @@
+{
+ "date": "2026-12-05",
+ "generated": "2026-12-05T12:00Z",
+ "round": 16,
+ "budget": {
+  "total": 114.5,
+  "bank": 0.3
+ },
+ "window": "R16 (10–11 Dec): 4 trades, locked at Thursday 10 Dec 19:45 Athens (Fenerbahçe–Efes). Prices are still R15's.",
+ "bottom_line": "Same plan as yesterday, now stronger: swap Bartzokas (OLY, at Panathinaikos) for Banchi (MIL), sell Strazel for Carlik Jones (Vildoza's broken hand gives him even more of Partizan's ball), Kamenjas for Perrin and Washington for Feliz. Captain Wright at home to Bayern. It's about 1 in 10 (10%), up from 2% standing still.",
+ "current_fix": null,
+ "alerts": [
+  {
+   "level": "high",
+   "text": "Re-run vs yesterday: R15 is finished (130.9: Wright 25, Fournier 28 but on your bench at half, Vezenkov 15 as captain, Washington −2 at 6th). Variation A is unchanged. Inbox empty; nothing new to apply."
+  },
+  {
+   "level": "high",
+   "text": "Prices are still R15's, so budgets can be off by 0.1–0.5 a player. A keeps 1.4 in the bank. Re-import app prices once R16 opens."
+  },
+  {
+   "level": "",
+   "text": "Vildoza (Partizan) broke his hand: Carlik Jones' usage goes up. Hapoel may fire Itoudis this week, so Bryant is only in C."
+  },
+  {
+   "level": "",
+   "text": "Bayern without Beauchamp (thumb surgery, out indefinitely); Voigtmann and Hollatz day-to-day: good for Wright and Banchi (MIL)."
+  },
+  {
+   "level": "",
+   "text": "No domestic games since 22 Nov; this weekend's (5–7 Dec) aren't played yet."
+  }
+ ],
+ "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Partizan",
+   "text": "Vildoza fractured the 4th metacarpal of his left hand v Virtus; surgery mid-next week, extended recovery.",
+   "impact": "Carlik Jones' usage goes up further; Penarroya (PAR) loses a guard.",
+   "source": "https://www.eurohoops.net/en/euroleague/2044886/luca-vildoza-to-undergo-surgery-after-suffering-hand-fracture/"
+  },
+  {
+   "kind": "report",
+   "team": "Hapoel Tel Aviv",
+   "text": "Israeli media split: ONE says the owner will part ways with Itoudis within 48 hours (Scariolo first choice); Sport5 says the players backed the coach. Micic and Itoudis argued before the Milano game.",
+   "impact": "Itoudis (HTA) and Micic/Bryant are high-variance picks; only in the C plans.",
+   "source": "https://www.eurohoops.net/en/euroleague/2044618/dimitris-itoudis-rumors-hapoel-tel-aviv-euroleague/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Olympiacos",
+   "text": "Tyrique Jones left v ASVEL with left patellar-tendon pain; tests pending. Bartzokas on Dorsey: 'he doesn't seem to want to train at the level of his teammates'.",
+   "impact": "Fournier and Joseph keep big guard minutes; Donta Hall and Milutinov cover the 5. Vezenkov's role is unchanged.",
+   "source": "https://www.eurohoops.net/el/euroleague-el-2/2044888/tzoouns-apochorise-me-enochlisis-apo-to-olimpiakos-vilermpan/"
+  },
+  {
+   "kind": "report",
+   "team": "Olympiacos",
+   "text": "Olympiacos reported close to signing guard Lester Quinones (G League, 29 ppg).",
+   "impact": "If he signs, Joseph's and Ward's minutes shrink from R17; Fournier is safe.",
+   "source": "https://www.talkbasket.net/231527-olympiacos-close-in-on-lester-quinones-signing"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Panathinaikos",
+   "text": "Mitoglou (hamstring) misses the derby, back around 27 Dec; Kalaitzakis ankle sprain; Sloukas back ('a different team with him', Obradovic).",
+   "impact": "Rogkavopoulos keeps a small bench role; Panathinaikos are stronger with Sloukas, which makes the derby harder for Olympiacos.",
+   "source": "https://www.newsit.gr/athlitika/panathinaikos-ektos-gia-2-3-evdomades-o-ntinos-mitoglou-xanei-to-ntermpi-me-ton-olympiako-epistrefei-o-kostas-sloukas/4835715/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Real Madrid",
+   "text": "Maledon (hamstring, 3–6 weeks) and Abalde (toe, 2–4 weeks) out; Campazzo back off the bench (17', 5 ast in the Clasico).",
+   "impact": "Feliz keeps the start for now; Hifi faces a thinner Madrid backcourt.",
+   "source": "https://news.bet365.es/es-es/article/lesion-maledon-abalde-tiempo-baja/2026120213432621426"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Bayern",
+   "text": "Beauchamp out indefinitely after thumb surgery; Voigtmann (back) and Hollatz (knee) missed Paris.",
+   "impact": "Weak Bayern at Milano: supports Banchi (MIL) and Wright; Da Silva and Lucic pick up forward minutes.",
+   "source": "https://sportando.basketball/en/bayerns-marjon-beauchamp-undergoes-thumb-surgery-sidelined-indefinitely/"
+  },
+  {
+   "kind": "rumour",
+   "team": "Paris",
+   "text": "Paris in talks with Rodrigue Beaubois over a two-month deal.",
+   "impact": "Small: a veteran bench guard; Hifi's role is untouched.",
+   "source": "https://sportando.basketball/en/paris-basketball-in-talks-with-rodrigue-beaubois-over-two-month-deal/"
+  }
+ ],
+ "players": [
+  {
+   "name": "Moses Wright",
+   "verdict": "KEEP/CAPTAIN",
+   "read": "25 PIR at Hapoel (19 pts, 7 reb) after 35 and 36: three straight big games with Booker and Peters out. At home to a depleted Bayern (Milano 66%): I'm a little over the site's 18.3. R16 captain. [dom: LBA 22 Nov @Tortona 9 pts 7 reb, realolimpiamilano.com]"
+  },
+  {
+   "name": "Sasha Vezenkov",
+   "verdict": "KEEP",
+   "read": "Only 15 PIR in 20.7' as captain: Olympiacos led big, and the blowout cost him minutes. Fit. R16 at Panathinaikos (best defence, Sloukas back) is a 42% game, so I'm a bit under the site's 20. Keep for R17–R18; Friday backup captain. [dom: GBL 22 Nov 30.8' PIR 5, esake.gr]"
+  },
+  {
+   "name": "Evan Fournier",
+   "verdict": "KEEP",
+   "read": "28 PIR v ASVEL, but on your bench at half value. 24 a game over his last three, and his price is rising. Friday derby bench in R16, a starter for the R17–R18 double week. [dom: GBL 22 Nov 20' PIR 11, esake.gr]"
+  },
+  {
+   "name": "Azuolas Tubelis",
+   "verdict": "KEEP",
+   "read": "Only 5 PIR in 20.6' in the 90-109 home loss to Dubai (8 pts), and he plays through knee pain. Home to Baskonia (Zalgiris 78%) on Thursday; usage stays high with Giedraitis out. I'm at ~13. [dom: LKL 22 Nov @Lietkabelis 15' eff 11, lkl.lt]"
+  },
+  {
+   "name": "Kenan Kamenjas",
+   "verdict": "SELL",
+   "read": "12 PIR in 17.8' off the bench behind Perrin, with a knee knock (day-to-day). Sold for Perrin in A, kept in B. [dom: ACB 22 Nov @Bilbao 33' PIR 39, acb.com]"
+  },
+  {
+   "name": "Matthew Strazel",
+   "verdict": "SELL",
+   "read": "15 PIR v Valencia (10 pts, 8 ast) off the bench. Efes go to Fenerbahçe (25%), and he shares the ball with James and Loyd. Sell for Carlik Jones. [dom: BSL 22 Nov @Trabzonspor 10 pts, sozcu.com.tr]"
+  },
+  {
+   "name": "Duane Washington",
+   "verdict": "SELL",
+   "read": "−2 PIR in 22' at your 6th spot after 5 in R14; Bayern lost again (4-11). A volatile bench scorer at Milano on Thursday. Sell. [dom: BBL 22 Nov unverified after 2 searches]"
+  },
+  {
+   "name": "Nikolaos Rogkavopoulos",
+   "verdict": "KEEP",
+   "read": "4 PIR in 7.8' at Besiktas. Mitoglou is out, but Sloukas' return tightens the rotation. A 4.8 bench forward, not worth a trade. [dom: GBL 21 Nov v Maroussi 15 pts, ethnos.gr]"
+  },
+  {
+   "name": "Dario Brizuela",
+   "verdict": "KEEP",
+   "read": "3 PIR (13 pts) in the Clasico. Punter is out to late December, so he keeps 25' of scoring minutes; Friday bench at Partizan. [dom: ACB 22 Nov @Tenerife 24.6' PIR 9, acb.com]"
+  },
+  {
+   "name": "Leopold Cavaliere",
+   "verdict": "WATCH",
+   "read": "2 PIR in 13' at Bayern; 3.4 a game over his last five. A 4.2 filler, sold in B. [dom: LNB 22 Nov v Gravelines 20' 5 pts, bebasket.fr]"
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Cory Joseph (OLY, 7.3)",
+   "why": "21.5 PIR over his last two with Dorsey out. Bench buy for R17–R18 unless Quinones signs."
+  },
+  {
+   "name": "Aliou Diarra (VIR, 12.2)",
+   "why": "21 pts at Virtus, two home games in R16–R17. Window target."
+  },
+  {
+   "name": "Elijah Bryant (HTA, 17.1)",
+   "why": "In C. Buy once Hapoel's coach situation settles."
+  },
+  {
+   "name": "Devon Hall (MIL, 8.6)",
+   "why": "11 pts, 8 ast at Hapoel, 29' a game; pairs with Banchi (MIL). Bench option if Brizuela fades."
+  }
+ ],
+ "review": "Scorecard R15: Variation A (your team) 130.9 vs 174.2 predicted; B 157.4, C 181.7. Captain Vezenkov 15 vs the best options Fournier 28 (benched) and Wright 25. Misses: Washington −2 at 6th and Brizuela 3 as a starter, while Fournier's 28 counted at half. I put the wrong guards in the active slots. Lesson (as for the main team): Vezenkov's 20.7' in a −13.5 blowout was the 'blowout rest' cap. R16 captain Wright is in a 66% game, not a rout. Projections: our MAE 5.35 vs the site's 5.36. Research: shared with the main team (26 searches, 12 pages read); 5 players unverified (Perrin, Carlik Jones, Washington, Bryant, Rhoden: no domestic games since 22 Nov).",
+ "window_plan": "The rebuild model's best R19–R20 squad sells Wright, Strazel, Kamenjas, Tubelis, Brizuela, Washington and Cavaliere for Diarra, Carlik Jones, Bryant, Procida, Fodzo Dada, Joksimovic and Perrin, keeping Bartzokas (OLY): about 8% a round vs ~7% for the current squad. A already buys two of those (Jones, Perrin). I'd keep Wright through the window unless Booker returns, and wait on Bryant until Hapoel settle. Nothing needs buying early.",
+ "variations": [
+  {
+   "key": "A",
+   "name": "Banchi, Carlik Jones, Perrin, Feliz",
+   "recommended": true,
+   "risk": "Medium",
+   "tagline": "Bartzokas, Strazel, Kamenjas and Washington go; Banchi, Carlik Jones, Perrin and Feliz come in. Wright captain at home to Bayern with his own coach.",
+   "trades": [
+    {
+     "out": "Coach Bartzokas (OLY) (10.6)",
+     "in": "Coach Banchi (MIL) (4.7)",
+     "credits": "+5.9",
+     "why": "Derby at Panathinaikos (42%, about +1) vs Milano at home to Bayern (66%, about +8), correlated with your captain Wright."
+    },
+    {
+     "out": "Matthew Strazel (11.8)",
+     "in": "Carlik Jones (15.3)",
+     "credits": "−3.5",
+     "why": "Strazel (15 PIR v Valencia) goes to Fenerbahçe (25%). Jones had 22/7/5 at Virtus and gains more of the ball with Vildoza's broken hand. Friday v Barcelona. [dom: ABA unverified after 2 searches]"
+    },
+    {
+     "out": "Kenan Kamenjas (6.5)",
+     "in": "Zacharie Perrin (8.4)",
+     "credits": "−1.9",
+     "why": "Perrin has taken the 5 (23 and 20 PIR); Kamenjas comes off the bench with a sore knee. [dom: unverified after 2 searches]"
+    },
+    {
+     "out": "Duane Washington (10.8)",
+     "in": "Andres Feliz (10.2)",
+     "credits": "+0.6",
+     "why": "Washington −2 and 5 in his last two as Gavel's bench scorer. Feliz started the Clasico win (16 pts) with Maledon out; Thursday at Paris. [dom: ACB 22 Nov v Joventut 26.6' PIR 22, acb.com]"
+    }
+   ],
+   "bank_after": 1.4,
+   "formation": "1-2-2",
+   "starters": [
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Azuolas Tubelis",
+    "Moses Wright",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Evan Fournier",
+    "Dario Brizuela",
+    "Nikolaos Rogkavopoulos",
+    "Leopold Cavaliere"
+   ],
+   "coach": "Olimpia Milano",
+   "captain": "Moses Wright",
+   "vice": "Sasha Vezenkov",
+   "captain_note": "Wright (25, 35, 36 PIR in his last three, Booker and Peters out) at home to Bayern on Thursday, with Banchi on the same result.",
+   "captain_plan": "Captain Wright on Thursday. If he scores under ~22, move the armband to Carlik Jones (Friday v Barcelona); bring Fournier in for a Thursday starter under ~12.",
+   "reasoning": [
+    "Same plan as yesterday. The new evidence makes it stronger: Vildoza's fracture puts even more of Partizan on Carlik Jones.",
+    "Wright + Banchi: a correlated Milano boom at home to 4-11 Bayern.",
+    "Thursday starters (Feliz, Tubelis, Wright, Perrin), with Carlik Jones, Fournier and Brizuela on Friday as late cover.",
+    "Keep Fournier (28 PIR v ASVEL, price rising) for the R17–R18 double week; he's derby bench only.",
+    "Cheap upside watch: Joseph and Devon Hall were weighed for the bench, but Brizuela and Cavaliere aren't worth a trade over these four.",
+    "All 4 trades used, 1.4 left as a buffer for R16 price moves."
+   ],
+   "cancel_if": [
+    "If Carlik Jones is listed out, swap trade 2 to Strazel → Vasilije Micic (11.9).",
+    "If Wright picks up a knock, captain Carlik Jones and keep the rest."
+   ]
+  },
+  {
+   "key": "B",
+   "name": "Banchi, Carlik Jones, Feliz, Joksimovic",
+   "recommended": false,
+   "risk": "Low",
+   "tagline": "Keep Kamenjas; upgrade the dead Cavaliere slot instead. Banchi coach, Carlik Jones and Feliz for Strazel and Washington.",
+   "trades": [
+    {
+     "out": "Coach Bartzokas (OLY) (10.6)",
+     "in": "Coach Banchi (MIL) (4.7)",
+     "credits": "+5.9",
+     "why": "Same coach call as A."
+    },
+    {
+     "out": "Matthew Strazel (11.8)",
+     "in": "Carlik Jones (15.3)",
+     "credits": "−3.5",
+     "why": "Same as A. [dom: ABA unverified after 2 searches]"
+    },
+    {
+     "out": "Duane Washington (10.8)",
+     "in": "Andres Feliz (10.2)",
+     "credits": "+0.6",
+     "why": "Same as A. [dom: ACB 22 Nov v Joventut 26.6' PIR 22, acb.com]"
+    },
+    {
+     "out": "Leopold Cavaliere (4.2)",
+     "in": "Stefan Joksimovic (4.7)",
+     "credits": "−0.5",
+     "why": "Cavaliere: 2 PIR a game. Joksimovic plays 19' in Baskonia's thin frontcourt. [dom: ACB unverified after 2 searches]"
+    }
+   ],
+   "bank_after": 2.1,
+   "formation": "1-2-2",
+   "starters": [
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Azuolas Tubelis",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Evan Fournier",
+    "Dario Brizuela",
+    "Nikolaos Rogkavopoulos",
+    "Stefan Joksimovic"
+   ],
+   "coach": "Olimpia Milano",
+   "captain": "Moses Wright",
+   "vice": "Sasha Vezenkov",
+   "captain_note": "Wright at home to Bayern, same as A.",
+   "reasoning": [
+    "Lower risk: Kamenjas stays (cheap, A+ grade, 15 a game this season), and the weakest bench slot gets fixed.",
+    "Leaves 2.1 in the bank to absorb R16 price rises (Fournier, Carlik Jones, Wright).",
+    "Same Milano correlation and Friday cover as A.",
+    "Cheap upside watch: Joksimovic takes the dead Cavaliere slot.",
+    "All 4 trades used."
+   ],
+   "cancel_if": [
+    "If Kamenjas's knee keeps him out of Sunday's ACB game, use A's Kamenjas → Perrin instead of trade 4."
+   ]
+  },
+  {
+   "key": "C",
+   "name": "Banchi, Bryant, Rhoden, Perrin",
+   "recommended": false,
+   "risk": "High",
+   "tagline": "Bryant captain against ASVEL (the league's worst defence), Rhoden for Washington, Perrin for Kamenjas. Banchi coach.",
+   "trades": [
+    {
+     "out": "Coach Bartzokas (OLY) (10.6)",
+     "in": "Coach Banchi (MIL) (4.7)",
+     "credits": "+5.9",
+     "why": "Same coach call as A."
+    },
+    {
+     "out": "Matthew Strazel (11.8)",
+     "in": "Elijah Bryant (17.1)",
+     "credits": "−5.3",
+     "why": "Top guard projection: 15–16 pts, 6 reb, 5 ast off the bench v Milano; ASVEL (4-11) on Thursday. Hapoel's coaching turmoil is the risk. [dom: unverified after 2 searches]"
+    },
+    {
+     "out": "Duane Washington (10.8)",
+     "in": "Jared Rhoden (9.5)",
+     "credits": "+1.3",
+     "why": "22 pts at Bayern, Paris on 8 straight wins; Thursday v Real Madrid. [dom: LNB unverified after 2 searches]"
+    },
+    {
+     "out": "Kenan Kamenjas (6.5)",
+     "in": "Zacharie Perrin (8.4)",
+     "credits": "−1.9",
+     "why": "Perrin has the starting 5 at Baskonia. [dom: unverified after 2 searches]"
+    }
+   ],
+   "bank_after": 0.3,
+   "formation": "1-2-2",
+   "starters": [
+    "Elijah Bryant",
+    "Sasha Vezenkov",
+    "Azuolas Tubelis",
+    "Moses Wright",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Jared Rhoden",
+   "bench": [
+    "Evan Fournier",
+    "Dario Brizuela",
+    "Nikolaos Rogkavopoulos",
+    "Leopold Cavaliere"
+   ],
+   "coach": "Olimpia Milano",
+   "captain": "Elijah Bryant",
+   "vice": "Moses Wright",
+   "captain_note": "Differential captain: Bryant against ASVEL. Huge ceiling, but he came off the bench last game and Hapoel may change coach this week.",
+   "reasoning": [
+    "Optimiser's top plan for this team (about 11%), but it rests on a player in a locker-room storm.",
+    "Bryant + Wright on Thursday: two 30+ ceilings for the armband.",
+    "Rhoden (22 pts at Bayern) is the Thursday 6th man in Paris' fast game.",
+    "Cheap upside watch: none fits at 0.3 bank.",
+    "All 4 trades used."
+   ],
+   "cancel_if": [
+    "If Hapoel fire Itoudis and Bryant's role is unclear, play A instead.",
+    "If Bryant is benched or out, captain Wright."
+   ]
+  }
+ ]
+}

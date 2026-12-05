@@ -1524,6 +1524,455 @@
      }
     ]
    }
+  },
+  "15": {
+   "round": 15,
+   "report_date": "2026-12-03",
+   "variations": [
+    {
+     "total": 162.4,
+     "coach_pts": 20,
+     "players": [
+      {
+       "name": "Nadir Hifi",
+       "pir": 20,
+       "mult": 1.0,
+       "pts": 22.0
+      },
+      {
+       "name": "Evan Fournier",
+       "pir": 28,
+       "mult": 1.0,
+       "pts": 30.8
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": 15,
+       "mult": 2.0,
+       "pts": 33.0
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 12,
+       "mult": 1.0,
+       "pts": 13.2
+      },
+      {
+       "name": "Zacharie Perrin",
+       "pir": 23,
+       "mult": 1.0,
+       "pts": 25.3
+      },
+      {
+       "name": "Tyson Carter",
+       "pir": 2,
+       "mult": 1.0,
+       "pts": 2.0
+      },
+      {
+       "name": "Tyson Ward",
+       "pir": 18,
+       "mult": 0.5,
+       "pts": 9.9
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 4,
+       "mult": 0.5,
+       "pts": 2.2
+      },
+      {
+       "name": "Dejan Davidovac",
+       "pir": -1,
+       "mult": 0.5,
+       "pts": -0.5
+      },
+      {
+       "name": "Scottie Wilbekin",
+       "pir": 9,
+       "mult": 0.5,
+       "pts": 4.5
+      }
+     ],
+     "captain": "Sasha Vezenkov",
+     "captain_pir": 15,
+     "best_captain": "Evan Fournier",
+     "best_captain_pir": 28,
+     "key": "A",
+     "name": "Fournier and Rogkavopoulos for the injured pair",
+     "recommended": true,
+     "pred_mean": 169.4,
+     "pred_p90": 215.1,
+     "pred_p_target": 0.2
+    },
+    {
+     "total": 148.7,
+     "coach_pts": 20,
+     "players": [
+      {
+       "name": "Nadir Hifi",
+       "pir": 20,
+       "mult": 1.0,
+       "pts": 22.0
+      },
+      {
+       "name": "Kobi Simmons",
+       "pir": 15,
+       "mult": 1.0,
+       "pts": 16.5
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": 15,
+       "mult": 2.0,
+       "pts": 33.0
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 12,
+       "mult": 1.0,
+       "pts": 13.2
+      },
+      {
+       "name": "Olek Balcerowski",
+       "pir": 15,
+       "mult": 1.0,
+       "pts": 15.0
+      },
+      {
+       "name": "Tyson Carter",
+       "pir": 2,
+       "mult": 1.0,
+       "pts": 2.0
+      },
+      {
+       "name": "Tyson Ward",
+       "pir": 18,
+       "mult": 0.5,
+       "pts": 9.9
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 4,
+       "mult": 0.5,
+       "pts": 2.2
+      },
+      {
+       "name": "Dejan Davidovac",
+       "pir": -1,
+       "mult": 0.5,
+       "pts": -0.5
+      },
+      {
+       "name": "Evan Fournier",
+       "pir": 28,
+       "mult": 0.5,
+       "pts": 15.4
+      }
+     ],
+     "captain": "Sasha Vezenkov",
+     "captain_pir": 15,
+     "best_captain": "Nadir Hifi",
+     "best_captain_pir": 20,
+     "key": "B",
+     "name": "Balcerowski stays, Simmons in",
+     "recommended": false,
+     "pred_mean": 169.3,
+     "pred_p90": 214.8,
+     "pred_p_target": 0.203
+    },
+    {
+     "total": 166.7,
+     "coach_pts": 20,
+     "players": [
+      {
+       "name": "Nadir Hifi",
+       "pir": 20,
+       "mult": 2.0,
+       "pts": 44.0
+      },
+      {
+       "name": "Evan Fournier",
+       "pir": 28,
+       "mult": 1.0,
+       "pts": 30.8
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": 15,
+       "mult": 1.0,
+       "pts": 16.5
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 12,
+       "mult": 1.0,
+       "pts": 13.2
+      },
+      {
+       "name": "Olek Balcerowski",
+       "pir": 15,
+       "mult": 1.0,
+       "pts": 15.0
+      },
+      {
+       "name": "Scottie Wilbekin",
+       "pir": 9,
+       "mult": 1.0,
+       "pts": 9.0
+      },
+      {
+       "name": "Tyson Ward",
+       "pir": 18,
+       "mult": 0.5,
+       "pts": 9.9
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 4,
+       "mult": 0.5,
+       "pts": 2.2
+      },
+      {
+       "name": "Dejan Davidovac",
+       "pir": -1,
+       "mult": 0.5,
+       "pts": -0.5
+      },
+      {
+       "name": "Cory Joseph",
+       "pir": 12,
+       "mult": 0.5,
+       "pts": 6.6
+      }
+     ],
+     "captain": "Nadir Hifi",
+     "captain_pir": 20,
+     "best_captain": "Evan Fournier",
+     "best_captain_pir": 28,
+     "key": "C",
+     "name": "Olympiacos all-in, Hifi armband",
+     "recommended": false,
+     "pred_mean": 167.5,
+     "pred_p90": 211.7,
+     "pred_p_target": 0.181
+    }
+   ],
+   "team": {
+    "total": 162.4,
+    "coach_pts": 20,
+    "players": [
+     {
+      "name": "Nadir Hifi",
+      "pir": 20,
+      "mult": 1.0,
+      "pts": 22.0
+     },
+     {
+      "name": "Evan Fournier",
+      "pir": 28,
+      "mult": 1.0,
+      "pts": 30.8
+     },
+     {
+      "name": "Sasha Vezenkov",
+      "pir": 15,
+      "mult": 2.0,
+      "pts": 33.0
+     },
+     {
+      "name": "Kenan Kamenjas",
+      "pir": 12,
+      "mult": 1.0,
+      "pts": 13.2
+     },
+     {
+      "name": "Zacharie Perrin",
+      "pir": 23,
+      "mult": 1.0,
+      "pts": 25.3
+     },
+     {
+      "name": "Tyson Carter",
+      "pir": 2,
+      "mult": 1.0,
+      "pts": 2.0
+     },
+     {
+      "name": "Tyson Ward",
+      "pir": 18,
+      "mult": 0.5,
+      "pts": 9.9
+     },
+     {
+      "name": "Nikolaos Rogkavopoulos",
+      "pir": 4,
+      "mult": 0.5,
+      "pts": 2.2
+     },
+     {
+      "name": "Dejan Davidovac",
+      "pir": -1,
+      "mult": 0.5,
+      "pts": -0.5
+     },
+     {
+      "name": "Scottie Wilbekin",
+      "pir": 9,
+      "mult": 0.5,
+      "pts": 4.5
+     }
+    ],
+    "captain": "Sasha Vezenkov",
+    "captain_pir": 15,
+    "best_captain": "Evan Fournier",
+    "best_captain_pir": 28,
+    "source": "assumed: report 2026-12-03 variation A"
+   },
+   "projections": {
+    "n": 216,
+    "bias": -0.04,
+    "mae": 5.35,
+    "inside_p10_p90": 0.806,
+    "below_p10": 27,
+    "above_p90": 15,
+    "by_tier": {
+     "15+": {
+      "n": 9,
+      "bias": 3.02
+     },
+     "8-15": {
+      "n": 106,
+      "bias": -0.11
+     },
+     "<8": {
+      "n": 101,
+      "bias": -0.23
+     }
+    },
+    "site_mae": 5.36,
+    "site_n": 216,
+    "minutes_mae": 4.0,
+    "minutes_bias": -0.2,
+    "by_pos": {
+     "Forward": {
+      "n": 75,
+      "bias": 0.29
+     },
+     "Guard": {
+      "n": 98,
+      "bias": -0.48
+     },
+     "Center": {
+      "n": 43,
+      "bias": 0.43
+     }
+    },
+    "upside_misses": [
+     {
+      "name": "Will Clyburn",
+      "t": "ULK",
+      "price": 10.6,
+      "owned": null,
+      "proj": 11.4,
+      "pir": 31,
+      "min": 27.8,
+      "kind": "upside"
+     },
+     {
+      "name": "Kyle Allman",
+      "t": "PAR",
+      "price": 8.2,
+      "owned": null,
+      "proj": 7.6,
+      "pir": 25,
+      "min": 23.8,
+      "kind": "upside"
+     },
+     {
+      "name": "Aliou Diarra",
+      "t": "VIR",
+      "price": 12.1,
+      "owned": null,
+      "proj": 14.9,
+      "pir": 32,
+      "min": 20.6,
+      "kind": "upside"
+     },
+     {
+      "name": "Tornike Shengelia",
+      "t": "DUB",
+      "price": 9.9,
+      "owned": null,
+      "proj": 8.4,
+      "pir": 24,
+      "min": 18.1,
+      "kind": "upside"
+     },
+     {
+      "name": "Isaac Bonga",
+      "t": "PAN",
+      "price": 8.6,
+      "owned": null,
+      "proj": 7.6,
+      "pir": 23,
+      "min": 27.2,
+      "kind": "upside"
+     },
+     {
+      "name": "Collin Malcolm",
+      "t": "IST",
+      "price": 10.2,
+      "owned": null,
+      "proj": 10.8,
+      "pir": 26,
+      "min": 33.7,
+      "kind": "upside"
+     },
+     {
+      "name": "Tj Leaf",
+      "t": "TEL",
+      "price": 7.6,
+      "owned": null,
+      "proj": 0.7,
+      "pir": 12,
+      "min": 14.4,
+      "kind": "upside"
+     }
+    ],
+    "downside_misses": [
+     {
+      "name": "Johannes Thiemann",
+      "t": "MUN",
+      "price": 11.4,
+      "owned": null,
+      "proj": 13.1,
+      "pir": -5,
+      "min": 11.2,
+      "kind": "downside"
+     },
+     {
+      "name": "Guerschon Yabusele",
+      "t": "PAN",
+      "price": 12.2,
+      "owned": null,
+      "proj": 10.5,
+      "pir": -5,
+      "min": 17.2,
+      "kind": "downside"
+     },
+     {
+      "name": "Keaton Wallace",
+      "t": "TEL",
+      "price": 8.0,
+      "owned": null,
+      "proj": 6.1,
+      "pir": -6,
+      "min": 13.5,
+      "kind": "downside"
+     }
+    ]
+   }
   }
  }
 }
