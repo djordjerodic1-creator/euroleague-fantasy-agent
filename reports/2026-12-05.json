@@ -1,215 +1,208 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-05T12:00Z",
+ "generated": "2026-12-05T13:00Z",
  "round": 16,
  "budget": {
   "total": 109.5,
   "bank": 0.2
  },
  "window": "R16 (10–11 Dec): 4 trades, locked at Thursday 10 Dec 19:45 Athens (Fenerbahçe–Efes). Prices are still R15's: the site hasn't published R16's yet.",
- "bottom_line": "R16 is a hold-your-ground round: Olympiacos play at Panathinaikos, so Bartzokas is worth about 1 point. Swap him for Banchi (MIL, at home to Bayern), sell Wilbekin for Carlik Jones, Carter for Devon Hall and Davidovac for Joksimovic, and captain Hifi at home to Real Madrid. It's about 1 in 16 (6%), up from 3% if you stand still. Keep Fournier (28 PIR last night) for the R17–R18 double week.",
+ "bottom_line": "Rebuilt on your real R15 squad (Balcerowski and Gudurić, not Perrin and Carter). R16 is a low-ceiling round: Olympiacos play at Panathinaikos, so Bartzokas is worth about 1 point. Plan A: Bartzokas → Banchi (MIL), Wilbekin → Bryant (captain), Ward → Alston Jr. and Fournier → Devon Hall. About 5% for 200 (from 1.5%), and no game holds more than 2 of your players. B keeps Fournier for the double week (about 6%) but puts 4 of your players in the derby.",
  "current_fix": null,
  "variations": [
   {
    "key": "A",
-   "name": "Banchi, Carlik Jones, Hall, Joksimovic",
+   "name": "Banchi + Bryant, keeps your 2-per-game rule",
    "recommended": true,
    "risk": "Medium",
-   "tagline": "Bartzokas, Wilbekin, Carter and Davidovac go; Banchi, Carlik Jones, Devon Hall and Joksimovic come in. Keep the hot Fournier for the double week. Hifi captain.",
+   "tagline": "Coach Banchi (MIL) at home to Bayern, Bryant for Wilbekin, and two Olympiacos players out of the derby so no game has more than 2 of yours.",
    "trades": [
     {
      "out": "Coach Bartzokas (OLY) (10.6)",
      "in": "Coach Banchi (MIL) (4.7)",
      "credits": "+5.9",
-     "why": "Olympiacos go to Panathinaikos (site 42%, about +1 coach point). Milano host Bayern (66%, four straight wins, about +8), and the 5.9 credits pay for Carlik Jones."
+     "why": "Olympiacos play at Panathinaikos (47%, margin +1): Bartzokas is worth about 1 point. Milan host Bayern at 68% for 5.9 less, and it funds Bryant."
+    },
+    {
+     "out": "Scottie Wilbekin (9.5)",
+     "in": "Elijah Bryant (17.1)",
+     "credits": "−7.6",
+     "why": "Wilbekin is at Dubai (20% to win). Bryant hosts ASVEL on Thursday (77%), about 21 expected: the round's best guard and the captain."
+    },
+    {
+     "out": "Tyson Ward (8.4)",
+     "in": "Derrick Alston Jr. (8.5)",
+     "credits": "−0.1",
+     "why": "Takes a third Olympiacos player out of a close derby (your rule: max 2 per game unless a heavy favourite). Virtus host Maccabi on Friday (60%)."
+    },
+    {
+     "out": "Evan Fournier (10.6)",
+     "in": "Devon Hall (8.6)",
+     "credits": "+2.0",
+     "why": "Same reason as Ward: Olympiacos are not favourites at Panathinaikos. Hall pairs with Gudurić and coach Banchi at home to Bayern (Thursday)."
+    }
+   ],
+   "bank_after": 0.4,
+   "formation": "3-1-1",
+   "starters": [
+    "Elijah Bryant",
+    "Nadir Hifi",
+    "Devon Hall",
+    "Sasha Vezenkov",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Marko Guduric",
+   "bench": [
+    "Derrick Alston Jr.",
+    "Dejan Davidovac",
+    "Nikolaos Rogkavopoulos",
+    "Olek Balcerowski"
+   ],
+   "coach": "Olimpia Milano",
+   "captain": "Elijah Bryant",
+   "vice": "Nadir Hifi",
+   "captain_note": "Bryant at home to ASVEL (77%) is the round's best captain; Hifi hosts Madrid the same night as the back-up.",
+   "reasoning": [
+    "About 5% chance of 200 (1 in 20) against 1.5% with no trades. R16 is a low-ceiling round for this squad: Olympiacos are in a coin-flip derby.",
+    "Keeps your rule: Vezenkov and Rogkavopoulos are the only two in Olympiacos–Panathinaikos; Gudurić and Hall the only two in Milan–Bayern; Kamenjas alone at Zalgiris.",
+    "Coach Banchi stacks with Gudurić and Hall (all Thursday, Milan 68%).",
+    "The cost: Fournier (28 PIR in R15) leaves before the R17–R18 double week. B keeps him if you'd rather bend the rule."
+   ],
+   "cancel_if": [
+    "If Bryant is ruled out, make trade 2 Wilbekin → Carlik Jones (PAR, 15.3) instead.",
+    "Prices are still R15's: if the app shows a shortfall, keep Ward and make trade 3 Davidovac → Ricci (MIL, 4.1)."
+   ]
+  },
+  {
+   "key": "B",
+   "name": "Keep Fournier: Carlik Jones + Perrin (bends the rule)",
+   "recommended": false,
+   "risk": "Medium",
+   "tagline": "The model's best plan on your squad: Banchi, Carlik Jones for Wilbekin, Perrin for Balcerowski, Ricci for Davidovac. Keeps Fournier for the double week, but holds 4 players in Olympiacos–Panathinaikos.",
+   "trades": [
+    {
+     "out": "Coach Bartzokas (OLY) (10.6)",
+     "in": "Coach Banchi (MIL) (4.7)",
+     "credits": "+5.9",
+     "why": "As in A."
     },
     {
      "out": "Scottie Wilbekin (9.5)",
      "in": "Carlik Jones (15.3)",
      "credits": "−5.8",
-     "why": "22 pts, 7 reb, 5 ast at Virtus; Vildoza broke his hand there (surgery next week), so Jones gets even more of the ball at home to a Barcelona side without Punter. The strong Friday bench cover. [dom: ABA unverified after 2 searches]"
+     "why": "Vildoza broke his hand: more ball for Jones, at home to Barcelona on Friday (55%)."
     },
     {
-     "out": "Tyson Carter (8.5)",
-     "in": "Devon Hall (8.6)",
-     "credits": "−0.1",
-     "why": "Carter has 0 and 2 PIR in his last two. Hall had 11 pts and 8 ast at Hapoel (29' a game lately) and plays at home to Bayern with your coach. [dom: LBA unverified after 2 searches]"
+     "out": "Olek Balcerowski (8.1)",
+     "in": "Zacharie Perrin (8.4)",
+     "credits": "−0.3",
+     "why": "Perrin had 23 PIR in R15 and starts for Baskonia on Thursday; Balcerowski is at Partizan (45%)."
     },
     {
      "out": "Dejan Davidovac (5.0)",
-     "in": "Stefan Joksimovic (4.7)",
-     "credits": "+0.3",
-     "why": "Davidovac played 2 minutes in R15. Joksimovic plays 19' a game in Baskonia's thin frontcourt (Faried and Sedekerskis out) and is a Thursday body. [dom: ACB unverified after 2 searches]"
+     "in": "Giampaolo Ricci (4.1)",
+     "credits": "+0.9",
+     "why": "Davidovac projects about 2. Ricci is a cheap Milan bench forward (Thursday, at home to Bayern) and frees money."
     }
    ],
-   "bank_after": 0.5,
+   "bank_after": 0.9,
    "formation": "2-1-2",
    "starters": [
     "Nadir Hifi",
-    "Devon Hall",
+    "Carlik Jones",
     "Sasha Vezenkov",
-    "Kenan Kamenjas",
-    "Zacharie Perrin"
+    "Zacharie Perrin",
+    "Kenan Kamenjas"
    ],
-   "sixth": "Carlik Jones",
+   "sixth": "Marko Guduric",
    "bench": [
     "Evan Fournier",
     "Tyson Ward",
-    "Nikolaos Rogkavopoulos",
-    "Stefan Joksimovic"
+    "Giampaolo Ricci",
+    "Nikolaos Rogkavopoulos"
    ],
    "coach": "Olimpia Milano",
    "captain": "Nadir Hifi",
-   "vice": "Sasha Vezenkov",
-   "captain_note": "Hifi (20 PIR and 11 assists at Bayern, Paris on 8 straight wins) at home to Real Madrid, who are still without Maledon and Abalde, on Thursday. Vezenkov is the Friday backup in a tough derby.",
-   "captain_plan": "Captain Hifi on Thursday. If he scores under ~22, move the armband to Carlik Jones (Friday v Barcelona); bring Fournier in for any Thursday starter under ~12.",
+   "vice": "Carlik Jones",
+   "captain_note": "Hifi at home to Madrid on Thursday; Carlik Jones on Friday is the switch option.",
    "reasoning": [
-    "Bartzokas at Panathinaikos is a coin flip at best (about +1); Banchi at home to Bayern is about +8 and frees the 5.9 credits that pay for Carlik Jones.",
-    "Change from yesterday: keep Fournier. 28 PIR v ASVEL, 24 a game over his last three, and his price will jump. He's Friday bench in the derby, then key in the R17–R18 double week (@Paris, v Partizan).",
-    "Davidovac (2 minutes) is the dead slot; selling him for Joksimovic costs nothing and adds a Thursday body. That's a better use of the 4th trade than Fournier → Feliz.",
-    "Cheap early starters, strong late bench: Hifi, Hall, Kamenjas, Perrin and Joksimovic play Thursday; Carlik Jones, Fournier and Ward come in for a quiet Thursday player.",
-    "Cheap upside watch: Devon Hall (minutes 23 → 29) takes Carter's slot and is tied to your Milano coach. Joseph was weighed, but a Quinones signing would cut his minutes.",
-    "All 4 trades used, 0.5 left: prices move once the site publishes R16, so recheck the money before trading."
+    "About 6% chance of 200, the model's best, and it keeps Fournier for the R17–R18 double week.",
+    "Breaks your rule: Vezenkov, Fournier and Ward (Olympiacos) plus Rogkavopoulos (Panathinaikos) all play the derby, and Olympiacos are only 47%.",
+    "After Thursday: Fournier comes in for Kamenjas if Kamenjas scores under about 11, Ward for Gudurić under about 10."
    ],
    "cancel_if": [
-    "If Carlik Jones is listed out, swap trade 2 to Wilbekin → Vasilije Micic (11.9).",
-    "If R16 prices push trade 2 over budget, swap trade 4 to Davidovac → Edwin Jackson (4.1).",
-    "If Kamenjas's knee keeps him out of Sunday's ACB game, swap trade 4 to Kamenjas → Marcio Santos (7.5) and keep Davidovac."
+    "If Carlik Jones is listed out, make trade 2 Wilbekin → Feliz (MAD, 10.2) instead."
    ]
   },
   {
-   "key": "B",
-   "name": "Banchi, Diarra, Feliz, Ricci",
+   "key": "C",
+   "name": "Bryant captain, Carlik Jones, Perrin",
    "recommended": false,
-   "risk": "Low",
-   "tagline": "Kamenjas and Wilbekin go for Diarra and Feliz; Banchi coach; Ricci replaces Davidovac. Keeps Carter and Fournier. Hifi captain.",
+   "risk": "High",
+   "tagline": "Moonshot: Hifi → Bryant and Fournier → Carlik Jones, Perrin for Balcerowski, coach Banchi. Captain Bryant.",
    "trades": [
     {
      "out": "Coach Bartzokas (OLY) (10.6)",
      "in": "Coach Banchi (MIL) (4.7)",
      "credits": "+5.9",
-     "why": "Same coach call as A: about +8 at home to Bayern vs about +1 in the derby."
+     "why": "As in A."
     },
     {
-     "out": "Kenan Kamenjas (6.5)",
-     "in": "Aliou Diarra (12.2)",
-     "credits": "−5.7",
-     "why": "Kamenjas came off the bench behind Perrin with a sore knee. Diarra had 21 pts, 8 reb at Virtus and is at home to Maccabi on Friday. [dom: LBA unverified after 2 searches]"
+     "out": "Nadir Hifi (16.7)",
+     "in": "Elijah Bryant (17.1)",
+     "credits": "−0.4",
+     "why": "Bryant at home to ASVEL (77%) against Hifi at home to Madrid (40%)."
     },
     {
-     "out": "Dejan Davidovac (5.0)",
-     "in": "Giampaolo Ricci (4.7)",
-     "credits": "+0.3",
-     "why": "Dead weight out; Ricci is a Thursday Milano body at home to Bayern, tied to your coach. [dom: LBA unverified after 2 searches]"
+     "out": "Evan Fournier (10.6)",
+     "in": "Carlik Jones (15.3)",
+     "credits": "−4.7",
+     "why": "Jones takes Vildoza's ball; Fournier is in the coin-flip derby."
     },
     {
-     "out": "Scottie Wilbekin (9.5)",
-     "in": "Andres Feliz (10.2)",
-     "credits": "−0.7",
-     "why": "Feliz started the Clasico win (16 pts) with Maledon out. He plays at Paris on Thursday. [dom: ACB 22 Nov v Joventut 26.6' PIR 22, acb.com]"
+     "out": "Olek Balcerowski (8.1)",
+     "in": "Zacharie Perrin (8.4)",
+     "credits": "−0.3",
+     "why": "As in B."
     }
    ],
-   "bank_after": 0.0,
+   "bank_after": 0.7,
    "formation": "2-1-2",
    "starters": [
-    "Nadir Hifi",
-    "Tyson Carter",
+    "Elijah Bryant",
+    "Carlik Jones",
     "Sasha Vezenkov",
-    "Aliou Diarra",
-    "Zacharie Perrin"
+    "Zacharie Perrin",
+    "Kenan Kamenjas"
    ],
-   "sixth": "Andres Feliz",
+   "sixth": "Marko Guduric",
    "bench": [
-    "Evan Fournier",
+    "Scottie Wilbekin",
     "Tyson Ward",
-    "Nikolaos Rogkavopoulos",
-    "Giampaolo Ricci"
+    "Dejan Davidovac",
+    "Nikolaos Rogkavopoulos"
    ],
    "coach": "Olimpia Milano",
-   "captain": "Nadir Hifi",
-   "vice": "Sasha Vezenkov",
-   "captain_note": "Hifi at home to Real Madrid on Thursday; Vezenkov is the Friday fallback.",
+   "captain": "Elijah Bryant",
+   "vice": "Carlik Jones",
+   "captain_note": "Differential captain Bryant on Thursday.",
    "reasoning": [
-    "Keeps the template core (Vezenkov, Hifi, Fournier, Perrin) and adds Diarra, the best-value big on the board.",
-    "Diarra and Perrin give two starting centres; Kamenjas's knee and bench role made him the weak link.",
-    "Hifi and Feliz are on opposite sides of Paris–Real Madrid. That's inside your 2-per-game rule, and the game has the round's highest projected total (95-95).",
-    "Cheap upside watch: none of the role jumps fits at 0.0 bank; Ricci is the cheapest Thursday body.",
-    "0.0 bank: needs exact R16 prices before trading."
+    "About 5% chance of 200: similar to A, with Hifi sold. Take it only for a differential captain.",
+    "Vezenkov, Ward and Rogkavopoulos are in the derby (3 players, mixed sides): bends your rule a little."
    ],
    "cancel_if": [
-    "If R16 prices put the bank below 0, swap trade 3 to Davidovac → Edwin Jackson (4.1).",
-    "If Diarra is listed doubtful, keep Kamenjas and use Carter → Devon Hall."
-   ]
-  },
-  {
-   "key": "C",
-   "name": "Itoudis, Micic, Feliz, Joksimovic",
-   "recommended": false,
-   "risk": "High",
-   "tagline": "Hapoel stack: Itoudis (HTA) coach and Micic v the worst team in the league (ASVEL, five straight losses). Feliz for Wilbekin, Joksimovic for Davidovac.",
-   "trades": [
-    {
-     "out": "Coach Bartzokas (OLY) (10.6)",
-     "in": "Coach Itoudis (HTA) (6.7)",
-     "credits": "+3.9",
-     "why": "Hapoel are 75% v ASVEL (4-11, five straight losses) on neutral ground in Sofia. The highest-ceiling coach pick, but Itoudis may be fired this week."
-    },
-    {
-     "out": "Tyson Carter (8.5)",
-     "in": "Vasilije Micic (11.9)",
-     "credits": "−3.4",
-     "why": "13 pts, 7 ast v Milano; runs Hapoel against ASVEL's 20th-ranked defence on Thursday. [dom: unverified after 2 searches]"
-    },
-    {
-     "out": "Dejan Davidovac (5.0)",
-     "in": "Stefan Joksimovic (4.7)",
-     "credits": "+0.3",
-     "why": "Dead slot out, Thursday body in. [dom: ACB unverified after 2 searches]"
-    },
-    {
-     "out": "Scottie Wilbekin (9.5)",
-     "in": "Andres Feliz (10.2)",
-     "credits": "−0.7",
-     "why": "Real Madrid's starting guard with Maledon out; Thursday at Paris. [dom: ACB 22 Nov v Joventut 26.6' PIR 22, acb.com]"
-    }
-   ],
-   "bank_after": 0.3,
-   "formation": "2-1-2",
-   "starters": [
-    "Nadir Hifi",
-    "Vasilije Micic",
-    "Sasha Vezenkov",
-    "Kenan Kamenjas",
-    "Zacharie Perrin"
-   ],
-   "sixth": "Andres Feliz",
-   "bench": [
-    "Evan Fournier",
-    "Tyson Ward",
-    "Nikolaos Rogkavopoulos",
-    "Stefan Joksimovic"
-   ],
-   "coach": "Hapoel Tel Aviv",
-   "captain": "Vasilije Micic",
-   "vice": "Nadir Hifi",
-   "captain_note": "Differential captain: Micic against ASVEL's leaky defence, with Hapoel's coach riding the same blowout. If Hapoel come out flat, the round is gone.",
-   "reasoning": [
-    "Moonshot: correlated Hapoel boom (Micic + coach) in the round's best mismatch on paper.",
-    "Hapoel's locker room is in turmoil (the owner may fire Itoudis within 48h, and Micic and Itoudis argued), so the floor is low. That's the point of a C.",
-    "Highest optimiser P of all plans (about 7%), but most exposed to news.",
-    "Cheap upside watch: Joksimovic takes the dead slot as a Thursday body.",
-    "All 4 trades used, 0.3 left."
-   ],
-   "cancel_if": [
-    "If Itoudis is fired before Thursday, re-check: a new coach often gets a bounce, but Micic's role may change.",
-    "If Micic is rested or out, swap trade 2 to Carter → Devon Hall."
+    "If Bryant is ruled out, keep Hifi and captain him."
    ]
   }
  ],
  "alerts": [
   {
    "level": "high",
-   "text": "Re-run vs yesterday: R15 is finished (your team 162.4: Fournier 28, Perrin 23, Hifi 20, Ward 18 on the bench, Vezenkov 15 as captain). Variation A changes one trade: keep Fournier, sell Davidovac for Joksimovic instead. Nothing new to apply to your team (inbox empty, no page save)."
+   "text": "Re-run (5 Dec, afternoon) on your real squad from the screenshot: R15 lineup Hifi, Fournier, Vezenkov (C), Ward, Balcerowski; 6th Wilbekin; bench Kamenjas, Davidovac, Rogkavopoulos, Gudurić; coach Bartzokas. It scored 163.4 (Vezenkov 15 PIR as captain, Fournier 28, Hifi 20, Ward 18, Balcerowski 15, coach +20). The morning report used an assumed squad with Perrin and Carter."
+  },
+  {
+   "level": "high",
+   "text": "Your rule (max 2 players per game unless a heavy favourite): Olympiacos–Panathinaikos is a 47/53 derby, so Vezenkov + Fournier + Ward + Rogkavopoulos would be 4 in one game. A fixes it by selling Ward and Fournier; B keeps them and bends the rule."
   },
   {
    "level": "high",
@@ -307,23 +300,18 @@
   },
   {
    "name": "Evan Fournier",
-   "verdict": "KEEP",
-   "read": "28 PIR v ASVEL (18 pts, 9 ast), 24 a game over his last three and running the offence with Dorsey frozen out. His price should rise. The derby is a tough spot, so he's Friday bench in R16, then key in the R17–R18 double week. Changed from yesterday's SELL. [dom: GBL 22 Nov 20' PIR 11, esake.gr]"
+   "verdict": "WATCH",
+   "read": "28 PIR v ASVEL (18 pts, 9 ast), 24 a game over his last three and running the offence with Dorsey frozen out. His price should rise. The derby is a tough spot, so he's Friday bench in R16, then key in the R17–R18 double week. Changed from yesterday's SELL. [dom: GBL 22 Nov 20' PIR 11, esake.gr] Sold in A to keep your 2-per-game rule in the Olympiacos–Panathinaikos derby; kept in B."
   },
   {
-   "name": "Zacharie Perrin",
-   "verdict": "KEEP",
-   "read": "23 and 20 PIR in his two games; he has the starting 5 with Faried and Sedekerskis out. At Zalgiris (24%), I'm at ~13–14 for the road game, close to the model's 14.9. [dom: unverified after 2 searches]"
+   "name": "Tyson Ward",
+   "verdict": "WATCH",
+   "read": "18 PIR off your bench v ASVEL (12 pts). A defensive starter, ~10 a game. R16 bench only. A Quinones signing could trim his minutes from R17. [dom: GBL 22 Nov @Karditsa 9 pts 6 ast, tanea.gr] Sold in A to keep your 2-per-game rule in the Olympiacos–Panathinaikos derby; kept in B."
   },
   {
    "name": "Kenan Kamenjas",
    "verdict": "WATCH",
    "read": "12 PIR in 17.8' off the bench v Maccabi, with a knee knock from the national-team break (day-to-day). The override keeps him at 10.5. A cheap Thursday starter in A; check Sunday's ACB game. [dom: ACB 22 Nov @Bilbao 33' PIR 39, acb.com]"
-  },
-  {
-   "name": "Tyson Ward",
-   "verdict": "KEEP",
-   "read": "18 PIR off your bench v ASVEL (12 pts). A defensive starter, ~10 a game. R16 bench only. A Quinones signing could trim his minutes from R17. [dom: GBL 22 Nov @Karditsa 9 pts 6 ast, tanea.gr]"
   },
   {
    "name": "Nikolaos Rogkavopoulos",
@@ -336,14 +324,19 @@
    "read": "9 PIR off the bench v Panathinaikos (13 pts); he lost his start, and Walker IV is Besiktas' hot hand. At Dubai (24%) in R16. The funding sale for Carlik Jones. [dom: BSL 22 Nov v Fenerbahçe ~21 pts, hurriyet.com.tr]"
   },
   {
-   "name": "Tyson Carter",
-   "verdict": "SELL",
-   "read": "2 and 0 PIR in his last two; Zvezda go to Valencia (26%), and Moneke (ribs) is doubtful. Sell. [dom: ABA unverified after 2 searches]"
-  },
-  {
    "name": "Dejan Davidovac",
    "verdict": "SELL",
    "read": "2 minutes and −1 PIR in R15, 5.7 a game over his last three. Dead weight: sell for Joksimovic. [dom: ABA unverified after 2 searches]"
+  },
+  {
+   "name": "Olek Balcerowski",
+   "verdict": "WATCH",
+   "read": "15 PIR in R15. At Partizan on Friday (45%), about 9 expected: kept in A as Thursday cover on the bench, sold for Perrin in B and C. [dom: no domestic game since 22 Nov (national-team window)]"
+  },
+  {
+   "name": "Marko Guduric",
+   "verdict": "KEEP",
+   "read": "Milan host Bayern on Thursday (68%): about 11 expected, 6th man in every plan, and he stacks with coach Banchi. [dom: no domestic game since 22 Nov (national-team window)]"
   }
  ],
  "watchlist": [
@@ -368,6 +361,6 @@
    "why": "Top guard projection, but only after Hapoel's coaching situation settles."
   }
  ],
- "review": "Scorecard R15: Variation A (your team) scored 162.4 vs 169.4 predicted; B 148.7, C 166.7. Captain Vezenkov 15 vs the best option Fournier 28. Hits: Perrin 23 (over Balcerowski), Fournier 28 (bought for R15), Hifi 20. Misses: Carter 2 in the 6th spot while Ward's 18 counted at half on the bench (the tracked team doesn't show the Friday swap; if you made it, you scored about 171), and Davidovac −1. Lesson: Vezenkov's 20.7' in a −13.5 blowout is the 'blowout rest' cap the playbook warns about. For R16 the captain is in a close, high-total game (Hifi v Madrid), not a big favourite. Projections: our MAE 5.35 vs the site's 5.36 (bias −0.04), level with the site this round. Research: 26 searches, 12 pages read, 7 players unverified (domestic lines for Perrin, Carter, Davidovac, Carlik Jones, Devon Hall, Joksimovic and Micic: no domestic games since 22 Nov, and this weekend's aren't played yet).",
+ "review": "Scorecard R15: your real team scored 163.4 (the tracked Variation A, with Perrin and Carter, would have scored 162.4) vs 169.4 predicted; B 148.7, C 166.7. Captain Vezenkov 15 vs the best option Fournier 28. Hits: Perrin 23 (over Balcerowski), Fournier 28 (bought for R15), Hifi 20. Misses: Carter 2 in the 6th spot while Ward's 18 counted at half on the bench (the tracked team doesn't show the Friday swap; if you made it, you scored about 171), and Davidovac −1. Lesson: Vezenkov's 20.7' in a −13.5 blowout is the 'blowout rest' cap the playbook warns about. For R16 the captain is in a close, high-total game (Hifi v Madrid), not a big favourite. Projections: our MAE 5.35 vs the site's 5.36 (bias −0.04), level with the site this round. Research: 26 searches, 12 pages read, 7 players unverified (domestic lines for Perrin, Carter, Davidovac, Carlik Jones, Devon Hall, Joksimovic and Micic: no domestic games since 22 Nov, and this weekend's aren't played yet).",
  "window_plan": "The rebuild model's best R19–R20 squad sells Kamenjas, Ward, Hifi, Davidovac and Carter for Diarra, Brizuela, Bryant, Procida and Joksimovic, with Albert (VBC): about 4.5% a round, below your current squad's R19–R20 numbers (7–10%). So the window is a tune-up, not a teardown. A already starts it (Carter, Davidovac out). I wouldn't sell Hifi or buy Bryant until Hapoel's coach is settled. Nothing needs buying early; pick for the R17–R18 double week first (Olympiacos @Paris and v Partizan favour keeping Fournier and Vezenkov)."
 }
