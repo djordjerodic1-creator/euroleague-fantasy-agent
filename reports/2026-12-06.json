@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-06",
+ "generated": "2026-12-06T09:45Z",
+ "round": 16,
+ "budget": {
+  "total": 109.9,
+  "bank": 0.2
+ },
+ "window": "R16 (10–11 Dec): 4 trades, locked at Thursday 10 Dec 19:45 Athens (Fenerbahçe–Efes). Prices are now the official R16 ones.",
+ "bottom_line": "Same idea as yesterday, now on the official R16 prices: swap Bartzokas (OLY, in a coin-flip derby) for Banchi (MIL), Fournier for Bryant (captain, at home to ASVEL), Balcerowski for Perrin and Ward for Parra. About 6% for 200 (1 in 17), up from 1.6% standing still, and no game holds more than 2 of your players.",
+ "current_fix": null,
+ "variations": [
+  {
+   "key": "A",
+   "name": "Banchi + Bryant captain, Perrin, Parra (keeps your 2-per-game rule)",
+   "recommended": true,
+   "risk": "Medium",
+   "tagline": "Coach Banchi (MIL) at home to Bayern, Bryant for Fournier as captain v ASVEL, Perrin for Balcerowski, Parra for Ward. Only Vezenkov and Rogkavopoulos stay in the derby.",
+   "trades": [
+    {
+     "out": "Coach Bartzokas (OLY) (10.8)",
+     "in": "Coach Banchi (MIL) (4.8)",
+     "credits": "+6.0",
+     "why": "Olympiacos play at Panathinaikos (42%, a coin flip): Bartzokas is worth about 1 point. Milan host Bayern at 68% for 6.0 less, and that pays for Bryant."
+    },
+    {
+     "out": "Evan Fournier (11.2)",
+     "in": "Elijah Bryant (17.4)",
+     "credits": "−6.2",
+     "why": "Bryant hosts ASVEL (worst defence in the league, 5 straight losses) on Thursday at 77%: about 19 expected, the round's best captain. Fournier is in the derby. [dom: Israeli League 5 Dec @Ness Ziona 15–17 pts 10 reb, eurohoops.net]"
+    },
+    {
+     "out": "Olek Balcerowski (8.3)",
+     "in": "Zacharie Perrin (8.9)",
+     "credits": "−0.6",
+     "why": "Perrin starts at centre for Baskonia (21.5 PIR a game in his 2 EuroLeague games, 24 min) with Faried and Sedekerskis out. Balcerowski is a Friday backup at Partizan. [dom: ACB v Murcia today 6 Dec, not played yet; unverified after 2 searches]"
+    },
+    {
+     "out": "Tyson Ward (8.7)",
+     "in": "Joel Parra (8.0)",
+     "credits": "+0.7",
+     "why": "Takes a third Olympiacos player out of the derby and keeps 4 players on Friday for late swaps. Parra starts for Barcelona (15 PIR over his last 3, 27 min) with Punter and Nebo injured. [dom: ACB @Girona today 6 Dec, not played yet; unverified after 2 searches]"
+    }
+   ],
+   "bank_after": 0.1,
+   "formation": "2-1-2",
+   "starters": [
+    "Elijah Bryant",
+    "Nadir Hifi",
+    "Sasha Vezenkov",
+    "Zacharie Perrin",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Marko Guduric",
+   "bench": [
+    "Scottie Wilbekin",
+    "Joel Parra",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "coach": "Olimpia Milano",
+   "captain": "Elijah Bryant",
+   "vice": "Nadir Hifi",
+   "captain_note": "Bryant at home to ASVEL (77%, ASVEL's defence is the league's worst) is the round's best ceiling. Hifi plays the same Thursday night as the back-up.",
+   "reasoning": [
+    "Your rule holds: Vezenkov and Rogkavopoulos are the only two in Olympiacos–Panathinaikos; Perrin and Kamenjas the only two at Zalgiris; Gudurić alone with coach Banchi.",
+    "Captain Bryant: ASVEL concede the most PIR in the league and lost 5 straight; Hapoel's coach saga (Itoudis may go before Monday) doesn't change Bryant's role.",
+    "Perrin + Kamenjas: Baskonia are 24% at Zalgiris, but they share 40 centre minutes with Faried out; Perrin's 21.5 PIR a game is the cheapest ceiling on the board.",
+    "Thursday 6 / Friday 4: Wilbekin, Parra and Rogkavopoulos wait on Friday to replace a quiet Thursday starter (Kamenjas under ~10, Gudurić under ~10).",
+    "Cheap upside watch: Kamenjas (Faried out) is already a starter; Devon Hall, Okeke and Diouf didn't fit the 0.1 bank.",
+    "The cost: Fournier (24 PIR a game over his last 3) leaves before the R17–R18 double week. He can come back in the 19–22 Dec unlimited window."
+   ],
+   "cancel_if": [
+    "If Itoudis is fired and Bryant's status changes, or Bryant is listed out: trade 2 becomes Fournier → Carlik Jones (PAR, 15.9) and Hifi captains.",
+    "If Perrin is listed out on Wednesday, keep Balcerowski and make trade 3 Davidovac → Edwin Jackson (ASV, 4.0)."
+   ]
+  },
+  {
+   "key": "B",
+   "name": "Keep Hifi as captain: Carlik Jones + Perrin",
+   "recommended": false,
+   "risk": "Medium",
+   "tagline": "No Hapoel exposure: Banchi, Carlik Jones for Fournier, Perrin for Balcerowski, Procida for Davidovac. Hifi captains; Ward and Rogkavopoulos stay (bends the rule: 3 in the derby).",
+   "trades": [
+    {
+     "out": "Coach Bartzokas (OLY) (10.8)",
+     "in": "Coach Banchi (MIL) (4.8)",
+     "credits": "+6.0",
+     "why": "As in A."
+    },
+    {
+     "out": "Evan Fournier (11.2)",
+     "in": "Carlik Jones (15.9)",
+     "credits": "−4.7",
+     "why": "Vildoza (broken hand, surgery) is out long-term: Jones (25.7 PIR over his last 3, 31 min) runs Partizan's offence at home to Barcelona on Friday (55%). [dom: ABA 5 Dec @Ilirija 14' 11 pts 3 reb, val 14 in a 102-71 rout, aba-liga.com]"
+    },
+    {
+     "out": "Olek Balcerowski (8.3)",
+     "in": "Zacharie Perrin (8.9)",
+     "credits": "−0.6",
+     "why": "As in A."
+    },
+    {
+     "out": "Dejan Davidovac (4.7)",
+     "in": "Gabriele Procida (5.2)",
+     "credits": "−0.5",
+     "why": "Davidovac projects about 2 (2 minutes in R15). Procida plays 16 min for a Madrid side without Abalde and Maledon, Thursday at Paris. [dom: ACB v Andorra today 6 Dec, not played yet; unverified after 2 searches]"
+    }
+   ],
+   "bank_after": 0.4,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Zacharie Perrin",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Marko Guduric",
+   "bench": [
+    "Scottie Wilbekin",
+    "Tyson Ward",
+    "Gabriele Procida",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "coach": "Olimpia Milano",
+   "captain": "Nadir Hifi",
+   "vice": "Carlik Jones",
+   "captain_note": "Hifi at home to Madrid on Thursday, in the round's highest projected total (95-95). Carlik Jones on Friday is the switch option if Hifi is quiet.",
+   "reasoning": [
+    "About 5% for 200, just below A, with no stake in Hapoel's coaching turmoil.",
+    "Hifi keeps the armband (22 PIR a game, Paris on 8 straight wins); Madrid are without Maledon and Abalde.",
+    "Bends your rule: Vezenkov, Ward (Olympiacos) and Rogkavopoulos (Panathinaikos) all play the derby, two of them on the bench.",
+    "Cheap upside watch: Procida takes Abalde's wing minutes in Madrid (no injury listed for him)."
+   ],
+   "cancel_if": [
+    "If Carlik Jones is listed out, make trade 2 Fournier → Andres Feliz (MAD, 10.0) instead."
+   ]
+  },
+  {
+   "key": "C",
+   "name": "Moonshot: Bryant captain + Carlik Jones, Hifi sold",
+   "recommended": false,
+   "risk": "High",
+   "tagline": "Hifi → Bryant and Fournier → Carlik Jones, Perrin for Balcerowski, coach Banchi. Two lead guards in the round's best spots; captain Bryant.",
+   "trades": [
+    {
+     "out": "Coach Bartzokas (OLY) (10.8)",
+     "in": "Coach Banchi (MIL) (4.8)",
+     "credits": "+6.0",
+     "why": "As in A."
+    },
+    {
+     "out": "Nadir Hifi (16.8)",
+     "in": "Elijah Bryant (17.4)",
+     "credits": "−0.6",
+     "why": "Bryant at home to ASVEL (77%) against Hifi at home to Madrid (40%). [dom: Israeli League 5 Dec 15–17 pts 10 reb, eurohoops.net]"
+    },
+    {
+     "out": "Evan Fournier (11.2)",
+     "in": "Carlik Jones (15.9)",
+     "credits": "−4.7",
+     "why": "As in B: Jones takes Vildoza's ball. [dom: ABA 5 Dec @Ilirija 14' 11 pts 3 reb, val 14 in a 102-71 rout, aba-liga.com]"
+    },
+    {
+     "out": "Olek Balcerowski (8.3)",
+     "in": "Zacharie Perrin (8.9)",
+     "credits": "−0.6",
+     "why": "As in A."
+    }
+   ],
+   "bank_after": 0.3,
+   "formation": "2-1-2",
+   "starters": [
+    "Elijah Bryant",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Zacharie Perrin",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Marko Guduric",
+   "bench": [
+    "Scottie Wilbekin",
+    "Tyson Ward",
+    "Dejan Davidovac",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "coach": "Olimpia Milano",
+   "captain": "Elijah Bryant",
+   "vice": "Carlik Jones",
+   "captain_note": "Differential captain Bryant on Thursday; Carlik Jones on Friday if Bryant is quiet.",
+   "reasoning": [
+    "About 5% for 200, a little below A and with Hifi (your most reliable player) gone: take it only for a differential.",
+    "Two usage guards: Bryant (Thursday) and Carlik Jones (Friday) give a captain on each night.",
+    "Bends your rule: Vezenkov, Ward and Rogkavopoulos in the derby (mixed sides)."
+   ],
+   "cancel_if": [
+    "If Itoudis is fired and Hapoel look unsettled on Wednesday, keep Hifi and captain him."
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "high",
+   "text": "Re-run vs yesterday 13:00: the site has published the official R16 prices (Bryant 17.4, Perrin 8.9, Fournier 11.2, Ward 8.7, Bartzokas 10.8, Banchi 4.8), so the budgets are now exact. Ward rose 0.3 and Alston/Hall no longer fit the old A, so A now sells Fournier for Bryant and Ward for Parra. Inbox empty, R16 not started: nothing to apply."
+  },
+  {
+   "level": "high",
+   "text": "Hapoel: Itoudis' job is still in doubt. WallaSport (via sportando, 6 Dec) says the owner is talking to Scariolo and a decision could come before Monday. Bryant's role shouldn't change, but check on Wednesday (cancel_if in A). Micic sat out Saturday's league game (left out of the foreign-player quota, no injury reported)."
+  },
+  {
+   "level": "",
+   "text": "Olympiacos rested Fournier for Sunday's league game at Doxa Lefkadas (not an injury). Tyrique Jones is out with left patellar-tendon pain and is a doubt for the derby. Vezenkov and Ward travelled (eurohoops.net/el, 5 Dec)."
+  },
+  {
+   "level": "",
+   "text": "Sunday's ACB games (Barça at Girona 12:00, Madrid v Andorra 12:30, Baskonia v Murcia 18:00) aren't played yet: Perrin, Kamenjas, Parra, Balcerowski and Procida have no domestic number this weekend. Baskonia: Faried and Sedekerskis out, Santos back (acb.com preview)."
+  },
+  {
+   "level": "",
+   "text": "Paris signed Rodrigue Beaubois as a medical replacement for Tyson Etienne (broken finger). A veteran backup: no threat to Hifi's minutes."
+  },
+  {
+   "level": "",
+   "text": "Milan: Booker out about two more months, Peters still out; they signed centre Ze'Rik Onyema. Diop's minutes are managed. Gudurić stays a starter; Banchi's (MIL) win chance is unchanged."
+  },
+  {
+   "level": "",
+   "text": "No betting lines for R16 yet (ODDS_API_KEY isn't set and no bookmaker has posted), so coach picks use the site's margins: Milan 68%, Zalgiris 77%, Hapoel 77%."
+  }
+ ],
+ "rumours": [
+  {
+   "kind": "report",
+   "team": "Hapoel Tel Aviv",
+   "text": "Owner Ofer Yannay is in contact with Sergio Scariolo to replace Itoudis; decision possibly before Monday. Itoudis: 'I don't want to be the story', feels backed by ownership.",
+   "impact": "Bryant's minutes look safe under any coach. Itoudis (HTA) as a coach pick is a risk (a new coach often gets a bounce, but A avoids him anyway).",
+   "source": "https://sportando.basketball/hapoel-tel-aviv-scariolo-possibile-sostituto-di-itoudis/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Partizan",
+   "text": "Vildoza (broken left hand) has surgery; long absence. Partizan won 102-71 in Ljubljana on Saturday with Jekiri, Stevens, Pajola and Tanaskovic left out (ABA box score).",
+   "impact": "Carlik Jones runs the offence. Jekiri and co. likely rested for Barcelona on Friday.",
+   "source": "https://www.eurohoops.net/en/euroleague/2044886/luca-vildoza-to-undergo-surgery-after-suffering-hand-fracture/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Olympiacos",
+   "text": "Fournier rested and Tyrique Jones (patellar tendon) and Dorsey left out of the squad for Doxa Lefkadas on 6 Dec.",
+   "impact": "Jones doubtful for the derby: more minutes for Milutinov and Hall, small help to Vezenkov's rebounding.",
+   "source": "https://www.eurohoops.net/el/heba-el/2045224/olimpiakos-choris-fournie-tzoouns-ke-ntorsei-sti-lefkada/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Paris",
+   "text": "Rodrigue Beaubois signed as a medical joker for Tyson Etienne (fractured pinky).",
+   "impact": "Backup minutes only; Hifi unaffected.",
+   "source": "https://www.eurohoops.net/en/euroleague/2045328/paris-signs-veteran-guard-rodrigue-beaubois/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Olimpia Milano",
+   "text": "Centre Ze'Rik Onyema signed for frontcourt depth; Booker out about two more months, Peters out.",
+   "impact": "Onyema may take a few of Diop's minutes; Wright stays the starting centre.",
+   "source": "https://sportando.basketball/zerik-onyema-debutto-con-lolimpia-milano-contro-la-sua-ex-scafati/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Besiktas",
+   "text": "Metecan Birsen discharged from hospital after a heavy fall v Panathinaikos.",
+   "impact": "Out for now: slightly more wing minutes for Besiktas' guards, Wilbekin included.",
+   "source": "https://www.eurohoops.net/en/euroleague/2045181/metecan-birsen-injury-update-besiktas-euroleague/"
+  }
+ ],
+ "players": [
+  {
+   "name": "Nadir Hifi",
+   "verdict": "KEEP",
+   "read": "20 PIR at Bayern (19 pts, 11 ast), 22 a game this season, Paris on 8 straight wins. At home to a Madrid side without Maledon and Abalde, in the round's highest projected total. I agree with ~18.6. Vice-captain in A, captain in B. Beaubois' signing doesn't touch his minutes. [dom: LNB unverified after 2 searches; last seen 22 Nov v Gravelines 13 pts, bebasket.fr]"
+  },
+  {
+   "name": "Sasha Vezenkov",
+   "verdict": "KEEP",
+   "read": "15 PIR in 20.7' v ASVEL (blowout rest). At Panathinaikos (best defence) in a 42% game, so I'm a bit under the site's 19.5; Tyrique Jones' knee could give him more rebounds. Travelled to Lefkada for Sunday's league game. Keep for the R17–R18 double week. [dom: GBL v Doxa Lefkadas today 6 Dec, not played yet; 22 Nov 30.8' PIR 5, esake.gr]"
+  },
+  {
+   "name": "Evan Fournier",
+   "verdict": "SELL",
+   "read": "28, 27, 17 PIR in his last three: in form and running the offence with Dorsey frozen out. Rested for Sunday's league game (planned rest before the derby, good sign). Sold in A only because the derby is a 42% spot and your 2-per-game rule; a buy-back for R17–R18 in the unlimited window. [dom: GBL 6 Dec rested (not in squad), eurohoops.net/el]"
+  },
+  {
+   "name": "Tyson Ward",
+   "verdict": "SELL",
+   "read": "18 PIR v ASVEL, about 10 a game as a defensive starter. Sold in A for Parra to keep your rule and add a Friday swap option; kept in B and C. [dom: GBL v Doxa Lefkadas today 6 Dec, travelled; not played yet]"
+  },
+  {
+   "name": "Kenan Kamenjas",
+   "verdict": "KEEP",
+   "read": "12 PIR in 17.8' off the bench v Maccabi behind Perrin, knee day-to-day. Faried and Sedekerskis are out, so he and Perrin share the centre minutes. Override 10.5 kept. A cheap Thursday starter; swap him for Wilbekin on Friday if he scores under ~10. [dom: ACB v Murcia today 6 Dec 18:00, not played yet; 22 Nov @Bilbao 33' PIR 39, acb.com]"
+  },
+  {
+   "name": "Nikolaos Rogkavopoulos",
+   "verdict": "KEEP",
+   "read": "4 PIR in 7.8' at Besiktas. Mitoglou still out, Kalaitzakis doubtful: about 12-15 min in the derby. A Friday bench piece at 4.7, the 2nd of your 2 derby players. [dom: GBL @Mykonos this weekend, unverified after 2 searches]"
+  },
+  {
+   "name": "Scottie Wilbekin",
+   "verdict": "KEEP",
+   "read": "9 PIR off the bench v Panathinaikos; lost his start to Walker IV. At Dubai (24%) on Friday: a bench swap option in A, not a starter. Birsen's injury may give Besiktas' guards a few more minutes. [dom: BSL unverified after 2 searches]"
+  },
+  {
+   "name": "Dejan Davidovac",
+   "verdict": "WATCH",
+   "read": "2 minutes and −1 PIR in R15; projects about 2. Dead weight, but in A the trade went to the derby rule instead; he's the 10th man and first out in the window. [dom: ABA unverified after 2 searches]"
+  },
+  {
+   "name": "Olek Balcerowski",
+   "verdict": "SELL",
+   "read": "15 PIR in R15 (first start). At Partizan on Friday (45%), about 9 expected; Nebo out keeps his minutes up, but Perrin's ceiling is higher for 0.6 more. [dom: ACB @Girona today 6 Dec 12:00, not played yet; 22 Nov 19.4' PIR 24, acb.com]"
+  },
+  {
+   "name": "Marko Guduric",
+   "verdict": "KEEP",
+   "read": "10 PIR at Hapoel, 12.7 a game over his last 3 with 27 min (Booker out two more months). Milan host Bayern on Thursday (68%): about 10-11, 6th man and stacks with coach Banchi. [dom: LBA v Scafati this weekend, unverified after 2 searches]"
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Evan Fournier (OLY, 11.2)",
+   "why": "Buy back in the 19–22 Dec unlimited window, or for R17 if Olympiacos win the derby comfortably (Paris and Partizan next)."
+  },
+  {
+   "name": "Cory Joseph (OLY, 7.4)",
+   "why": "21.5 PIR over his last two with Montero and Dorsey out. A cheap R17–R18 double-week guard."
+  },
+  {
+   "name": "Moses Wright (MIL, 15.5)",
+   "why": "32 PIR a game over his last 3. Buy in the window; the rebuild model keeps him."
+  },
+  {
+   "name": "Aliou Diarra (VIR, 12.9)",
+   "why": "24.7 PIR over his last 3, home to Maccabi and ASVEL in R16–R17. Buy when a big's slot opens."
+  },
+  {
+   "name": "Andres Feliz (MAD, 10.0)",
+   "why": "Starting with Maledon out (3–6 weeks). Buy if Sunday's ACB game shows 25+ minutes."
+  }
+ ],
+ "review": "Scorecard R15 (3 Dec report): Variation A scored 162.4 vs 169.4 predicted; your real lineup scored 163.4. Captain Vezenkov 15 PIR (blowout rest, 20.7') against the best option Fournier 28. Calls that held: Fournier (28) and coach Bartzokas (+20) paid off, Perrin went 23 in the plan. Misses: Carter 2 as a starter and Davidovac −1. Lesson kept from yesterday: in a 75%+ game with a big margin the star's minutes get capped, so R16's captain Bryant is judged on ceiling against the league's worst defence, not on margin. Today's change vs yesterday's A: the official R16 prices (Ward +0.3, Bryant 17.4) broke the Ward → Alston / Fournier → Hall chain, so A now sells Fournier for Bryant and Ward for Parra; same idea, same rule. Projections: no new finished round since R15 (our miss was in line with the site's). Research: 25 searches, 16 pages read, 5 players unverified (Hifi, Wilbekin, Gudurić, Davidovac, Rogkavopoulos); Vezenkov, Ward, Kamenjas, Balcerowski, Perrin, Parra and Procida play their domestic games later today.",
+ "window_plan": "The rebuild model's best R19–R21 squad keeps Vezenkov, Fournier and Rogkavopoulos and buys Bryant, Wright, Perrin, Justin Robinson, Procida, Fodzo Dada and Edwin Jackson, with Navarro (CZV): about 5% a round, below your current squad's 7–8% for R19–R20, so the window is a tune-up, not a teardown. A already buys two of its pieces (Bryant, Perrin); Fournier is the one to buy back in the window after the derby. I'd keep Hifi (22 a game) over Robinson, and nothing needs buying early: no big price rise is due before 19 Dec."
+}
