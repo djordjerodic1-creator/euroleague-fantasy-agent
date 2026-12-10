@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:16",
+ "generated": "2026-12-10T09:23",
  "today": "2026-12-10",
  "source_round": 16,
  "rounds_in_progress": [
@@ -319,14 +319,14 @@
   },
   {
    "out": "Kenan Kamenjas",
-   "out_score": 19.82,
+   "out_score": 21.91,
    "options": [
     {
      "name": "Ousmane Diop",
      "team": "MIL",
      "price": 5.2,
      "score": 14.41,
-     "gain": -5.4,
+     "gain": -7.5,
      "owned": null
     },
     {
@@ -334,7 +334,7 @@
      "team": "IST",
      "price": 5.8,
      "score": 12.5,
-     "gain": -7.3,
+     "gain": -9.4,
      "owned": null
     },
     {
@@ -342,7 +342,7 @@
      "team": "VIR",
      "price": 6.7,
      "score": 12.25,
-     "gain": -7.6,
+     "gain": -9.7,
      "owned": null
     },
     {
@@ -350,7 +350,7 @@
      "team": "RED",
      "price": 6.8,
      "score": 12.06,
-     "gain": -7.8,
+     "gain": -9.8,
      "owned": null
     },
     {
@@ -358,7 +358,7 @@
      "team": "PAN",
      "price": 6.1,
      "score": 11.48,
-     "gain": -8.3,
+     "gain": -10.4,
      "owned": null
     }
    ]
@@ -411,14 +411,14 @@
   },
   {
    "out": "Dario Brizuela",
-   "out_score": 5.39,
+   "out_score": 14.02,
    "options": [
     {
      "name": "Marc-Owen Fodzo Dada",
      "team": "ASV",
      "price": 5.0,
      "score": 15.68,
-     "gain": 10.3,
+     "gain": 1.7,
      "owned": null
     },
     {
@@ -426,7 +426,7 @@
      "team": "PRS",
      "price": 6.2,
      "score": 15.08,
-     "gain": 9.7,
+     "gain": 1.1,
      "owned": null
     },
     {
@@ -434,7 +434,7 @@
      "team": "TEL",
      "price": 6.1,
      "score": 13.7,
-     "gain": 8.3,
+     "gain": -0.3,
      "owned": null
     },
     {
@@ -442,7 +442,7 @@
      "team": "PRS",
      "price": 6.0,
      "score": 13.3,
-     "gain": 7.9,
+     "gain": -0.7,
      "owned": null
     },
     {
@@ -450,7 +450,7 @@
      "team": "DUB",
      "price": 5.4,
      "score": 13.06,
-     "gain": 7.7,
+     "gain": -1.0,
      "owned": null
     }
    ]
@@ -3136,7 +3136,7 @@
    "price_d5": 0.1,
    "price_d10": -0.4,
    "price_official": 4.7,
-   "override": "Mitoglou tore his left hamstring for Greece v Georgia (26 Nov) and is out until at least the 11 Dec derby; Kalaitzakis has a sprained ankle (eurohoops.net/el, 27 Nov). Rogkavopoulos played 17' (PIR 15) in R14, the last game without a full frontcourt. 8.0 = about 16' at his career PIR per minute (site/model 6.1). 3 Dec: Lessort is also out (paternity leave, novasports.gr 30 Nov) and Kalaitzakis still not training, so more frontcourt minutes at Besiktas. 8.0 -> 9.0. 4 Dec: no source confirms Lessort missed time (son born 30 Nov, not on the R15 injury list); Kalaitzakis travelled to Besiktas but doubtful; Mitoglou still out. 9.0 -> 7.5 for the derby v Olympiacos. 8 Dec: season-high 24 pts (4/4 threes) in 21' at Mykonos in the GBL on 6 Dec (eurohoops.net/el); Mitoglou still out for the derby, Mantzoukas not 100%, Juancho over a flu and available (athletiko.gr, tanea.gr). 7.5 -> 8.0.",
+   "override": "Mitoglou tore his left hamstring for Greece v Georgia (26 Nov) and is out until at least the 11 Dec derby; Kalaitzakis has a sprained ankle (eurohoops.net/el, 27 Nov). Rogkavopoulos played 17' (PIR 15) in R14, the last game without a full frontcourt. 8.0 = about 16' at his career PIR per minute (site/model 6.1). 3 Dec: Lessort is also out (paternity leave, novasports.gr 30 Nov) and Kalaitzakis still not training, so more frontcourt minutes at Besiktas. 8.0 -> 9.0. 4 Dec: no source confirms Lessort missed time (son born 30 Nov, not on the R15 injury list); Kalaitzakis travelled to Besiktas but doubtful; Mitoglou still out. 9.0 -> 7.5 for the derby v Olympiacos. 8 Dec: season-high 24 pts (4/4 threes) in 21' at Mykonos in the GBL on 6 Dec (eurohoops.net/el); Mitoglou still out for the derby, Mantzoukas not 100%, Juancho over a flu and available (athletiko.gr, tanea.gr). 7.5 -> 8.0. 10 Dec: Mitoglou confirmed out 2-3 weeks (groin/hamstring), Mantzoukas uncertain (eurofantasyhoops, athletiko.gr). Kept at 8.0.",
    "score": 17.99,
    "fresh": true,
    "g5": [
@@ -5260,9 +5260,9 @@
    "pm0": 20.5,
    "ppm": 0.549,
    "pp": 12.4,
-   "p10": 3.1,
+   "p10": 3.5,
    "p50": 12,
-   "p90": 15.8,
+   "p90": 17.5,
    "conf": 48,
    "opp": "ZAL",
    "home": 0,
@@ -5304,7 +5304,7 @@
      19,
      "RED",
      0,
-     8.6,
+     9.5,
      3,
      0
     ],
@@ -5312,7 +5312,7 @@
      20,
      "PAM",
      1,
-     9.1,
+     10.2,
      4,
      0
     ]
@@ -5322,7 +5322,7 @@
      16,
      "ZAL",
      0,
-     8.7,
+     9.6,
      5,
      0
     ],
@@ -5330,7 +5330,7 @@
      17,
      "BAR",
      1,
-     9.3,
+     10.3,
      5,
      0
     ],
@@ -5338,7 +5338,7 @@
      18,
      "PRS",
      1,
-     9.4,
+     10.4,
      2,
      1
     ]
@@ -5415,8 +5415,8 @@
    "price_d5": 1.6,
    "price_d10": 1.1,
    "price_official": 6.5,
-   "override": "On loan from Dubai at Baskonia (the site still lists him at Dubai). R12 31' PIR 19, R13 30' PIR 25, R14 v Efes only 15' PIR 5: knee knock near half-time (helped off, returned; klix.ba, gasteizhoy.com) and Zaccharie Perrin's debut (11 pts 12 reb, PIR 20) took the big minutes. Faried and Santos still out. 14.5 = shared frontcourt with Perrin plus a small knee risk. 27 Nov: left out of Bosnia's game in Iceland (26 Nov) with the knee knock from R14 (tuzlalive.ba, times.ba); a week of rest before R15, status still to confirm. 30 Nov: still no Baskonia update; times.ba says the knock stopped him playing at full strength, naiz.eus calls it an ankle twist. Kept at 14.5. 2 Dec: Marcio Santos is back from his calf strain and expected to play v Maccabi (Baskonia via sportando, 1 Dec), so three centres share 40 minutes; knee still unconfirmed. 14.5 -> 13.0. 4 Dec: came off the bench v Maccabi (17.8', PIR 12) behind Perrin (24.7', PIR 23) with Santos back at the 4; listed day-to-day with the knee before the game (n1info.ba). 13.0 -> 10.5 for R16 @Zalgiris. 8 Dec: Faried (left hamstring-area muscle injury since 13 Nov) and Sedekerskis are back in team training before Zalgiris (eurohoops.net/es, blogdebasket 8 Dec); Kamenjas had 5 PIR in 14' v Murcia behind Perrin. A fourth big back cuts his minutes further. 10.5 -> 9.0 for R16.",
-   "score": 19.82,
+   "override": "On loan from Dubai at Baskonia (the site still lists him at Dubai). R12 31' PIR 19, R13 30' PIR 25, R14 v Efes only 15' PIR 5: knee knock near half-time (helped off, returned; klix.ba, gasteizhoy.com) and Zaccharie Perrin's debut (11 pts 12 reb, PIR 20) took the big minutes. Faried and Santos still out. 14.5 = shared frontcourt with Perrin plus a small knee risk. 27 Nov: left out of Bosnia's game in Iceland (26 Nov) with the knee knock from R14 (tuzlalive.ba, times.ba); a week of rest before R15, status still to confirm. 30 Nov: still no Baskonia update; times.ba says the knock stopped him playing at full strength, naiz.eus calls it an ankle twist. Kept at 14.5. 2 Dec: Marcio Santos is back from his calf strain and expected to play v Maccabi (Baskonia via sportando, 1 Dec), so three centres share 40 minutes; knee still unconfirmed. 14.5 -> 13.0. 4 Dec: came off the bench v Maccabi (17.8', PIR 12) behind Perrin (24.7', PIR 23) with Santos back at the 4; listed day-to-day with the knee before the game (n1info.ba). 13.0 -> 10.5 for R16 @Zalgiris. 8 Dec: Faried (left hamstring-area muscle injury since 13 Nov) and Sedekerskis are back in team training before Zalgiris (eurohoops.net/es, blogdebasket 8 Dec); Kamenjas had 5 PIR in 14' v Murcia behind Perrin. A fourth big back cuts his minutes further. 10.5 -> 9.0 for R16. 10 Dec: Baskonia ruled Faried (thigh) and Kurucs (virus) out of the Zalgiris trip (sportando.basketball 9 Dec); Perrin starts, Kamenjas and Santos share the backup minutes. 9.0 -> 10.0.",
+   "score": 21.91,
    "fresh": true,
    "g5": [
     [
@@ -5549,7 +5549,7 @@
      16,
      "ZAL",
      0,
-     8.8,
+     9.7,
      5,
      0
     ],
@@ -5557,7 +5557,7 @@
      17,
      "BAR",
      1,
-     9.3,
+     10.3,
      5,
      0
     ],
@@ -5565,7 +5565,7 @@
      18,
      "PRS",
      1,
-     9.2,
+     10.2,
      2,
      1
     ]
@@ -5576,25 +5576,25 @@
     "tm": [],
     "rate": 0.561,
     "min": 18.4,
-    "base": 10.1,
+    "base": 10.3,
     "def": 0.977,
     "h2h": 0.951,
     "h2h_n": 2,
     "h2h_avg": 1.5,
     "home": 0.957,
     "rest": 1.0,
-    "pure": 9.0,
+    "pure": 9.2,
     "mates": [],
     "opp": "ZAL",
-    "site": 8.8,
-    "ours": 8.9
+    "site": 9.7,
+    "ours": 9.3
    },
    "nxe_site": [
     [
      19,
      "RED",
      0,
-     8.6,
+     9.6,
      3,
      0
     ],
@@ -5602,7 +5602,7 @@
      20,
      "PAM",
      1,
-     9.2,
+     10.2,
      4,
      0
     ]
@@ -6636,7 +6636,7 @@
    "c": "009992",
    "n": "BRIZUELA, DARIO",
    "price_src": "app",
-   "status": "doubtful",
+   "status": null,
    "status_src": "missed_games_rule",
    "l5": 9,
    "l10": 8,
@@ -6646,9 +6646,9 @@
    "pm0": 20.4,
    "ppm": 0.383,
    "pp": 3.3,
-   "p10": 1.8,
+   "p10": 2.3,
    "p50": 3.4,
-   "p90": 8.8,
+   "p90": 11.4,
    "conf": 70,
    "opp": "PAR",
    "home": 0,
@@ -6690,7 +6690,7 @@
      19,
      "ASV",
      0,
-     5.3,
+     6.9,
      5,
      0
     ],
@@ -6698,7 +6698,7 @@
      20,
      "IST",
      0,
-     4.6,
+     6.0,
      1,
      0
     ]
@@ -6708,7 +6708,7 @@
      16,
      "PAR",
      0,
-     4.6,
+     6.0,
      3,
      0
     ],
@@ -6716,7 +6716,7 @@
      17,
      "BAS",
      0,
-     5.2,
+     6.7,
      4,
      0
     ],
@@ -6724,7 +6724,7 @@
      18,
      "VIR",
      1,
-     5.2,
+     6.8,
      4,
      1
     ]
@@ -6833,8 +6833,8 @@
    "price_d5": 0.4,
    "price_d10": 0.9,
    "price_official": 6.7,
-   "override": "9 Dec: took a blow to the eye v Lleida (8 Dec, 9 pts) and didn't return after half-time; tests pending, Sekulic hopes he's available (acb.com, infobae). 7.0 -> 5.0 for R16.",
-   "score": 5.39,
+   "override": "9 Dec: took a blow to the eye v Lleida (8 Dec, 9 pts) and didn't return after half-time; tests pending, Sekulic hopes he's available (acb.com, infobae). 7.0 -> 5.0 for R16. 10 Dec: not on the R16 injury list; Sekulic expects him to be available (segre.com 9 Dec). 5.0 -> 6.5.",
+   "score": 14.02,
    "fresh": true,
    "g5": [
     [
@@ -7212,7 +7212,7 @@
      16,
      "PAR",
      0,
-     4.6,
+     6.0,
      3,
      0
     ],
@@ -7220,7 +7220,7 @@
      17,
      "BAS",
      0,
-     5.2,
+     6.8,
      4,
      0
     ],
@@ -7228,7 +7228,7 @@
      18,
      "VIR",
      1,
-     5.1,
+     6.6,
      4,
      1
     ]
@@ -7239,14 +7239,14 @@
     "tm": [],
     "rate": 0.39,
     "min": 20.3,
-    "base": 7.4,
+    "base": 7.7,
     "def": 0.981,
     "h2h": 0.902,
     "h2h_n": 5,
     "h2h_avg": 2.0,
     "home": 0.957,
     "rest": 1.0,
-    "pure": 6.3,
+    "pure": 6.5,
     "mates": [
      [
       "Kevin Punter",
@@ -7255,15 +7255,15 @@
      ]
     ],
     "opp": "PAR",
-    "site": 4.6,
-    "ours": 5.9
+    "site": 6.0,
+    "ours": 6.4
    },
    "nxe_site": [
     [
      19,
      "ASV",
      0,
-     5.1,
+     6.7,
      5,
      0
     ],
@@ -7271,7 +7271,7 @@
      20,
      "IST",
      0,
-     4.9,
+     6.4,
      1,
      0
     ]

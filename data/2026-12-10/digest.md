@@ -129,8 +129,8 @@ Cost 109.7 · bank 0.2 · coach OLY · captain Sasha Vezenkov · clubs {'PRS': 1
 - Domestic last game (auto, ACB): 2026-12-08 vs Monbus Obradoiro: 16.3' 3 pts 6 reb 0 ast, league PIR 6 (bench) · https://live.acb.com/partidos/kosner-baskonia-vs-monbus-obradoiro-105466/estadisticas
 - Last 5 games: R12 vs HTA L 82-85: 19 PIR, 30.8 min, 12p 12r 1a (start) · R13 @ MUN L 81-100: 25 PIR, 30.2 min, 16p 13r 1a (start) · R14 vs IST W 86-81: 5 PIR, 15.3 min, 8p 2r 0a (start) · R15 vs TEL W 89-64: 12 PIR, 17.8 min, 3p 5r 4a (bench)
 - Price Δ last 3/5/10 rounds: 1.1/1.6/1.1 · since start 0.6 · projected change after round 0.2 · PIR≥price 3/4
-- Schedule: R16 @ZAL 8.7 (diff 5/5) | R17 vsBAR 9.3 (diff 5/5) | R18 vsPRS 9.4 (diff 2/5, B2B)
-- Window score (site proj, weighted): 19.82 · P10–P90 this round 3.1–15.8 · win prob 0.229
+- Schedule: R16 @ZAL 9.6 (diff 5/5) | R17 vsBAR 10.3 (diff 5/5) | R18 vsPRS 10.4 (diff 2/5, B2B)
+- Window score (site proj, weighted): 21.91 · P10–P90 this round 3.5–17.5 · win prob 0.229
 - When Kenneth Faried out (4 games): minutes +2, PIR +1.1 (avg min then 23.5)
 - Domestic league: Liga ACB (Spain)
   - news [transfer] 2026-11-23:  {"from": "DUB", "to": "BAS"}
@@ -145,7 +145,7 @@ Cost 109.7 · bank 0.2 · coach OLY · captain Sasha Vezenkov · clubs {'PRS': 1
 - OUT Dejan Davidovac (score 6.9): Edwin Jackson (ASV, 4.0cr, score 10.82, gain +3.9, own None%); Leopold Cavaliere (PRS, 4.1cr, score 9.49, gain +2.6, own None%); Ognjen Dobric (RED, 4.3cr, score 9.24, gain +2.3, own None%); Giampaolo Ricci (MIL, 4.2cr, score 8.95, gain +2.0, own None%)
 - OUT Nikolaos Rogkavopoulos (score 17.99): Edwin Jackson (ASV, 4.0cr, score 10.82, gain -7.2, own None%); Leopold Cavaliere (PRS, 4.1cr, score 9.49, gain -8.5, own None%); Ognjen Dobric (RED, 4.3cr, score 9.24, gain -8.7, own None%); Giampaolo Ricci (MIL, 4.2cr, score 8.95, gain -9.0, own None%)
 - OUT Olek Balcerowski (score 5.39): Dwight Powell (ULK, 8.4cr, score 21.12, gain +15.7, own None%); Nikola Tanaskovic (PAR, 7.8cr, score 17.61, gain +12.2, own None%); Damian Jones (MAD, 7.9cr, score 17.32, gain +11.9, own None%); Marcio Santos (BAS, 7.7cr, score 15.8, gain +10.4, own None%)
-- OUT Kenan Kamenjas (score 19.82): Ousmane Diop (MIL, 5.2cr, score 14.41, gain -5.4, own None%); Georgios Papagiannis (IST, 5.8cr, score 12.5, gain -7.3, own None%); Kevin Kokila (VIR, 6.7cr, score 12.25, gain -7.6, own None%); Moustapha Fall (PAN, 6.1cr, score 11.48, gain -8.3, own None%)
+- OUT Kenan Kamenjas (score 21.91): Ousmane Diop (MIL, 5.2cr, score 14.41, gain -7.5, own None%); Georgios Papagiannis (IST, 5.8cr, score 12.5, gain -9.4, own None%); Kevin Kokila (VIR, 6.7cr, score 12.25, gain -9.7, own None%); Moustapha Fall (PAN, 6.1cr, score 11.48, gain -10.4, own None%)
 
 ## Guards — market
 **Top window score:**
@@ -213,7 +213,7 @@ Cost 109.7 · bank 0.2 · coach OLY · captain Sasha Vezenkov · clubs {'PRS': 1
 - Johannes Thiemann (MUN) 10.7cr own None% · playing · Δ3 -0.8 · L3/L10 5/10.4 · min 16.6/19.5 · R16 @MIL 10.3 (diff 4/5) | R17 @MAD 10.2 (diff 4/5) | R18 vsPAN 10.8 (diff 1/5) · Δprice -0.1 · sig hold
 **Cheap value (≤9 cr):**
 - Zacharie Perrin (BAS) 8.9cr own None% · playing · Δ3 None · L3/L10 21.5/21.5 · min 24.4/24.4 · R16 @ZAL 14.9 (diff 5/5) | R17 vsBAR 15.9 (diff 5/5) | R18 vsPRS 16.1 (diff 2/5, B2B) · Δprice 0.2 · sig buy
-- Kenan Kamenjas (BAS) 6.5cr own None% · None · Δ3 1.1 · L3/L10 14/15.2 · min 21.1/23.5 · R16 @ZAL 8.7 (diff 5/5) | R17 vsBAR 9.3 (diff 5/5) | R18 vsPRS 9.4 (diff 2/5, B2B) · Δprice 0.2 · sig buy
+- Kenan Kamenjas (BAS) 6.5cr own None% · None · Δ3 1.1 · L3/L10 14/15.2 · min 21.1/23.5 · R16 @ZAL 9.6 (diff 5/5) | R17 vsBAR 10.3 (diff 5/5) | R18 vsPRS 10.4 (diff 2/5, B2B) · Δprice 0.2 · sig buy
 - Ousmane Diop (MIL) 5.2cr own None% · playing · Δ3 0.4 · L3/L10 8.3/7.7 · min 11.7/11.9 · R16 vsMUN 6.7 (diff 3/5) | R17 @BES 6.6 (diff 5/5) | R18 @IST 6.3 (diff 4/5, B2B) · Δprice 0.1 · sig buy
 - Dwight Powell (ULK) 8.4cr own None% · playing · Δ3 -0.2 · L3/L10 7/7.8 · min 23.7/18.7 · R16 vsIST 10.0 (diff 4/5) | R17 vsHTA 9.3 (diff 1/5) | R18 vsTEL 9.4 (diff 5/5, B2B) · Δprice 0.1 · sig buy
 - Mouhamet Diouf (VIR) 8.8cr own None% · playing · Δ3 0.2 · L3/L10 10.7/7.8 · min 18.2/13.9 · R16 vsTEL 8.8 (diff 5/5) | R17 vsASV 9.8 (diff 2/5) | R18 @BAR 8.9 (diff 4/5) · Δprice 0.0 · sig hold
