@@ -1,10 +1,10 @@
 {
  "target": 200.0,
  "current_best_lineup": {
-  "mean": 146.3,
-  "p90": 188.0,
-  "p10": 103.1,
-  "p_target": 0.046
+  "mean": 145.8,
+  "p90": 187.0,
+  "p10": 102.5,
+  "p_target": 0.043
  },
  "plans": [
   {
@@ -52,10 +52,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 169.2,
-   "p90": 208.1,
-   "p10": 129.1,
-   "p_target": 0.156,
+   "mean": 170.1,
+   "p90": 208.9,
+   "p10": 130.1,
+   "p_target": 0.163,
    "nights": {
     "count": {
      "1": 6,
@@ -81,7 +81,7 @@
      [
       "Elijah Bryant",
       "Nikolaos Rogkavopoulos",
-      6.2
+      8.0
      ]
     ]
    }
@@ -131,10 +131,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 167.7,
-   "p90": 208.3,
-   "p10": 126.4,
-   "p_target": 0.149,
+   "mean": 168.7,
+   "p90": 209.2,
+   "p10": 128.0,
+   "p_target": 0.157,
    "nights": {
     "count": {
      "1": 7,
@@ -157,7 +157,7 @@
      [
       "Azuolas Tubelis",
       "Nikolaos Rogkavopoulos",
-      6.2
+      8.0
      ]
     ]
    }
@@ -207,10 +207,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 167.0,
-   "p90": 206.6,
-   "p10": 126.2,
-   "p_target": 0.146,
+   "mean": 168.0,
+   "p90": 207.4,
+   "p10": 127.5,
+   "p_target": 0.151,
    "nights": {
     "count": {
      "1": 6,
@@ -231,91 +231,12 @@
      [
       "Evan Fournier",
       "Nikolaos Rogkavopoulos",
-      6.2
+      8.0
      ],
      [
       "Azuolas Tubelis",
       "Juan Nunez",
       5.7
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Elijah Bryant",
-     "out_price": 17.5,
-     "in": "Theo Maledon",
-     "in_price": 13.4
-    },
-    {
-     "out": "Kenan Kamenjas",
-     "out_price": 6.7,
-     "in": "Zacharie Perrin",
-     "in_price": 9.1
-    },
-    {
-     "out": "Coach MIL",
-     "out_price": 4.8,
-     "in": "Coach VIR",
-     "in_price": 4.3
-    },
-    {
-     "out": "Dzanan Musa",
-     "out_price": 12.0,
-     "in": "Justin Robinson",
-     "in_price": 12.4
-    }
-   ],
-   "coach": "VIR",
-   "bank_after": 1.9,
-   "formation": "2-2-1",
-   "starters": [
-    "Theo Maledon",
-    "Andres Feliz",
-    "Sasha Vezenkov",
-    "Azuolas Tubelis",
-    "Moses Wright"
-   ],
-   "sixth": "Zacharie Perrin",
-   "bench": [
-    "Nikolaos Rogkavopoulos",
-    "Justin Robinson",
-    "Dario Brizuela",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Sasha Vezenkov",
-   "mean": 167.1,
-   "p90": 205.9,
-   "p10": 127.8,
-   "p_target": 0.142,
-   "nights": {
-    "count": {
-     "1": 5,
-     "2": 5
-    },
-    "starters": {
-     "1": 4,
-     "2": 1
-    },
-    "balanced": true,
-    "reasons": [],
-    "plan": [
-     [
-      "Andres Feliz",
-      "Justin Robinson",
-      15.9
-     ],
-     [
-      "Azuolas Tubelis",
-      "Nikolaos Rogkavopoulos",
-      6.2
-     ],
-     [
-      "Theo Maledon",
-      "Dario Brizuela",
-      3.3
      ]
     ]
    }
@@ -365,10 +286,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 168.2,
-   "p90": 205.5,
-   "p10": 129.5,
-   "p_target": 0.14,
+   "mean": 169.2,
+   "p90": 206.4,
+   "p10": 130.7,
+   "p_target": 0.146,
    "nights": {
     "count": {
      "1": 7,
@@ -391,7 +312,7 @@
      [
       "Azuolas Tubelis",
       "Nikolaos Rogkavopoulos",
-      6.2
+      8.0
      ]
     ]
    }
@@ -441,10 +362,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 165.7,
-   "p90": 205.6,
-   "p10": 125.0,
-   "p_target": 0.135,
+   "mean": 167.0,
+   "p90": 206.5,
+   "p10": 126.4,
+   "p_target": 0.145,
    "nights": {
     "count": {
      "1": 7,
@@ -462,25 +383,13 @@
      [
       "Andres Feliz",
       "Nikolaos Rogkavopoulos",
-      6.2
+      8.0
      ]
     ]
    }
   },
   {
    "trades": [
-    {
-     "out": "Dzanan Musa",
-     "out_price": 12.0,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.1
-    },
-    {
-     "out": "Kenan Kamenjas",
-     "out_price": 6.7,
-     "in": "Zacharie Perrin",
-     "in_price": 9.1
-    },
     {
      "out": "Coach MIL",
      "out_price": 4.8,
@@ -490,8 +399,20 @@
     {
      "out": "Dario Brizuela",
      "out_price": 6.6,
+     "in": "Marc-Owen Fodzo Dada",
+     "in_price": 5.1
+    },
+    {
+     "out": "Dzanan Musa",
+     "out_price": 12.0,
      "in": "Evan Fournier",
      "in_price": 11.2
+    },
+    {
+     "out": "Kenan Kamenjas",
+     "out_price": 6.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
     }
    ],
    "coach": "VIR",
@@ -512,10 +433,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 165.2,
-   "p90": 204.8,
-   "p10": 125.5,
-   "p_target": 0.135,
+   "mean": 166.4,
+   "p90": 205.8,
+   "p10": 126.7,
+   "p_target": 0.141,
    "nights": {
     "count": {
      "1": 7,
@@ -534,7 +455,7 @@
      [
       "Evan Fournier",
       "Nikolaos Rogkavopoulos",
-      6.2
+      8.0
      ]
     ]
    }
@@ -584,10 +505,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 166.6,
-   "p90": 205.0,
-   "p10": 127.0,
-   "p_target": 0.133,
+   "mean": 167.6,
+   "p90": 205.6,
+   "p10": 128.3,
+   "p_target": 0.139,
    "nights": {
     "count": {
      "1": 6,
@@ -608,7 +529,86 @@
      [
       "Azuolas Tubelis",
       "Nikolaos Rogkavopoulos",
-      6.2
+      8.0
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Dario Brizuela",
+     "out_price": 6.6,
+     "in": "Juan Nunez",
+     "in_price": 4.4
+    },
+    {
+     "out": "Kenan Kamenjas",
+     "out_price": 6.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Elijah Bryant",
+     "out_price": 17.5,
+     "in": "Nadir Hifi",
+     "in_price": 16.9
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 1.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Azuolas Tubelis",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Dzanan Musa",
+   "bench": [
+    "Moses Wright",
+    "Nikolaos Rogkavopoulos",
+    "Juan Nunez",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.2,
+   "p90": 205.7,
+   "p10": 130.1,
+   "p_target": 0.138,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Dzanan Musa",
+      "Moses Wright",
+      18.7
+     ],
+     [
+      "Andres Feliz",
+      "Nikolaos Rogkavopoulos",
+      8.0
+     ],
+     [
+      "Azuolas Tubelis",
+      "Juan Nunez",
+      5.7
      ]
     ]
    }
@@ -658,10 +658,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 166.2,
-   "p90": 204.5,
-   "p10": 125.8,
-   "p_target": 0.133,
+   "mean": 167.1,
+   "p90": 205.4,
+   "p10": 126.7,
+   "p_target": 0.138,
    "nights": {
     "count": {
      "1": 6,
@@ -682,7 +682,7 @@
      [
       "Azuolas Tubelis",
       "Nikolaos Rogkavopoulos",
-      6.2
+      8.0
      ]
     ]
    }
@@ -716,15 +716,15 @@
    ],
    "coach": "VIR",
    "bank_after": 1.1,
-   "formation": "1-2-2",
+   "formation": "2-2-1",
    "starters": [
     "Elijah Bryant",
+    "Evan Fournier",
     "Sasha Vezenkov",
     "Azuolas Tubelis",
-    "Zacharie Perrin",
-    "Moses Wright"
+    "Zacharie Perrin"
    ],
-   "sixth": "Evan Fournier",
+   "sixth": "Moses Wright",
    "bench": [
     "Andres Feliz",
     "Nikolaos Rogkavopoulos",
@@ -732,29 +732,28 @@
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 164.2,
-   "p90": 205.1,
-   "p10": 123.4,
-   "p_target": 0.133,
+   "mean": 165.2,
+   "p90": 205.5,
+   "p10": 123.7,
+   "p_target": 0.136,
    "nights": {
     "count": {
      "1": 7,
      "2": 3
     },
     "starters": {
-     "1": 3,
-     "2": 2
+     "1": 4,
+     "2": 1
     },
     "balanced": false,
     "reasons": [
-     "only 3 of 10 play on night 2",
-     "no later-night bench player to replace Bryant"
+     "only 3 of 10 play on night 2"
     ],
     "plan": [
      [
       "Evan Fournier",
       "Nikolaos Rogkavopoulos",
-      6.2
+      8.0
      ]
     ]
    }
@@ -806,10 +805,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 169.2,
-   "p90": 208.1,
-   "p10": 129.1,
-   "p_target": 0.156,
+   "mean": 170.1,
+   "p90": 208.9,
+   "p10": 130.1,
+   "p_target": 0.163,
    "nights": {
     "count": {
      "1": 6,
@@ -835,7 +834,7 @@
      [
       "Elijah Bryant",
       "Nikolaos Rogkavopoulos",
-      6.2
+      8.0
      ]
     ]
    }
@@ -885,10 +884,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 167.0,
-   "p90": 206.1,
-   "p10": 127.1,
-   "p_target": 0.14,
+   "mean": 167.9,
+   "p90": 206.8,
+   "p10": 127.8,
+   "p_target": 0.146,
    "nights": {
     "count": {
      "1": 6,
@@ -914,86 +913,7 @@
      [
       "Azuolas Tubelis",
       "Nikolaos Rogkavopoulos",
-      6.2
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Coach MIL",
-     "out_price": 4.8,
-     "in": "Coach VIR",
-     "in_price": 4.3
-    },
-    {
-     "out": "Moses Wright",
-     "out_price": 15.7,
-     "in": "Zacharie Perrin",
-     "in_price": 9.1
-    },
-    {
-     "out": "Dario Brizuela",
-     "out_price": 6.6,
-     "in": "Theo Maledon",
-     "in_price": 13.4
-    },
-    {
-     "out": "Dzanan Musa",
-     "out_price": 12.0,
-     "in": "Chris Jones",
-     "in_price": 11.4
-    }
-   ],
-   "coach": "VIR",
-   "bank_after": 1.0,
-   "formation": "2-2-1",
-   "starters": [
-    "Elijah Bryant",
-    "Andres Feliz",
-    "Sasha Vezenkov",
-    "Azuolas Tubelis",
-    "Zacharie Perrin"
-   ],
-   "sixth": "Theo Maledon",
-   "bench": [
-    "Kenan Kamenjas",
-    "Nikolaos Rogkavopoulos",
-    "Chris Jones",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Sasha Vezenkov",
-   "mean": 166.7,
-   "p90": 205.6,
-   "p10": 126.5,
-   "p_target": 0.138,
-   "nights": {
-    "count": {
-     "1": 6,
-     "2": 4
-    },
-    "starters": {
-     "1": 4,
-     "2": 1
-    },
-    "balanced": true,
-    "reasons": [],
-    "plan": [
-     [
-      "Andres Feliz",
-      "Chris Jones",
-      11.9
-     ],
-     [
-      "Azuolas Tubelis",
-      "Kenan Kamenjas",
-      10.6
-     ],
-     [
-      "Elijah Bryant",
-      "Nikolaos Rogkavopoulos",
-      6.2
+      8.0
      ]
     ]
    }
@@ -1043,10 +963,10 @@
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 166.5,
-   "p90": 205.7,
-   "p10": 125.7,
-   "p_target": 0.137,
+   "mean": 167.4,
+   "p90": 206.4,
+   "p10": 126.8,
+   "p_target": 0.145,
    "nights": {
     "count": {
      "1": 6,
@@ -1072,13 +992,19 @@
      [
       "Elijah Bryant",
       "Nikolaos Rogkavopoulos",
-      6.2
+      8.0
      ]
     ]
    }
   },
   {
    "trades": [
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
     {
      "out": "Moses Wright",
      "out_price": 15.7,
@@ -1088,44 +1014,38 @@
     {
      "out": "Dario Brizuela",
      "out_price": 6.6,
-     "in": "Justin Robinson",
-     "in_price": 12.4
+     "in": "Theo Maledon",
+     "in_price": 13.4
     },
     {
-     "out": "Coach MIL",
-     "out_price": 4.8,
-     "in": "Coach VIR",
-     "in_price": 4.3
-    },
-    {
-     "out": "Andres Feliz",
-     "out_price": 10.1,
-     "in": "Evan Fournier",
-     "in_price": 11.2
+     "out": "Dzanan Musa",
+     "out_price": 12.0,
+     "in": "Chris Jones",
+     "in_price": 11.4
     }
    ],
    "coach": "VIR",
-   "bank_after": 0.3,
+   "bank_after": 1.0,
    "formation": "2-2-1",
    "starters": [
     "Elijah Bryant",
-    "Evan Fournier",
+    "Andres Feliz",
     "Sasha Vezenkov",
     "Azuolas Tubelis",
     "Zacharie Perrin"
    ],
-   "sixth": "Dzanan Musa",
+   "sixth": "Theo Maledon",
    "bench": [
     "Kenan Kamenjas",
     "Nikolaos Rogkavopoulos",
-    "Justin Robinson",
+    "Chris Jones",
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 166.1,
-   "p90": 204.5,
-   "p10": 125.4,
-   "p_target": 0.135,
+   "mean": 167.6,
+   "p90": 206.6,
+   "p10": 127.4,
+   "p_target": 0.143,
    "nights": {
     "count": {
      "1": 6,
@@ -1139,19 +1059,93 @@
     "reasons": [],
     "plan": [
      [
-      "Dzanan Musa",
-      "Justin Robinson",
-      15.9
+      "Andres Feliz",
+      "Chris Jones",
+      11.9
      ],
      [
-      "Evan Fournier",
+      "Azuolas Tubelis",
       "Kenan Kamenjas",
       10.6
      ],
      [
+      "Elijah Bryant",
+      "Nikolaos Rogkavopoulos",
+      8.0
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dario Brizuela",
+     "out_price": 6.6,
+     "in": "Mario Saint-Supery",
+     "in_price": 4.0
+    },
+    {
+     "out": "Kenan Kamenjas",
+     "out_price": 6.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Dzanan Musa",
+     "out_price": 12.0,
+     "in": "Justin Robinson",
+     "in_price": 12.4
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 0.4,
+   "formation": "2-2-1",
+   "starters": [
+    "Elijah Bryant",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Azuolas Tubelis",
+    "Moses Wright"
+   ],
+   "sixth": "Zacharie Perrin",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Justin Robinson",
+    "Mario Saint-Supery",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 167.6,
+   "p90": 205.6,
+   "p10": 128.3,
+   "p_target": 0.139,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Justin Robinson",
+      15.9
+     ],
+     [
       "Azuolas Tubelis",
       "Nikolaos Rogkavopoulos",
-      6.2
+      8.0
      ]
     ]
    }

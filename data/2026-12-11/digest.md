@@ -36,14 +36,14 @@ Cost 109.6 · bank 1.1 · coach MIL · captain Moses Wright · clubs {'PRS': 1, 
 - Domestic league: Liga ACB (Spain)
 
 ### Marko Guduric — Olimpia Milano · Guard · 8.8 cr · owned None%
-- Status: **playing** · site signal hold (schedule+, value+, minutes-) · grade B · data fresh today: True
+- Status: **doubtful** · site signal hold (schedule+, value+, minutes-) · grade B · data fresh today: True
 - Form PIR L3/L5/L10: 8.3/9.2/8.2 · minutes L3 17.5 vs L10 19.4 · PIR/min 0.422 · starts 100%
 - Season: 15 games, 7.2 PIR per game, 20.3 min
 - Domestic last game: not auto-covered (research it)
 - Last 5 games: R12 vs RED W 91-77: 6 PIR, 21.2 min, 5p 3r 2a (start) · R13 vs ULK W 78-70: 15 PIR, 32.2 min, 16p 1r 4a (start) · R14 @ ASV W 95-91: 13 PIR, 20.5 min, 12p 2r 3a (start) · R15 @ HTA W 83-74: 10 PIR, 27.6 min, 15p 2r 4a (start) · R16 vs MUN W 81-66: 2 PIR, 4.5 min, 4p 0r 1a (start)
 - Price Δ last 3/5/10 rounds: 0.6/0.8/-0.4 · since start -0.9 · projected change after round None · PIR≥price 5/10
-- Schedule: R17 @BES 8.7 (diff 2/5) | R18 @IST 8.4 (diff 1/5, B2B)
-- Window score (site proj, weighted): 14.58 · P10–P90 this round -0.6–22.8 · win prob 0.41
+- Schedule: R17 @BES 3.0 (diff 5/5) | R18 @IST 2.6 (diff 4/5, B2B)
+- Window score (site proj, weighted): 2.41 · P10–P90 this round 1.0–5.2 · win prob 0.41
 - When Devin Booker, Alec Peters out (3 games): minutes +1.8, PIR +0.8 (avg min then 17.5)
 - Domestic league: LBA (Italy)
   - news [minutes_up] 2026-12-04:  {"m3": 26.8, "m10": 20.5}
@@ -84,14 +84,14 @@ Cost 109.6 · bank 1.1 · coach MIL · captain Moses Wright · clubs {'PRS': 1, 
 - Domestic league: GBL (Greece)
 
 ### Nikolaos Rogkavopoulos — Panathinaikos · Forward · 4.7 cr · owned None%
-- Status: **playing** · site signal hold (value+, schedule-, price-) · grade B · data fresh today: True
+- Status: **None** · site signal hold (value+, schedule-, price-) · grade B · data fresh today: True
 - Form PIR L3/L5/L10: 6/6.2/8.2 · minutes L3 10.5 vs L10 11.6 · PIR/min 0.706 · starts 0%
 - Season: 6 games, 8.2 PIR per game, 11.6 min
 - Domestic last game: not auto-covered (research it)
 - Last 5 games: R4 vs ULK W 92-74: 13 PIR, 9.7 min, 10p 2r 0a (bench) · R5 @ PAR W 72-55: 0 PIR, 9.0 min, 3p 1r 1a (bench) · R12 @ VIR L 79-84: -1 PIR, 6.4 min, 0p 1r 0a (bench) · R14 @ PAM W 86-83: 15 PIR, 17.2 min, 10p 3r 2a (bench) · R15 @ BES W 84-72: 4 PIR, 7.8 min, 3p 2r 0a (bench)
 - Price Δ last 3/5/10 rounds: 0.4/0.1/-0.4 · since start 0.2 · projected change after round None · PIR≥price 3/6
-- Schedule: R17 vsRED 5.8 (diff 1/5) | R18 @MUN 4.9 (diff 5/5, B2B)
-- Window score (site proj, weighted): 9.23 · P10–P90 this round -1.5–16.9 · win prob 0.719
+- Schedule: R17 vsRED 7.5 (diff 3/5) | R18 @MUN 7.9 (diff 3/5, B2B)
+- Window score (site proj, weighted): 13.03 · P10–P90 this round 2.6–13.1 · win prob 0.719
 - When Eleftherios Mantzoukas, Konstantinos Mitoglou out (2 games): minutes +1.8, PIR +0.8 (avg min then 12.5)
 - Domestic league: GBL (Greece)
 
@@ -137,11 +137,11 @@ Cost 109.6 · bank 1.1 · coach MIL · captain Moses Wright · clubs {'PRS': 1, 
 ## Mechanical swap baseline (same position, budget & 6-per-club feasible — NOT advice)
 - OUT Nadir Hifi (score 32.47): Elijah Bryant (HTA, 17.5cr, score 28.41, gain -4.1, own None%); Theo Maledon (MAD, 13.4cr, score 28.38, gain -4.1, own None%); Carlik Jones (PAR, 16.0cr, score 26.8, gain -5.7, own None%); Tj Shorts (PAM, 17.2cr, score 26.64, gain -5.8, own None%)
 - OUT Andres Feliz (score 20.53): Evan Fournier (OLY, 11.2cr, score 21.87, gain +1.3, own None%); Jordan Loyd (IST, 11.0cr, score 20.25, gain -0.3, own None%); Chris Duarte (BAS, 10.0cr, score 18.94, gain -1.6, own None%); Cameron Payne (IST, 9.7cr, score 18.63, gain -1.9, own None%)
-- OUT Marko Guduric (score 14.58): Cameron Payne (IST, 9.7cr, score 18.63, gain +4.0, own None%); Dj Stewart (BAS, 8.8cr, score 18.3, gain +3.7, own None%); Kobi Simmons (BAS, 8.8cr, score 18.27, gain +3.7, own None%); Leandro Bolmaro (MIL, 9.0cr, score 17.39, gain +2.8, own None%)
+- OUT Marko Guduric (score 2.41): Cameron Payne (IST, 9.7cr, score 18.63, gain +16.2, own None%); Dj Stewart (BAS, 8.8cr, score 18.3, gain +15.9, own None%); Kobi Simmons (BAS, 8.8cr, score 18.27, gain +15.9, own None%); Leandro Bolmaro (MIL, 9.0cr, score 17.39, gain +15.0, own None%)
 - OUT Scottie Wilbekin (score 18.59): Chris Duarte (BAS, 10.0cr, score 18.94, gain +0.4, own None%); Cameron Payne (IST, 9.7cr, score 18.63, gain +0.0, own None%); Codi Miller-Mcintyre (OLY, 10.0cr, score 18.41, gain -0.2, own None%); Dj Stewart (BAS, 8.8cr, score 18.3, gain -0.3, own None%)
 - OUT Marius Grigonis (score 13.64): Tyson Ward (OLY, 8.8cr, score 17.26, gain +3.6, own None%); Joel Parra (BAR, 8.1cr, score 16.71, gain +3.1, own None%); Vladimir Lucic (MUN, 8.9cr, score 15.97, gain +2.3, own None%); Tyrese Martin (BAR, 8.4cr, score 15.25, gain +1.6, own None%)
 - OUT Sasha Vezenkov (score 36.86): Dwayne Bacon (DUB, 14.5cr, score 24.92, gain -11.9, own None%); Chima Moneke (RED, 13.9cr, score 24.64, gain -12.2, own None%); Azuolas Tubelis (ZAL, 13.2cr, score 24.61, gain -12.2, own None%); Jordan Nwora (RED, 13.8cr, score 24.31, gain -12.6, own None%)
-- OUT Nikolaos Rogkavopoulos (score 9.23): Gabriele Procida (MAD, 5.3cr, score 13.72, gain +4.5, own None%); Stefan Joksimovic (BAS, 5.2cr, score 11.32, gain +2.1, own None%); Bodian Massa (ASV, 5.6cr, score 10.67, gain +1.4, own None%); Edwin Jackson (ASV, 4.1cr, score 7.52, gain -1.7, own None%)
+- OUT Nikolaos Rogkavopoulos (score 13.03): Gabriele Procida (MAD, 5.3cr, score 13.72, gain +0.7, own None%); Stefan Joksimovic (BAS, 5.2cr, score 11.32, gain -1.7, own None%); Bodian Massa (ASV, 5.6cr, score 10.67, gain -2.4, own None%); Edwin Jackson (ASV, 4.1cr, score 7.52, gain -5.5, own None%)
 - OUT Dejan Davidovac (score 7.02): Gabriele Procida (MAD, 5.3cr, score 13.72, gain +6.7, own None%); Stefan Joksimovic (BAS, 5.2cr, score 11.32, gain +4.3, own None%); Bodian Massa (ASV, 5.6cr, score 10.67, gain +3.7, own None%); Edwin Jackson (ASV, 4.1cr, score 7.52, gain +0.5, own None%)
 - OUT Moses Wright (score 28.79): Zacharie Perrin (BAS, 9.1cr, score 31.42, gain +2.6, own None%); Mfiondu Kabengele (DUB, 16.0cr, score 29.11, gain +0.3, own None%); Jonas Valanciunas (ZAL, 16.8cr, score 26.29, gain -2.5, own None%); Walter Tavares (MAD, 14.3cr, score 24.91, gain -3.9, own None%)
 - OUT Kenan Kamenjas (score 17.41): Jasiel Rivero (PAM, 7.3cr, score 12.83, gain -4.6, own None%); Nikola Tanaskovic (PAR, 7.8cr, score 12.82, gain -4.6, own None%); Ousmane Diop (MIL, 5.3cr, score 12.78, gain -4.6, own None%); Marcio Santos (BAS, 7.7cr, score 11.85, gain -5.6, own None%)
@@ -183,13 +183,13 @@ Cost 109.6 · bank 1.1 · coach MIL · captain Moses Wright · clubs {'PRS': 1, 
 - Nigel Hayes-Davis (PAN) 12.5cr own None% · playing · Δ3 0.3 · L3/L10 15.3/10.9 · min 28.1/27.9 · R17 vsRED 13.5 (diff 1/5) | R18 @MUN 13.1 (diff 5/5, B2B) · Δprice None · sig hold
 - Will Clyburn (ULK) 11.5cr own None% · playing · Δ3 0.3 · L3/L10 19/13.1 · min 23.9/22.4 · R17 vsHTA 13.0 (diff 5/5) | R18 vsTEL 12.8 (diff 2/5, B2B) · Δprice None · sig hold
 - Kameron Taylor (PAM) 11.9cr own None% · playing · Δ3 -0.2 · L3/L10 11.3/11.6 · min 25.4/24 · R17 vsDUB 12.9 (diff 5/5) | R18 @MAD 12.0 (diff 1/5, B2B) · Δprice None · sig buy
-- Collin Malcolm (IST) 10.9cr own None% · playing · Δ3 0.7 · L3/L10 17/15.7 · min 24.9/26.4 · R17 vsPAR 12.6 (diff 2/5) | R18 vsMIL 12.1 (diff 2/5) · Δprice None · sig buy
 - Zach Leday (HTA) 12.4cr own None% · playing · Δ3 -0.5 · L3/L10 14.7/12.5 · min 20.4/22 · R17 @ULK 11.0 (diff 3/5) | R18 vsZAL 13.7 (diff 2/5, B2B) · Δprice None · sig hold
+- Jaylen Hoard (TEL) 12.4cr own None% · playing · Δ3 -0.3 · L3/L10 10.3/10.3 · min 23/24.7 · R17 vsZAL 12.7 (diff 2/5) | R18 @ULK 10.9 (diff 3/5, B2B) · Δprice None · sig hold
 **Cheap value (≤9 cr):**
+- Nikolaos Rogkavopoulos (PAN) 4.7cr own None% · None · Δ3 0.4 · L3/L10 6/8.2 · min 10.5/11.6 · R17 vsRED 7.5 (diff 3/5) | R18 @MUN 7.9 (diff 3/5, B2B) · Δprice None · sig hold
 - Gabriele Procida (MAD) 5.3cr own None% · playing · Δ3 0.2 · L3/L10 13.7/9.2 · min 19.2/16.4 · R17 vsMUN 8.4 (diff 5/5) | R18 vsPAM 7.6 (diff 1/5, B2B) · Δprice None · sig hold
 - Stefan Joksimovic (BAS) 5.2cr own None% · playing · Δ3 1.1 · L3/L10 13.3/6.5 · min 21.4/17.5 · R17 vsBAR 6.7 (diff 3/5) | R18 vsPRS 6.6 (diff 1/5, B2B) · Δprice None · sig buy
 - Joel Parra (BAR) 8.1cr own None% · playing · Δ3 0.8 · L3/L10 15/10.7 · min 26.8/24.1 · R17 @BAS 10.2 (diff 5/5) | R18 vsVIR 9.3 (diff 2/5, B2B) · Δprice None · sig hold
-- Nikolaos Rogkavopoulos (PAN) 4.7cr own None% · playing · Δ3 0.4 · L3/L10 6/8.2 · min 10.5/11.6 · R17 vsRED 5.8 (diff 1/5) | R18 @MUN 4.9 (diff 5/5, B2B) · Δprice None · sig hold
 - Tyson Ward (OLY) 8.8cr own None% · playing · Δ3 0.4 · L3/L10 11.3/10.3 · min 23.7/25 · R17 @PRS 10.4 (diff 1/5) | R18 vsPAR 9.8 (diff 1/5) · Δprice None · sig buy
 - Bodian Massa (ASV) 5.6cr own None% · playing · Δ3 -0.2 · L3/L10 7.7/6.2 · min 20.2/16.6 · R17 @VIR 6.4 (diff 2/5) | R18 vsDUB 6.1 (diff 5/5, B2B) · Δprice None · sig buy
 - Olivier Nkamhoua (BAR) 6.9cr own None% · playing · Δ3 -0.3 · L3/L10 5.3/6.3 · min 20.3/15.2 · R17 @BAS 7.6 (diff 5/5) | R18 vsVIR 7.9 (diff 2/5, B2B) · Δprice None · sig buy
@@ -316,14 +316,14 @@ Projections lag role changes; these are the likeliest upside misses. Consider th
 - Devon Hall (MIL, Guard, 8.8 cr, owned None%): minutes 23 → 31 over the last 2 games · PIR last 2: 15.0 · 0.42 PIR/min → ~13.2 if the role holds
 - Vladimir Lucic (MUN, Forward, 8.9 cr, owned None%): Marjon Beauchamp (injured) was playing 22 min at forward · PIR last 2: 12.0 · 0.5 PIR/min → ~11.9 if the role holds
 - Mouhamet Diouf (VIR, Center, 8.8 cr, owned None%): minutes 13 → 19 over the last 2 games · PIR last 2: 13.5 · 0.59 PIR/min → ~11.4 if the role holds
-- Gabriele Procida (MAD, Forward, 5.3 cr, owned None%): Alberto Abalde (injured) was playing 22 min at forward · PIR last 2: 17.0 · 0.53 PIR/min → ~11.3 if the role holds
-- Cory Joseph (OLY, Guard, 7.5 cr, owned None%): minutes 22 → 31 over the last 2 games; Jean Montero (injured) was playing 24 min at guard; Tyler Dorsey (injured) was playing 18 min at guard · PIR last 2: 21.5 · 0.35 PIR/min → ~10.8 if the role holds
+- Gabriele Procida (MAD, Forward, 5.3 cr, owned None%): Alberto Abalde (out) was playing 22 min at forward · PIR last 2: 17.0 · 0.53 PIR/min → ~11.3 if the role holds
+- Cory Joseph (OLY, Guard, 7.5 cr, owned None%): minutes 22 → 31 over the last 2 games; Jean Montero (injured) was playing 24 min at guard; Tyler Dorsey (out) was playing 18 min at guard · PIR last 2: 21.5 · 0.35 PIR/min → ~10.8 if the role holds
 - Kyle Allman (PAR, Guard, 9.0 cr, owned None%): minutes 16 → 25 over the last 2 games · PIR last 2: 18.0 · 0.41 PIR/min → ~10.2 if the role holds
 - Olivier Nkamhoua (BAR, Forward, 6.9 cr, owned None%): minutes 15 → 24 over the last 2 games · PIR last 2: 8.0 · 0.41 PIR/min → ~9.9 if the role holds
-- Jaime Pradilla (MAD, Forward, 8.4 cr, owned None%): Alberto Abalde (injured) was playing 22 min at forward · PIR last 2: 13.5 · 0.48 PIR/min → ~9.7 if the role holds
+- Jaime Pradilla (MAD, Forward, 8.4 cr, owned None%): Alberto Abalde (out) was playing 22 min at forward · PIR last 2: 13.5 · 0.48 PIR/min → ~9.7 if the role holds
 - Olek Balcerowski (BAR, Center, 8.1 cr, owned None%): Josh Nebo (injured) was playing 24 min at center · PIR last 2: 8.5 · 0.56 PIR/min → ~9.6 if the role holds
 - Oscar Da Silva (MUN, Forward, 8.2 cr, owned None%): Marjon Beauchamp (injured) was playing 22 min at forward · PIR last 2: 4.5 · 0.51 PIR/min → ~9.6 if the role holds
-- Chuma Okeke (MAD, Forward, 8.8 cr, owned None%): Alberto Abalde (injured) was playing 22 min at forward · PIR last 2: 5.0 · 0.46 PIR/min → ~9.5 if the role holds
+- Chuma Okeke (MAD, Forward, 8.8 cr, owned None%): Alberto Abalde (out) was playing 22 min at forward · PIR last 2: 5.0 · 0.46 PIR/min → ~9.5 if the role holds
 
 ## Minutes / role changes flagged by site model
 - SARR, OLIVIER (MAD) return: 1.1 → 5.7

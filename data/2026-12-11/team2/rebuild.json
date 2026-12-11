@@ -5,148 +5,19 @@
   20,
   21
  ],
- "current": [
-  {
-   "rd": 19,
-   "mean": 154.8,
-   "p90": 198.1,
-   "p10": 110.3,
-   "p_target": 0.091
-  },
-  {
-   "rd": 20,
-   "mean": 146.2,
-   "p90": 187.9,
-   "p10": 103.5,
-   "p_target": 0.056
-  },
-  {
-   "rd": 21,
-   "mean": 150.2,
-   "p90": 190.2,
-   "p10": 109.8,
-   "p_target": 0.051
-  }
- ],
+ "current": [],
  "plans": [
   {
    "players": [
     "Azuolas Tubelis",
-    "Dario Brizuela",
-    "Giampaolo Ricci",
-    "Justin Robinson",
-    "Marc-Owen Fodzo Dada",
-    "Moses Wright",
-    "Nadir Hifi",
-    "Sasha Vezenkov",
-    "Stefan Joksimovic",
-    "Zacharie Perrin"
-   ],
-   "coach": "RED",
-   "cost": 114.2,
-   "bank_after": 0.0,
-   "sell": [
-    "Elijah Bryant",
-    "Kenan Kamenjas",
-    "Andres Feliz",
-    "Nikolaos Rogkavopoulos",
-    "Dzanan Musa",
-    "Leopold Cavaliere"
-   ],
-   "buy": [
-    "Giampaolo Ricci",
-    "Justin Robinson",
-    "Marc-Owen Fodzo Dada",
-    "Nadir Hifi",
-    "Stefan Joksimovic",
-    "Zacharie Perrin"
-   ],
-   "coach_change": true,
-   "avg_p_target": 0.122,
-   "avg_mean": 163.4,
-   "rounds": [
-    {
-     "rd": 19,
-     "formation": "2-2-1",
-     "starters": [
-      "Nadir Hifi",
-      "Justin Robinson",
-      "Sasha Vezenkov",
-      "Azuolas Tubelis",
-      "Moses Wright"
-     ],
-     "sixth": "Zacharie Perrin",
-     "bench": [
-      "Dario Brizuela",
-      "Marc-Owen Fodzo Dada",
-      "Stefan Joksimovic",
-      "Giampaolo Ricci"
-     ],
-     "captain": "Sasha Vezenkov",
-     "mean": 169.1,
-     "p90": 207.3,
-     "p10": 130.3,
-     "p_target": 0.152
-    },
-    {
-     "rd": 20,
-     "formation": "2-2-1",
-     "starters": [
-      "Nadir Hifi",
-      "Justin Robinson",
-      "Sasha Vezenkov",
-      "Azuolas Tubelis",
-      "Zacharie Perrin"
-     ],
-     "sixth": "Moses Wright",
-     "bench": [
-      "Dario Brizuela",
-      "Marc-Owen Fodzo Dada",
-      "Stefan Joksimovic",
-      "Giampaolo Ricci"
-     ],
-     "captain": "Sasha Vezenkov",
-     "mean": 153.8,
-     "p90": 192.1,
-     "p10": 115.8,
-     "p_target": 0.065
-    },
-    {
-     "rd": 21,
-     "formation": "2-2-1",
-     "starters": [
-      "Nadir Hifi",
-      "Justin Robinson",
-      "Sasha Vezenkov",
-      "Azuolas Tubelis",
-      "Moses Wright"
-     ],
-     "sixth": "Zacharie Perrin",
-     "bench": [
-      "Dario Brizuela",
-      "Marc-Owen Fodzo Dada",
-      "Stefan Joksimovic",
-      "Giampaolo Ricci"
-     ],
-     "captain": "Sasha Vezenkov",
-     "mean": 167.4,
-     "p90": 207.4,
-     "p10": 127.8,
-     "p_target": 0.148
-    }
-   ]
-  },
-  {
-   "players": [
-    "Alvaro Cardenas",
-    "Azuolas Tubelis",
-    "Dustin Sleva",
     "Gabriele Procida",
     "Justin Robinson",
     "Marc-Owen Fodzo Dada",
     "Moses Wright",
-    "Nadir Hifi",
+    "Nikolaos Rogkavopoulos",
     "Sasha Vezenkov",
+    "Scottie Wilbekin",
+    "Theo Maledon",
     "Zacharie Perrin"
    ],
    "coach": "RED",
@@ -156,29 +27,72 @@
     "Elijah Bryant",
     "Kenan Kamenjas",
     "Andres Feliz",
-    "Nikolaos Rogkavopoulos",
     "Dzanan Musa",
-    "Dario Brizuela",
     "Leopold Cavaliere"
    ],
    "buy": [
-    "Alvaro Cardenas",
-    "Dustin Sleva",
     "Gabriele Procida",
     "Justin Robinson",
     "Marc-Owen Fodzo Dada",
-    "Nadir Hifi",
+    "Scottie Wilbekin",
+    "Theo Maledon",
     "Zacharie Perrin"
    ],
    "coach_change": true,
-   "avg_p_target": 0.117,
-   "avg_mean": 163.2,
+   "avg_p_target": 0.14,
+   "avg_mean": 165.4,
    "rounds": [
     {
      "rd": 19,
      "formation": "2-2-1",
      "starters": [
-      "Nadir Hifi",
+      "Justin Robinson",
+      "Theo Maledon",
+      "Sasha Vezenkov",
+      "Azuolas Tubelis",
+      "Moses Wright"
+     ],
+     "sixth": "Zacharie Perrin",
+     "bench": [
+      "Scottie Wilbekin",
+      "Marc-Owen Fodzo Dada",
+      "Nikolaos Rogkavopoulos",
+      "Gabriele Procida"
+     ],
+     "captain": "Sasha Vezenkov",
+     "mean": 171.1,
+     "p90": 211.0,
+     "p10": 130.2,
+     "p_target": 0.169
+    },
+    {
+     "rd": 20,
+     "formation": "3-1-1",
+     "starters": [
+      "Theo Maledon",
+      "Justin Robinson",
+      "Scottie Wilbekin",
+      "Sasha Vezenkov",
+      "Zacharie Perrin"
+     ],
+     "sixth": "Moses Wright",
+     "bench": [
+      "Azuolas Tubelis",
+      "Marc-Owen Fodzo Dada",
+      "Gabriele Procida",
+      "Nikolaos Rogkavopoulos"
+     ],
+     "captain": "Sasha Vezenkov",
+     "mean": 155.0,
+     "p90": 197.6,
+     "p10": 113.4,
+     "p_target": 0.089
+    },
+    {
+     "rd": 21,
+     "formation": "2-2-1",
+     "starters": [
+      "Theo Maledon",
       "Justin Robinson",
       "Sasha Vezenkov",
       "Azuolas Tubelis",
@@ -186,22 +100,82 @@
      ],
      "sixth": "Zacharie Perrin",
      "bench": [
-      "Dustin Sleva",
+      "Scottie Wilbekin",
+      "Nikolaos Rogkavopoulos",
       "Marc-Owen Fodzo Dada",
+      "Gabriele Procida"
+     ],
+     "captain": "Sasha Vezenkov",
+     "mean": 170.0,
+     "p90": 208.2,
+     "p10": 131.6,
+     "p_target": 0.162
+    }
+   ]
+  },
+  {
+   "players": [
+    "Alvaro Cardenas",
+    "Azuolas Tubelis",
+    "Gabriele Procida",
+    "Justin Robinson",
+    "Marc-Owen Fodzo Dada",
+    "Moses Wright",
+    "Nikolaos Rogkavopoulos",
+    "Sasha Vezenkov",
+    "Theo Maledon",
+    "Zacharie Perrin"
+   ],
+   "coach": "OLY",
+   "cost": 114.1,
+   "bank_after": 0.1,
+   "sell": [
+    "Elijah Bryant",
+    "Kenan Kamenjas",
+    "Andres Feliz",
+    "Dzanan Musa",
+    "Leopold Cavaliere"
+   ],
+   "buy": [
+    "Alvaro Cardenas",
+    "Gabriele Procida",
+    "Justin Robinson",
+    "Marc-Owen Fodzo Dada",
+    "Theo Maledon",
+    "Zacharie Perrin"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.124,
+   "avg_mean": 161.7,
+   "rounds": [
+    {
+     "rd": 19,
+     "formation": "2-2-1",
+     "starters": [
+      "Justin Robinson",
+      "Theo Maledon",
+      "Sasha Vezenkov",
+      "Azuolas Tubelis",
+      "Moses Wright"
+     ],
+     "sixth": "Zacharie Perrin",
+     "bench": [
+      "Marc-Owen Fodzo Dada",
+      "Nikolaos Rogkavopoulos",
       "Gabriele Procida",
       "Alvaro Cardenas"
      ],
      "captain": "Sasha Vezenkov",
-     "mean": 168.9,
-     "p90": 207.4,
-     "p10": 130.2,
-     "p_target": 0.152
+     "mean": 168.6,
+     "p90": 211.1,
+     "p10": 124.0,
+     "p_target": 0.177
     },
     {
      "rd": 20,
      "formation": "2-2-1",
      "starters": [
-      "Nadir Hifi",
+      "Theo Maledon",
       "Justin Robinson",
       "Sasha Vezenkov",
       "Azuolas Tubelis",
@@ -211,20 +185,20 @@
      "bench": [
       "Marc-Owen Fodzo Dada",
       "Gabriele Procida",
-      "Dustin Sleva",
+      "Nikolaos Rogkavopoulos",
       "Alvaro Cardenas"
      ],
      "captain": "Sasha Vezenkov",
-     "mean": 153.7,
-     "p90": 191.2,
-     "p10": 116.0,
-     "p_target": 0.061
+     "mean": 161.4,
+     "p90": 201.7,
+     "p10": 120.3,
+     "p_target": 0.115
     },
     {
      "rd": 21,
      "formation": "2-2-1",
      "starters": [
-      "Nadir Hifi",
+      "Theo Maledon",
       "Justin Robinson",
       "Sasha Vezenkov",
       "Azuolas Tubelis",
@@ -232,30 +206,30 @@
      ],
      "sixth": "Zacharie Perrin",
      "bench": [
-      "Dustin Sleva",
+      "Nikolaos Rogkavopoulos",
       "Marc-Owen Fodzo Dada",
       "Gabriele Procida",
       "Alvaro Cardenas"
      ],
      "captain": "Sasha Vezenkov",
-     "mean": 167.0,
-     "p90": 205.8,
-     "p10": 128.4,
-     "p_target": 0.137
+     "mean": 155.0,
+     "p90": 195.6,
+     "p10": 113.7,
+     "p_target": 0.079
     }
    ]
   },
   {
    "players": [
-    "Alvaro Cardenas",
-    "Chima Moneke",
     "Elijah Bryant",
     "Gabriele Procida",
-    "Giampaolo Ricci",
-    "Justin Robinson",
     "Marc-Owen Fodzo Dada",
     "Moses Wright",
+    "Nikolaos Rogkavopoulos",
+    "Robert Franks",
     "Sasha Vezenkov",
+    "Scottie Wilbekin",
+    "Theo Maledon",
     "Zacharie Perrin"
    ],
    "coach": "HTA",
@@ -265,92 +239,89 @@
     "Azuolas Tubelis",
     "Kenan Kamenjas",
     "Andres Feliz",
-    "Nikolaos Rogkavopoulos",
     "Dzanan Musa",
-    "Dario Brizuela",
     "Leopold Cavaliere"
    ],
    "buy": [
-    "Alvaro Cardenas",
-    "Chima Moneke",
     "Gabriele Procida",
-    "Giampaolo Ricci",
-    "Justin Robinson",
     "Marc-Owen Fodzo Dada",
+    "Robert Franks",
+    "Scottie Wilbekin",
+    "Theo Maledon",
     "Zacharie Perrin"
    ],
    "coach_change": true,
-   "avg_p_target": 0.114,
+   "avg_p_target": 0.119,
    "avg_mean": 160.7,
    "rounds": [
     {
      "rd": 19,
-     "formation": "2-2-1",
+     "formation": "3-1-1",
      "starters": [
       "Elijah Bryant",
-      "Justin Robinson",
+      "Theo Maledon",
+      "Scottie Wilbekin",
       "Sasha Vezenkov",
-      "Chima Moneke",
       "Moses Wright"
      ],
      "sixth": "Zacharie Perrin",
      "bench": [
       "Marc-Owen Fodzo Dada",
-      "Gabriele Procida",
-      "Alvaro Cardenas",
-      "Giampaolo Ricci"
+      "Robert Franks",
+      "Nikolaos Rogkavopoulos",
+      "Gabriele Procida"
      ],
      "captain": "Sasha Vezenkov",
-     "mean": 163.8,
-     "p90": 206.8,
-     "p10": 120.5,
-     "p_target": 0.138
+     "mean": 161.4,
+     "p90": 204.3,
+     "p10": 118.6,
+     "p_target": 0.126
     },
     {
      "rd": 20,
-     "formation": "2-2-1",
+     "formation": "2-1-2",
      "starters": [
       "Elijah Bryant",
-      "Justin Robinson",
+      "Theo Maledon",
       "Sasha Vezenkov",
-      "Chima Moneke",
-      "Zacharie Perrin"
+      "Zacharie Perrin",
+      "Moses Wright"
      ],
-     "sixth": "Moses Wright",
+     "sixth": "Scottie Wilbekin",
      "bench": [
+      "Robert Franks",
       "Marc-Owen Fodzo Dada",
       "Gabriele Procida",
-      "Alvaro Cardenas",
-      "Giampaolo Ricci"
+      "Nikolaos Rogkavopoulos"
      ],
      "captain": "Sasha Vezenkov",
-     "mean": 163.5,
-     "p90": 206.1,
-     "p10": 121.0,
-     "p_target": 0.139
+     "mean": 167.5,
+     "p90": 211.0,
+     "p10": 123.3,
+     "p_target": 0.17
     },
     {
      "rd": 21,
-     "formation": "2-2-1",
+     "formation": "3-1-1",
      "starters": [
       "Elijah Bryant",
-      "Justin Robinson",
+      "Theo Maledon",
+      "Scottie Wilbekin",
       "Sasha Vezenkov",
-      "Chima Moneke",
       "Moses Wright"
      ],
      "sixth": "Zacharie Perrin",
      "bench": [
+      "Robert Franks",
+      "Nikolaos Rogkavopoulos",
       "Marc-Owen Fodzo Dada",
-      "Gabriele Procida",
-      "Alvaro Cardenas",
-      "Giampaolo Ricci"
+      "Gabriele Procida"
      ],
      "captain": "Sasha Vezenkov",
-     "mean": 154.9,
-     "p90": 193.1,
-     "p10": 117.0,
-     "p_target": 0.066
+     "mean": 153.2,
+     "p90": 191.4,
+     "p10": 115.7,
+     "p_target": 0.061
     }
    ]
   }
