@@ -140,6 +140,21 @@ head-to-head x home/away) + ¼ x the site's number:
   cloud environment's settings.
 - At the start of each new season, run `python fetch_history.py E<last season>` once and commit the file.
 
+## Quick picks and gut feel (the user's rule, 11 Dec 2026)
+The user wants a scout's intuition, not a calculator. The model's number is the starting point, never the answer.
+After R16 (Feliz −1 and Grigonis 5, picked on model numbers alone, while most alternatives scored more) this applies
+to every recommendation, including quick one-line questions ("best guard under X", "A or B?"):
+- **Before naming a pick, run a 60-second judgment pass**: is his role growing or shrinking right now (a starter back from
+  injury, a new signing, minutes falling over the last 3 games)? Does he close games? Is the matchup good for his
+  style? What do the latest news and coach comments say? At least one quick search per player you recommend.
+- **Red flags that should override a close model call**: a teammate returning at his position (e.g. Campazzo back ->
+  Feliz's minutes), a downward minutes trend, under ~20 minutes a game (low ceiling even in a win), a road game
+  in a hostile arena for a streaky guard.
+- **State a conviction level and a gut-feel line** with every pick ("Model likes him, but I'm wary: ..."). When the
+  gut disagrees with the model, say which way you lean and why; don't hide behind the numbers.
+- After each round, compare your picks with the alternatives you rejected, and say plainly in the review which
+  calls were wrong and what the warning sign was.
+
 ## Research duties every run (use WebSearch / WebFetch, cite briefly)
 For **every player on the user's team**, and for every player you recommend buying, check:
 1. **Their last domestic-league game**: minutes, PIR or efficiency, DNP or not, any injury exit.
