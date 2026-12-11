@@ -1,0 +1,1195 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 143.8,
+  "p90": 183.7,
+  "p10": 103.0,
+  "p_target": 0.032
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marko Guduric",
+     "out_price": 8.8,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Marius Grigonis",
+     "out_price": 7.9,
+     "in": "Collin Malcolm",
+     "in_price": 10.9
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 0.6,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Collin Malcolm",
+    "Sasha Vezenkov",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Scottie Wilbekin",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 167.2,
+   "p90": 205.8,
+   "p10": 127.6,
+   "p_target": 0.146,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Collin Malcolm",
+      "Scottie Wilbekin",
+      11.7
+     ],
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      6.2
+     ],
+     [
+      "Nadir Hifi",
+      "Dejan Davidovac",
+      3.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marko Guduric",
+     "out_price": 8.8,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 4.6,
+     "in": "Gabriele Procida",
+     "in_price": 5.3
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 2.9,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Scottie Wilbekin",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Gabriele Procida",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 165.0,
+   "p90": 205.2,
+   "p10": 124.7,
+   "p_target": 0.129,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      6.2
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marko Guduric",
+     "out_price": 8.8,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.4,
+     "in": "Justin Robinson",
+     "in_price": 12.4
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 0.6,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Justin Robinson",
+    "Sasha Vezenkov",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 166.3,
+   "p90": 204.0,
+   "p10": 128.0,
+   "p_target": 0.124,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      6.2
+     ],
+     [
+      "Nadir Hifi",
+      "Dejan Davidovac",
+      3.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marko Guduric",
+     "out_price": 8.8,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.4,
+     "in": "Lonnie Walker IV",
+     "in_price": 11.6
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 1.4,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Lonnie Walker IV",
+    "Sasha Vezenkov",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 165.2,
+   "p90": 203.9,
+   "p10": 125.3,
+   "p_target": 0.123,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      6.2
+     ],
+     [
+      "Nadir Hifi",
+      "Dejan Davidovac",
+      3.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marko Guduric",
+     "out_price": 8.8,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.1,
+     "in": "Wade Baldwin IV",
+     "in_price": 13.3
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 0.4,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Wade Baldwin IV",
+    "Scottie Wilbekin",
+    "Sasha Vezenkov",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 164.3,
+   "p90": 203.9,
+   "p10": 124.7,
+   "p_target": 0.122,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Wade Baldwin IV",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      6.2
+     ],
+     [
+      "Nadir Hifi",
+      "Dejan Davidovac",
+      3.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marko Guduric",
+     "out_price": 8.8,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.1,
+     "in": "Lonnie Walker IV",
+     "in_price": 11.6
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 2.1,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Lonnie Walker IV",
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Scottie Wilbekin",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 162.9,
+   "p90": 203.2,
+   "p10": 123.3,
+   "p_target": 0.118,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Theo Maledon",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Nadir Hifi",
+      "Nikolaos Rogkavopoulos",
+      6.2
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marko Guduric",
+     "out_price": 8.8,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.1,
+     "in": "Sylvain Francisco",
+     "in_price": 13.4
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 0.3,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Sylvain Francisco",
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Scottie Wilbekin",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 163.1,
+   "p90": 203.1,
+   "p10": 123.1,
+   "p_target": 0.117,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Theo Maledon",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Nadir Hifi",
+      "Nikolaos Rogkavopoulos",
+      6.2
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marko Guduric",
+     "out_price": 8.8,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.1,
+     "in": "Justin Robinson",
+     "in_price": 12.4
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 1.3,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Justin Robinson",
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Scottie Wilbekin",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 164.0,
+   "p90": 202.0,
+   "p10": 125.9,
+   "p_target": 0.112,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Theo Maledon",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Nadir Hifi",
+      "Nikolaos Rogkavopoulos",
+      6.2
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Marius Grigonis",
+     "out_price": 7.9,
+     "in": "Gabriele Procida",
+     "in_price": 5.3
+    },
+    {
+     "out": "Kenan Kamenjas",
+     "out_price": 6.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 4.6,
+     "in": "Stefan Joksimovic",
+     "in_price": 5.2
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 1.2,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Moses Wright",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Scottie Wilbekin",
+   "bench": [
+    "Marko Guduric",
+    "Gabriele Procida",
+    "Nikolaos Rogkavopoulos",
+    "Stefan Joksimovic"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 163.2,
+   "p90": 201.6,
+   "p10": 124.2,
+   "p_target": 0.111,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Marko Guduric",
+      9.1
+     ],
+     [
+      "Nadir Hifi",
+      "Stefan Joksimovic",
+      7.0
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marius Grigonis",
+     "out_price": 7.9,
+     "in": "Nigel Hayes-Davis",
+     "in_price": 12.5
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.1,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Nigel Hayes-Davis",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Scottie Wilbekin",
+   "bench": [
+    "Kenan Kamenjas",
+    "Marko Guduric",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 163.0,
+   "p90": 201.9,
+   "p10": 123.5,
+   "p_target": 0.11,
+   "nights": {
+    "count": {
+     "1": 3,
+     "2": 7
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 1"
+    ],
+    "plan": [
+     [
+      "Theo Maledon",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Nadir Hifi",
+      "Marko Guduric",
+      9.1
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marko Guduric",
+     "out_price": 8.8,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Marius Grigonis",
+     "out_price": 7.9,
+     "in": "Collin Malcolm",
+     "in_price": 10.9
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 0.6,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Collin Malcolm",
+    "Sasha Vezenkov",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Scottie Wilbekin",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 167.2,
+   "p90": 205.8,
+   "p10": 127.6,
+   "p_target": 0.146,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Collin Malcolm",
+      "Scottie Wilbekin",
+      11.7
+     ],
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      6.2
+     ],
+     [
+      "Nadir Hifi",
+      "Dejan Davidovac",
+      3.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marko Guduric",
+     "out_price": 8.8,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Marius Grigonis",
+     "out_price": 7.9,
+     "in": "Timothe Luwawu-Cabarrot",
+     "in_price": 9.9
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 1.6,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Timothe Luwawu-Cabarrot",
+    "Sasha Vezenkov",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Scottie Wilbekin",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 165.9,
+   "p90": 206.9,
+   "p10": 125.4,
+   "p_target": 0.14,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Timothe Luwawu-Cabarrot",
+      "Scottie Wilbekin",
+      11.7
+     ],
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      6.2
+     ],
+     [
+      "Nadir Hifi",
+      "Dejan Davidovac",
+      3.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marius Grigonis",
+     "out_price": 7.9,
+     "in": "Will Clyburn",
+     "in_price": 11.5
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.4,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 0.6,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Will Clyburn",
+    "Sasha Vezenkov",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marko Guduric",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 166.1,
+   "p90": 204.9,
+   "p10": 127.3,
+   "p_target": 0.133,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Will Clyburn",
+      "Marko Guduric",
+      9.1
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      6.2
+     ],
+     [
+      "Nadir Hifi",
+      "Dejan Davidovac",
+      3.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marius Grigonis",
+     "out_price": 7.9,
+     "in": "Nikola Mirotic",
+     "in_price": 11.6
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.4,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Nikola Mirotic",
+    "Sasha Vezenkov",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marko Guduric",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 165.8,
+   "p90": 204.6,
+   "p10": 127.0,
+   "p_target": 0.127,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Nikola Mirotic",
+      "Marko Guduric",
+      9.1
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      6.2
+     ],
+     [
+      "Nadir Hifi",
+      "Dejan Davidovac",
+      3.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Moses Wright",
+     "out_price": 15.7,
+     "in": "Zacharie Perrin",
+     "in_price": 9.1
+    },
+    {
+     "out": "Marko Guduric",
+     "out_price": 8.8,
+     "in": "Theo Maledon",
+     "in_price": 13.4
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 4.8,
+     "in": "Coach VIR",
+     "in_price": 4.3
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 9.4,
+     "in": "Justin Robinson",
+     "in_price": 12.4
+    }
+   ],
+   "coach": "VIR",
+   "bank_after": 0.6,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Justin Robinson",
+    "Sasha Vezenkov",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 166.3,
+   "p90": 204.0,
+   "p10": 128.0,
+   "p_target": 0.124,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.6
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      6.2
+     ],
+     [
+      "Nadir Hifi",
+      "Dejan Davidovac",
+      3.9
+     ]
+    ]
+   }
+  }
+ ]
+}

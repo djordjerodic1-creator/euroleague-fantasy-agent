@@ -1,45 +1,45 @@
 {
   "_note": "Second team ('GreenBoys' in the app). Same rules and playbook as the main team; maintained by the agent like my_team.json.",
   "name": "Team 2",
-  "round": 16,
+  "round": 17,
   "players": [
-    "Moses Wright",
+    "Elijah Bryant",
     "Sasha Vezenkov",
-    "Nikolaos Rogkavopoulos",
-    "Evan Fournier",
-    "Matthew Strazel",
-    "Kenan Kamenjas",
     "Azuolas Tubelis",
+    "Moses Wright",
+    "Kenan Kamenjas",
+    "Andres Feliz",
+    "Nikolaos Rogkavopoulos",
+    "Dzanan Musa",
     "Dario Brizuela",
-    "Duane Washington",
     "Leopold Cavaliere"
   ],
   "lineup": {
     "starters": [
-      "Matthew Strazel",
-      "Dario Brizuela",
+      "Elijah Bryant",
       "Sasha Vezenkov",
+      "Azuolas Tubelis",
       "Moses Wright",
       "Kenan Kamenjas"
     ],
-    "sixth": "Duane Washington",
+    "sixth": "Andres Feliz",
     "bench": [
       "Nikolaos Rogkavopoulos",
-      "Evan Fournier",
-      "Azuolas Tubelis",
+      "Dzanan Musa",
+      "Dario Brizuela",
       "Leopold Cavaliere"
     ]
   },
-  "captain": "Sasha Vezenkov",
-  "coach": "Olympiacos",
-  "bank": 0.3,
+  "captain": "Elijah Bryant",
+  "coach": "Olimpia Milano",
+  "bank": 0.1,
   "bank_known": true,
   "total_budget": 114.5,
   "trades_left_this_round": 4,
   "tracking": {
-    "source": "assumed: report 2026-12-03 variation A",
-    "updated": "2026-12-04",
-    "last_applied_report": "2026-12-03"
+    "source": "assumed: report 2026-12-10 variation A",
+    "updated": "2026-12-11",
+    "last_applied_report": "2026-12-10"
   },
   "notes": "Aiming for 200+ points per round (ceiling over safety). Always use all 4 trades. 19 Nov (user screenshot, R13 before trades): app shows 1.3/112.5, trades 0/4, formation 2-2-1 Maledon (C), Nunn / Vezenkov, Abalde / Oturu; 6th Diarra; bench Procida, DiBartolomeo, Marinkovic (a Guard in the game), Malcolm; coach Itoudis (HTA). 19 Nov midday (user screenshot): R13 trades made Oturu->Kamenjas, DiBartolomeo->Washington, Abalde->Petrusev, coach Itoudis->Laso (IST); 0.0/112.5, 4/4 trades; 2-1-2 Nunn (C), Washington / Petrusev / Diarra, Kamenjas; 6th Vezenkov; bench Procida, Maledon, Marinkovic, Malcolm. 21 Nov (user): unlimited-trade week (11 trades in the app), team value 114.3; at official R14 prices the squad + coach is 115.2, bank -0.9. 30 Nov (screenshot): R15 before trades, 0.0/114.5, 0/4 trades; coach Laso (Efes).",
   "target_points": 200
