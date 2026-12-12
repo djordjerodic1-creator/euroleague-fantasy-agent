@@ -13,9 +13,9 @@
    "club": "PAN",
    "pos": "Forward",
    "status": "ok",
-   "pir": 7.5,
+   "pir": 5.0,
    "until_round": 18,
-   "why": "Mitoglou tore his left hamstring for Greece v Georgia (26 Nov) and is out until at least the 11 Dec derby; Kalaitzakis has a sprained ankle (eurohoops.net/el, 27 Nov). Rogkavopoulos played 17' (PIR 15) in R14, the last game without a full frontcourt. 8.0 = about 16' at his career PIR per minute (site/model 6.1). 3 Dec: Lessort is also out (paternity leave, novasports.gr 30 Nov) and Kalaitzakis still not training, so more frontcourt minutes at Besiktas. 8.0 -> 9.0. 4 Dec: no source confirms Lessort missed time (son born 30 Nov, not on the R15 injury list); Kalaitzakis travelled to Besiktas but doubtful; Mitoglou still out. 9.0 -> 7.5 for the derby v Olympiacos. 8 Dec: season-high 24 pts (4/4 threes) in 21' at Mykonos in the GBL on 6 Dec (eurohoops.net/el); Mitoglou still out for the derby, Mantzoukas not 100%, Juancho over a flu and available (athletiko.gr, tanea.gr). 7.5 -> 8.0. 10 Dec: Mitoglou confirmed out 2-3 weeks (groin/hamstring), Mantzoukas uncertain (eurofantasyhoops, athletiko.gr). Kept at 8.0. 11 Dec: Mitoglou (2-3 weeks) and Mantzoukas still out for the derby (eurohoops R16 injury report). Extended to R18 at 7.5."
+   "why": "Mitoglou tore his left hamstring for Greece v Georgia (26 Nov) and is out until at least the 11 Dec derby; Kalaitzakis has a sprained ankle (eurohoops.net/el, 27 Nov). Rogkavopoulos played 17' (PIR 15) in R14, the last game without a full frontcourt. 8.0 = about 16' at his career PIR per minute (site/model 6.1). 3 Dec: Lessort is also out (paternity leave, novasports.gr 30 Nov) and Kalaitzakis still not training, so more frontcourt minutes at Besiktas. 8.0 -> 9.0. 4 Dec: no source confirms Lessort missed time (son born 30 Nov, not on the R15 injury list); Kalaitzakis travelled to Besiktas but doubtful; Mitoglou still out. 9.0 -> 7.5 for the derby v Olympiacos. 8 Dec: season-high 24 pts (4/4 threes) in 21' at Mykonos in the GBL on 6 Dec (eurohoops.net/el); Mitoglou still out for the derby, Mantzoukas not 100%, Juancho over a flu and available (athletiko.gr, tanea.gr). 7.5 -> 8.0. 10 Dec: Mitoglou confirmed out 2-3 weeks (groin/hamstring), Mantzoukas uncertain (eurofantasyhoops, athletiko.gr). Kept at 8.0. 11 Dec: Mitoglou (2-3 weeks) and Mantzoukas still out for the derby (eurohoops R16 injury report). Extended to R18 at 7.5. 12 Dec: only 6.8' (2 PIR) in the derby despite Mitoglou and Mantzoukas being out; Obradovic went to Bonga/Yabusele/Hernangomez. 7.5 -> 5.0."
   },
   "Alberto Abalde": {
    "club": "MAD",
@@ -48,15 +48,31 @@
   "Collin Malcolm": {
    "club": "IST",
    "pos": "Forward",
-   "status": "doubtful",
-   "pir": 5.0,
-   "until_round": 17,
-   "why": "11 Dec: hurt in the 3rd quarter v Fenerbahce in R16 and did not return (eurohoops roundup). No diagnosis yet."
+   "status": "out",
+   "pir": 0,
+   "until_round": 20,
+   "why": "11 Dec: hurt in the 3rd quarter v Fenerbahce in R16 and did not return (eurohoops roundup). No diagnosis yet. 11 Dec: right hamstring tear, out 4-6 weeks (eurohoops.net 2047912)."
   },
   "Kevin Punter": {
    "status": "out",
    "until_round": 18,
    "why": "11 Dec: ankle, out until the end of December (eurohoops Brizuela/Barça update)."
+  },
+  "Sasha Vezenkov": {
+   "club": "OLY",
+   "pos": "Forward",
+   "status": "doubtful",
+   "pir": 6.0,
+   "until_round": 17,
+   "why": "12 Dec: late muscle spasm (hamstring/biceps femoris per Greek press; 'bicep' per eurohoops) ruled him out of the R16 derby; MRI on 11 Dec, results due 12 Dec, absence length unknown (Bartzokas, in.gr/onsports.gr). Site lists him absent at Paris in R17. 6.0 = roughly a 1-in-3 chance he plays limited minutes."
+  },
+  "Ante Zizic": {
+   "club": "BES",
+   "pos": "Center",
+   "status": "doubtful",
+   "pir": 3.0,
+   "until_round": 17,
+   "why": "12 Dec: hurt 4.5 minutes into the R16 loss at Dubai and did not return; Alimpijevic says Besiktas are without their first and second centres (sportando 11 Dec). No diagnosis yet."
   }
  }
 }

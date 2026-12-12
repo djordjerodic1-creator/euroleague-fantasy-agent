@@ -1,0 +1,373 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-12 09:35 UTC",
+ "round": 17,
+ "budget": {
+  "total": 115.5,
+  "bank": 0.1
+ },
+ "window": "R17 (Tue 15 – Wed 16 Dec, then R18 Thu 17 – Fri 18 with its own 4 trades): 4 trades, locked at Tue 15 Dec 19:00 Athens (Maccabi–Zalgiris). Prices are still the official R16 ones (the R17 price page isn't out yet).",
+ "bottom_line": "Two of your players can't be relied on this round: Vezenkov (muscle injury in the derby, MRI result pending, listed out at Paris) and Brizuela (eye injury). Sell them for Bonga, the Panathinaikos forward who took over the injured bigs' minutes (23 and 23 PIR), and Maledon, Madrid's lead guard at home to Bayern. Upgrade Kamenjas to Perrin and take coach Mumbru (VIR). Captain Maledon on Tuesday, then move the armband to Wright on Wednesday if Maledon is quiet. Chance of 200: about 7% (1 in 14).",
+ "current_fix": "With zero trades: Vezenkov and Brizuela to the bench, Musa and Feliz into the starting five, captain Wright (Besiktas are without their two centres).",
+ "variations": [
+  {
+   "key": "A",
+   "name": "Bonga + Maledon for the injured pair, Perrin, Mumbru (VIR)",
+   "recommended": true,
+   "risk": "Medium",
+   "tagline": "Sell both injuries (Vezenkov, Brizuela), upgrade Kamenjas to Perrin, coach Mumbru, and keep Wright as the Wednesday captain switch.",
+   "trades": [
+    {
+     "out": "Sasha Vezenkov (20.0)",
+     "in": "Isaac Bonga (9.2)",
+     "credits": "+10.8",
+     "why": "Vezenkov is out of the derby with a muscle spasm, MRI pending, listed out at Paris. Bonga has 23 and 23 PIR in his last two (4/4 threes, derby MVP) and is the forward who gained from Mitoglou and Mantzoukas being out; home to Zvezda Wednesday (72%). [dom: GBL 6 Dec @Mykonos, unverified after 2 searches; derby: eurohoops.net]"
+    },
+    {
+     "out": "Dario Brizuela (6.6)",
+     "in": "Theo Maledon (13.4)",
+     "credits": "−6.8",
+     "why": "Brizuela's cornea injury: out at Partizan, doubtful for Sunday. Maledon played through his hamstring at Paris (20 PIR); Madrid host Bayern at ~83%. [R16 return: elcorreogallego.es; dom: ACB 8 Dec not yet back]"
+    },
+    {
+     "out": "Kenan Kamenjas (6.7)",
+     "in": "Zacharie Perrin (9.1)",
+     "credits": "−2.4",
+     "why": "Starter (20, 23, 32 PIR) for back-up (13–16 minutes). [dom: ACB 8 Dec v Obradoiro 14 pts 6 reb 5 ast, live.acb.com]"
+    },
+    {
+     "out": "Coach Banchi (MIL) (4.8)",
+     "in": "Coach Mumbru (VIR) (4.3)",
+     "credits": "+0.5",
+     "why": "Virtus at home to a 4-12 ASVEL without Pons, Crowder and Mills (~68% at the bookmakers) beats Milan as underdogs at Besiktas."
+    }
+   ],
+   "bank_after": 2.2,
+   "formation": "3-1-1",
+   "starters": [
+    "Elijah Bryant",
+    "Theo Maledon",
+    "Dzanan Musa",
+    "Azuolas Tubelis",
+    "Moses Wright"
+   ],
+   "sixth": "Zacharie Perrin",
+   "bench": [
+    "Isaac Bonga",
+    "Andres Feliz",
+    "Nikolaos Rogkavopoulos",
+    "Leopold Cavaliere"
+   ],
+   "coach": "Virtus Bologna",
+   "captain": "Theo Maledon",
+   "vice": "Moses Wright",
+   "captain_note": "Maledon at home to Bayern (Madrid ~83%) is the Tuesday captain; Madrid's lead guard with Feliz pushed down. If he's quiet, the armband goes to Wright at Besiktas, who have no centres left.",
+   "captain_plan": "Captain Maledon (Tue 21:45). If he's under ~24 PIR at full time, move the armband to Wright before Wednesday's 19:00 tip-off.",
+   "reasoning": [
+    "Coach lens: Panathinaikos have used Bonga and Yabusele at the 4 while Mitoglou and Mantzoukas are out, not Rogkavopoulos (7 minutes). Bonga is the cheap way into that role, and the 10.8 credits saved pay for Maledon.",
+    "Turn shape: Tuesday Bryant, Maledon, Musa, Tubelis start (plus Feliz and Cavaliere on the bench); Wednesday has Wright, Perrin (6th) and Bonga and Rogkavopoulos on the bench to replace a quiet Tuesday starter.",
+    "Wright stays the Wednesday armband switch: Besiktas have no first or second centre (Gabriel ACL, Žižić hurt at Dubai).",
+    "Bryant starts but isn't captain: Hapoel at Fenerbahçe (site 31%) and the club still hasn't settled the owner's 'two groups' row.",
+    "Cheap upside watch: Bonga isn't on the list (9.2 is just over the line) but he's the role jump that matters; Procida doesn't fit the budget with Maledon."
+   ],
+   "cancel_if": [
+    "If Olympiacos clear Vezenkov after the MRI and he plays Sunday v PAOK: keep him, and do Brizuela → Devon Hall (MIL, 8.8), Kamenjas → Perrin and Banchi → Mumbru, then Cavaliere → Procida (MAD, 5.3) if the bank allows.",
+    "If Panathinaikos say Mitoglou is back for Wednesday: Bonga's minutes drop; buy Sedekerskis (BAS, 9.8) instead.",
+    "If the R17 prices leave the bank below 0: Fournier (OLY, 11.2) instead of Maledon."
+   ]
+  },
+  {
+   "key": "B",
+   "name": "Big-favourite coach Martinez (MAD), Hall for Brizuela",
+   "recommended": false,
+   "risk": "Low",
+   "tagline": "Same Vezenkov and Kamenjas fixes; the money goes on Madrid's coach at home to Bayern instead of Maledon.",
+   "trades": [
+    {
+     "out": "Sasha Vezenkov (20.0)",
+     "in": "Isaac Bonga (9.2)",
+     "credits": "+10.8",
+     "why": "Injury doubt out, the in-form Panathinaikos forward in. [derby 23 PIR, eurohoops.net]"
+    },
+    {
+     "out": "Dario Brizuela (6.6)",
+     "in": "Devon Hall (8.8)",
+     "credits": "−2.2",
+     "why": "Hall's minutes are up from 23 to 31 with Gudurić hurt (19 PIR v Bayern). [dom: unverified after 2 searches]"
+    },
+    {
+     "out": "Kenan Kamenjas (6.7)",
+     "in": "Zacharie Perrin (9.1)",
+     "credits": "−2.4",
+     "why": "Starter for back-up. [dom: ACB 8 Dec v Obradoiro 14 pts, live.acb.com]"
+    },
+    {
+     "out": "Coach Banchi (MIL) (4.8)",
+     "in": "Coach Martinez (MAD) (9.2)",
+     "credits": "−4.4",
+     "why": "Madrid ~83% at home to Bayern: the round's best coach expectation (~14)."
+    }
+   ],
+   "bank_after": 1.9,
+   "formation": "3-1-1",
+   "starters": [
+    "Elijah Bryant",
+    "Andres Feliz",
+    "Dzanan Musa",
+    "Azuolas Tubelis",
+    "Moses Wright"
+   ],
+   "sixth": "Zacharie Perrin",
+   "bench": [
+    "Isaac Bonga",
+    "Devon Hall",
+    "Nikolaos Rogkavopoulos",
+    "Leopold Cavaliere"
+   ],
+   "coach": "Real Madrid",
+   "captain": "Elijah Bryant",
+   "vice": "Moses Wright",
+   "captain_note": "Bryant on Tuesday only because he's the best early option here; the real plan is to switch to Wright on Wednesday unless Bryant goes big.",
+   "captain_plan": "Captain Bryant (Tue 21:15). If he's under ~26 PIR, move the armband to Wright before Wednesday's 19:00 tip-off.",
+   "reasoning": [
+    "Coach points are the steadiest points: Martinez ~14 expected vs ~8 for Mumbru.",
+    "Feliz plus coach Martinez gives Madrid correlation without paying for Maledon.",
+    "Hall and Wright are a Milan pair on Wednesday: both late bench/active options.",
+    "Lower ceiling than A (no Maledon), which is why it's the safer, not the better, plan.",
+    "Cheap upside watch: Devon Hall."
+   ],
+   "cancel_if": [
+    "If Vezenkov is cleared: A's fallback applies.",
+    "If Madrid list Tavares or Maledon out on Monday: coach Mumbru instead."
+   ]
+  },
+  {
+   "key": "C",
+   "name": "Wright captain + Banchi kept: Bonga, Maledon, Procida",
+   "recommended": false,
+   "risk": "High",
+   "tagline": "A's Bonga and Maledon, but keep coach Banchi with Wright as captain from the start (a Milan win at a Besiktas side with no centres pays twice), and spend the coach trade on Procida.",
+   "trades": [
+    {
+     "out": "Sasha Vezenkov (20.0)",
+     "in": "Isaac Bonga (9.2)",
+     "credits": "+10.8",
+     "why": "Vezenkov is out of the derby with a muscle spasm, MRI pending, listed out at Paris. Bonga has 23 and 23 PIR in his last two (4/4 threes, derby MVP) and is the forward who gained from Mitoglou and Mantzoukas being out; home to Zvezda Wednesday (72%). [dom: GBL 6 Dec @Mykonos, unverified after 2 searches; derby: eurohoops.net]"
+    },
+    {
+     "out": "Dario Brizuela (6.6)",
+     "in": "Theo Maledon (13.4)",
+     "credits": "−6.8",
+     "why": "Brizuela's cornea injury: out at Partizan, doubtful for Sunday. Maledon played through his hamstring at Paris (20 PIR); Madrid host Bayern at ~83%. [R16 return: elcorreogallego.es; dom: ACB 8 Dec not yet back]"
+    },
+    {
+     "out": "Kenan Kamenjas (6.7)",
+     "in": "Zacharie Perrin (9.1)",
+     "credits": "−2.4",
+     "why": "Starter for back-up. [dom: ACB 8 Dec v Obradoiro 14 pts, live.acb.com]"
+    },
+    {
+     "out": "Leopold Cavaliere (4.1)",
+     "in": "Gabriele Procida (5.3)",
+     "credits": "−1.2",
+     "why": "Paris's 6-minute forward out, Madrid's starting wing in (22 PIR at Paris) while Abalde is out. [dom: ACB 8 Dec @Coruña started, 4 pts, realmadrid.com]"
+    }
+   ],
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Elijah Bryant",
+    "Theo Maledon",
+    "Dzanan Musa",
+    "Azuolas Tubelis",
+    "Moses Wright"
+   ],
+   "sixth": "Zacharie Perrin",
+   "bench": [
+    "Isaac Bonga",
+    "Andres Feliz",
+    "Gabriele Procida",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "coach": "Olimpia Milano",
+   "captain": "Moses Wright",
+   "vice": "Theo Maledon",
+   "captain_note": "Wright from the start: 31.7 PIR over his last 3 and no centres opposite him.",
+   "captain_plan": "Captain Wright (Wed 19:00) and keep it there whatever happens on Tuesday.",
+   "reasoning": [
+    "Correlation is the moonshot: Wright ×2 and coach Banchi (+20 if Milan win big) both pay if Milan (5 straight wins) beat an injury-hit Besiktas.",
+    "Procida for Cavaliere adds a second Madrid starter v Bayern (cheap upside watch: Abalde out).",
+    "Turn shape: Tuesday Bryant, Maledon, Musa, Tubelis start; Bonga and Rogkavopoulos are the Wednesday cover.",
+    "The risk: Milan lose (site 41%) and both the armband and the coach miss together."
+   ],
+   "cancel_if": [
+    "If Wright appears on Milan's injury report: switch to A.",
+    "If Vezenkov is cleared: A's fallback applies."
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "high",
+   "text": "Since yesterday: Vezenkov was ruled out of the derby a few hours before tip-off (late muscle spasm; Greek press say hamstring, eurohoops says bicep). He had an MRI on Thursday night; Bartzokas said the result comes today and he doesn't know how long he'll be out (in.gr, onsports.gr). The site lists him out at Paris. All three plans sell him; A's cancel_if has the fallback if he's cleared."
+  },
+  {
+   "level": "high",
+   "text": "Besiktas lost centre Ante Žižić 4 minutes into the Dubai game (no diagnosis). With Gabriel (ACL) out, Alimpijevic says they have no first or second centre for Milan on Wednesday. That's the reason Wright is the backup captain in A and the captain in C."
+  },
+  {
+   "level": "",
+   "text": "Brizuela: still no return date for the eye injury (doubtful for Sunday's ACB game). All three plans sell him."
+  },
+  {
+   "level": "",
+   "text": "Team: no inbox update and R17 hasn't started, so team.json is unchanged (10 Dec Variation A: bank 0.1). The R17 deadline is Tuesday 19:00 Athens."
+  },
+  {
+   "level": "",
+   "text": "Prices are still the official R16 ones (the R17 price page isn't published; R16 rises and falls land before Tuesday). A keeps 1.4 in the bank as a buffer. app_prices.json is from R16: re-import once the R17 prices are out."
+  },
+  {
+   "level": "",
+   "text": "Betting lines: no ODDS_API_KEY. One bookmaker check: Virtus v ASVEL about 1.46 (~68%), in line with the site's 68%. No Madrid–Bayern line posted yet; earlier meetings were Madrid −10."
+  },
+  {
+   "level": "",
+   "text": "Zalgiris coach Masiulis resigned (interim Šernius) before Tuesday at Maccabi: watch Tubelis's minutes. Collin Malcolm (Efes) is out 4–6 weeks."
+  }
+ ],
+ "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Olympiacos",
+   "text": "Vezenkov missed the derby (83-76 loss) with a late muscle spasm; MRI result due 12 Dec. Milutinov asked to come off himself because of the pace; Hall and Jones played the 5.",
+   "impact": "Sell Vezenkov for R17. Fournier (21 pts) and Ndiaye (18 PIR, cheap upside watch) carry more of the load at Paris.",
+   "source": "https://www.eurohoops.net/en/euroleague/2047950/sasha-vezenkov-out-olympiacos-at-panathinaikos-euroleague/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Zalgiris",
+   "text": "Head coach Tomas Masiulis resigned on 11 Dec ('personal decision') after the home loss to Baskonia; assistant Mantas Šernius is interim.",
+   "impact": "Short term, a new voice often means a tighter rotation around the best players: good for Tubelis, a risk for bench wings like Grigonis. Coach Masiulis (ZAL) is no longer a pick.",
+   "source": "https://www.eurohoops.net/en/euroleague/2047864/tomas-masiulis-resigns-zalgiris-euroleague/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Besiktas",
+   "text": "Žižić hurt 4 minutes into the 103-82 loss at Dubai; Alimpijevic: 'we lose at least one player a game', no first or second centre.",
+   "impact": "Wright's best matchup of the season on Wednesday. Coach Alimpijevic (BES) is a fade.",
+   "source": "https://sportando.basketball/besiktas-alimpijevic-dopo-il-ko-con-dubai-perdiamo-almeno-un-giocatore-a-partita/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Anadolu Efes",
+   "text": "Collin Malcolm has a right hamstring tear: out 4–6 weeks. Mike James and Osmani are also out.",
+   "impact": "Don't buy Malcolm. Saric and Loyd get more shots v Partizan; coach Laso (IST) weaker.",
+   "source": "https://www.eurohoops.net/en/euroleague/2047912/collin-malcolm-injury-update-efes-euroleague/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Panathinaikos",
+   "text": "Nunn was in hospital (illness) two days before the derby and still played 24 minutes (10 pts). Bonga (23 PIR, 4/4 threes) and Yabusele led the win; Mitoglou and Mantzoukas were out.",
+   "impact": "Bonga is the forward who gained from the injuries, not Rogkavopoulos (7 minutes). Obradovic (PAN) is the 2nd-best coach option v Zvezda (72%).",
+   "source": "https://www.eurohoops.net/en/euroleague/2048332/nunn-was-in-hospital-two-days-before-greek-derby-win/"
+  },
+  {
+   "kind": "rumour",
+   "team": "Virtus Bologna",
+   "text": "Greek reports say Panathinaikos want Aliou Diarra by 29 Dec; Virtus say there's no official offer, but a ~€1m buyout could change that.",
+   "impact": "Don't build the window squad around Diarra until this settles; a move would make him a Panathinaikos rotation big.",
+   "source": "https://sportando.basketball/virtus-bologna-nessuna-offerta-ufficiale-dal-panathinaikos-per-aliou-diarra-ma-occhio-ad-un-buyout-importante/"
+  },
+  {
+   "kind": "report",
+   "team": "Hapoel Tel Aviv",
+   "text": "The owner's 'Team Elijah / Team Vasa' remarks and reports that the club is weighing Bryant's exit are still unresolved; Itoudis says Bryant 'has a contract'.",
+   "impact": "Bryant (Team 2) is a role risk; don't captain him at Fenerbahçe.",
+   "source": "https://basketnews.com/news-260658-hapoel-owner-addresses-reported-micic-itoudis-clash-sends-warning-to-elijah-bryant.html"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Barcelona",
+   "text": "Partizan beat Barça 83-76 (5th straight Barça loss). Brizuela (cornea) is doubtful for Sunday at Burgos; Punter out to the end of December; Nebo out for months.",
+   "impact": "Robinson (17 PIR) keeps the ball; Nunez didn't play. Sekulic (BAR) is no coach pick at Baskonia.",
+   "source": "https://www.solobasket.com/euroliga/brizuela-baja-partizan-barca-sekulic-herido"
+  }
+ ],
+ "players": [
+  {
+   "name": "Elijah Bryant",
+   "verdict": "KEEP",
+   "read": "14 PIR in 17' of the 29-point rout of ASVEL. Hapoel's owner still talks of 'Team Elijah and Team Vasa' and reports say the club is weighing his exit; Itoudis says he 'has a contract'. At Fenerbahçe on Tuesday (Hapoel ~31%): start him, don't captain him. Model 16.1, fair. Gut: wary of the noise. [dom: Israeli league ~5 Dec v Ness Ziona 15 pts 10 reb, eurohoops.net/tr]"
+  },
+  {
+   "name": "Sasha Vezenkov",
+   "verdict": "SELL",
+   "read": "Ruled out of the derby a few hours before tip-off with a muscle spasm; MRI result due today, length of absence unknown (Bartzokas). Site lists him out at Paris. Even if he's cleared, a muscle injury with a Tuesday–Thursday double ahead is a minutes risk. Sell now and rebuy in the window if he's fine. Conviction: medium (cancel_if covers a clean MRI). [dom: GBL 6 Dec @Doxa Lefkadas 33' 27 pts, PIR 27, esake.gr]"
+  },
+  {
+   "name": "Azuolas Tubelis",
+   "verdict": "KEEP",
+   "read": "19 PIR (16 pts 10 reb) in the home loss to Baskonia. Masiulis resigned on Friday; interim Šernius is likely to lean on his best players, and Tubelis is one. Tuesday at Maccabi (Zalgiris ~60%). Model 14.3, a steady 15–20. [dom: LKL 6 Dec v Rytas 24' 19 pts, lkl.lt]"
+  },
+  {
+   "name": "Moses Wright",
+   "verdict": "KEEP",
+   "read": "35 PIR v Bayern (20 pts, 5 blocks), 31.7 over his last 3. Besiktas now have no first or second centre (Gabriel ACL, Žižić hurt at Dubai). Model 17.8; I'd say 22–25. Gut: keep, high conviction, and he's the Wednesday captain switch (C captains him outright). [dom: LBA 6 Dec v Scafati DNP (rest), eurohoops.net]"
+  },
+  {
+   "name": "Kenan Kamenjas",
+   "verdict": "SELL",
+   "read": "Started at Kaunas but played 13' (11 PIR) while Perrin had 32. Faried is back in training and could return v Barça, which would push him to 4th centre. The upside-watch flag (Faried out) is the wrong read: Perrin owns that role. Upgrade to Perrin. [dom: ACB 8 Dec v Obradoiro 16' 3 pts 6 reb, PIR 6, acb.com]"
+  },
+  {
+   "name": "Andres Feliz",
+   "verdict": "WATCH",
+   "read": "−3 PIR at Paris the night Maledon came back; now the backup guard. Bench in A (Maledon is the Tuesday captain). First out in the window. [dom: ACB 8 Dec @Coruña 18' 11 pts 6 reb, PIR 7, acb.com]"
+  },
+  {
+   "name": "Nikolaos Rogkavopoulos",
+   "verdict": "KEEP",
+   "read": "Only 6.8' (2 PIR) in the derby, even with Mitoglou and Mantzoukas out: Obradovic went to Bonga and Yabusele. The domestic 24-pointer didn't carry over. Override cut from 7.5 to 5.0. A cheap Wednesday bench body, nothing more. [dom: GBL 6 Dec @Mykonos 21' 24 pts, allstarbasket.gr]"
+  },
+  {
+   "name": "Dzanan Musa",
+   "verdict": "KEEP",
+   "read": "12 PIR (15 pts) in 17' as Dubai beat Besiktas by 21; managed minutes (about 19) since his injury. At Valencia on Tuesday in the round's highest projected total (~179). Starts as a Tuesday guard; Bonga replaces him if he's under ~11. Model 11.1, fair. [dom: ABA round 10 @Spartak 16' 12 pts val 11, sportsport.ba, date unverified]"
+  },
+  {
+   "name": "Dario Brizuela",
+   "verdict": "SELL",
+   "read": "Corneal eye injury from the Lleida game: out at Partizan, doubtful for Sunday at Burgos, no timeline (solobasket.com). Sell. [dom: ACB 8 Dec v Lleida 9 pts, left at half-time, infobae.com]"
+  },
+  {
+   "name": "Leopold Cavaliere",
+   "verdict": "WATCH",
+   "read": "1 PIR in 6' v Madrid; Paris's fringe forward at 4.1. A bench filler; C upgrades him to Procida, and he goes in the window. [dom: unverified after 2 searches]"
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Gabriele Procida (MAD, 5.3)",
+   "why": "22 PIR at Paris, starting while Abalde is out. The fallback for Davidovac if Vezenkov is cleared."
+  },
+  {
+   "name": "Mbaye Ndiaye (OLY, 8.0)",
+   "why": "Minutes 14 → 29 in the derby (18 PIR) with Vezenkov out. A cheap forward for R18 (home to Partizan) if Vezenkov misses more time."
+  },
+  {
+   "name": "Devon Hall (MIL, 8.8)",
+   "why": "Minutes up from 23 to 31, 19 PIR v Bayern, and Gudurić is out. The guard option in B; buy in R18 if Milan look good on Wednesday."
+  },
+  {
+   "name": "Carlik Jones (PAR, 16.0)",
+   "why": "27–30 PIR in each of his last five (20 pts 8 reb 8 ast v Barça). Too expensive this round; the window rebuild buys him."
+  },
+  {
+   "name": "Nigel Hayes-Davis (PAN, 12.5)",
+   "why": "The optimiser's pick for Vezenkov (30 minutes a game), but 0 PIR in the derby. Buy only if Bonga's minutes drop when Mitoglou returns."
+  }
+ ],
+ "review": "Scorecard R16: your team 125.6 (10 Dec Variation A as applied). Captain Bryant 14 PIR in 17 minutes of a blowout, while Wright, on your bench of actives, scored 35: the armband on Wright would have been ~160. That was my captain call and it was wrong. Vezenkov's late scratch cost a full slot, and Feliz scored −3 the night Maledon returned. My 10 Dec plans: A 125.6 (predicted 160), B 190.8 (Wright captain, Perrin and Carlik Jones), C 120.5. B was the plan to play. What I changed: Wright is now the armband switch in A and the captain in C, and I'm overruling the model on role changes (Bonga over Hayes-Davis, Perrin over Kamenjas). Projections R16: our miss 5.66 vs the site's 5.62. Research: shared with the main team (33 searches in total, 13 pages read; 2 of them on Bonga); new to Team 2: Bryant, Musa, Brizuela, Bonga; 2 players unverified (Cavaliere, Bonga domestic).",
+ "window_plan": "The rebuild model (about 11% a round vs ~4% now) keeps Wright and Vezenkov and buys Carlik Jones, Justin Robinson, Maledon, Perrin, Procida, Sleva and Fodzo Dada with coach Navarro (RED). A already buys Maledon and Perrin, so those are window-proof. I'd decide on Vezenkov after the MRI (if he's fit, rebuy him in the window) and wait on Robinson (Punter returns in January). Bryant should go in the window whatever happens at Hapoel: his role is too noisy for 17.5 credits."
+}

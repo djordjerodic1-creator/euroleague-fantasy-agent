@@ -1973,6 +1973,475 @@
      }
     ]
    }
+  },
+  "16": {
+   "round": 16,
+   "report_date": "2026-12-10",
+   "variations": [
+    {
+     "total": 135.6,
+     "coach_pts": 20,
+     "players": [
+      {
+       "name": "Elijah Bryant",
+       "pir": 14,
+       "mult": 2.0,
+       "pts": 30.8
+      },
+      {
+       "name": "Nadir Hifi",
+       "pir": 19,
+       "mult": 1.0,
+       "pts": 20.9
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": null,
+       "mult": 1.0,
+       "pts": 0.0
+      },
+      {
+       "name": "Zacharie Perrin",
+       "pir": 32,
+       "mult": 1.0,
+       "pts": 35.2
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 11,
+       "mult": 1.0,
+       "pts": 12.1
+      },
+      {
+       "name": "Marko Guduric",
+       "pir": 2,
+       "mult": 1.0,
+       "pts": 2.2
+      },
+      {
+       "name": "Scottie Wilbekin",
+       "pir": 15,
+       "mult": 0.5,
+       "pts": 7.5
+      },
+      {
+       "name": "Joel Parra",
+       "pir": 6,
+       "mult": 0.5,
+       "pts": 3.0
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 2,
+       "mult": 0.5,
+       "pts": 1.1
+      },
+      {
+       "name": "Dejan Davidovac",
+       "pir": 5,
+       "mult": 0.5,
+       "pts": 2.8
+      }
+     ],
+     "captain": "Elijah Bryant",
+     "captain_pir": 14,
+     "best_captain": "Zacharie Perrin",
+     "best_captain_pir": 32,
+     "key": "A",
+     "name": "Banchi + Bryant captain, Perrin, Parra (keeps your 2-per-game rule)",
+     "recommended": true,
+     "pred_mean": 153.0,
+     "pred_p90": 190.8,
+     "pred_p_target": 0.058
+    },
+    {
+     "total": 158.7,
+     "coach_pts": 20,
+     "players": [
+      {
+       "name": "Nadir Hifi",
+       "pir": 19,
+       "mult": 2.0,
+       "pts": 41.8
+      },
+      {
+       "name": "Carlik Jones",
+       "pir": 30,
+       "mult": 1.0,
+       "pts": 33.0
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": null,
+       "mult": 1.0,
+       "pts": 0.0
+      },
+      {
+       "name": "Zacharie Perrin",
+       "pir": 32,
+       "mult": 1.0,
+       "pts": 35.2
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 11,
+       "mult": 1.0,
+       "pts": 12.1
+      },
+      {
+       "name": "Marko Guduric",
+       "pir": 2,
+       "mult": 1.0,
+       "pts": 2.2
+      },
+      {
+       "name": "Scottie Wilbekin",
+       "pir": 15,
+       "mult": 0.5,
+       "pts": 7.5
+      },
+      {
+       "name": "Joel Parra",
+       "pir": 6,
+       "mult": 0.5,
+       "pts": 3.0
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 2,
+       "mult": 0.5,
+       "pts": 1.1
+      },
+      {
+       "name": "Dejan Davidovac",
+       "pir": 5,
+       "mult": 0.5,
+       "pts": 2.8
+      }
+     ],
+     "captain": "Nadir Hifi",
+     "captain_pir": 19,
+     "best_captain": "Zacharie Perrin",
+     "best_captain_pir": 32,
+     "key": "B",
+     "name": "Banchi + Carlik Jones, Hifi captain (no Bryant risk)",
+     "recommended": false,
+     "pred_mean": 149.7,
+     "pred_p90": 187.1,
+     "pred_p_target": 0.042
+    },
+    {
+     "total": 151.7,
+     "coach_pts": 20,
+     "players": [
+      {
+       "name": "Elijah Bryant",
+       "pir": 14,
+       "mult": 2.0,
+       "pts": 30.8
+      },
+      {
+       "name": "Carlik Jones",
+       "pir": 30,
+       "mult": 1.0,
+       "pts": 33.0
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": null,
+       "mult": 1.0,
+       "pts": 0.0
+      },
+      {
+       "name": "Zacharie Perrin",
+       "pir": 32,
+       "mult": 1.0,
+       "pts": 35.2
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 11,
+       "mult": 1.0,
+       "pts": 12.1
+      },
+      {
+       "name": "Marko Guduric",
+       "pir": 2,
+       "mult": 1.0,
+       "pts": 2.2
+      },
+      {
+       "name": "Scottie Wilbekin",
+       "pir": 15,
+       "mult": 0.5,
+       "pts": 7.5
+      },
+      {
+       "name": "Tyson Ward",
+       "pir": 14,
+       "mult": 0.5,
+       "pts": 7.0
+      },
+      {
+       "name": "Dejan Davidovac",
+       "pir": 5,
+       "mult": 0.5,
+       "pts": 2.8
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 2,
+       "mult": 0.5,
+       "pts": 1.1
+      }
+     ],
+     "captain": "Elijah Bryant",
+     "captain_pir": 14,
+     "best_captain": "Zacharie Perrin",
+     "best_captain_pir": 32,
+     "key": "C",
+     "name": "Moonshot: Bryant + Carlik Jones, sell Hifi",
+     "recommended": false,
+     "pred_mean": 152.9,
+     "pred_p90": 191.1,
+     "pred_p_target": 0.057
+    }
+   ],
+   "team": {
+    "total": 145.6,
+    "coach_pts": 20,
+    "players": [
+     {
+      "name": "Nadir Hifi",
+      "pir": 19,
+      "mult": 1.0,
+      "pts": 20.9
+     },
+     {
+      "name": "Andres Feliz",
+      "pir": -3,
+      "mult": 1.0,
+      "pts": -3.0
+     },
+     {
+      "name": "Marius Grigonis",
+      "pir": 5,
+      "mult": 1.0,
+      "pts": 5.0
+     },
+     {
+      "name": "Moses Wright",
+      "pir": 35,
+      "mult": 2.0,
+      "pts": 77.0
+     },
+     {
+      "name": "Kenan Kamenjas",
+      "pir": 11,
+      "mult": 1.0,
+      "pts": 12.1
+     },
+     {
+      "name": "Marko Guduric",
+      "pir": 2,
+      "mult": 1.0,
+      "pts": 2.2
+     },
+     {
+      "name": "Scottie Wilbekin",
+      "pir": 15,
+      "mult": 0.5,
+      "pts": 7.5
+     },
+     {
+      "name": "Sasha Vezenkov",
+      "pir": null,
+      "mult": 0.5,
+      "pts": 0.0
+     },
+     {
+      "name": "Nikolaos Rogkavopoulos",
+      "pir": 2,
+      "mult": 0.5,
+      "pts": 1.1
+     },
+     {
+      "name": "Dejan Davidovac",
+      "pir": 5,
+      "mult": 0.5,
+      "pts": 2.8
+     }
+    ],
+    "captain": "Moses Wright",
+    "captain_pir": 35,
+    "best_captain": "Moses Wright",
+    "best_captain_pir": 35,
+    "source": "user (screenshot)"
+   },
+   "projections": {
+    "n": 220,
+    "bias": 0.6,
+    "mae": 5.66,
+    "inside_p10_p90": 0.75,
+    "below_p10": 32,
+    "above_p90": 23,
+    "by_tier": {
+     "15+": {
+      "n": 9,
+      "bias": 4.12
+     },
+     "8-15": {
+      "n": 101,
+      "bias": 0.02
+     },
+     "<8": {
+      "n": 110,
+      "bias": 0.84
+     }
+    },
+    "site_mae": 5.62,
+    "site_n": 220,
+    "minutes_mae": 4.2,
+    "minutes_bias": -0.3,
+    "by_pos": {
+     "Guard": {
+      "n": 94,
+      "bias": -0.4
+     },
+     "Center": {
+      "n": 51,
+      "bias": 1.4
+     },
+     "Forward": {
+      "n": 75,
+      "bias": 1.29
+     }
+    },
+    "upside_misses": [
+     {
+      "name": "Yam Madar",
+      "t": "TEL",
+      "price": 10.6,
+      "owned": null,
+      "proj": 9.1,
+      "pir": 28,
+      "min": 30.5,
+      "kind": "upside"
+     },
+     {
+      "name": "Chima Moneke",
+      "t": "RED",
+      "price": 14.2,
+      "owned": null,
+      "proj": 4.5,
+      "pir": 23,
+      "min": 24.4,
+      "kind": "upside"
+     },
+     {
+      "name": "Zacharie Perrin",
+      "t": "BAS",
+      "price": 8.9,
+      "owned": null,
+      "proj": 14.9,
+      "pir": 32,
+      "min": 24.7,
+      "kind": "upside"
+     },
+     {
+      "name": "Moses Wright",
+      "t": "MIL",
+      "price": 15.5,
+      "owned": null,
+      "proj": 18.3,
+      "pir": 35,
+      "min": 27.7,
+      "kind": "upside"
+     },
+     {
+      "name": "Ousmane Diop",
+      "t": "MIL",
+      "price": 5.2,
+      "owned": null,
+      "proj": 6.7,
+      "pir": 23,
+      "min": 14.9,
+      "kind": "upside"
+     },
+     {
+      "name": "Aliou Diarra",
+      "t": "VIR",
+      "price": 12.9,
+      "owned": null,
+      "proj": 3.0,
+      "pir": 19,
+      "min": 20.8,
+      "kind": "upside"
+     },
+     {
+      "name": "Tyson Carter",
+      "t": "RED",
+      "price": 8.2,
+      "owned": null,
+      "proj": 8.3,
+      "pir": 24,
+      "min": 24.2,
+      "kind": "upside"
+     },
+     {
+      "name": "Gabriele Procida",
+      "t": "MAD",
+      "price": 5.2,
+      "owned": null,
+      "proj": 6.3,
+      "pir": 22,
+      "min": 25.4,
+      "kind": "upside"
+     }
+    ],
+    "downside_misses": [
+     {
+      "name": "Andres Feliz",
+      "t": "MAD",
+      "price": 10.0,
+      "owned": null,
+      "proj": 13.2,
+      "pir": -3,
+      "min": 27.9,
+      "kind": "downside"
+     },
+     {
+      "name": "Justinian Jessup",
+      "t": "MUN",
+      "price": 7.7,
+      "owned": null,
+      "proj": 6.8,
+      "pir": -9,
+      "min": 15.6,
+      "kind": "downside"
+     },
+     {
+      "name": "Facundo Campazzo",
+      "t": "MAD",
+      "price": 12.9,
+      "owned": null,
+      "proj": 11.8,
+      "pir": -1,
+      "min": 18.3,
+      "kind": "downside"
+     },
+     {
+      "name": "Nigel Williams-Goss",
+      "t": "ZAL",
+      "price": 8.1,
+      "owned": null,
+      "proj": 0.1,
+      "pir": -6,
+      "min": 11.7,
+      "kind": "downside"
+     }
+    ]
+   }
   }
  }
 }

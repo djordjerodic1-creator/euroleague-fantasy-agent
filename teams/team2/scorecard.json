@@ -1761,6 +1761,475 @@
      }
     ]
    }
+  },
+  "16": {
+   "round": 16,
+   "report_date": "2026-12-10",
+   "variations": [
+    {
+     "total": 125.6,
+     "coach_pts": 20,
+     "players": [
+      {
+       "name": "Elijah Bryant",
+       "pir": 14,
+       "mult": 2.0,
+       "pts": 30.8
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": null,
+       "mult": 1.0,
+       "pts": 0.0
+      },
+      {
+       "name": "Azuolas Tubelis",
+       "pir": 19,
+       "mult": 1.0,
+       "pts": 19.0
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 35,
+       "mult": 1.0,
+       "pts": 38.5
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 11,
+       "mult": 1.0,
+       "pts": 12.1
+      },
+      {
+       "name": "Andres Feliz",
+       "pir": -3,
+       "mult": 1.0,
+       "pts": -3.0
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 2,
+       "mult": 0.5,
+       "pts": 1.1
+      },
+      {
+       "name": "Dzanan Musa",
+       "pir": 12,
+       "mult": 0.5,
+       "pts": 6.6
+      },
+      {
+       "name": "Dario Brizuela",
+       "pir": null,
+       "mult": 0.5,
+       "pts": 0.0
+      },
+      {
+       "name": "Leopold Cavaliere",
+       "pir": 1,
+       "mult": 0.5,
+       "pts": 0.6
+      }
+     ],
+     "captain": "Elijah Bryant",
+     "captain_pir": 14,
+     "best_captain": "Moses Wright",
+     "best_captain_pir": 35,
+     "key": "A",
+     "name": "Banchi + Bryant captain, Feliz, Musa (keeps your 2-per-game rule)",
+     "recommended": true,
+     "pred_mean": 159.6,
+     "pred_p90": 198.3,
+     "pred_p_target": 0.09
+    },
+    {
+     "total": 190.8,
+     "coach_pts": 20,
+     "players": [
+      {
+       "name": "Andres Feliz",
+       "pir": -3,
+       "mult": 1.0,
+       "pts": -3.0
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": null,
+       "mult": 1.0,
+       "pts": 0.0
+      },
+      {
+       "name": "Azuolas Tubelis",
+       "pir": 19,
+       "mult": 1.0,
+       "pts": 19.0
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 35,
+       "mult": 2.0,
+       "pts": 77.0
+      },
+      {
+       "name": "Zacharie Perrin",
+       "pir": 32,
+       "mult": 1.0,
+       "pts": 35.2
+      },
+      {
+       "name": "Carlik Jones",
+       "pir": 30,
+       "mult": 1.0,
+       "pts": 33.0
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 2,
+       "mult": 0.5,
+       "pts": 1.1
+      },
+      {
+       "name": "Evan Fournier",
+       "pir": 16,
+       "mult": 0.5,
+       "pts": 8.0
+      },
+      {
+       "name": "Dario Brizuela",
+       "pir": null,
+       "mult": 0.5,
+       "pts": 0.0
+      },
+      {
+       "name": "Leopold Cavaliere",
+       "pir": 1,
+       "mult": 0.5,
+       "pts": 0.6
+      }
+     ],
+     "captain": "Moses Wright",
+     "captain_pir": 35,
+     "best_captain": "Moses Wright",
+     "best_captain_pir": 35,
+     "key": "B",
+     "name": "Banchi + Carlik Jones, Feliz, Perrin, Wright captain (no Bryant risk)",
+     "recommended": false,
+     "pred_mean": 159.4,
+     "pred_p90": 198.8,
+     "pred_p_target": 0.091
+    },
+    {
+     "total": 120.5,
+     "coach_pts": 20,
+     "players": [
+      {
+       "name": "Elijah Bryant",
+       "pir": 14,
+       "mult": 2.0,
+       "pts": 30.8
+      },
+      {
+       "name": "Vasilije Micic",
+       "pir": null,
+       "mult": 1.0,
+       "pts": 0.0
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": null,
+       "mult": 1.0,
+       "pts": 0.0
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 35,
+       "mult": 1.0,
+       "pts": 38.5
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 11,
+       "mult": 1.0,
+       "pts": 12.1
+      },
+      {
+       "name": "Azuolas Tubelis",
+       "pir": 19,
+       "mult": 1.0,
+       "pts": 19.0
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 2,
+       "mult": 0.5,
+       "pts": 1.1
+      },
+      {
+       "name": "Andres Feliz",
+       "pir": -3,
+       "mult": 0.5,
+       "pts": -1.5
+      },
+      {
+       "name": "Dario Brizuela",
+       "pir": null,
+       "mult": 0.5,
+       "pts": 0.0
+      },
+      {
+       "name": "Leopold Cavaliere",
+       "pir": 1,
+       "mult": 0.5,
+       "pts": 0.6
+      }
+     ],
+     "captain": "Elijah Bryant",
+     "captain_pir": 14,
+     "best_captain": "Moses Wright",
+     "best_captain_pir": 35,
+     "key": "C",
+     "name": "Moonshot: Hapoel stack (Bryant + Micic)",
+     "recommended": false,
+     "pred_mean": 158.7,
+     "pred_p90": 197.3,
+     "pred_p_target": 0.083
+    }
+   ],
+   "team": {
+    "total": 125.6,
+    "coach_pts": 20,
+    "players": [
+     {
+      "name": "Elijah Bryant",
+      "pir": 14,
+      "mult": 2.0,
+      "pts": 30.8
+     },
+     {
+      "name": "Sasha Vezenkov",
+      "pir": null,
+      "mult": 1.0,
+      "pts": 0.0
+     },
+     {
+      "name": "Azuolas Tubelis",
+      "pir": 19,
+      "mult": 1.0,
+      "pts": 19.0
+     },
+     {
+      "name": "Moses Wright",
+      "pir": 35,
+      "mult": 1.0,
+      "pts": 38.5
+     },
+     {
+      "name": "Kenan Kamenjas",
+      "pir": 11,
+      "mult": 1.0,
+      "pts": 12.1
+     },
+     {
+      "name": "Andres Feliz",
+      "pir": -3,
+      "mult": 1.0,
+      "pts": -3.0
+     },
+     {
+      "name": "Nikolaos Rogkavopoulos",
+      "pir": 2,
+      "mult": 0.5,
+      "pts": 1.1
+     },
+     {
+      "name": "Dzanan Musa",
+      "pir": 12,
+      "mult": 0.5,
+      "pts": 6.6
+     },
+     {
+      "name": "Dario Brizuela",
+      "pir": null,
+      "mult": 0.5,
+      "pts": 0.0
+     },
+     {
+      "name": "Leopold Cavaliere",
+      "pir": 1,
+      "mult": 0.5,
+      "pts": 0.6
+     }
+    ],
+    "captain": "Elijah Bryant",
+    "captain_pir": 14,
+    "best_captain": "Moses Wright",
+    "best_captain_pir": 35,
+    "source": "assumed: report 2026-12-10 variation A"
+   },
+   "projections": {
+    "n": 220,
+    "bias": 0.6,
+    "mae": 5.66,
+    "inside_p10_p90": 0.75,
+    "below_p10": 32,
+    "above_p90": 23,
+    "by_tier": {
+     "15+": {
+      "n": 9,
+      "bias": 4.12
+     },
+     "8-15": {
+      "n": 101,
+      "bias": 0.02
+     },
+     "<8": {
+      "n": 110,
+      "bias": 0.84
+     }
+    },
+    "site_mae": 5.62,
+    "site_n": 220,
+    "minutes_mae": 4.2,
+    "minutes_bias": -0.3,
+    "by_pos": {
+     "Guard": {
+      "n": 94,
+      "bias": -0.4
+     },
+     "Center": {
+      "n": 51,
+      "bias": 1.4
+     },
+     "Forward": {
+      "n": 75,
+      "bias": 1.29
+     }
+    },
+    "upside_misses": [
+     {
+      "name": "Yam Madar",
+      "t": "TEL",
+      "price": 10.6,
+      "owned": null,
+      "proj": 9.1,
+      "pir": 28,
+      "min": 30.5,
+      "kind": "upside"
+     },
+     {
+      "name": "Chima Moneke",
+      "t": "RED",
+      "price": 14.2,
+      "owned": null,
+      "proj": 4.5,
+      "pir": 23,
+      "min": 24.4,
+      "kind": "upside"
+     },
+     {
+      "name": "Zacharie Perrin",
+      "t": "BAS",
+      "price": 8.9,
+      "owned": null,
+      "proj": 14.9,
+      "pir": 32,
+      "min": 24.7,
+      "kind": "upside"
+     },
+     {
+      "name": "Moses Wright",
+      "t": "MIL",
+      "price": 15.5,
+      "owned": null,
+      "proj": 18.3,
+      "pir": 35,
+      "min": 27.7,
+      "kind": "upside"
+     },
+     {
+      "name": "Ousmane Diop",
+      "t": "MIL",
+      "price": 5.2,
+      "owned": null,
+      "proj": 6.7,
+      "pir": 23,
+      "min": 14.9,
+      "kind": "upside"
+     },
+     {
+      "name": "Aliou Diarra",
+      "t": "VIR",
+      "price": 12.9,
+      "owned": null,
+      "proj": 3.0,
+      "pir": 19,
+      "min": 20.8,
+      "kind": "upside"
+     },
+     {
+      "name": "Tyson Carter",
+      "t": "RED",
+      "price": 8.2,
+      "owned": null,
+      "proj": 8.3,
+      "pir": 24,
+      "min": 24.2,
+      "kind": "upside"
+     },
+     {
+      "name": "Gabriele Procida",
+      "t": "MAD",
+      "price": 5.2,
+      "owned": null,
+      "proj": 6.3,
+      "pir": 22,
+      "min": 25.4,
+      "kind": "upside"
+     }
+    ],
+    "downside_misses": [
+     {
+      "name": "Andres Feliz",
+      "t": "MAD",
+      "price": 10.0,
+      "owned": null,
+      "proj": 13.2,
+      "pir": -3,
+      "min": 27.9,
+      "kind": "downside"
+     },
+     {
+      "name": "Justinian Jessup",
+      "t": "MUN",
+      "price": 7.7,
+      "owned": null,
+      "proj": 6.8,
+      "pir": -9,
+      "min": 15.6,
+      "kind": "downside"
+     },
+     {
+      "name": "Facundo Campazzo",
+      "t": "MAD",
+      "price": 12.9,
+      "owned": null,
+      "proj": 11.8,
+      "pir": -1,
+      "min": 18.3,
+      "kind": "downside"
+     },
+     {
+      "name": "Nigel Williams-Goss",
+      "t": "ZAL",
+      "price": 8.1,
+      "owned": null,
+      "proj": 0.1,
+      "pir": -6,
+      "min": 11.7,
+      "kind": "downside"
+     }
+    ]
+   }
   }
  }
 }
