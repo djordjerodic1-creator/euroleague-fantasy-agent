@@ -2,41 +2,41 @@
   "_note": "Real squad from the user's screenshot (Round 11, 12 Nov 2026). Maintained by the agent: after each trade deadline it applies Variation A of the latest report unless the user reports otherwise (see PLAYBOOK.md, Team tracking).",
   "round": 17,
   "players": [
-    "Nadir Hifi",
-    "Andres Feliz",
-    "Marko Guduric",
-    "Scottie Wilbekin",
-    "Marius Grigonis",
-    "Sasha Vezenkov",
-    "Nikolaos Rogkavopoulos",
-    "Dejan Davidovac",
     "Moses Wright",
-    "Kenan Kamenjas"
+    "Zacharie Perrin",
+    "Will Clyburn",
+    "Nadir Hifi",
+    "Theo Maledon",
+    "Andres Feliz",
+    "Joel Parra",
+    "Nikolaos Rogkavopoulos",
+    "Scottie Wilbekin",
+    "Dejan Davidovac"
   ],
   "lineup": {
     "starters": [
       "Moses Wright",
-      "Kenan Kamenjas",
-      "Nikolaos Rogkavopoulos",
+      "Zacharie Perrin",
+      "Will Clyburn",
       "Nadir Hifi",
-      "Scottie Wilbekin"
+      "Theo Maledon"
     ],
-    "sixth": "Marius Grigonis",
+    "sixth": "Andres Feliz",
     "bench": [
-      "Andres Feliz",
-      "Sasha Vezenkov",
-      "Marko Guduric",
+      "Joel Parra",
+      "Nikolaos Rogkavopoulos",
+      "Scottie Wilbekin",
       "Dejan Davidovac"
     ]
   },
-  "captain": "Moses Wright",
+  "captain": "Nadir Hifi",
   "coach": "Olimpia Milano",
-  "bank": 1.1,
+  "bank": 0.1,
   "bank_known": true,
   "total_budget": 110.6,
-  "trades_left_this_round": 4,
+  "trades_left_this_round": 0,
   "tracking": {
-    "source": "user screenshot 12 Dec (R17 window, 0/4 trades, 1.1/110.6)",
+    "source": "user screenshot 12 Dec (R17 trades made: Vezenkov->Clyburn, Guduric->Maledon, Kamenjas->Perrin, Grigonis->Parra; coach Banchi kept)",
     "updated": "2026-12-12",
     "last_applied_report": "2026-12-10"
   },
@@ -47,5 +47,22 @@
   },
   "round_scores": {
     "15": 163.4
+  },
+  "round_start": {
+    "round": 17,
+    "players": [
+      "Nadir Hifi",
+      "Andres Feliz",
+      "Marko Guduric",
+      "Scottie Wilbekin",
+      "Marius Grigonis",
+      "Sasha Vezenkov",
+      "Nikolaos Rogkavopoulos",
+      "Dejan Davidovac",
+      "Moses Wright",
+      "Kenan Kamenjas"
+    ],
+    "coach": "Olimpia Milano",
+    "bank": 1.1
   }
 }
