@@ -68,10 +68,13 @@ def season_cases(byp, hist, rounds):
     return cases
 
 
+POS = {}  # person code -> G/F/C from the newest pool (past seasons have no positions in the history files)
+
+
 def run(cases, hist, params):
     pairs = []
     for pool, tests, absent in cases:
-        m = Model(pool, params, hist=hist)
+        m = Model(pool, params, hist=hist, pos=POS)
         for p, nw, rest in tests:
             v, _ = m.project(p, nw[3], nw[4], None, absent=absent.get(p["t"], set()), short_rest=rest)
             if v is not None:
@@ -100,6 +103,7 @@ def main():
     B, hist_all = [], model.load_history()
     if pools:
         cur = json.loads(pools[-1].read_text(encoding="utf-8"))
+        POS.update({str(p.get("c") or "").strip(): str(p["pos"])[0] for p in cur if p.get("pos")})
         byc = defaultdict(list)
         for p in cur:
             for g in p.get("gl") or []:
@@ -109,7 +113,7 @@ def main():
         B = season_cases(byc, hist_all, range(8, last_rd + 1))
         print(f"this season: {pools[-1].parent.name} pool, rounds 8-{last_rd}")
     grid = {"HL_MIN": (4, 8, 15), "HL_RATE": (20, 40, 80), "K_RATE": (30, 100, 300), "TEAMMATES": (0, 1), "REST": (0, 1), "TEAM_HOME": (0, 1),
-            "DEF_K": (50, 150, 400), "H2H_K": (12, 30, 1e9), "PRIOR_GAMES": (2, 4, 8)}
+            "DEF_K": (50, 150, 400), "DEF_POS": (0, 1), "H2H_K": (12, 30, 1e9), "PRIOR_GAMES": (2, 4, 8)}
 
     def line(label, prm):
         a = run(A, hist_old, prm)

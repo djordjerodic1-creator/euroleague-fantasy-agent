@@ -324,6 +324,12 @@ Projections lag role changes; these are the likeliest upside misses. Consider th
 - Clement Frisch (BAS, Forward, 5.0 cr, owned None%): Rodions Kurucs (injured) was playing 22 min at forward · PIR last 2: 1.5 · 0.4 PIR/min → ~8.4 if the role holds
 - Kamar Baldwin (TEL, Guard, 6.2 cr, owned None%): minutes 16 → 23 over the last 2 games; Iffe Lundberg (injured) was playing 23 min at guard · PIR last 2: 5.5 · 0.36 PIR/min → ~8.3 if the role holds
 
+## Defence by position (PIR allowed vs the scorers' own averages; 1.10 = 10% more)
+Team defence x the position factor. Centres and forwards are fairly stable across the season, guards much less. Information only: the backtest found no gain from putting it in the projections.
+- vs centres: most generous ASV 1.14, PRS 1.10, MUN 1.09, BAS 1.06 · toughest OLY 0.88, IST 0.92, ULK 0.94, MAD 0.95
+- vs forwards: most generous ASV 1.12, TEL 1.09, PRS 1.08, BES 1.06 · toughest ULK 0.90, OLY 0.90, PAN 0.95, IST 0.95
+- vs guards: most generous ASV 1.12, PRS 1.09, BES 1.08, TEL 1.07 · toughest ULK 0.90, PAN 0.93, OLY 0.94, PAR 0.94
+
 ## Minutes / role changes flagged by site model
 - CLARK III, JIMMY (TEL) return: 4.4 → 10.4
 - DUNSTON, BRYANT (OLY) return: 1.3 → 4.7

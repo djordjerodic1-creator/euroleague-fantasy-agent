@@ -623,7 +623,7 @@ def main():
     # ----- our projection model (long memory + opponent defence + head-to-head; model.py) replaces most of the
     # site's numbers, which lean on the last few games. Manual overrides still win, so they're applied again after.
     import model
-    model.apply(list(pool.values()))
+    mdl = model.apply(list(pool.values()))
     apply_overrides(pool, target, app)
     for p in pool.values():
         p["score"] = window_score(p, horizon) if p.get("nx") else None
@@ -705,6 +705,9 @@ def main():
         "team": {"players": [p["name"] for p in mine], "unmatched": missing, "coach": coach_code,
                  "captain": team_cfg.get("captain"), "cost": round(cost, 1), "bank": bank, "club_count": club_count},
         "swaps": swaps, "previews": previews, "role_jumps": rj,
+        # opponent x position defence on top of the team factor (model.py _defence_pos; information, not in projections)
+        "def_pos": {t: {ps: round(mdl.defpos_f.get((t, ps), 1.0) * mdl.def_f.get(t, 1.0), 3) for ps in "GFC"}
+                    for t in sorted(mdl.def_f)},
     }
     keep = ("name", "slug", "s", "c", "t", "pos", "price", "status", "owned", "l3", "l5", "l10", "m3", "m10",
             "nx", "nxe", "sig", "p10", "p90", "pwin", "proj_price_change", "price_d3", "season_summary", "g5", "gl", "bio", "since_start", "pirpm", "start", "grade", "rj", "dom", "price_official", "price_src", "override", "model", "nx_site")
@@ -793,6 +796,15 @@ def write_markdown(dg, mine, shortlists, coaches, news_by, inj_txt, pool, news):
     for r in dg.get("role_jumps", []):
         L.append(f"- {r['name']} ({r['t']}, {r['pos']}, {r['price']} cr, owned {r['owned']}%): {'; '.join(r['reasons'])} · "
                  f"PIR last 2: {r['pir_last2']} · {r['pir_per_min']} PIR/min → ~{r['est_pir_if_role_holds']} if the role holds")
+    dp = dg.get("def_pos") or {}
+    if dp:
+        L += ["", "## Defence by position (PIR allowed vs the scorers' own averages; 1.10 = 10% more)",
+              "Team defence x the position factor. Centres and forwards are fairly stable across the season, guards much "
+              "less. Information only: the backtest found no gain from putting it in the projections."]
+        for ps, lab in (("C", "centres"), ("F", "forwards"), ("G", "guards")):
+            o = sorted(dp.items(), key=lambda kv: -kv[1][ps])
+            L.append(f"- vs {lab}: most generous " + ", ".join(f"{t} {v[ps]:.2f}" for t, v in o[:4])
+                     + " · toughest " + ", ".join(f"{t} {v[ps]:.2f}" for t, v in o[-4:][::-1]))
     L += ["", "## Minutes / role changes flagged by site model"]
     for it in news.get("items", []):
         if it.get("kind") in ("minutes_up", "minutes_drop", "return", "transfer", "projection_change"):

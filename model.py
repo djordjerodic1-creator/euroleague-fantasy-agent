@@ -37,7 +37,12 @@ PARAMS = {"HALF_LIFE": 20.0, "SEASON_W": 0.6, "PRIOR_GAMES": 4.0, "DEF_K": 150.0
           # the splits are still shown on player cards as information.
           "MINRATE": 1, "HL_RATE": 40.0, "RATE_SW": 0.7, "K_RATE": 100.0, "HL_MIN": 8.0, "MIN_SW": 0.3,
           "TEAMMATES": 0, "K_TM": 6.0, "TM_MIN_GAMES": 3, "MAX_MIN": 36.0, "TM_KEY_MIN": 0.0,
-          "REST": 0, "TEAM_HOME": 0, "K_HOME": 400.0}
+          "REST": 0, "TEAM_HOME": 0, "K_HOME": 400.0,
+          # position-by-opponent defence (12 Dec 2026): how much more or less an opponent allows to guards,
+          # forwards and centres than its overall defence factor already says. Backtest: no gain on either
+          # sample (MAE 5.698 vs 5.699 last season, 5.798 vs 5.798 this season), so it is off for projections
+          # and shown on player cards as information ("def_pos").
+          "DEF_POS": 0, "DEFPOS_K": 150.0}
 CUR = "CUR"  # season key for this season's games (from the site's logs)
 
 
@@ -62,21 +67,26 @@ def current_rows(p, before_round=None):
 
 
 class Model:
-    def __init__(self, pool, params=None, before_round=None, hist=None):
+    def __init__(self, pool, params=None, before_round=None, hist=None, pos=None):
         """pool: iterable of player dicts with c (person code), t, gl. before_round: use only this season's games
         played before that round (for backtests)."""
         self.P = {**PARAMS, **(params or {})}
         self.hist = hist if hist is not None else load_history()
         self.before = before_round
         self.games, self.code = {}, {}
+        # position (G/F/C) per person code: from the pool, or given (backtests on past seasons)
+        self.pos = dict(pos or {})
         for p in pool:
             code = str(p.get("c") or "").strip()
             self.code[id(p)] = code
+            if p.get("pos") and code not in self.pos:
+                self.pos[code] = str(p["pos"])[0]
             rows = [r for r in self.hist.get(code, [])] + current_rows(p, before_round)
             rows = [r for r in rows if (r[5] or 0) >= self.P["MIN_MIN"]]
             rows.sort(key=lambda r: (-r[0], r[1]))  # oldest season first, then by date
             self.games[id(p)] = rows
         self._defence()
+        self._defence_pos()
         self._home()
         self._team_games(pool)
         self._league_rate()
@@ -122,6 +132,29 @@ class Model:
         for t in num:
             raw = num[t] / den[t] if den[t] > 0 else 1.0
             self.def_f[t] = 1 + (n[t] / (n[t] + k)) * (raw - 1)
+
+    def _defence_pos(self):
+        """Extra factor per (opponent, position) on top of def_f, shrunk with DEFPOS_K weighted games."""
+        num, den, n = defaultdict(float), defaultdict(float), defaultdict(float)
+        codes = {id_: c for id_, c in self.code.items()}
+        for pid, rows in self.games.items():
+            ps = self.pos.get(codes.get(pid))
+            if not ps:
+                continue
+            avgs = self.season_avgs(rows)
+            for r in rows:
+                if r[0] > 1:
+                    continue
+                w = 1.0 if r[0] == 0 else 0.5
+                key = (r[3], ps)
+                num[key] += w * r[6]
+                den[key] += w * avgs[r[0]] * self.def_f.get(r[3], 1.0)
+                n[key] += w
+        k = self.P["DEFPOS_K"]
+        self.defpos_f = {}
+        for key in num:
+            raw = num[key] / den[key] if den[key] > 0 else 1.0
+            self.defpos_f[key] = 1 + (n[key] / (n[key] + k)) * (raw - 1)
 
     def _home(self):
         h, a = [], []
@@ -329,9 +362,12 @@ class Model:
             return None, {}
         f_h2h, n, avg = self.h2h(p, opp)
         d = self.def_f.get(opp, 1.0)
+        dp = self.defpos_f.get((opp, self.pos.get(self.code.get(id(p)), "")), 1.0)
+        if self.P["DEF_POS"]:
+            d *= dp
         r = self.rest_f if (self.P["REST"] and short_rest) else 1.0
         v = base * d * f_h2h * hf * r
-        return v, {**info, "base": round(base, 1), "def": round(d, 3), "h2h": round(f_h2h, 3), "h2h_n": n,
+        return v, {**info, "base": round(base, 1), "def": round(d, 3), "def_pos": round(dp, 3), "h2h": round(f_h2h, 3), "h2h_n": n,
                    "h2h_avg": avg, "home": round(hf, 3), "rest": round(r, 3)}
 
 def apply(pool, log=print):

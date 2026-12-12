@@ -125,6 +125,11 @@ head-to-head x home/away) + ¼ x the site's number:
   capped at ±15%). Mention a strong record when it matters; don't let 2–3 games against a team drive a pick.
 - **Injury/role guard**: when the site projects under half of our number, the site's number is used (it has news
   we don't). Overrides (`overrides.json`) still beat both.
+- **Defence by position** (added 12 Dec, information only): the digest's "Defence by position" section and the
+  player card ("vs centres: x1.08") show how much an opponent gives up to guards, forwards and centres. Split-half
+  check this season: centres 0.65, forwards 0.53, guards 0.23 (guards mostly noise, except Panathinaikos). The
+  backtest found no gain inside the projections (MAE 5.698 vs 5.699 last season, 5.798 vs 5.798 this season), so
+  `DEF_POS` is 0. Use it as a tie-breaker between close picks and for captain choice, mainly for centres.
 - **Tested and switched off** (28 Nov, no gain or worse): teammate in/out minute splits (absences of fringe players are
   confounded with blowouts), short rest (no effect in the data), per-team home edges. Player cards still show the
   splits for key teammates (18+ min), e.g. "Dorsey out: Fournier +3.0 min (6 games)": use them as evidence when a
