@@ -1,5 +1,5 @@
 {
- "budget": 108.0,
+ "budget": 108.3,
  "rounds": [
   19,
   20,
@@ -33,18 +33,18 @@
    "players": [
     "Azuolas Tubelis",
     "Carlik Jones",
-    "Dustin Sleva",
+    "Daniel Hackett",
     "Gabriele Procida",
+    "Jordan Nwora",
     "Justin Robinson",
     "Marc-Owen Fodzo Dada",
     "Moses Wright",
-    "Stefan Joksimovic",
-    "Theo Maledon",
+    "Ognjen Dobric",
     "Zacharie Perrin"
    ],
    "coach": "RED",
-   "cost": 107.4,
-   "bank_after": 0.6,
+   "cost": 108.2,
+   "bank_after": 0.1,
    "sell": [
     "Nadir Hifi",
     "Andres Feliz",
@@ -59,241 +59,17 @@
    "buy": [
     "Azuolas Tubelis",
     "Carlik Jones",
-    "Dustin Sleva",
-    "Gabriele Procida",
-    "Justin Robinson",
-    "Marc-Owen Fodzo Dada",
-    "Stefan Joksimovic",
-    "Theo Maledon",
-    "Zacharie Perrin"
-   ],
-   "coach_change": true,
-   "avg_p_target": 0.067,
-   "avg_mean": 152.9,
-   "rounds": [
-    {
-     "rd": 19,
-     "formation": "2-1-2",
-     "starters": [
-      "Carlik Jones",
-      "Justin Robinson",
-      "Azuolas Tubelis",
-      "Moses Wright",
-      "Zacharie Perrin"
-     ],
-     "sixth": "Theo Maledon",
-     "bench": [
-      "Marc-Owen Fodzo Dada",
-      "Dustin Sleva",
-      "Gabriele Procida",
-      "Stefan Joksimovic"
-     ],
-     "captain": "Moses Wright",
-     "mean": 155.4,
-     "p90": 194.3,
-     "p10": 116.7,
-     "p_target": 0.072
-    },
-    {
-     "rd": 20,
-     "formation": "2-1-2",
-     "starters": [
-      "Carlik Jones",
-      "Theo Maledon",
-      "Azuolas Tubelis",
-      "Zacharie Perrin",
-      "Moses Wright"
-     ],
-     "sixth": "Justin Robinson",
-     "bench": [
-      "Marc-Owen Fodzo Dada",
-      "Gabriele Procida",
-      "Dustin Sleva",
-      "Stefan Joksimovic"
-     ],
-     "captain": "Carlik Jones",
-     "mean": 143.7,
-     "p90": 181.8,
-     "p10": 106.2,
-     "p_target": 0.029
-    },
-    {
-     "rd": 21,
-     "formation": "2-1-2",
-     "starters": [
-      "Carlik Jones",
-      "Justin Robinson",
-      "Azuolas Tubelis",
-      "Moses Wright",
-      "Zacharie Perrin"
-     ],
-     "sixth": "Theo Maledon",
-     "bench": [
-      "Dustin Sleva",
-      "Marc-Owen Fodzo Dada",
-      "Gabriele Procida",
-      "Stefan Joksimovic"
-     ],
-     "captain": "Moses Wright",
-     "mean": 159.5,
-     "p90": 200.1,
-     "p10": 119.5,
-     "p_target": 0.101
-    }
-   ]
-  },
-  {
-   "players": [
-    "Azuolas Tubelis",
-    "Carlik Jones",
-    "Dustin Sleva",
-    "Gabriele Procida",
-    "Justin Robinson",
-    "Marc-Owen Fodzo Dada",
-    "Moses Wright",
-    "Stefan Joksimovic",
-    "Theo Maledon",
-    "Zacharie Perrin"
-   ],
-   "coach": "HTA",
-   "cost": 108.0,
-   "bank_after": 0.0,
-   "sell": [
-    "Nadir Hifi",
-    "Andres Feliz",
-    "Marko Guduric",
-    "Scottie Wilbekin",
-    "Marius Grigonis",
-    "Sasha Vezenkov",
-    "Nikolaos Rogkavopoulos",
-    "Dejan Davidovac",
-    "Kenan Kamenjas"
-   ],
-   "buy": [
-    "Azuolas Tubelis",
-    "Carlik Jones",
-    "Dustin Sleva",
-    "Gabriele Procida",
-    "Justin Robinson",
-    "Marc-Owen Fodzo Dada",
-    "Stefan Joksimovic",
-    "Theo Maledon",
-    "Zacharie Perrin"
-   ],
-   "coach_change": true,
-   "avg_p_target": 0.05,
-   "avg_mean": 151.6,
-   "rounds": [
-    {
-     "rd": 19,
-     "formation": "2-1-2",
-     "starters": [
-      "Carlik Jones",
-      "Justin Robinson",
-      "Azuolas Tubelis",
-      "Moses Wright",
-      "Zacharie Perrin"
-     ],
-     "sixth": "Theo Maledon",
-     "bench": [
-      "Marc-Owen Fodzo Dada",
-      "Dustin Sleva",
-      "Gabriele Procida",
-      "Stefan Joksimovic"
-     ],
-     "captain": "Moses Wright",
-     "mean": 152.2,
-     "p90": 191.4,
-     "p10": 112.9,
-     "p_target": 0.058
-    },
-    {
-     "rd": 20,
-     "formation": "2-1-2",
-     "starters": [
-      "Carlik Jones",
-      "Theo Maledon",
-      "Azuolas Tubelis",
-      "Zacharie Perrin",
-      "Moses Wright"
-     ],
-     "sixth": "Justin Robinson",
-     "bench": [
-      "Marc-Owen Fodzo Dada",
-      "Gabriele Procida",
-      "Dustin Sleva",
-      "Stefan Joksimovic"
-     ],
-     "captain": "Carlik Jones",
-     "mean": 153.3,
-     "p90": 190.6,
-     "p10": 114.8,
-     "p_target": 0.052
-    },
-    {
-     "rd": 21,
-     "formation": "3-1-1",
-     "starters": [
-      "Carlik Jones",
-      "Justin Robinson",
-      "Theo Maledon",
-      "Azuolas Tubelis",
-      "Moses Wright"
-     ],
-     "sixth": "Zacharie Perrin",
-     "bench": [
-      "Dustin Sleva",
-      "Marc-Owen Fodzo Dada",
-      "Gabriele Procida",
-      "Stefan Joksimovic"
-     ],
-     "captain": "Moses Wright",
-     "mean": 149.3,
-     "p90": 185.3,
-     "p10": 113.2,
-     "p_target": 0.039
-    }
-   ]
-  },
-  {
-   "players": [
-    "Alvaro Cardenas",
-    "Azuolas Tubelis",
-    "Carlik Jones",
+    "Daniel Hackett",
     "Gabriele Procida",
     "Jordan Nwora",
     "Justin Robinson",
     "Marc-Owen Fodzo Dada",
-    "Moses Wright",
-    "Nikolaos Rogkavopoulos",
-    "Zacharie Perrin"
-   ],
-   "coach": "PAM",
-   "cost": 108.0,
-   "bank_after": 0.0,
-   "sell": [
-    "Nadir Hifi",
-    "Andres Feliz",
-    "Marko Guduric",
-    "Scottie Wilbekin",
-    "Marius Grigonis",
-    "Sasha Vezenkov",
-    "Dejan Davidovac",
-    "Kenan Kamenjas"
-   ],
-   "buy": [
-    "Alvaro Cardenas",
-    "Azuolas Tubelis",
-    "Carlik Jones",
-    "Gabriele Procida",
-    "Jordan Nwora",
-    "Justin Robinson",
-    "Marc-Owen Fodzo Dada",
+    "Ognjen Dobric",
     "Zacharie Perrin"
    ],
    "coach_change": true,
-   "avg_p_target": 0.041,
-   "avg_mean": 148.1,
+   "avg_p_target": 0.062,
+   "avg_mean": 149.7,
    "rounds": [
     {
      "rd": 19,
@@ -309,14 +85,14 @@
      "bench": [
       "Marc-Owen Fodzo Dada",
       "Gabriele Procida",
-      "Alvaro Cardenas",
-      "Nikolaos Rogkavopoulos"
+      "Daniel Hackett",
+      "Ognjen Dobric"
      ],
      "captain": "Moses Wright",
-     "mean": 146.1,
-     "p90": 184.4,
-     "p10": 108.6,
-     "p_target": 0.036
+     "mean": 152.7,
+     "p90": 192.3,
+     "p10": 112.8,
+     "p_target": 0.066
     },
     {
      "rd": 20,
@@ -332,20 +108,87 @@
      "bench": [
       "Marc-Owen Fodzo Dada",
       "Gabriele Procida",
-      "Alvaro Cardenas",
-      "Nikolaos Rogkavopoulos"
+      "Daniel Hackett",
+      "Ognjen Dobric"
      ],
      "captain": "Carlik Jones",
-     "mean": 144.8,
-     "p90": 179.6,
-     "p10": 109.3,
-     "p_target": 0.021
+     "mean": 138.5,
+     "p90": 177.9,
+     "p10": 99.1,
+     "p_target": 0.022
     },
     {
      "rd": 21,
-     "formation": "2-2-1",
+     "formation": "2-1-2",
      "starters": [
       "Carlik Jones",
+      "Justin Robinson",
+      "Azuolas Tubelis",
+      "Moses Wright",
+      "Zacharie Perrin"
+     ],
+     "sixth": "Jordan Nwora",
+     "bench": [
+      "Marc-Owen Fodzo Dada",
+      "Gabriele Procida",
+      "Daniel Hackett",
+      "Ognjen Dobric"
+     ],
+     "captain": "Moses Wright",
+     "mean": 157.9,
+     "p90": 199.8,
+     "p10": 117.2,
+     "p_target": 0.098
+    }
+   ]
+  },
+  {
+   "players": [
+    "Azuolas Tubelis",
+    "Daniel Hackett",
+    "Elijah Bryant",
+    "Jordan Nwora",
+    "Justin Robinson",
+    "Marc-Owen Fodzo Dada",
+    "Moses Wright",
+    "Ognjen Dobric",
+    "Stefan Joksimovic",
+    "Zacharie Perrin"
+   ],
+   "coach": "RED",
+   "cost": 108.3,
+   "bank_after": 0.0,
+   "sell": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Marko Guduric",
+    "Scottie Wilbekin",
+    "Marius Grigonis",
+    "Sasha Vezenkov",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "buy": [
+    "Azuolas Tubelis",
+    "Daniel Hackett",
+    "Elijah Bryant",
+    "Jordan Nwora",
+    "Justin Robinson",
+    "Marc-Owen Fodzo Dada",
+    "Ognjen Dobric",
+    "Stefan Joksimovic",
+    "Zacharie Perrin"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.059,
+   "avg_mean": 149.8,
+   "rounds": [
+    {
+     "rd": 19,
+     "formation": "2-2-1",
+     "starters": [
+      "Elijah Bryant",
       "Justin Robinson",
       "Azuolas Tubelis",
       "Jordan Nwora",
@@ -354,15 +197,172 @@
      "sixth": "Zacharie Perrin",
      "bench": [
       "Marc-Owen Fodzo Dada",
-      "Gabriele Procida",
-      "Alvaro Cardenas",
-      "Nikolaos Rogkavopoulos"
+      "Stefan Joksimovic",
+      "Daniel Hackett",
+      "Ognjen Dobric"
      ],
      "captain": "Moses Wright",
-     "mean": 153.5,
-     "p90": 192.8,
-     "p10": 114.6,
-     "p_target": 0.066
+     "mean": 152.6,
+     "p90": 191.2,
+     "p10": 112.2,
+     "p_target": 0.062
+    },
+    {
+     "rd": 20,
+     "formation": "2-2-1",
+     "starters": [
+      "Elijah Bryant",
+      "Justin Robinson",
+      "Azuolas Tubelis",
+      "Jordan Nwora",
+      "Zacharie Perrin"
+     ],
+     "sixth": "Moses Wright",
+     "bench": [
+      "Marc-Owen Fodzo Dada",
+      "Stefan Joksimovic",
+      "Daniel Hackett",
+      "Ognjen Dobric"
+     ],
+     "captain": "Elijah Bryant",
+     "mean": 139.0,
+     "p90": 181.9,
+     "p10": 97.9,
+     "p_target": 0.029
+    },
+    {
+     "rd": 21,
+     "formation": "2-2-1",
+     "starters": [
+      "Elijah Bryant",
+      "Justin Robinson",
+      "Azuolas Tubelis",
+      "Jordan Nwora",
+      "Moses Wright"
+     ],
+     "sixth": "Zacharie Perrin",
+     "bench": [
+      "Marc-Owen Fodzo Dada",
+      "Stefan Joksimovic",
+      "Daniel Hackett",
+      "Ognjen Dobric"
+     ],
+     "captain": "Moses Wright",
+     "mean": 157.7,
+     "p90": 197.2,
+     "p10": 117.7,
+     "p_target": 0.086
+    }
+   ]
+  },
+  {
+   "players": [
+    "Azuolas Tubelis",
+    "Carlik Jones",
+    "Edwin Jackson",
+    "Elijah Bryant",
+    "Marc-Owen Fodzo Dada",
+    "Moses Wright",
+    "Ognjen Dobric",
+    "Scottie Wilbekin",
+    "Stefan Joksimovic",
+    "Zacharie Perrin"
+   ],
+   "coach": "HTA",
+   "cost": 108.2,
+   "bank_after": 0.1,
+   "sell": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Marko Guduric",
+    "Marius Grigonis",
+    "Sasha Vezenkov",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "buy": [
+    "Azuolas Tubelis",
+    "Carlik Jones",
+    "Edwin Jackson",
+    "Elijah Bryant",
+    "Marc-Owen Fodzo Dada",
+    "Ognjen Dobric",
+    "Stefan Joksimovic",
+    "Zacharie Perrin"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.05,
+   "avg_mean": 147.0,
+   "rounds": [
+    {
+     "rd": 19,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Elijah Bryant",
+      "Azuolas Tubelis",
+      "Moses Wright",
+      "Zacharie Perrin"
+     ],
+     "sixth": "Scottie Wilbekin",
+     "bench": [
+      "Marc-Owen Fodzo Dada",
+      "Stefan Joksimovic",
+      "Edwin Jackson",
+      "Ognjen Dobric"
+     ],
+     "captain": "Moses Wright",
+     "mean": 145.1,
+     "p90": 184.8,
+     "p10": 104.4,
+     "p_target": 0.042
+    },
+    {
+     "rd": 20,
+     "formation": "2-1-2",
+     "starters": [
+      "Elijah Bryant",
+      "Carlik Jones",
+      "Azuolas Tubelis",
+      "Zacharie Perrin",
+      "Moses Wright"
+     ],
+     "sixth": "Scottie Wilbekin",
+     "bench": [
+      "Marc-Owen Fodzo Dada",
+      "Stefan Joksimovic",
+      "Edwin Jackson",
+      "Ognjen Dobric"
+     ],
+     "captain": "Elijah Bryant",
+     "mean": 153.4,
+     "p90": 196.2,
+     "p10": 109.1,
+     "p_target": 0.083
+    },
+    {
+     "rd": 21,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Elijah Bryant",
+      "Azuolas Tubelis",
+      "Moses Wright",
+      "Zacharie Perrin"
+     ],
+     "sixth": "Scottie Wilbekin",
+     "bench": [
+      "Marc-Owen Fodzo Dada",
+      "Stefan Joksimovic",
+      "Ognjen Dobric",
+      "Edwin Jackson"
+     ],
+     "captain": "Moses Wright",
+     "mean": 142.5,
+     "p90": 180.7,
+     "p10": 105.5,
+     "p_target": 0.025
     }
    ]
   }
