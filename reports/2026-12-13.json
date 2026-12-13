@@ -1,0 +1,216 @@
+{
+ "date": "2026-12-13",
+ "generated": "2026-12-13 10:30 UTC",
+ "round": 17,
+ "budget": {
+  "total": 110.6,
+  "bank": 1.1
+ },
+ "window": "R17 (Tue 15 – Wed 16 Dec, then R18 Thu 17 – Fri 18 with its own 4 trades): 4 trades, locked at Tue 15 Dec 19:00 Athens (Maccabi–Zalgiris). Prices are the official R17 ones (imported from the app on 12 Dec). Unlimited window 19–22 Dec before R19.",
+ "bottom_line": "Your three big trades (Vezenkov → Clyburn, Gudurić → Maledon, Kamenjas → Perrin) are right; keep them. Undo Grigonis → Parra and use that trade on coach Banchi → Mumbru (VIR), who host 4-12 ASVEL: about +9 points instead of about 0. Captain Hifi on Tuesday and move the armband to Wright on Wednesday if Hifi is quiet. Chance of 200: about 7% (1 in 14).",
+ "current_fix": "With your trades as made: start Hifi, Feliz, Clyburn, Wright, Perrin; 6th Maledon; captain Hifi with Wright as the Wednesday switch.",
+ "variations": [
+  {
+   "key": "A",
+   "name": "Keep your 3 big trades, swap Parra for coach Mumbru (VIR)",
+   "recommended": true,
+   "risk": "Medium",
+   "tagline": "Your Clyburn, Maledon and Perrin trades are right. Undo Grigonis → Parra and use that trade on Banchi → Mumbru (VIR): a 4-12 ASVEL visit Bologna.",
+   "trades": [
+    {
+     "out": "Sasha Vezenkov (19.8)",
+     "in": "Will Clyburn (11.8)",
+     "credits": "+8.0",
+     "why": "Vezenkov's muscle injury still has no MRI verdict or timeline and the site lists him out at Paris. Clyburn has 31 and 19 PIR in his last two as a starter, home to Hapoel on Tuesday (site 67%), with Melli and Key out. [dom: see Clyburn's player read]"
+    },
+    {
+     "out": "Marko Guduric (8.4)",
+     "in": "Theo Maledon (14.0)",
+     "credits": "−5.6",
+     "why": "Gudurić will be reassessed in 3 weeks (ankle). Maledon is Madrid's lead guard (20.3 PIR over his last 3) at home to 4-12 Bayern (site 83%, Kalshi ~84%). [dom: ACB 12 Dec @Breogán 19' 6 pts 7 ast, PIR 14, acb.com]"
+    },
+    {
+     "out": "Kenan Kamenjas (6.7)",
+     "in": "Zacharie Perrin (9.9)",
+     "credits": "−3.2",
+     "why": "Perrin is Baskonia's best big (20, 23, 32 PIR in three EuroLeague games) and Barça have no Nebo (knee, months). Kamenjas is down to 13–16 minutes behind him. [dom: ACB 8 Dec v Obradoiro 23' 14 pts 6 reb 5 ast, PIR 17, acb.com]"
+    },
+    {
+     "out": "Coach Banchi (MIL) (5.2)",
+     "in": "Coach Mumbru (VIR) (4.7)",
+     "credits": "+0.5",
+     "why": "This replaces your Grigonis → Parra trade (undo it in the app). Banchi's Milan are slight underdogs at Besiktas (site 41%) with Gudurić, Booker and Peters out: about 0 expected points. Mumbru's Virtus host ASVEL (4-12, Pons out for two months, Mills and Crowder rested on the road lately): about +9 expected, the biggest single gain left in the round."
+    }
+   ],
+   "bank_after": 0.8,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Will Clyburn",
+    "Moses Wright",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Scottie Wilbekin",
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "coach": "Virtus Bologna",
+   "captain": "Nadir Hifi",
+   "vice": "Moses Wright",
+   "captain_note": "Hifi at home to an Olympiacos side without Vezenkov, Montero and Dorsey; he's Paris's whole offence. If he's quiet, the armband goes to Wright on Wednesday at Besiktas, whose centre rotation is broken (Gabriel ACL, Žižić hurt, no diagnosis).",
+   "captain_plan": "Captain Hifi (Tue 21:45). If he's under ~24 PIR at full time, move the armband to Wright before Wednesday's 19:00 tip-off.",
+   "reasoning": [
+    "Fantasy lens: the coach slot is the cheapest 9 points on the board. Banchi projects about 0, Mumbru about +9, and Virtus beat ASVEL-type sides by double digits at home (site margin +11.6). Grigonis vs Parra is a bench-for-bench swap worth under a point.",
+    "Coach lens on Wright: Besiktas lost Gabriel (ACL) and Žižić in the first quarter at Dubai; Sissoko is registered again but rusty. Wright has 35, 25, 35 PIR in his last three. He's the ceiling captain of the round, so he is the Wednesday switch.",
+    "Turn shape: Tuesday has Hifi, Feliz, Clyburn, Maledon, Grigonis and coach Mumbru; Wednesday has Wright, Perrin, Wilbekin, Rogkavopoulos and Davidovac. Wilbekin covers a quiet Feliz (swap if Feliz is under ~12), Rogkavopoulos a quiet Clyburn (under ~6).",
+    "Feliz is a red flag I'm keeping on purpose: −3 and 8 PIR in his last two as Maledon's backup. He starts only because Bayern at home is his best matchup and Wilbekin is the Wednesday cover; he's the first sale in the window.",
+    "Cheap upside watch: Procida (Abalde out, starting) and Joksimovic are the best fits, but neither is affordable without a 5th trade; Kamenjas's flag (Faried out) is a false signal now that Perrin owns the role."
+   ],
+   "cancel_if": [
+    "If Vezenkov is cleared and named for Paris before Tuesday: keep Clyburn anyway (a muscle injury plus a Tue–Thu double is a minutes trap); rebuy Vezenkov in the window.",
+    "If Virtus–ASVEL lines open with Virtus under −7: keep Mumbru, but don't count on the +20 bracket.",
+    "If Besiktas name a fit Žižić or sign a centre before Wednesday: keep Wright as the switch only if Hifi is under ~20."
+   ]
+  },
+  {
+   "key": "B",
+   "name": "Your trades exactly as made (Parra in, Banchi kept)",
+   "recommended": false,
+   "risk": "Low",
+   "tagline": "Change nothing in the app. Banchi pays only if Milan win at Besiktas, which is also Wright's big night.",
+   "trades": [
+    {
+     "out": "Sasha Vezenkov (19.8)",
+     "in": "Will Clyburn (11.8)",
+     "credits": "+8.0",
+     "why": "Same as A: Vezenkov's injury is unresolved, and Clyburn is a Tuesday starter in form for a home favourite. [dom: see Clyburn's player read]"
+    },
+    {
+     "out": "Marko Guduric (8.4)",
+     "in": "Theo Maledon (14.0)",
+     "credits": "−5.6",
+     "why": "Same as A. [dom: ACB 12 Dec @Breogán 19' PIR 14, acb.com]"
+    },
+    {
+     "out": "Kenan Kamenjas (6.7)",
+     "in": "Zacharie Perrin (9.9)",
+     "credits": "−3.2",
+     "why": "Same as A. [dom: ACB 8 Dec v Obradoiro PIR 17, acb.com]"
+    },
+    {
+     "out": "Marius Grigonis (7.7)",
+     "in": "Joel Parra (7.9)",
+     "credits": "−0.2",
+     "why": "Parra starts for Barça (24 min a game) and plays Wednesday at Baskonia, so he's a late bench option; Grigonis is a Tuesday bench wing whose coach just quit. Small gain, and it keeps the Milan coach stack with Wright. [dom: see Parra's player read]"
+    }
+   ],
+   "bank_after": 0.1,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Will Clyburn",
+    "Moses Wright",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Scottie Wilbekin",
+    "Joel Parra",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "coach": "Olimpia Milano",
+   "captain": "Nadir Hifi",
+   "vice": "Moses Wright",
+   "captain_note": "Same captain plan as A: Hifi on Tuesday, Wright on Wednesday if Hifi is quiet. Here a big Wright night also tends to come with Banchi's win bonus.",
+   "captain_plan": "Captain Hifi (Tue 21:45). If he's under ~24 PIR at full time, move the armband to Wright before Wednesday's 19:00 tip-off.",
+   "reasoning": [
+    "Zero hassle: this is exactly what's in your app now.",
+    "Correlation: Wright and Banchi boom together. If Milan win at a Besiktas side with no real centre, Wright is likely 30+ and Banchi adds +10/+20.",
+    "The cost: Milan are slight underdogs on the road (site 41%), so Banchi's expected score is about 0 against Mumbru's +9. That's why it's B, not A.",
+    "Parra gives a second Wednesday bench option (two Wednesday wings for a quiet Feliz or Clyburn).",
+    "Cheap upside watch: nothing affordable fits without breaking the three key trades."
+   ],
+   "cancel_if": [
+    "If Milan's injury list grows before Wednesday (Bolmaro, Thompson or Diop out), switch to A.",
+    "If Vezenkov is cleared: still keep Clyburn (see A)."
+   ]
+  },
+  {
+   "key": "C",
+   "name": "Moonshot: Wright captain + Panathinaikos (Hayes-Davis)",
+   "recommended": false,
+   "risk": "High",
+   "tagline": "Captain Wright from the start, swap Clyburn for Hayes-Davis on Wednesday, coach Mumbru. Everything rides on Milan's win at a centre-less Besiktas.",
+   "trades": [
+    {
+     "out": "Sasha Vezenkov (19.8)",
+     "in": "Nigel Hayes-Davis (12.0)",
+     "credits": "+7.8",
+     "why": "Undo Clyburn and buy Panathinaikos's 28-minute starting forward instead: Zvezda at home Wednesday (site 72%, Kalshi ~74%), with Mitoglou and Mantzoukas out. Fits Wednesday's captain swing. [dom: see watchlist]"
+    },
+    {
+     "out": "Marko Guduric (8.4)",
+     "in": "Theo Maledon (14.0)",
+     "credits": "−5.6",
+     "why": "Same as A. [dom: ACB 12 Dec @Breogán PIR 14, acb.com]"
+    },
+    {
+     "out": "Kenan Kamenjas (6.7)",
+     "in": "Zacharie Perrin (9.9)",
+     "credits": "−3.2",
+     "why": "Same as A. [dom: ACB 8 Dec PIR 17, acb.com]"
+    },
+    {
+     "out": "Coach Banchi (MIL) (5.2)",
+     "in": "Coach Mumbru (VIR) (4.7)",
+     "credits": "+0.5",
+     "why": "Same as A: about +9 expected against about 0."
+    }
+   ],
+   "bank_after": 0.6,
+   "formation": "2-1-2",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Nigel Hayes-Davis",
+    "Moses Wright",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Scottie Wilbekin",
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "coach": "Virtus Bologna",
+   "captain": "Moses Wright",
+   "vice": "Nadir Hifi",
+   "captain_note": "Wright outright: 31.7 PIR over his last three, against a team without a fit centre. The armband stays on him whatever Hifi does on Tuesday.",
+   "captain_plan": "Captain Wright (Wed 19:00) from the start; no switch.",
+   "reasoning": [
+    "Moonshot logic: the 200 round needs a 30+ captain, and Wright is the likeliest 35–40 PIR in the round. Hifi's matchup (Olympiacos, a top-4 defence) has a lower ceiling.",
+    "It costs an undo (Clyburn → Hayes-Davis) for a small, noisy gain; that's why it's C. Hayes-Davis has been quiet (8 PIR over his last 3) but plays 28 minutes for a 72% favourite.",
+    "Night split 4/6: more of the team on Wednesday, so fewer late swaps if Tuesday goes badly.",
+    "Risk: if Besiktas's interim centre fix works or Milan lose (site 59% Besiktas), the captain is a 15-pointer and the round is gone.",
+    "Cheap upside watch: same as A; none fits without a 5th trade."
+   ],
+   "cancel_if": [
+    "If Žižić is declared fit for Wednesday, captain Hifi instead (go back to A's plan).",
+    "If Hayes-Davis is on the PAO injury report, keep Clyburn (don't undo)."
+   ]
+  }
+ ],
+ "alerts": [],
+ "rumours": [],
+ "players": [],
+ "watchlist": [],
+ "review": "",
+ "window_plan": ""
+}
