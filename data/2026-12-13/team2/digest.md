@@ -117,7 +117,7 @@ Cost 115.4 · bank 0.1 · coach MIL · captain Elijah Bryant · clubs {'HTA': 1,
 - Status: **out** · site signal avoid (injury-, value-, minutes+) · grade C+ · data fresh today: True
 - Form PIR L3/L5/L10: 11.3/9/8 · minutes L3 25.5 vs L10 20.6 · PIR/min 0.389 · starts 20%
 - Season: 14 games, 6.9 PIR per game, 20.1 min
-- Domestic last game (auto, ACB): 2026-12-08 vs Ilerna Lleida: 11.1' 9 pts 3 reb 0 ast, league PIR 9 · https://live.acb.com/partidos/barca-vs-ilerna-lleida-105465/estadisticas
+- Domestic last game: not auto-covered (research it)
 - Last 5 games: R11 @ PAN W 76-74: 0 PIR, 12.4 min, 4p 2r 3a (bench) · R12 vs PRS L 86-89: 11 PIR, 24.8 min, 8p 6r 9a (bench) · R13 vs RED L 100-103: 31 PIR, 30.1 min, 22p 5r 4a (bench) · R14 vs ULK L 77-83: 0 PIR, 20.9 min, 2p 3r 2a (start) · R15 @ MAD L 77-89: 3 PIR, 25.5 min, 13p 1r 4a (bench)
 - Price Δ last 3/5/10 rounds: -0.6/0.6/0.7 · since start 0.2 · projected change after round -0.1 · PIR≥price 5/10
 - Schedule: R17 @BAS 3 (diff 4/5) | R18 vsVIR 7.1 (diff 3/5, B2B)
