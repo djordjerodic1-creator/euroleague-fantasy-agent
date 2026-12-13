@@ -207,10 +207,162 @@
    ]
   }
  ],
- "alerts": [],
- "rumours": [],
- "players": [],
- "watchlist": [],
- "review": "",
- "window_plan": ""
+ "alerts": [
+  {
+   "level": "high",
+   "text": "Since this morning's 06:05 check: the official R17 prices are now in (imported from the app on 12 Dec), so budgets are exact. Your app already has 4 trades made (Vezenkov → Clyburn, Gudurić → Maledon, Kamenjas → Perrin, Grigonis → Parra). Recommended change: undo Grigonis → Parra and do Banchi → Mumbru (VIR) instead (about +8 expected points, 5% → 7% chance of 200)."
+  },
+  {
+   "level": "high",
+   "text": "Vezenkov: still no MRI verdict or timeline from Olympiacos (eurohoops, basketballsphere 11 Dec; Greek press silent today). You've already sold him; keep it that way for R17."
+  },
+  {
+   "level": "",
+   "text": "Besiktas centres: Žižić (hurt in the first quarter at Dubai) and Lonnie Walker (also hurt there) have no diagnosis yet (fanatik.com.tr, cumhuriyet.com.tr 12 Dec). Gabriel is out (ACL); Sissoko is registered again. That's why Wright is the Wednesday captain switch."
+  },
+  {
+   "level": "",
+   "text": "Gudurić: Milan say he'll be reassessed in 3 weeks (sportando 12 Dec). Out for R17–R18 at least, and Milan are also without Booker and Peters."
+  },
+  {
+   "level": "",
+   "text": "Baskonia: Faried is back in training but didn't travel to Kaunas and is 'still recovering' (dxtcampeon); his cut-clause deadline moved to 28 Dec. Kurucs (virus) is doubtful. Perrin keeps the starting role."
+  },
+  {
+   "level": "",
+   "text": "No bookmaker spreads are out yet for R17 (ODDS_API_KEY not set). Kalshi has Madrid ~84% v Bayern and Panathinaikos ~74% v Zvezda, in line with the site."
+  },
+  {
+   "level": "",
+   "text": "Domestic: Belgrade factory explosions on 12 Dec led the ABA to postpone Zvezda's and Partizan's weekend games (eurohoops); EuroLeague fixtures not affected so far. Several squad players (Wright, Perrin, Parra, Hifi, Rogkavopoulos) play their domestic games later today, after this report."
+  }
+ ],
+ "rumours": [
+  {
+   "kind": "report",
+   "team": "Hapoel Tel Aviv",
+   "text": "Micic left team activities after another omission by Itoudis; he and Elijah Bryant both missed Saturday's 72-74 league loss at HaEmek, no reason given for Bryant (eurohoops, walla.co.il).",
+   "impact": "Hapoel's guard minutes are a mess: avoid Bryant as captain, and avoid coach Itoudis (HTA). Fenerbahce (Clyburn) face a weakened Hapoel on Tuesday.",
+   "source": "https://www.eurohoops.net/en/others/2048759/"
+  },
+  {
+   "kind": "rumour",
+   "team": "Hapoel Tel Aviv",
+   "text": "Sergio Scariolo reportedly agreed to replace Itoudis (La Prealpina, Komarov); he's recovering from eye surgery for 10–15 days. No club statement.",
+   "impact": "A coaching change could bring Micic back and reshuffle Bryant's role. Not before R17.",
+   "source": "https://sportando.basketball/en/la-prealpina-sergio-scariolo-reportedly-agrees-to-replace-itoudis-at-hapoel-tel-aviv/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Zalgiris",
+   "text": "Masiulis resigned on 11 Dec; assistant Mantas Šernius is interim. Dainius Adomaitis is the top choice to replace him (sportando, 12 Dec).",
+   "impact": "A new voice usually tightens the rotation: good for Tubelis, bad for bench wings like Grigonis (A keeps him only as a bench body).",
+   "source": "https://sportando.basketball/en/zalgiris-dainius-adomaitis-emerges-as-top-choice-to-replace-masiulis/"
+  },
+  {
+   "kind": "report",
+   "team": "Besiktas",
+   "text": "Four straight losses; Alimpijevic says 'every game we miss at least one player'. Žižić and Walker hurt at Dubai, no diagnosis.",
+   "impact": "Boosts Wright (Milan) on Wednesday; Wilbekin gets even more usage. Alimpijevic (BES) is a weak coach pick.",
+   "source": ""
+  },
+  {
+   "kind": "report",
+   "team": "Barcelona",
+   "text": "Five straight EuroLeague losses, including the first loss to Partizan since 2010; Nebo (knee, 3–4 months) and Punter (ankle, early January) out.",
+   "impact": "Pressure on Sekulic. Perrin's matchup gets easier with no Nebo; avoid coach Sekulic (BAR). Parra keeps 24+ minutes.",
+   "source": ""
+  },
+  {
+   "kind": "report",
+   "team": "Olympiacos",
+   "text": "Dorsey has been suspended by the club and hasn't played since R5; Montero is out for months (knee).",
+   "impact": "With Vezenkov also out, Fournier and Ndiaye carry Olympiacos at Paris: a tougher night for Hifi's defensive matchup is unlikely to change, but Olympiacos's scoring drops.",
+   "source": ""
+  },
+  {
+   "kind": "rumour",
+   "team": "Virtus Bologna",
+   "text": "Panathinaikos are interested in Aliou Diarra, but Virtus say there's no official offer.",
+   "impact": "None for R17.",
+   "source": "https://sportando.basketball/en/virtus-bologna-no-official-panathinaikos-offer-for-aliou-diarra-so-far/"
+  }
+ ],
+ "players": [
+  {
+   "name": "Moses Wright",
+   "verdict": "KEEP/CAPTAIN",
+   "read": "35, 25, 35 PIR in his last three; Besiktas have no fit centre (Gabriel ACL, Žižić hurt). Milan play both R17 and R18 in Istanbul (Besiktas Wed, Efes Fri), so expect some minutes care on Friday. Model 17.3; I'd say 22–25 on Wednesday. Conviction: high. Gut: the Wednesday captain switch (C captains him outright). [dom: LBA 6 Dec v Scafati DNP (rest), realolimpiamilano.com; home to Reggio Emilia today]"
+  },
+  {
+   "name": "Zacharie Perrin",
+   "verdict": "KEEP",
+   "read": "20, 23, 32 PIR in three EuroLeague games and he now starts. Barça come to Vitoria without Nebo (knee, months), so his rebounding night looks good. Fouled out of the 8 Dec ACB game, the one thing to watch. Faried isn't back. Model 18.4, fair. Conviction: high. [dom: ACB 8 Dec v Obradoiro 23' 14 pts 6 reb 5 ast, PIR 17, acb.com; @Coruña today]"
+  },
+  {
+   "name": "Will Clyburn",
+   "verdict": "KEEP",
+   "read": "31 and 19 PIR as a starter in his last two (Melli and Key out). Home to a Hapoel side in chaos on Tuesday (site 67%). Only 9 points in Saturday's BSL win at Bandırma, as Jasikevicius spread the minutes. Model 13.2; I'd say 14–16 while Melli is out. Conviction: medium. [dom: BSL 12 Dec @Bandırma 9 pts, minutes not published, sabah.com.tr]"
+  },
+  {
+   "name": "Nadir Hifi",
+   "verdict": "KEEP/CAPTAIN",
+   "read": "Paris's engine: 21.4 PIR over his last 5, 25 points against Madrid. Olympiacos at home on Tuesday, without Vezenkov, Montero or Dorsey; their defence is still top-4 against guards (0.94), so 30+ is a stretch but 20+ is likely. Model 18.9; I'd say 20. Conviction: medium-high. Gut: the safest Tuesday captain, with Wright as the switch. [dom: LNB 6 Dec @Pau 28 pts 7 ast off the bench, lnb.fr; @ASVEL tonight]"
+  },
+  {
+   "name": "Theo Maledon",
+   "verdict": "KEEP",
+   "read": "Madrid's lead guard (20.3 PIR over his last 3) at home to 4-12 Bayern (site 83%). Blowout risk caps him (margin +13), but he's the best guard on Tuesday's slate. Model 16.9, fair. [dom: ACB 12 Dec @Breogán 19' 6 pts 4 reb 7 ast, PIR 14, acb.com]"
+  },
+  {
+   "name": "Andres Feliz",
+   "verdict": "WATCH",
+   "read": "−3 and 8 PIR in his last two EuroLeague games, now Maledon's backup. Bayern at home is his best matchup, and he was fine domestically (17 PIR). Starter only because Wilbekin covers him on Wednesday (swap if he's under ~12). First sale in the window. Gut: wary. [dom: ACB 12 Dec @Breogán 20' 12 pts 6 reb 3 ast, PIR 17, acb.com]"
+  },
+  {
+   "name": "Joel Parra",
+   "verdict": "SELL",
+   "read": "Barça's starting forward (24 min) but 8.8 PIR a game; @Baskonia Wednesday. A recommends undoing the trade that brought him in (Grigonis → Parra) and spending it on the coach instead. [dom: ACB 8 Dec v Lleida 23' 12 pts, PIR 17, acb.com; @Burgos tonight]"
+  },
+  {
+   "name": "Marius Grigonis",
+   "verdict": "KEEP",
+   "read": "Back in A if you undo Grigonis → Parra. A Tuesday bench wing (5 PIR, 14' last time) whose coach just resigned; a body, nothing more. First out in the window. [dom: LKL 12 Dec @Tauragė (108-64 win), line not found, lrt.lt]"
+  },
+  {
+   "name": "Nikolaos Rogkavopoulos",
+   "verdict": "KEEP",
+   "read": "Only 6.8' in the derby despite Mitoglou and Mantzoukas being out. A cheap Wednesday bench body (override 5.0). [dom: GBL 6 Dec @Mykonos 21' 24 pts 4/4 3PT, sport24.gr; home to Iraklis today, Obradovic may rest players]"
+  },
+  {
+   "name": "Scottie Wilbekin",
+   "verdict": "KEEP",
+   "read": "15 PIR at Dubai; home to Milan on Wednesday, and with Walker also hurt he gets even more of the ball. The late cover for a quiet Tuesday guard. Model 11.4, fair. [dom: BSL ~7 Dec @Bandırma 25 pts, sondakika.com]"
+  },
+  {
+   "name": "Dejan Davidovac",
+   "verdict": "WATCH",
+   "read": "7' and 5 PIR at Valencia; a fringe forward at 4.7, kept only as the cheapest body. Zvezda's ABA weekend game was postponed. First out in the window. [dom: ABA 6 Dec @Cedevita Olimpija, played, full line unverified after 3 searches]"
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Isaac Bonga (PAN, 9.8)",
+   "why": "23 and 23 PIR in his last two (Player of the Game in the derby) with Mitoglou and Mantzoukas out; home to Zvezda Wednesday. Team 2's A buys him. Buy in R18 if Feliz or Clyburn disappoints. [dom: GBL 6 Dec @Mykonos 13 pts 5 reb 6 ast, sport24.gr]"
+  },
+  {
+   "name": "Nigel Hayes-Davis (PAN, 12.0)",
+   "why": "28-minute starter, quiet lately (8 PIR over 3). Variation C's buy. Buy trigger: two straight 15+ games. [dom: GBL 6 Dec @Mykonos 5 reb 5 ast 3 stl, sport24.gr]"
+  },
+  {
+   "name": "Gabriele Procida (MAD, 5.9)",
+   "why": "Starting while Abalde is out (22 PIR at Paris). The cheap 6th-man option for R18 (home to Valencia) if Abalde stays out."
+  },
+  {
+   "name": "Evan Fournier (OLY, 11.4)",
+   "why": "Olympiacos's first option with Vezenkov out (23.7 PIR over 3). Buy for R18 (home to Partizan) if Vezenkov misses it too. [dom: rested at Lefkada 7 Dec, gazzetta.gr]"
+  }
+ ],
+ "review": "Scorecard: no new finished round since R16 (reviewed yesterday: your team 145.6 with Wright as a 35-PIR captain; my 10 Dec Variation A scored 135.6 vs 153 predicted). Today's check of yesterday's calls: your app already has Vezenkov → Clyburn, Gudurić → Maledon and Kamenjas → Perrin, which match the plan's core. The only gap is the 4th trade: Grigonis → Parra instead of the coach change, worth about 8 expected points. Yesterday's Tubelis pick is replaced by your Clyburn, which the optimiser rates the same (7.3% vs 7.6%); not worth an undo. Projections R16: our miss 5.66 vs the site's 5.62 (site slightly better; we led in R15), so no 3-round trend. Lesson kept from R16: no model-only picks with red flags (Feliz stays only as a Tuesday starter with Wednesday cover). Research: 72 searches, 42 pages read, 3 players unverified (Davidovac's and Cavaliere's domestic lines, Musa's round-11 game).",
+ "window_plan": "The 19–22 Dec rebuild model (about 8% a round vs 3–6% for the current squad) keeps Wright, Perrin and Wilbekin, sells Hifi, Maledon, Feliz, Clyburn and the cheap forwards, and buys Carlik Jones, Tubelis, Bryant, Procida, Joksimovic, Fodzo Dada and Dobric with coach Itoudis (HTA). I agree with Jones, Tubelis, Procida and Joksimovic, but not with Bryant or coach Itoudis: Hapoel's coaching job is in play (Scariolo reports) and Bryant just missed a league game with no reason given. I'd keep Hifi or Maledon instead. Nothing needs buying early for price reasons: Perrin (+0.4 projected) is already in."
 }
