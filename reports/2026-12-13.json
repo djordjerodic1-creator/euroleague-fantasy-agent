@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated": "2026-12-13 10:30 UTC",
+ "generated": "2026-12-13 13:10 UTC",
  "round": 17,
  "budget": {
   "total": 110.6,
@@ -208,6 +208,10 @@
   }
  ],
  "alerts": [
+  {
+   "level": "",
+   "text": "News update 14:05 (Budapest): No news since 11:30 (Budapest) (checked 14:05): searches on Vezenkov (still no MRI verdict or timeline), Besiktas centres Žižić/Walker (no diagnosis), Hapoel/Bryant/Micic/Scariolo (only the same unconfirmed Scariolo report), Baskonia Faried/Kurucs (nothing new), the Round 17 injury report (not out yet) and a rumours sweep. Overrides and variations unchanged."
+  },
   {
    "level": "high",
    "text": "Since this morning's 06:05 check: the official R17 prices are now in (imported from the app on 12 Dec), so budgets are exact. Your app already has 4 trades made (Vezenkov → Clyburn, Gudurić → Maledon, Kamenjas → Perrin, Grigonis → Parra). Recommended change: undo Grigonis → Parra and do Banchi → Mumbru (VIR) instead (about +8 expected points, 5% → 7% chance of 200)."
