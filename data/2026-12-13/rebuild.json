@@ -8,24 +8,24 @@
  "current": [
   {
    "rd": 19,
-   "mean": 142.9,
-   "p90": 185.2,
-   "p10": 101.3,
-   "p_target": 0.042
+   "mean": 143.6,
+   "p90": 185.8,
+   "p10": 100.8,
+   "p_target": 0.045
   },
   {
    "rd": 20,
-   "mean": 140.4,
-   "p90": 180.4,
-   "p10": 100.6,
-   "p_target": 0.029
+   "mean": 141.9,
+   "p90": 182.2,
+   "p10": 101.8,
+   "p_target": 0.028
   },
   {
    "rd": 21,
-   "mean": 144.6,
-   "p90": 190.0,
-   "p10": 101.3,
-   "p_target": 0.058
+   "mean": 144.4,
+   "p90": 189.3,
+   "p10": 100.5,
+   "p_target": 0.052
   }
  ],
  "plans": [
@@ -46,22 +46,20 @@
    "cost": 110.1,
    "bank_after": 0.5,
    "sell": [
-    "Will Clyburn",
     "Nadir Hifi",
     "Theo Maledon",
     "Andres Feliz",
-    "Joel Parra",
+    "Marius Grigonis",
     "Nikolaos Rogkavopoulos",
     "Dejan Davidovac"
    ],
    "buy": [
     "Azuolas Tubelis",
-    "Carlik Jones",
     "Elijah Bryant",
     "Gabriele Procida",
     "Marc-Owen Fodzo Dada",
     "Ognjen Dobric",
-    "Stefan Joksimovic"
+    "Scottie Wilbekin"
    ],
    "coach_change": true,
    "avg_p_target": 0.08,
@@ -85,10 +83,10 @@
       "Ognjen Dobric"
      ],
      "captain": "Elijah Bryant",
-     "mean": 150.6,
-     "p90": 192.0,
-     "p10": 107.0,
-     "p_target": 0.067
+     "mean": 149.7,
+     "p90": 191.0,
+     "p10": 106.2,
+     "p_target": 0.063
     },
     {
      "rd": 20,
@@ -108,10 +106,10 @@
       "Ognjen Dobric"
      ],
      "captain": "Elijah Bryant",
-     "mean": 155.7,
-     "p90": 201.6,
-     "p10": 109.5,
-     "p_target": 0.109
+     "mean": 156.7,
+     "p90": 202.1,
+     "p10": 110.4,
+     "p_target": 0.112
     },
     {
      "rd": 21,
@@ -140,6 +138,113 @@
   },
   {
    "players": [
+    "Alvaro Cardenas",
+    "Azuolas Tubelis",
+    "Carlik Jones",
+    "Edwin Jackson",
+    "Elijah Bryant",
+    "Justin Robinson",
+    "Moses Wright",
+    "Ognjen Dobric",
+    "Stefan Joksimovic",
+    "Zacharie Perrin"
+   ],
+   "coach": "HTA",
+   "cost": 110.4,
+   "bank_after": 0.2,
+   "sell": [
+    "Nadir Hifi",
+    "Theo Maledon",
+    "Andres Feliz",
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "buy": [
+    "Alvaro Cardenas",
+    "Azuolas Tubelis",
+    "Edwin Jackson",
+    "Elijah Bryant",
+    "Justin Robinson",
+    "Ognjen Dobric"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.078,
+   "avg_mean": 152.8,
+   "rounds": [
+    {
+     "rd": 19,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Elijah Bryant",
+      "Azuolas Tubelis",
+      "Moses Wright",
+      "Zacharie Perrin"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Stefan Joksimovic",
+      "Alvaro Cardenas",
+      "Edwin Jackson",
+      "Ognjen Dobric"
+     ],
+     "captain": "Elijah Bryant",
+     "mean": 152.1,
+     "p90": 193.2,
+     "p10": 109.0,
+     "p_target": 0.067
+    },
+    {
+     "rd": 20,
+     "formation": "2-1-2",
+     "starters": [
+      "Elijah Bryant",
+      "Carlik Jones",
+      "Azuolas Tubelis",
+      "Zacharie Perrin",
+      "Moses Wright"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Stefan Joksimovic",
+      "Alvaro Cardenas",
+      "Edwin Jackson",
+      "Ognjen Dobric"
+     ],
+     "captain": "Elijah Bryant",
+     "mean": 155.0,
+     "p90": 199.5,
+     "p10": 110.6,
+     "p_target": 0.098
+    },
+    {
+     "rd": 21,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Elijah Bryant",
+      "Azuolas Tubelis",
+      "Moses Wright",
+      "Zacharie Perrin"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Stefan Joksimovic",
+      "Alvaro Cardenas",
+      "Ognjen Dobric",
+      "Edwin Jackson"
+     ],
+     "captain": "Elijah Bryant",
+     "mean": 151.3,
+     "p90": 193.1,
+     "p10": 110.6,
+     "p_target": 0.068
+    }
+   ]
+  },
+  {
+   "players": [
     "Azuolas Tubelis",
     "Carlik Jones",
     "Edwin Jackson",
@@ -155,24 +260,20 @@
    "cost": 110.3,
    "bank_after": 0.3,
    "sell": [
-    "Will Clyburn",
     "Nadir Hifi",
     "Theo Maledon",
     "Andres Feliz",
-    "Joel Parra",
+    "Marius Grigonis",
     "Nikolaos Rogkavopoulos",
-    "Scottie Wilbekin",
     "Dejan Davidovac"
    ],
    "buy": [
     "Azuolas Tubelis",
-    "Carlik Jones",
     "Edwin Jackson",
     "Elijah Bryant",
     "Justin Robinson",
     "Marc-Owen Fodzo Dada",
-    "Ognjen Dobric",
-    "Stefan Joksimovic"
+    "Ognjen Dobric"
    ],
    "coach_change": true,
    "avg_p_target": 0.076,
@@ -219,10 +320,10 @@
       "Ognjen Dobric"
      ],
      "captain": "Elijah Bryant",
-     "mean": 145.4,
-     "p90": 187.9,
-     "p10": 103.0,
-     "p_target": 0.047
+     "mean": 145.3,
+     "p90": 187.8,
+     "p10": 102.8,
+     "p_target": 0.046
     },
     {
      "rd": 21,
@@ -246,117 +347,6 @@
      "p90": 202.2,
      "p10": 121.6,
      "p_target": 0.111
-    }
-   ]
-  },
-  {
-   "players": [
-    "Alvaro Cardenas",
-    "Azuolas Tubelis",
-    "Carlik Jones",
-    "Edwin Jackson",
-    "Elijah Bryant",
-    "Justin Robinson",
-    "Moses Wright",
-    "Ognjen Dobric",
-    "Stefan Joksimovic",
-    "Zacharie Perrin"
-   ],
-   "coach": "HTA",
-   "cost": 110.4,
-   "bank_after": 0.2,
-   "sell": [
-    "Will Clyburn",
-    "Nadir Hifi",
-    "Theo Maledon",
-    "Andres Feliz",
-    "Joel Parra",
-    "Nikolaos Rogkavopoulos",
-    "Scottie Wilbekin",
-    "Dejan Davidovac"
-   ],
-   "buy": [
-    "Alvaro Cardenas",
-    "Azuolas Tubelis",
-    "Carlik Jones",
-    "Edwin Jackson",
-    "Elijah Bryant",
-    "Justin Robinson",
-    "Ognjen Dobric",
-    "Stefan Joksimovic"
-   ],
-   "coach_change": true,
-   "avg_p_target": 0.073,
-   "avg_mean": 151.6,
-   "rounds": [
-    {
-     "rd": 19,
-     "formation": "2-1-2",
-     "starters": [
-      "Carlik Jones",
-      "Elijah Bryant",
-      "Azuolas Tubelis",
-      "Moses Wright",
-      "Zacharie Perrin"
-     ],
-     "sixth": "Justin Robinson",
-     "bench": [
-      "Stefan Joksimovic",
-      "Alvaro Cardenas",
-      "Edwin Jackson",
-      "Ognjen Dobric"
-     ],
-     "captain": "Moses Wright",
-     "mean": 149.5,
-     "p90": 189.9,
-     "p10": 107.8,
-     "p_target": 0.058
-    },
-    {
-     "rd": 20,
-     "formation": "2-1-2",
-     "starters": [
-      "Elijah Bryant",
-      "Carlik Jones",
-      "Azuolas Tubelis",
-      "Zacharie Perrin",
-      "Moses Wright"
-     ],
-     "sixth": "Justin Robinson",
-     "bench": [
-      "Stefan Joksimovic",
-      "Alvaro Cardenas",
-      "Edwin Jackson",
-      "Ognjen Dobric"
-     ],
-     "captain": "Elijah Bryant",
-     "mean": 154.0,
-     "p90": 198.8,
-     "p10": 109.1,
-     "p_target": 0.094
-    },
-    {
-     "rd": 21,
-     "formation": "2-1-2",
-     "starters": [
-      "Carlik Jones",
-      "Elijah Bryant",
-      "Azuolas Tubelis",
-      "Moses Wright",
-      "Zacharie Perrin"
-     ],
-     "sixth": "Justin Robinson",
-     "bench": [
-      "Stefan Joksimovic",
-      "Alvaro Cardenas",
-      "Ognjen Dobric",
-      "Edwin Jackson"
-     ],
-     "captain": "Elijah Bryant",
-     "mean": 151.3,
-     "p90": 193.1,
-     "p10": 110.6,
-     "p_target": 0.068
     }
    ]
   }

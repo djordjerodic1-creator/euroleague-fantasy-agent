@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated": "2026-12-14 01:10 UTC",
+ "generated": "2026-12-14 05:10 UTC",
  "round": 17,
  "budget": {
   "total": 115.5,
@@ -208,8 +208,8 @@
  ],
  "alerts": [
   {
-   "level": "",
-   "text": "No news since 22:10 (Budapest) (checked 02:10): Vezenkov's status (doubtful, muscle) has no club statement or timeline and he stays sold/out in every plan. Bryant and Micic: still no reason given for their absence from Hapoel's Saturday game, nothing new on Tuesday's squad. Maledon, Clyburn, Perrin, Hifi, Bonga, Hayes-Davis, Wright and the rest of the squads: no new injury or lineup news. Official R17 injury report not out yet. Rumours sweep (Hapoel coaching, Zalgiris, Scariolo): nothing new. Overrides and variations unchanged."
+   "level": "high",
+   "text": "News update 06:05 (Budapest): Vezenkov's MRI came back clean. Bartzokas calls it fatigue (biceps spasm after a 3 a.m. trip back from Bulgaria duty), he worked out individually before PAOK and trains harder Monday, and Olympiacos 'hope he will play' at Paris on Tuesday (talkbasket, basketeurope, basketnews 13-14 Dec). Not confirmed; the site still lists him doubtful. I raised his override projection 6.0 -> 13.0 and re-ran the optimiser: it still sells him in every top plan, so the variations stay as they are. For this team it is the one to watch: you still hold Vezenkov. If he is confirmed fit before Tuesday's tip-off (21:45 Athens), keeping him instead of the Bonga swap is a live option (he scored 22 PIR a game before this); if there is no confirmation by the deadline, Variation A's sale stands, since a spasm after heavy travel can mean capped minutes. Hapoel: Scariolo is reported signed (Komarov via sportando, eye-surgery recovery delays his start), but Itoudis is still the coach and Micic is training apart in Belgrade; Fenerbahce's Melli and Key remain out until January. Milan (Banchi: no replacement for Guduric, out about three weeks), Besiktas (Zizic, Walker still no diagnosis), Baskonia, Panathinaikos: nothing new. Official R17 injury report not out yet. Overrides updated, variations unchanged."
   },
   {
    "level": "high",
@@ -255,7 +255,7 @@
   {
    "kind": "rumour",
    "team": "Hapoel Tel Aviv",
-   "text": "Sergio Scariolo reportedly agreed to replace Itoudis (La Prealpina, Komarov); he's recovering from eye surgery for 10–15 days. No club statement.",
+   "text": "Sergio Scariolo reportedly agreed to replace Itoudis (Komarov via sportando, 10 Dec); his eye-surgery recovery is the only obstacle. Itoudis still coached the 12 Dec loss at HaEmek and declined to comment (backdoorpodcast). No club statement.",
    "impact": "A coaching change could bring Micic back and reshuffle Bryant's role. Not before R17.",
    "source": "https://sportando.basketball/en/la-prealpina-sergio-scariolo-reportedly-agrees-to-replace-itoudis-at-hapoel-tel-aviv/"
   },

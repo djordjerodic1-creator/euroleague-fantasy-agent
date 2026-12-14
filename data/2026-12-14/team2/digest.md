@@ -30,8 +30,8 @@ Cost 115.4 · bank 0.1 · coach MIL · captain Elijah Bryant · clubs {'HTA': 1,
 - Domestic last game (auto, GBL): 2026-12-06 : 33.2' 27 pts 4 reb 1 ast, league PIR 27 · https://www.esake.gr/el/action/EsakegameView?idgame=0AE5B110&mode=3
 - Last 5 games: R11 vs DUB W 101-72: 26 PIR, 20.9 min, 20p 4r 1a (start) · R12 @ TEL W 97-95: 41 PIR, 39.5 min, 37p 9r 1a (start) · R13 vs MAD W 92-76: 15 PIR, 25.7 min, 14p 7r 1a (start) · R14 vs HTA W 104-79: 23 PIR, 31.0 min, 21p 6r 3a (start) · R15 vs ASV W 97-81: 15 PIR, 20.7 min, 14p 5r 0a (start)
 - Price Δ last 3/5/10 rounds: -0.2/0.6/1.4 · since start 2.8 · projected change after round -0.5 · PIR≥price 7/10
-- Schedule: R17 @PRS 6.3 (diff 1/5) | R18 vsPAR 5.8 (diff 1/5)
-- Window score (site proj, weighted): 5.18 · P10–P90 this round 2.1–10.5 · win prob 0.542
+- Schedule: R17 @PRS 13.7 (diff 1/5) | R18 vsPAR 12.5 (diff 1/5)
+- Window score (site proj, weighted): 11.22 · P10–P90 this round 4.5–22.8 · win prob 0.542
 - When Tyler Dorsey, Jean Montero out (7 games): minutes +14.5, PIR +4.6 (avg min then 29.1)
 - Domestic league: GBL (Greece)
   - news [doubtful] 2026-12-12:  
@@ -144,7 +144,7 @@ Cost 115.4 · bank 0.1 · coach MIL · captain Elijah Bryant · clubs {'HTA': 1,
 
 ## Mechanical swap baseline (same position, budget & 6-per-club feasible — NOT advice)
 - OUT Elijah Bryant (score 27.65): Nadir Hifi (PRS, 16.9cr, score 32.13, gain +4.5, own None%); Carlik Jones (PAR, 16.5cr, score 28.26, gain +0.6, own None%); Theo Maledon (MAD, 14.0cr, score 28.24, gain +0.6, own None%); Tj Shorts (PAM, 17.0cr, score 26.67, gain -1.0, own None%)
-- OUT Sasha Vezenkov (score 5.18): Dwayne Bacon (DUB, 14.7cr, score 25.02, gain +19.8, own None%); Jordan Nwora (RED, 13.9cr, score 24.55, gain +19.4, own None%); Chima Moneke (RED, 14.6cr, score 24.5, gain +19.3, own None%); Dario Saric (IST, 14.3cr, score 22.98, gain +17.8, own None%)
+- OUT Sasha Vezenkov (score 11.22): Dwayne Bacon (DUB, 14.7cr, score 25.02, gain +13.8, own None%); Jordan Nwora (RED, 13.9cr, score 24.55, gain +13.3, own None%); Chima Moneke (RED, 14.6cr, score 24.5, gain +13.3, own None%); Dario Saric (IST, 14.3cr, score 22.98, gain +11.8, own None%)
 - OUT Azuolas Tubelis (score 24.24): Shavon Shields (ULK, 13.2cr, score 22.84, gain -1.4, own None%); Nigel Hayes-Davis (PAN, 12.0cr, score 22.83, gain -1.4, own None%); Will Clyburn (ULK, 11.8cr, score 22.16, gain -2.1, own None%); Kameron Taylor (PAM, 12.1cr, score 21.23, gain -3.0, own None%)
 - OUT Moses Wright (score 28.32): Zacharie Perrin (BAS, 9.9cr, score 31.35, gain +3.0, own None%); Mfiondu Kabengele (DUB, 16.1cr, score 28.05, gain -0.3, own None%); Aliou Diarra (VIR, 13.2cr, score 27.58, gain -0.7, own None%); Jonas Valanciunas (ZAL, 16.5cr, score 26.49, gain -1.8, own None%)
 - OUT Kenan Kamenjas (score 17.41): Ousmane Diop (MIL, 6.0cr, score 12.71, gain -4.7, own None%); Ebuka Izundu (RED, 6.7cr, score 9.87, gain -7.5, own None%); Georgios Papagiannis (IST, 5.6cr, score 9.22, gain -8.2, own None%); Kevin Kokila (VIR, 6.4cr, score 8.76, gain -8.7, own None%)

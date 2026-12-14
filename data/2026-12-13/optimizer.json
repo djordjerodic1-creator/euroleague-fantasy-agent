@@ -1,9 +1,9 @@
 {
  "target": 200.0,
  "current_best_lineup": {
-  "mean": 118.0,
-  "p90": 154.0,
-  "p10": 81.2,
+  "mean": 120.9,
+  "p90": 156.5,
+  "p10": 83.8,
   "p_target": 0.001
  },
  "plans": [
@@ -22,16 +22,16 @@
      "in_price": 14.0
     },
     {
-     "out": "Coach MIL",
-     "out_price": 5.2,
-     "in": "Coach VIR",
-     "in_price": 4.7
-    },
-    {
      "out": "Kenan Kamenjas",
      "out_price": 6.7,
      "in": "Zacharie Perrin",
      "in_price": 9.9
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 5.2,
+     "in": "Coach VIR",
+     "in_price": 4.7
     }
    ],
    "coach": "VIR",
@@ -97,16 +97,16 @@
      "in_price": 14.0
     },
     {
-     "out": "Coach MIL",
-     "out_price": 5.2,
-     "in": "Coach VIR",
-     "in_price": 4.7
-    },
-    {
      "out": "Kenan Kamenjas",
      "out_price": 6.7,
      "in": "Zacharie Perrin",
      "in_price": 9.9
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 5.2,
+     "in": "Coach VIR",
+     "in_price": 4.7
     }
    ],
    "coach": "VIR",
@@ -129,7 +129,7 @@
    "captain": "Nadir Hifi",
    "mean": 159.2,
    "p90": 196.3,
-   "p10": 121.5,
+   "p10": 121.6,
    "p_target": 0.073,
    "nights": {
     "count": {
@@ -160,7 +160,7 @@
      ]
     ]
    },
-   "kept_your_trades": 3
+   "kept_your_trades": 2
   },
   {
    "trades": [
@@ -177,16 +177,16 @@
      "in_price": 14.0
     },
     {
-     "out": "Coach MIL",
-     "out_price": 5.2,
-     "in": "Coach VIR",
-     "in_price": 4.7
-    },
-    {
      "out": "Kenan Kamenjas",
      "out_price": 6.7,
      "in": "Zacharie Perrin",
      "in_price": 9.9
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 5.2,
+     "in": "Coach VIR",
+     "in_price": 4.7
     }
    ],
    "coach": "VIR",
@@ -207,9 +207,9 @@
     "Dejan Davidovac"
    ],
    "captain": "Nadir Hifi",
-   "mean": 158.7,
+   "mean": 158.8,
    "p90": 195.5,
-   "p10": 121.2,
+   "p10": 121.3,
    "p_target": 0.071,
    "nights": {
     "count": {
@@ -257,16 +257,16 @@
      "in_price": 14.0
     },
     {
-     "out": "Coach MIL",
-     "out_price": 5.2,
-     "in": "Coach VIR",
-     "in_price": 4.7
-    },
-    {
      "out": "Kenan Kamenjas",
      "out_price": 6.7,
      "in": "Zacharie Perrin",
      "in_price": 9.9
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 5.2,
+     "in": "Coach VIR",
+     "in_price": 4.7
     }
    ],
    "coach": "VIR",
@@ -289,7 +289,7 @@
    "captain": "Nadir Hifi",
    "mean": 158.7,
    "p90": 195.6,
-   "p10": 121.1,
+   "p10": 121.2,
    "p_target": 0.07,
    "nights": {
     "count": {
@@ -370,7 +370,7 @@
    "mean": 158.6,
    "p90": 194.6,
    "p10": 121.3,
-   "p_target": 0.067,
+   "p_target": 0.068,
    "nights": {
     "count": {
      "1": 5,
@@ -417,16 +417,16 @@
      "in_price": 13.7
     },
     {
-     "out": "Coach MIL",
-     "out_price": 5.2,
-     "in": "Coach VIR",
-     "in_price": 4.7
-    },
-    {
      "out": "Kenan Kamenjas",
      "out_price": 6.7,
      "in": "Zacharie Perrin",
      "in_price": 9.9
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 5.2,
+     "in": "Coach VIR",
+     "in_price": 4.7
     }
    ],
    "coach": "VIR",
@@ -489,16 +489,16 @@
      "in_price": 13.4
     },
     {
-     "out": "Coach MIL",
-     "out_price": 5.2,
-     "in": "Coach VIR",
-     "in_price": 4.7
-    },
-    {
      "out": "Kenan Kamenjas",
      "out_price": 6.7,
      "in": "Zacharie Perrin",
      "in_price": 9.9
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 5.2,
+     "in": "Coach VIR",
+     "in_price": 4.7
     }
    ],
    "coach": "VIR",
@@ -519,8 +519,8 @@
     "Dejan Davidovac"
    ],
    "captain": "Nadir Hifi",
-   "mean": 156.7,
-   "p90": 193.3,
+   "mean": 156.8,
+   "p90": 193.5,
    "p10": 119.1,
    "p_target": 0.059,
    "nights": {
@@ -636,16 +636,16 @@
      "in_price": 11.4
     },
     {
-     "out": "Coach MIL",
-     "out_price": 5.2,
-     "in": "Coach VIR",
-     "in_price": 4.7
-    },
-    {
      "out": "Kenan Kamenjas",
      "out_price": 6.7,
      "in": "Zacharie Perrin",
      "in_price": 9.9
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 5.2,
+     "in": "Coach VIR",
+     "in_price": 4.7
     }
    ],
    "coach": "VIR",
@@ -706,14 +706,14 @@
     {
      "out": "Sasha Vezenkov",
      "out_price": 19.8,
-     "in": "Dario Saric",
-     "in_price": 14.3
+     "in": "Nigel Hayes-Davis",
+     "in_price": 12.0
     },
     {
      "out": "Marko Guduric",
      "out_price": 8.4,
-     "in": "Evan Fournier",
-     "in_price": 11.4
+     "in": "Theo Maledon",
+     "in_price": 14.0
     },
     {
      "out": "Coach MIL",
@@ -722,38 +722,38 @@
      "in_price": 4.7
     },
     {
-     "out": "Kenan Kamenjas",
-     "out_price": 6.7,
-     "in": "Zacharie Perrin",
-     "in_price": 9.9
+     "out": "Marius Grigonis",
+     "out_price": 7.7,
+     "in": "Nikola Mirotic",
+     "in_price": 11.5
     }
    ],
    "coach": "VIR",
-   "bank_after": 0.9,
-   "formation": "2-1-2",
+   "bank_after": 0.0,
+   "formation": "2-2-1",
    "starters": [
     "Nadir Hifi",
     "Andres Feliz",
-    "Dario Saric",
-    "Moses Wright",
-    "Zacharie Perrin"
+    "Nikola Mirotic",
+    "Nigel Hayes-Davis",
+    "Moses Wright"
    ],
-   "sixth": "Evan Fournier",
+   "sixth": "Theo Maledon",
    "bench": [
     "Scottie Wilbekin",
-    "Marius Grigonis",
     "Nikolaos Rogkavopoulos",
-    "Dejan Davidovac"
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
    ],
    "captain": "Nadir Hifi",
-   "mean": 156.5,
-   "p90": 191.8,
-   "p10": 120.0,
-   "p_target": 0.055,
+   "mean": 155.8,
+   "p90": 192.3,
+   "p10": 118.7,
+   "p_target": 0.057,
    "nights": {
     "count": {
-     "1": 5,
-     "2": 5
+     "1": 4,
+     "2": 6
     },
     "starters": {
      "1": 3,
@@ -768,14 +768,14 @@
       12.0
      ],
      [
-      "Evan Fournier",
-      "Nikolaos Rogkavopoulos",
-      5.5
+      "Nikola Mirotic",
+      "Kenan Kamenjas",
+      10.6
      ],
      [
-      "Dario Saric",
-      "Dejan Davidovac",
-      3.9
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.5
      ]
     ]
    },
@@ -798,16 +798,16 @@
      "in_price": 14.0
     },
     {
-     "out": "Coach MIL",
-     "out_price": 5.2,
-     "in": "Coach VIR",
-     "in_price": 4.7
-    },
-    {
      "out": "Kenan Kamenjas",
      "out_price": 6.7,
      "in": "Zacharie Perrin",
      "in_price": 9.9
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 5.2,
+     "in": "Coach VIR",
+     "in_price": 4.7
     }
    ],
    "coach": "VIR",
@@ -872,16 +872,16 @@
      "in_price": 14.0
     },
     {
-     "out": "Coach MIL",
-     "out_price": 5.2,
-     "in": "Coach VIR",
-     "in_price": 4.7
-    },
-    {
      "out": "Kenan Kamenjas",
      "out_price": 6.7,
      "in": "Zacharie Perrin",
      "in_price": 9.9
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 5.2,
+     "in": "Coach VIR",
+     "in_price": 4.7
     }
    ],
    "coach": "VIR",
@@ -904,7 +904,7 @@
    "captain": "Nadir Hifi",
    "mean": 159.2,
    "p90": 196.3,
-   "p10": 121.5,
+   "p10": 121.6,
    "p_target": 0.073,
    "nights": {
     "count": {
@@ -951,16 +951,16 @@
      "in_price": 14.0
     },
     {
-     "out": "Coach MIL",
-     "out_price": 5.2,
-     "in": "Coach VIR",
-     "in_price": 4.7
-    },
-    {
      "out": "Kenan Kamenjas",
      "out_price": 6.7,
      "in": "Zacharie Perrin",
      "in_price": 9.9
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 5.2,
+     "in": "Coach VIR",
+     "in_price": 4.7
     }
    ],
    "coach": "VIR",
@@ -981,9 +981,9 @@
     "Dejan Davidovac"
    ],
    "captain": "Nadir Hifi",
-   "mean": 158.7,
+   "mean": 158.8,
    "p90": 195.5,
-   "p10": 121.2,
+   "p10": 121.3,
    "p_target": 0.071,
    "nights": {
     "count": {
@@ -1030,16 +1030,16 @@
      "in_price": 14.0
     },
     {
-     "out": "Coach MIL",
-     "out_price": 5.2,
-     "in": "Coach VIR",
-     "in_price": 4.7
-    },
-    {
      "out": "Kenan Kamenjas",
      "out_price": 6.7,
      "in": "Zacharie Perrin",
      "in_price": 9.9
+    },
+    {
+     "out": "Coach MIL",
+     "out_price": 5.2,
+     "in": "Coach VIR",
+     "in_price": 4.7
     }
    ],
    "coach": "VIR",
@@ -1062,7 +1062,7 @@
    "captain": "Nadir Hifi",
    "mean": 158.7,
    "p90": 195.6,
-   "p10": 121.1,
+   "p10": 121.2,
    "p_target": 0.07,
    "nights": {
     "count": {
@@ -1142,7 +1142,7 @@
    "mean": 158.6,
    "p90": 194.6,
    "p10": 121.3,
-   "p_target": 0.067,
+   "p_target": 0.068,
    "nights": {
     "count": {
      "1": 5,
@@ -1176,10 +1176,10 @@
  ],
  "pre_round_squad": true,
  "with_your_trades": {
-  "mean": 151.1,
-  "p90": 189.4,
-  "p10": 111.7,
-  "p_target": 0.051,
+  "mean": 147.7,
+  "p90": 188.2,
+  "p10": 105.8,
+  "p_target": 0.045,
   "captain": "Nadir Hifi"
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T01:09",
+ "generated": "2026-12-14T05:08",
  "today": "2026-12-14",
  "source_round": 17,
  "rounds_in_progress": [],
@@ -133,14 +133,14 @@
   },
   {
    "out": "Sasha Vezenkov",
-   "out_score": 5.18,
+   "out_score": 11.22,
    "options": [
     {
      "name": "Dwayne Bacon",
      "team": "DUB",
      "price": 14.7,
      "score": 25.02,
-     "gain": 19.8,
+     "gain": 13.8,
      "owned": null
     },
     {
@@ -148,7 +148,7 @@
      "team": "RED",
      "price": 13.9,
      "score": 24.55,
-     "gain": 19.4,
+     "gain": 13.3,
      "owned": null
     },
     {
@@ -156,7 +156,7 @@
      "team": "RED",
      "price": 14.6,
      "score": 24.5,
-     "gain": 19.3,
+     "gain": 13.3,
      "owned": null
     },
     {
@@ -164,7 +164,7 @@
      "team": "IST",
      "price": 14.3,
      "score": 22.98,
-     "gain": 17.8,
+     "gain": 11.8,
      "owned": null
     },
     {
@@ -172,7 +172,7 @@
      "team": "ULK",
      "price": 13.2,
      "score": 22.84,
-     "gain": 17.7,
+     "gain": 11.6,
      "owned": null
     }
    ]
@@ -2166,9 +2166,9 @@
    "pm0": 6.7,
    "ppm": 0.791,
    "pp": 6.7,
-   "p10": 2.1,
+   "p10": 4.5,
    "p50": 8,
-   "p90": 10.5,
+   "p90": 22.8,
    "conf": 68,
    "opp": "PRS",
    "home": 0,
@@ -2212,7 +2212,7 @@
      20,
      "ASV",
      0,
-     6.4,
+     13.9,
      3,
      0
     ],
@@ -2220,7 +2220,7 @@
      21,
      "MAD",
      0,
-     5.8,
+     12.5,
      1,
      0
     ]
@@ -2230,7 +2230,7 @@
      17,
      "PRS",
      0,
-     6.3,
+     13.7,
      1,
      0
     ],
@@ -2238,7 +2238,7 @@
      18,
      "PAR",
      1,
-     5.8,
+     12.5,
      1,
      0
     ],
@@ -2246,7 +2246,7 @@
      19,
      "MUN",
      0,
-     5.7,
+     12.3,
      5,
      0
     ]
@@ -2355,8 +2355,8 @@
    "price_d5": 0.6,
    "price_d10": 1.4,
    "price_official": 19.8,
-   "override": "12 Dec: late muscle spasm (hamstring/biceps femoris per Greek press; 'bicep' per eurohoops) ruled him out of the R16 derby; MRI on 11 Dec, results due 12 Dec, absence length unknown (Bartzokas, in.gr/onsports.gr). Site lists him absent at Paris in R17. 6.0 = roughly a 1-in-3 chance he plays limited minutes.",
-   "score": 5.18,
+   "override": "12 Dec: late muscle spasm (hamstring/biceps femoris per Greek press; 'bicep' per eurohoops) ruled him out of the R16 derby; MRI on 11 Dec, results due 12 Dec, absence length unknown (Bartzokas, in.gr/onsports.gr). Site lists him absent at Paris in R17. 6.0 = roughly a 1-in-3 chance he plays limited minutes. 14 Dec: MRI came back clean; Bartzokas calls it significant fatigue (biceps spasm), he did an individual workout before PAOK on 13 Dec and trains harder Monday; 'we hope he will play on Tuesday' at Paris, not confirmed (talkbasket, basketeurope, basketnews 13-14 Dec). 6.0 -> 13.0 (about 65% to play, limited minutes).",
+   "score": 11.22,
    "fresh": true,
    "g5": [
     [
@@ -2758,7 +2758,7 @@
      17,
      "PRS",
      0,
-     5.9,
+     12.7,
      1,
      0
     ],
@@ -2766,7 +2766,7 @@
      18,
      "PAR",
      1,
-     6.2,
+     13.5,
      1,
      0
     ],
@@ -2774,7 +2774,7 @@
      19,
      "MUN",
      0,
-     5.9,
+     12.8,
      5,
      0
     ]
@@ -2785,7 +2785,7 @@
     "tm": [],
     "rate": 0.777,
     "min": 27.7,
-    "base": 19.0,
+    "base": 20.0,
     "def": 1.075,
     "def_pos": 1.003,
     "h2h": 0.973,
@@ -2793,8 +2793,7 @@
     "h2h_avg": 17.7,
     "home": 0.957,
     "rest": 1.0,
-    "pure": 19.0,
-    "site_wins": true,
+    "pure": 20.0,
     "mates": [
      [
       "Jean Montero",
@@ -2808,15 +2807,15 @@
      ]
     ],
     "opp": "PRS",
-    "site": 5.9,
-    "ours": 5.9
+    "site": 12.7,
+    "ours": 18.2
    },
    "nxe_site": [
     [
      20,
      "ASV",
      0,
-     6.1,
+     13.2,
      3,
      0
     ],
@@ -2824,7 +2823,7 @@
      21,
      "MAD",
      0,
-     5.9,
+     12.7,
      1,
      0
     ]
