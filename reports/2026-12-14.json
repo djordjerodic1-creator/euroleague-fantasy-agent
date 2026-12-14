@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated": "2026-12-14 09:40 UTC",
+ "generated": "2026-12-14 13:05 UTC",
  "round": 17,
  "budget": {
   "total": 110.6,
@@ -210,6 +210,10 @@
  ],
  "alerts": [
   {
+   "level": "",
+   "text": "No news since 10:40 (Budapest). Checked at 14:00: Vezenkov (Bartzokas says the MRI is clear and expects him in Paris, but trackers still list him doubtful, Sportando 13 Dec; selling still stands), Bryant/Hapoel (no reason for his absence yet; Scariolo's deal reported as settled, pending eye-surgery clearance), Abalde (still out), Guduric (out v Besiktas and Efes), Zizic (doubtful), Maledon, Perrin, Hayes-Davis, Bonga, Virtus v ASVEL. No new injuries or lineup news. Variations unchanged."
+  },
+  {
    "level": "high",
    "text": "Since yesterday's report: your app now has Vezenkov → Carlik Jones, Gudurić → Maledon, Kamenjas → Perrin and Wilbekin → Joksimovic (your screenshot). Yesterday's alerts still described the older Clyburn/Parra version; that was my mistake. Recommended: undo Jones and Joksimovic, then do Vezenkov → Hayes-Davis and Banchi → Mumbru (VIR). If you'd rather keep Jones, B is your team as it stands."
   },
@@ -249,7 +253,7 @@
   {
    "kind": "report",
    "team": "Hapoel Tel Aviv",
-   "text": "Scariolo is reported close to an 18-month deal, debuting on 22 Dec v Partizan. Bryant and Micic both missed Saturday's league loss at HaEmek, Micic over a dispute with Itoudis; no reason was given for Bryant.",
+   "text": "Scariolo is reported close to an 18-month deal, debuting on 22 Dec v Partizan. Bryant and Micic both missed Saturday's league loss at HaEmek, Micic over a dispute with Itoudis; no reason was given for Bryant. 13 Dec: Que.es calls the deal settled (about 18 months), pending Scariolo's recovery from eye surgery; no club announcement.",
    "impact": "Avoid coach Itoudis (HTA) and Bryant as captain. The window model's HTA coach pick for R19 would be Scariolo's debut.",
    "source": "https://www.blogdebasket.com"
   },
