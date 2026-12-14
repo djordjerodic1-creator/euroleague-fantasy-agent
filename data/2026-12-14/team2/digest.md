@@ -27,7 +27,7 @@ Cost 115.4 · bank 0.1 · coach MIL · captain Elijah Bryant · clubs {'HTA': 1,
 - Status: **doubtful** · site signal sell (injury-, value-, minutes-) · grade C+ · data fresh today: True
 - Form PIR L3/L5/L10: 17.7/24/24.7 · minutes L3 25.8 vs L10 29.2 · PIR/min 0.846 · starts 80%
 - Season: 15 games, 23.3 PIR per game, 27.4 min
-- Domestic last game (auto, GBL): 2026-12-06 : 33.2' 27 pts 4 reb 1 ast, league PIR 27 · https://www.esake.gr/el/action/EsakegameView?idgame=0AE5B110&mode=3
+- Domestic last game: not auto-covered (research it)
 - Last 5 games: R11 vs DUB W 101-72: 26 PIR, 20.9 min, 20p 4r 1a (start) · R12 @ TEL W 97-95: 41 PIR, 39.5 min, 37p 9r 1a (start) · R13 vs MAD W 92-76: 15 PIR, 25.7 min, 14p 7r 1a (start) · R14 vs HTA W 104-79: 23 PIR, 31.0 min, 21p 6r 3a (start) · R15 vs ASV W 97-81: 15 PIR, 20.7 min, 14p 5r 0a (start)
 - Price Δ last 3/5/10 rounds: -0.2/0.6/1.4 · since start 2.8 · projected change after round -0.5 · PIR≥price 7/10
 - Schedule: R17 @PRS 13.7 (diff 1/5) | R18 vsPAR 12.5 (diff 1/5)
