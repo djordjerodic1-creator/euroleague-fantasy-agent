@@ -9,7 +9,7 @@ Target round: **R17** (R17 trades already made can still be changed until the de
 - R20: 2026-12-29 → 2026-12-30 · 4 trades
 
 ## My team
-Cost 110.6 · bank 0.0 · coach MIL · captain Carlik Jones · clubs {'PAR': 1, 'PRS': 1, 'MAD': 2, 'ZAL': 1, 'BAS': 2, 'PAN': 1, 'RED': 1, 'MIL': 1}
+Cost 110.5 · bank 0.1 · coach MAD · captain Carlik Jones · clubs {'PAR': 1, 'PRS': 1, 'MAD': 2, 'BES': 1, 'ZAL': 1, 'PAN': 1, 'RED': 1, 'MIL': 1, 'BAS': 1}
 
 ### Carlik Jones — Partizan · Guard · 16.5 cr · owned None%
 - Status: **playing** · site signal hold (value+, dip-, price-) · grade A · data fresh today: True
@@ -35,23 +35,6 @@ Cost 110.6 · bank 0.0 · coach MIL · captain Carlik Jones · clubs {'PAR': 1, 
 - When Tyson Etienne out (3 games): minutes +1, PIR +0.8 (avg min then 26)
 - Domestic league: LNB Élite (France)
 
-### Theo Maledon — Real Madrid · Guard · 14.0 cr · owned None%
-- Status: **playing** · site signal buy (value+, schedule+, minutes-) · grade A · data fresh today: True
-- Form PIR L3/L5/L10: 20.3/24.4/20.3 · minutes L3 21.8 vs L10 23.1 · PIR/min 0.881 · starts 60%
-- Season: 13 games, 20.8 PIR per game, 23.0 min
-- Domestic last game (auto, ACB): 2026-12-12 @ Rio Breogan: 19.2' 6 pts 4 reb 7 ast, league PIR 14 · https://live.acb.com/partidos/rio-breogan-vs-real-madrid-105475/estadisticas
-- Last 5 games: R9 vs ULK W 95-76: 35 PIR, 24.2 min, 26p 7r 2a (start) · R12 @ BES L 79-83: 26 PIR, 24.6 min, 22p 6r 3a (bench) · R13 @ OLY L 76-92: 24 PIR, 23.6 min, 17p 3r 7a (start) · R14 vs ZAL W 108-93: 17 PIR, 19.5 min, 15p 2r 2a (start) · R16 @ PRS L 75-80: 20 PIR, 22.5 min, 23p 4r 1a (start)
-- Price Δ last 3/5/10 rounds: 0.2/1.1/1.7 · since start 4.2 · projected change after round 0.2 · PIR≥price 8/10
-- Schedule: R17 vsMUN 17.1 (diff 3/5) | R18 vsPAM 16.2 (diff 1/5, B2B)
-- Window score (site proj, weighted): 28.44 · P10–P90 this round 7.0–28.9 · win prob 0.843
-- When Gabriel Deck, Mikael Jantunen out (4 games): minutes +0.6, PIR +0.5 (avg min then 22.5)
-- Domestic league: Liga ACB (Spain)
-  - news [projection_change] 2026-12-10:  
-  - news [return] 2026-12-10:  
-  - news [doubtful] 2026-12-09:  
-  - news [injury] 2026-12-02:  
-  - news [press] 2026-12-02: Campazzo returns and Hayes debuts, but Maledon, Abalde miss EuroLeague Clasico 
-
 ### Andres Feliz — Real Madrid · Guard · 9.5 cr · owned None%
 - Status: **playing** · site signal buy (value+, dip+, schedule+) · grade A+ · data fresh today: True
 - Form PIR L3/L5/L10: 8.7/8.8/12.3 · minutes L3 25.1 vs L10 24.2 · PIR/min 0.508 · starts 80%
@@ -64,6 +47,30 @@ Cost 110.6 · bank 0.0 · coach MIL · captain Carlik Jones · clubs {'PAR': 1, 
 - When Gabriel Deck, Mikael Jantunen out (7 games): minutes +1.5, PIR +0.8 (avg min then 25.3)
 - Domestic league: Liga ACB (Spain)
 
+### Scottie Wilbekin — Besiktas · Guard · 9.6 cr · owned None%
+- Status: **playing** · site signal buy (value+, schedule-, dip-) · grade A · data fresh today: True
+- Form PIR L3/L5/L10: 11/14.4/10.8 · minutes L3 22.5 vs L10 23.3 · PIR/min 0.463 · starts 80%
+- Season: 16 games, 12.1 PIR per game, 23.6 min
+- Domestic last game: not auto-covered (research it)
+- Last 5 games: R12 vs MAD W 83-79: 14 PIR, 27.4 min, 15p 5r 5a (start) · R13 @ PAR L 87-91: 25 PIR, 33.9 min, 14p 6r 10a (start) · R14 vs PRS L 76-88: 9 PIR, 18.3 min, 12p 1r 2a (start) · R15 vs PAN L 72-84: 9 PIR, 24.5 min, 13p 1r 3a (bench) · R16 @ DUB L 82-103: 15 PIR, 24.7 min, 10p 3r 4a (start)
+- Price Δ last 3/5/10 rounds: 0.0/0.8/0.5 · since start 2.1 · projected change after round 0.0 · PIR≥price 6/10
+- Schedule: R17 vsMIL 11.4 (diff 4/5) | R18 @RED 10.6 (diff 3/5, B2B)
+- Window score (site proj, weighted): 18.82 · P10–P90 this round 0.7–24.4 · win prob 0.576
+- Domestic league: BSL (Turkey)
+
+### Gabriele Procida — Real Madrid · Forward · 5.9 cr · owned None%
+- Status: **playing** · site signal hold (value+, dip-, price-) · grade A+ · data fresh today: True
+- Form PIR L3/L5/L10: 13.7/8/9.2 · minutes L3 19.2 vs L10 16.4 · PIR/min 0.56 · starts 40%
+- Season: 12 games, 7.8 PIR per game, 14.6 min
+- Domestic last game (auto, ACB): 2026-12-12 @ Rio Breogan: 21.9' 11 pts 1 reb 4 ast, league PIR 12 (bench) · https://live.acb.com/partidos/rio-breogan-vs-real-madrid-105475/estadisticas
+- Last 5 games: R12 @ BES L 79-83: -1 PIR, 7.9 min, 0p 0r 0a (start) · R13 @ OLY L 76-92: 0 PIR, 15.6 min, 3p 1r 0a (start) · R14 vs ZAL W 108-93: 7 PIR, 15.0 min, 8p 2r 0a (bench) · R15 vs BAR W 89-77: 12 PIR, 17.2 min, 12p 6r 0a (bench) · R16 @ PRS L 75-80: 22 PIR, 25.4 min, 19p 4r 0a (bench)
+- Price Δ last 3/5/10 rounds: 1.1/0.6/1.7 · since start 1.8 · projected change after round 0.2 · PIR≥price 7/10
+- Schedule: R17 vsMUN 8.0 (diff 5/5) | R18 vsPAM 7.6 (diff 1/5, B2B)
+- Window score (site proj, weighted): 13.32 · P10–P90 this round 0.4–17.5 · win prob 0.843
+- When Gabriel Deck, Mikael Jantunen out (7 games): minutes +0.5, PIR +0.3 (avg min then 17.7)
+- Domestic league: Liga ACB (Spain)
+  - news [press] 2026-11-27: Italbasket, in Serbia c’è Procida ma non Petrucelli. E c’è il colpo di scena: Procida torna a casa 
+
 ### Marius Grigonis — Zalgiris · Forward · 7.7 cr · owned None%
 - Status: **playing** · site signal buy (value+, dip-, schedule-) · grade A+ · data fresh today: True
 - Form PIR L3/L5/L10: 11.7/11.2/10.3 · minutes L3 19.2 vs L10 18.9 · PIR/min 0.544 · starts 0%
@@ -75,18 +82,6 @@ Cost 110.6 · bank 0.0 · coach MIL · captain Carlik Jones · clubs {'PAR': 1, 
 - Window score (site proj, weighted): 13.61 · P10–P90 this round 0.4–16.6 · win prob 0.514
 - When Arnas Butkevicius out (None games): minutes +1.2, PIR +0.6 (avg min then None)
 - Domestic league: LKL (Lithuania)
-
-### Stefan Joksimovic — Baskonia · Forward · 5.2 cr · owned None%
-- Status: **playing** · site signal buy (value+, dip-, minutes+) · grade A+ · data fresh today: True
-- Form PIR L3/L5/L10: 13.3/8.2/6.5 · minutes L3 21.4 vs L10 17.5 · PIR/min 0.372 · starts 20%
-- Season: 14 games, 5.1 PIR per game, 14.8 min
-- Domestic last game (auto, ACB): 2026-12-13 @ Leyma Coruna: 21.3' 5 pts 5 reb 1 ast, league PIR 5 (bench) · https://live.acb.com/partidos/leyma-coruna-vs-kosner-baskonia-105480/estadisticas
-- Last 5 games: R11 @ PAR L 66-80: 2 PIR, 10.7 min, 2p 1r 2a (start) · R13 @ MUN L 81-100: -1 PIR, 11.2 min, 3p 0r 2a (bench) · R14 vs IST W 86-81: 19 PIR, 22.9 min, 12p 6r 6a (bench) · R15 vs TEL W 89-64: 13 PIR, 23.7 min, 14p 3r 1a (start) · R16 @ ZAL W 107-93: 8 PIR, 17.5 min, 13p 1r 1a (bench)
-- Price Δ last 3/5/10 rounds: 1.2/1.1/1.2 · since start 1.2 · projected change after round 0.1 · PIR≥price 5/10
-- Schedule: R17 vsBAR 6.7 (diff 4/5) | R18 vsPRS 6.6 (diff 1/5, B2B)
-- Window score (site proj, weighted): 11.32 · P10–P90 this round 0.2–16.2 · win prob 0.467
-- When Rodions Kurucs, Damion Baugh, Kenneth Faried out (2 games): minutes +2.4, PIR +1.1 (avg min then 20.6)
-- Domestic league: Liga ACB (Spain)
 
 ### Nikolaos Rogkavopoulos — Panathinaikos · Forward · 4.6 cr · owned None%
 - Status: **None** · site signal hold (schedule-, value+, price-) · grade B · data fresh today: True
@@ -137,15 +132,15 @@ Cost 110.6 · bank 0.0 · coach MIL · captain Carlik Jones · clubs {'PAR': 1, 
 - Domestic league: Liga ACB (Spain)
 
 ## Mechanical swap baseline (same position, budget & 6-per-club feasible — NOT advice)
-- OUT Carlik Jones (score 28.26): Justin Robinson (BAR, 12.4cr, score 26.02, gain -2.2, own None%); Kendrick Nunn (PAN, 14.4cr, score 24.52, gain -3.7, own None%); Wade Baldwin IV (ULK, 13.4cr, score 24.38, gain -3.9, own None%); Sylvain Francisco (PAN, 13.7cr, score 24.0, gain -4.3, own None%)
-- OUT Nadir Hifi (score 32.13): Justin Robinson (BAR, 12.4cr, score 26.02, gain -6.1, own None%); Kendrick Nunn (PAN, 14.4cr, score 24.52, gain -7.6, own None%); Wade Baldwin IV (ULK, 13.4cr, score 24.38, gain -7.8, own None%); Sylvain Francisco (PAN, 13.7cr, score 24.0, gain -8.1, own None%)
-- OUT Theo Maledon (score 28.44): Justin Robinson (BAR, 12.4cr, score 26.02, gain -2.4, own None%); Wade Baldwin IV (ULK, 13.4cr, score 24.38, gain -4.1, own None%); Sylvain Francisco (PAN, 13.7cr, score 24.0, gain -4.4, own None%); Talen Horton Tucker (ULK, 13.4cr, score 23.16, gain -5.3, own None%)
-- OUT Andres Feliz (score 20.26): Dj Stewart (BAS, 9.4cr, score 18.37, gain -1.9, own None%); Kobi Simmons (BAS, 9.2cr, score 18.2, gain -2.1, own None%); Leandro Bolmaro (MIL, 9.3cr, score 17.39, gain -2.9, own None%); Trent Frazier (VIR, 9.5cr, score 17.25, gain -3.0, own None%)
-- OUT Marius Grigonis (score 13.61): Robert Franks (PAR, 7.3cr, score 13.73, gain +0.1, own None%); Olivier Nkamhoua (BAR, 7.0cr, score 13.4, gain -0.2, own None%); Gabriele Procida (MAD, 5.9cr, score 13.32, gain -0.3, own None%); Semi Ojeleye (RED, 7.4cr, score 12.91, gain -0.7, own None%)
-- OUT Stefan Joksimovic (score 11.32): Edwin Jackson (ASV, 4.0cr, score 7.52, gain -3.8, own None%); Ognjen Dobric (RED, 4.0cr, score 7.25, gain -4.1, own None%); Awudu Abass (VIR, 4.5cr, score 6.9, gain -4.4, own None%); Niels Giffey (MUN, 4.3cr, score 6.76, gain -4.6, own None%)
+- OUT Carlik Jones (score 28.26): Theo Maledon (MAD, 14.0cr, score 28.44, gain +0.2, own None%); Justin Robinson (BAR, 12.4cr, score 26.02, gain -2.2, own None%); Kendrick Nunn (PAN, 14.4cr, score 24.52, gain -3.7, own None%); Wade Baldwin IV (ULK, 13.4cr, score 24.38, gain -3.9, own None%)
+- OUT Nadir Hifi (score 32.13): Theo Maledon (MAD, 14.0cr, score 28.44, gain -3.7, own None%); Tj Shorts (PAM, 17.0cr, score 26.67, gain -5.5, own None%); Justin Robinson (BAR, 12.4cr, score 26.02, gain -6.1, own None%); Kendrick Nunn (PAN, 14.4cr, score 24.52, gain -7.6, own None%)
+- OUT Andres Feliz (score 20.26): Dj Stewart (BAS, 9.4cr, score 18.37, gain -1.9, own None%); Kobi Simmons (BAS, 9.2cr, score 18.2, gain -2.1, own None%); Codi Miller-Mcintyre (OLY, 9.6cr, score 17.94, gain -2.3, own None%); Leandro Bolmaro (MIL, 9.3cr, score 17.39, gain -2.9, own None%)
+- OUT Scottie Wilbekin (score 18.82): Dj Stewart (BAS, 9.4cr, score 18.37, gain -0.4, own None%); Kobi Simmons (BAS, 9.2cr, score 18.2, gain -0.6, own None%); Codi Miller-Mcintyre (OLY, 9.6cr, score 17.94, gain -0.9, own None%); Leandro Bolmaro (MIL, 9.3cr, score 17.39, gain -1.4, own None%)
+- OUT Gabriele Procida (score 13.32): Stefan Joksimovic (BAS, 5.2cr, score 11.32, gain -2.0, own None%); Bodian Massa (ASV, 5.8cr, score 10.74, gain -2.6, own None%); Dylan Osetkowski (PAM, 5.9cr, score 9.99, gain -3.3, own None%); Edgaras Ulanovas (ZAL, 6.0cr, score 9.95, gain -3.4, own None%)
+- OUT Marius Grigonis (score 13.61): Robert Franks (PAR, 7.3cr, score 13.73, gain +0.1, own None%); Olivier Nkamhoua (BAR, 7.0cr, score 13.4, gain -0.2, own None%); Semi Ojeleye (RED, 7.4cr, score 12.91, gain -0.7, own None%); Justin Minaya (BAR, 6.5cr, score 12.49, gain -1.1, own None%)
 - OUT Nikolaos Rogkavopoulos (score 8.74): Edwin Jackson (ASV, 4.0cr, score 7.52, gain -1.2, own None%); Ognjen Dobric (RED, 4.0cr, score 7.25, gain -1.5, own None%); Awudu Abass (VIR, 4.5cr, score 6.9, gain -1.8, own None%); Niels Giffey (MUN, 4.3cr, score 6.76, gain -2.0, own None%)
 - OUT Dejan Davidovac (score 7.02): Edwin Jackson (ASV, 4.0cr, score 7.52, gain +0.5, own None%); Ognjen Dobric (RED, 4.0cr, score 7.25, gain +0.2, own None%); Awudu Abass (VIR, 4.5cr, score 6.9, gain -0.1, own None%); Niels Giffey (MUN, 4.3cr, score 6.76, gain -0.3, own None%)
-- OUT Moses Wright (score 27.92): Mfiondu Kabengele (DUB, 16.1cr, score 27.65, gain -0.3, own None%); Aliou Diarra (VIR, 13.2cr, score 27.58, gain -0.3, own None%); Walter Tavares (MAD, 14.6cr, score 24.98, gain -2.9, own None%); Dan Oturu (HTA, 14.0cr, score 24.26, gain -3.7, own None%)
+- OUT Moses Wright (score 27.92): Mfiondu Kabengele (DUB, 16.1cr, score 27.65, gain -0.3, own None%); Aliou Diarra (VIR, 13.2cr, score 27.58, gain -0.3, own None%); Jonas Valanciunas (ZAL, 16.5cr, score 25.89, gain -2.0, own None%); Walter Tavares (MAD, 14.6cr, score 24.98, gain -2.9, own None%)
 - OUT Zacharie Perrin (score 31.35): Kenan Kamenjas (BAS, 6.7cr, score 17.41, gain -13.9, own None%); Allan Dokossi (PRS, 9.7cr, score 17.21, gain -14.1, own None%); Olek Balcerowski (BAR, 8.2cr, score 16.69, gain -14.7, own None%); Mouhamet Diouf (VIR, 9.1cr, score 16.54, gain -14.8, own None%)
 
 ## Guards — market
