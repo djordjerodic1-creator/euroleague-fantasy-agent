@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated": "2026-12-15 17:10 UTC",
+ "generated": "2026-12-15 21:05 UTC",
  "round": 17,
  "budget": {
   "total": 115.5,
@@ -204,6 +204,10 @@
  ],
  "alerts": [
   {
+   "level": "high",
+   "text": "News update 22:05 (Budapest): Vezenkov is OUT for Olympiacos at Paris tonight: left off the 12-man squad on game day for a biceps spasm, 'we did not want to risk him' (Bartzokas; eurohoops, sportando, novasports). Override set to 0 for R17; R18 v Partizan to be reassessed. Team 2: if you still hold Vezenkov he scores 0 in tonight's game (Variation A sold him for Hayes-Davis, which now looks right; B/C holders lose a Tuesday starter). Trades locked at 19:00 Athens, so variations stand; if the lineup is still editable, move him to the bench and captain Wright/Bryant instead. Also checked: Brizuela (Barça) still doubtful for Baskonia on Wed (eye, no timeline; Baskonia have Joksimovic and Baugh doubtful with flu), Jones/Partizan, Zalgiris coaching, other R17 injury reports: nothing else new."
+  },
+  {
    "level": "",
    "text": "No news since 14:07 (Budapest): rechecked at 18:10 Vezenkov/Olympiacos at Paris, the R17 injury reports (Besiktas, Efes, Partizan, Milan), Madrid v Bayern, Baskonia v Barça (Perrin, Kamenjas, Brizuela) and the coaching/transfer rumours. Nothing new beyond this morning's report, so all variations stand."
   },
@@ -237,6 +241,13 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Olympiacos",
+   "text": "Vezenkov is left off the 12-man squad for Paris (biceps spasm, precaution). Dorsey, Karagiannidis and Papas also stay home.",
+   "impact": "Out for the Tuesday game; next game R18 v Partizan on Friday is open.",
+   "source": "https://www.eurohoops.net/en/euroleague/2050065/sasha-vezenkov-out-olympiacos-at-paris-euroleague/"
+  },
   {
    "kind": "confirmed",
    "team": "Olympiacos",
