@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:06",
+ "generated": "2026-12-15T09:21",
  "today": "2026-12-15",
  "source_round": 17,
  "rounds_in_progress": [
@@ -100,19 +100,19 @@
      "owned": null
     },
     {
+     "name": "Carlik Jones",
+     "team": "PAR",
+     "price": 16.5,
+     "score": 30.8,
+     "gain": 3.2,
+     "owned": null
+    },
+    {
      "name": "Theo Maledon",
      "team": "MAD",
      "price": 14.0,
      "score": 28.44,
      "gain": 0.8,
-     "owned": null
-    },
-    {
-     "name": "Carlik Jones",
-     "team": "PAR",
-     "price": 16.5,
-     "score": 28.26,
-     "gain": 0.6,
      "owned": null
     },
     {
@@ -135,14 +135,14 @@
   },
   {
    "out": "Sasha Vezenkov",
-   "out_score": 11.22,
+   "out_score": 29.38,
    "options": [
     {
      "name": "Dwayne Bacon",
      "team": "DUB",
      "price": 14.7,
      "score": 24.92,
-     "gain": 13.7,
+     "gain": -4.5,
      "owned": null
     },
     {
@@ -150,7 +150,7 @@
      "team": "RED",
      "price": 13.9,
      "score": 24.55,
-     "gain": 13.3,
+     "gain": -4.8,
      "owned": null
     },
     {
@@ -158,7 +158,7 @@
      "team": "RED",
      "price": 14.6,
      "score": 24.5,
-     "gain": 13.3,
+     "gain": -4.9,
      "owned": null
     },
     {
@@ -166,7 +166,7 @@
      "team": "IST",
      "price": 14.3,
      "score": 22.98,
-     "gain": 11.8,
+     "gain": -6.4,
      "owned": null
     },
     {
@@ -174,7 +174,7 @@
      "team": "ULK",
      "price": 13.2,
      "score": 22.84,
-     "gain": 11.6,
+     "gain": -6.5,
      "owned": null
     }
    ]
@@ -227,14 +227,14 @@
   },
   {
    "out": "Moses Wright",
-   "out_score": 27.92,
+   "out_score": 35.9,
    "options": [
     {
      "name": "Zacharie Perrin",
      "team": "BAS",
      "price": 9.9,
      "score": 31.35,
-     "gain": 3.4,
+     "gain": -4.5,
      "owned": null
     },
     {
@@ -242,7 +242,7 @@
      "team": "DUB",
      "price": 16.1,
      "score": 27.65,
-     "gain": -0.3,
+     "gain": -8.2,
      "owned": null
     },
     {
@@ -250,7 +250,7 @@
      "team": "VIR",
      "price": 13.2,
      "score": 27.58,
-     "gain": -0.3,
+     "gain": -8.3,
      "owned": null
     },
     {
@@ -258,7 +258,7 @@
      "team": "ZAL",
      "price": 16.5,
      "score": 25.89,
-     "gain": -2.0,
+     "gain": -10.0,
      "owned": null
     },
     {
@@ -266,7 +266,7 @@
      "team": "MAD",
      "price": 14.6,
      "score": 24.98,
-     "gain": -2.9,
+     "gain": -10.9,
      "owned": null
     }
    ]
@@ -2158,7 +2158,7 @@
    "c": "003469",
    "n": "VEZENKOV, SASHA",
    "price_src": "app",
-   "status": "doubtful",
+   "status": null,
    "status_src": "missed_games_rule",
    "l5": 24,
    "l10": 24.7,
@@ -2168,9 +2168,9 @@
    "pm0": 6.7,
    "ppm": 0.791,
    "pp": 6.7,
-   "p10": 4.5,
+   "p10": 5.9,
    "p50": 8,
-   "p90": 22.8,
+   "p90": 29.8,
    "conf": 68,
    "opp": "PRS",
    "home": 0,
@@ -2214,7 +2214,7 @@
      20,
      "ASV",
      0,
-     13.9,
+     18.2,
      3,
      0
     ],
@@ -2222,7 +2222,7 @@
      21,
      "MAD",
      0,
-     12.5,
+     16.4,
      1,
      0
     ]
@@ -2232,7 +2232,7 @@
      17,
      "PRS",
      0,
-     13.7,
+     17.9,
      1,
      0
     ],
@@ -2240,7 +2240,7 @@
      18,
      "PAR",
      1,
-     12.5,
+     16.4,
      1,
      0
     ],
@@ -2248,7 +2248,7 @@
      19,
      "MUN",
      0,
-     12.3,
+     16.1,
      5,
      0
     ]
@@ -2357,8 +2357,8 @@
    "price_d5": 0.6,
    "price_d10": 1.4,
    "price_official": 19.8,
-   "override": "12 Dec: late muscle spasm (hamstring/biceps femoris per Greek press; 'bicep' per eurohoops) ruled him out of the R16 derby; MRI on 11 Dec, results due 12 Dec, absence length unknown (Bartzokas, in.gr/onsports.gr). Site lists him absent at Paris in R17. 6.0 = roughly a 1-in-3 chance he plays limited minutes. 14 Dec: MRI came back clean; Bartzokas calls it significant fatigue (biceps spasm), he did an individual workout before PAOK on 13 Dec and trains harder Monday; 'we hope he will play on Tuesday' at Paris, not confirmed (talkbasket, basketeurope, basketnews 13-14 Dec). 6.0 -> 13.0 (about 65% to play, limited minutes). 14 Dec (daily run): missed the GBL game v PAOK on 13 Dec; travels with the squad to Paris, final decision on Tuesday (pickandroll.gr, redfreaks.gr, athletiko.gr). Kept at 13.0. 14 Dec (18:00): Bartzokas confirmed he travels to Paris after a hard Monday session; medical staff decide on game day (basketballsphere, talkbasket). Kept at 13.0.",
-   "score": 11.22,
+   "override": "12 Dec: late muscle spasm (hamstring/biceps femoris per Greek press; 'bicep' per eurohoops) ruled him out of the R16 derby; MRI on 11 Dec, results due 12 Dec, absence length unknown (Bartzokas, in.gr/onsports.gr). Site lists him absent at Paris in R17. 6.0 = roughly a 1-in-3 chance he plays limited minutes. 14 Dec: MRI came back clean; Bartzokas calls it significant fatigue (biceps spasm), he did an individual workout before PAOK on 13 Dec and trains harder Monday; 'we hope he will play on Tuesday' at Paris, not confirmed (talkbasket, basketeurope, basketnews 13-14 Dec). 6.0 -> 13.0 (about 65% to play, limited minutes). 14 Dec (daily run): missed the GBL game v PAOK on 13 Dec; travels with the squad to Paris, final decision on Tuesday (pickandroll.gr, redfreaks.gr, athletiko.gr). Kept at 13.0. 14 Dec (18:00): Bartzokas confirmed he travels to Paris after a hard Monday session; medical staff decide on game day (basketballsphere, talkbasket). Kept at 13.0. 15 Dec (daily run): Olympiacos' confirmed R17 injury report lists him available at Paris (eurohoops 2049866; sportando: back in the 13-man squad). First game in ~12 days after a biceps spasm, so minutes may be managed. 13.0 -> 17.0, status ok.",
+   "score": 29.38,
    "fresh": true,
    "g5": [
     [
@@ -2760,7 +2760,7 @@
      17,
      "PRS",
      0,
-     12.7,
+     16.6,
      1,
      0
     ],
@@ -2768,7 +2768,7 @@
      18,
      "PAR",
      1,
-     13.5,
+     17.7,
      1,
      0
     ],
@@ -2776,7 +2776,7 @@
      19,
      "MUN",
      0,
-     12.8,
+     16.8,
      5,
      0
     ]
@@ -2787,7 +2787,7 @@
     "tm": [],
     "rate": 0.777,
     "min": 27.7,
-    "base": 20.0,
+    "base": 20.6,
     "def": 1.075,
     "def_pos": 1.003,
     "h2h": 0.973,
@@ -2795,7 +2795,7 @@
     "h2h_avg": 17.7,
     "home": 0.957,
     "rest": 1.0,
-    "pure": 20.0,
+    "pure": 20.6,
     "mates": [
      [
       "Jean Montero",
@@ -2809,15 +2809,15 @@
      ]
     ],
     "opp": "PRS",
-    "site": 12.7,
-    "ours": 18.2
+    "site": 16.6,
+    "ours": 19.6
    },
    "nxe_site": [
     [
      20,
      "ASV",
      0,
-     13.2,
+     17.3,
      3,
      0
     ],
@@ -2825,7 +2825,7 @@
      21,
      "MAD",
      0,
-     12.7,
+     16.6,
      1,
      0
     ]
@@ -4068,7 +4068,7 @@
    "c": "012878",
    "n": "WRIGHT, MOSES",
    "price_src": "app",
-   "status": "playing",
+   "status": null,
    "status_src": "none",
    "l5": 29.6,
    "l10": 18.3,
@@ -4078,9 +4078,9 @@
    "pm0": 22.9,
    "ppm": 0.705,
    "pp": 16.2,
-   "p10": 5.8,
+   "p10": 7.3,
    "p50": 16.4,
-   "p90": 29.5,
+   "p90": 36.8,
    "conf": 74,
    "opp": "BES",
    "home": 0,
@@ -4109,16 +4109,16 @@
      20,
      "VIR",
      0,
-     17.3,
-     5,
+     19.6,
+     3,
      0
     ],
     [
      21,
      "HTA",
      1,
-     19.1,
-     1,
+     22.1,
+     5,
      0
     ]
    ],
@@ -4127,24 +4127,24 @@
      17,
      "BES",
      0,
-     17.0,
-     5,
+     21.9,
+     2,
      0
     ],
     [
      18,
      "IST",
      0,
-     15.6,
-     4,
+     20.0,
+     1,
      1
     ],
     [
      19,
      "PRS",
      1,
-     19.6,
-     2,
+     21.3,
+     1,
      0
     ]
    ],
@@ -4252,7 +4252,8 @@
    "price_d5": 3.4,
    "price_d10": 1.7,
    "price_official": 16.4,
-   "score": 27.92,
+   "override": "15 Dec: model 17.0 lags his role: 35, 25, 35, 36 PIR in his last four, 27.7 min over the last 3 (0.75 PIR/min -> ~21). At Besiktas, whose first and second centres (Gabriel ACL; Zizic, Walker, Omoruyi missed the Turkish weekend game per the R17 injury report, eurohoops 2049866). 21.0 for R17 only.",
+   "score": 35.9,
    "fresh": true,
    "g5": [
     [
@@ -4678,24 +4679,24 @@
      17,
      "BES",
      0,
-     16.2,
-     5,
+     22.7,
+     2,
      0
     ],
     [
      18,
      "IST",
      0,
-     17.6,
-     4,
+     20.2,
+     1,
      1
     ],
     [
      19,
      "PRS",
      1,
-     18.7,
-     2,
+     20.4,
+     1,
      0
     ]
    ],
@@ -4705,7 +4706,7 @@
     "tm": [],
     "rate": 0.708,
     "min": 24.6,
-    "base": 17.2,
+    "base": 18.2,
     "def": 1.049,
     "def_pos": 0.99,
     "h2h": 1.0,
@@ -4713,7 +4714,7 @@
     "h2h_avg": null,
     "home": 0.957,
     "rest": 1.0,
-    "pure": 17.2,
+    "pure": 18.3,
     "mates": [
      [
       "Alec Peters",
@@ -4722,24 +4723,24 @@
      ]
     ],
     "opp": "BES",
-    "site": 16.2,
-    "ours": 17.0
+    "site": 22.7,
+    "ours": 19.4
    },
    "nxe_site": [
     [
      20,
      "VIR",
      0,
-     18.2,
-     5,
+     21.0,
+     3,
      0
     ],
     [
      21,
      "HTA",
      1,
-     19.6,
-     1,
+     20.6,
+     5,
      0
     ]
    ],

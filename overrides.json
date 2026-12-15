@@ -61,10 +61,10 @@
   "Sasha Vezenkov": {
    "club": "OLY",
    "pos": "Forward",
-   "status": "doubtful",
-   "pir": 13.0,
+   "status": "ok",
+   "pir": 17.0,
    "until_round": 17,
-   "why": "12 Dec: late muscle spasm (hamstring/biceps femoris per Greek press; 'bicep' per eurohoops) ruled him out of the R16 derby; MRI on 11 Dec, results due 12 Dec, absence length unknown (Bartzokas, in.gr/onsports.gr). Site lists him absent at Paris in R17. 6.0 = roughly a 1-in-3 chance he plays limited minutes. 14 Dec: MRI came back clean; Bartzokas calls it significant fatigue (biceps spasm), he did an individual workout before PAOK on 13 Dec and trains harder Monday; 'we hope he will play on Tuesday' at Paris, not confirmed (talkbasket, basketeurope, basketnews 13-14 Dec). 6.0 -> 13.0 (about 65% to play, limited minutes). 14 Dec (daily run): missed the GBL game v PAOK on 13 Dec; travels with the squad to Paris, final decision on Tuesday (pickandroll.gr, redfreaks.gr, athletiko.gr). Kept at 13.0. 14 Dec (18:00): Bartzokas confirmed he travels to Paris after a hard Monday session; medical staff decide on game day (basketballsphere, talkbasket). Kept at 13.0."
+   "why": "12 Dec: late muscle spasm (hamstring/biceps femoris per Greek press; 'bicep' per eurohoops) ruled him out of the R16 derby; MRI on 11 Dec, results due 12 Dec, absence length unknown (Bartzokas, in.gr/onsports.gr). Site lists him absent at Paris in R17. 6.0 = roughly a 1-in-3 chance he plays limited minutes. 14 Dec: MRI came back clean; Bartzokas calls it significant fatigue (biceps spasm), he did an individual workout before PAOK on 13 Dec and trains harder Monday; 'we hope he will play on Tuesday' at Paris, not confirmed (talkbasket, basketeurope, basketnews 13-14 Dec). 6.0 -> 13.0 (about 65% to play, limited minutes). 14 Dec (daily run): missed the GBL game v PAOK on 13 Dec; travels with the squad to Paris, final decision on Tuesday (pickandroll.gr, redfreaks.gr, athletiko.gr). Kept at 13.0. 14 Dec (18:00): Bartzokas confirmed he travels to Paris after a hard Monday session; medical staff decide on game day (basketballsphere, talkbasket). Kept at 13.0. 15 Dec (daily run): Olympiacos' confirmed R17 injury report lists him available at Paris (eurohoops 2049866; sportando: back in the 13-man squad). First game in ~12 days after a biceps spasm, so minutes may be managed. 13.0 -> 17.0, status ok."
   },
   "Ante Zizic": {
    "club": "BES",
@@ -72,7 +72,23 @@
    "status": "doubtful",
    "pir": 5.0,
    "until_round": 17,
-   "why": "12 Dec: hurt 4.5 minutes into the R16 loss at Dubai and did not return; Alimpijevic says Besiktas are without their first and second centres (sportando 11 Dec). No diagnosis yet. 14 Dec: Besiktas said the tests found nothing negative and he was discharged (Turkish press 12 Dec, fanatik/TRT); still no official R17 status v Efes. 3.0 -> 5.0."
+   "why": "12 Dec: hurt 4.5 minutes into the R16 loss at Dubai and did not return; Alimpijevic says Besiktas are without their first and second centres (sportando 11 Dec). No diagnosis yet. 14 Dec: Besiktas said the tests found nothing negative and he was discharged (Turkish press 12 Dec, fanatik/TRT); still no official R17 status v Efes. 3.0 -> 5.0. 15 Dec: R17 injury report (eurohoops 2049866) has no Besiktas club report yet; Zizic, Walker and Omoruyi all missed the Turkish weekend game. Kept at 5.0."
+  },
+  "Moses Wright": {
+   "club": "MIL",
+   "pos": "Center",
+   "status": "ok",
+   "pir": 21.0,
+   "until_round": 17,
+   "why": "15 Dec: model 17.0 lags his role: 35, 25, 35, 36 PIR in his last four, 27.7 min over the last 3 (0.75 PIR/min -> ~21). At Besiktas, whose first and second centres (Gabriel ACL; Zizic, Walker, Omoruyi missed the Turkish weekend game per the R17 injury report, eurohoops 2049866). 21.0 for R17 only."
+  },
+  "Carlik Jones": {
+   "club": "PAR",
+   "pos": "Guard",
+   "status": "ok",
+   "pir": 19.0,
+   "until_round": 17,
+   "why": "15 Dec: model 16.5 lags 27/23/25/29/30 PIR in his last five at ~30 min. Lamar Stevens and Derek Willis are listed available for R17 (eurohoops 2049866), so a little less usage than with them out; at Efes (top-3 defence, Mike James out). 19.0 for R17 only."
   }
  }
 }

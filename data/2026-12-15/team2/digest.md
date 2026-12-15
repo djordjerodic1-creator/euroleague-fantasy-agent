@@ -24,14 +24,14 @@ Cost 115.4 · bank 0.1 · coach MIL · captain Elijah Bryant · clubs {'HTA': 1,
 - Domestic league: Winner League (Israel)
 
 ### Sasha Vezenkov — Olympiacos · Forward · 19.8 cr · owned None%
-- Status: **doubtful** · site signal sell (injury-, value-, minutes-) · grade C+ · data fresh today: True
+- Status: **None** · site signal sell (injury-, value-, minutes-) · grade C+ · data fresh today: True
 - Form PIR L3/L5/L10: 17.7/24/24.7 · minutes L3 25.8 vs L10 29.2 · PIR/min 0.846 · starts 80%
 - Season: 15 games, 23.3 PIR per game, 27.4 min
 - Domestic last game: not auto-covered (research it)
 - Last 5 games: R11 vs DUB W 101-72: 26 PIR, 20.9 min, 20p 4r 1a (start) · R12 @ TEL W 97-95: 41 PIR, 39.5 min, 37p 9r 1a (start) · R13 vs MAD W 92-76: 15 PIR, 25.7 min, 14p 7r 1a (start) · R14 vs HTA W 104-79: 23 PIR, 31.0 min, 21p 6r 3a (start) · R15 vs ASV W 97-81: 15 PIR, 20.7 min, 14p 5r 0a (start)
 - Price Δ last 3/5/10 rounds: -0.2/0.6/1.4 · since start 2.8 · projected change after round -0.5 · PIR≥price 7/10
-- Schedule: R17 @PRS 13.7 (diff 1/5) | R18 vsPAR 12.5 (diff 1/5)
-- Window score (site proj, weighted): 11.22 · P10–P90 this round 4.5–22.8 · win prob 0.537
+- Schedule: R17 @PRS 17.9 (diff 1/5) | R18 vsPAR 16.4 (diff 1/5)
+- Window score (site proj, weighted): 29.38 · P10–P90 this round 5.9–29.8 · win prob 0.537
 - When Tyler Dorsey, Jean Montero out (7 games): minutes +14.5, PIR +4.6 (avg min then 29.1)
 - Domestic league: GBL (Greece)
   - news [press] 2026-12-14: Olympiacos, Dorsey ancora fuori: Vezenkov torna per la trasferta di Parigi 
@@ -53,14 +53,14 @@ Cost 115.4 · bank 0.1 · coach MIL · captain Elijah Bryant · clubs {'HTA': 1,
 - Domestic league: LKL (Lithuania)
 
 ### Moses Wright — Olimpia Milano · Center · 16.4 cr · owned None%
-- Status: **playing** · site signal hold (value+, price-, minutes+) · grade A · data fresh today: True
+- Status: **None** · site signal hold (value+, price-, minutes+) · grade A · data fresh today: True
 - Form PIR L3/L5/L10: 31.7/29.6/18.3 · minutes L3 27.7 vs L10 24.4 · PIR/min 0.75 · starts 100%
 - Season: 16 games, 18.2 PIR per game, 23.8 min
 - Domestic last game: not auto-covered (research it)
 - Last 5 games: R12 vs RED W 91-77: 17 PIR, 25.9 min, 10p 5r 1a (start) · R13 vs ULK W 78-70: 36 PIR, 28.8 min, 22p 11r 2a (start) · R14 @ ASV W 95-91: 35 PIR, 30.7 min, 29p 8r 2a (start) · R15 @ HTA W 83-74: 25 PIR, 24.7 min, 19p 7r 0a (start) · R16 vs MUN W 81-66: 35 PIR, 27.7 min, 20p 6r 1a (start)
 - Price Δ last 3/5/10 rounds: 2.2/3.4/1.7 · since start 2.4 · projected change after round 0.0 · PIR≥price 5/10
-- Schedule: R17 @BES 17.0 (diff 5/5) | R18 @IST 15.6 (diff 4/5, B2B)
-- Window score (site proj, weighted): 27.92 · P10–P90 this round 5.8–29.5 · win prob 0.425
+- Schedule: R17 @BES 21.9 (diff 2/5) | R18 @IST 20.0 (diff 1/5, B2B)
+- Window score (site proj, weighted): 35.9 · P10–P90 this round 7.3–36.8 · win prob 0.425
 - Domestic league: LBA (Italy)
   - news [minutes_up] 2026-11-24:  {"m3": 28.5, "m10": 22.5}
 
@@ -143,10 +143,10 @@ Cost 115.4 · bank 0.1 · coach MIL · captain Elijah Bryant · clubs {'HTA': 1,
 - Domestic league: LNB Élite (France)
 
 ## Mechanical swap baseline (same position, budget & 6-per-club feasible — NOT advice)
-- OUT Elijah Bryant (score 27.65): Nadir Hifi (PRS, 16.9cr, score 32.13, gain +4.5, own None%); Theo Maledon (MAD, 14.0cr, score 28.44, gain +0.8, own None%); Carlik Jones (PAR, 16.5cr, score 28.26, gain +0.6, own None%); Tj Shorts (PAM, 17.0cr, score 26.67, gain -1.0, own None%)
-- OUT Sasha Vezenkov (score 11.22): Dwayne Bacon (DUB, 14.7cr, score 24.92, gain +13.7, own None%); Jordan Nwora (RED, 13.9cr, score 24.55, gain +13.3, own None%); Chima Moneke (RED, 14.6cr, score 24.5, gain +13.3, own None%); Dario Saric (IST, 14.3cr, score 22.98, gain +11.8, own None%)
+- OUT Elijah Bryant (score 27.65): Nadir Hifi (PRS, 16.9cr, score 32.13, gain +4.5, own None%); Carlik Jones (PAR, 16.5cr, score 30.8, gain +3.2, own None%); Theo Maledon (MAD, 14.0cr, score 28.44, gain +0.8, own None%); Tj Shorts (PAM, 17.0cr, score 26.67, gain -1.0, own None%)
+- OUT Sasha Vezenkov (score 29.38): Dwayne Bacon (DUB, 14.7cr, score 24.92, gain -4.5, own None%); Jordan Nwora (RED, 13.9cr, score 24.55, gain -4.8, own None%); Chima Moneke (RED, 14.6cr, score 24.5, gain -4.9, own None%); Dario Saric (IST, 14.3cr, score 22.98, gain -6.4, own None%)
 - OUT Azuolas Tubelis (score 24.44): Shavon Shields (ULK, 13.2cr, score 22.84, gain -1.6, own None%); Nigel Hayes-Davis (PAN, 12.0cr, score 22.83, gain -1.6, own None%); Will Clyburn (ULK, 11.8cr, score 22.16, gain -2.3, own None%); Kameron Taylor (PAM, 12.1cr, score 21.23, gain -3.2, own None%)
-- OUT Moses Wright (score 27.92): Zacharie Perrin (BAS, 9.9cr, score 31.35, gain +3.4, own None%); Mfiondu Kabengele (DUB, 16.1cr, score 27.65, gain -0.3, own None%); Aliou Diarra (VIR, 13.2cr, score 27.58, gain -0.3, own None%); Jonas Valanciunas (ZAL, 16.5cr, score 25.89, gain -2.0, own None%)
+- OUT Moses Wright (score 35.9): Zacharie Perrin (BAS, 9.9cr, score 31.35, gain -4.5, own None%); Mfiondu Kabengele (DUB, 16.1cr, score 27.65, gain -8.2, own None%); Aliou Diarra (VIR, 13.2cr, score 27.58, gain -8.3, own None%); Jonas Valanciunas (ZAL, 16.5cr, score 25.89, gain -10.0, own None%)
 - OUT Kenan Kamenjas (score 17.41): Ousmane Diop (MIL, 6.0cr, score 12.51, gain -4.9, own None%); Ebuka Izundu (RED, 6.7cr, score 9.87, gain -7.5, own None%); Georgios Papagiannis (IST, 5.6cr, score 9.22, gain -8.2, own None%); Kevin Kokila (VIR, 6.4cr, score 8.76, gain -8.7, own None%)
 - OUT Andres Feliz (score 20.26): Scottie Wilbekin (BES, 9.6cr, score 18.82, gain -1.4, own None%); Dj Stewart (BAS, 9.4cr, score 18.37, gain -1.9, own None%); Kobi Simmons (BAS, 9.2cr, score 18.2, gain -2.1, own None%); Codi Miller-Mcintyre (OLY, 9.6cr, score 17.94, gain -2.3, own None%)
 - OUT Nikolaos Rogkavopoulos (score 8.74): Edwin Jackson (ASV, 4.0cr, score 7.52, gain -1.2, own None%); Ognjen Dobric (RED, 4.0cr, score 7.25, gain -1.5, own None%); Awudu Abass (VIR, 4.5cr, score 6.9, gain -1.8, own None%); Niels Giffey (MUN, 4.3cr, score 6.76, gain -2.0, own None%)
@@ -157,8 +157,8 @@ Cost 115.4 · bank 0.1 · coach MIL · captain Elijah Bryant · clubs {'HTA': 1,
 ## Guards — market
 **Top window score:**
 - Nadir Hifi (PRS) 16.9cr own None% · playing · Δ3 0.3 · L3/L10 18.3/21.8 · min 26/25.1 · R17 vsOLY 18.9 (diff 2/5) | R18 @BAS 18.9 (diff 4/5) · Δprice 0.2 · sig buy
+- Carlik Jones (PAR) 16.5cr own None% · None · Δ3 1.7 · L3/L10 28/19.7 · min 30.2/29.9 · R17 @IST 18.2 (diff 4/5) | R18 @OLY 18.0 (diff 4/5) · Δprice 0.1 · sig hold
 - Theo Maledon (MAD) 14.0cr own None% · playing · Δ3 0.2 · L3/L10 20.3/20.3 · min 21.8/23.1 · R17 vsMUN 17.1 (diff 3/5) | R18 vsPAM 16.2 (diff 1/5, B2B) · Δprice 0.2 · sig buy
-- Carlik Jones (PAR) 16.5cr own None% · playing · Δ3 1.7 · L3/L10 28/19.7 · min 30.2/29.9 · R17 @IST 16.5 (diff 1/5) | R18 @OLY 16.8 (diff 2/5) · Δprice 0.1 · sig hold
 - Elijah Bryant (HTA) 17.3cr own None% · playing · Δ3 -0.1 · L3/L10 16.3/17.3 · min 23.6/27.3 · R17 @ULK 15.4 (diff 3/5) | R18 vsZAL 17.5 (diff 5/5, B2B) · Δprice -0.1 · sig hold
 - Tj Shorts (PAM) 17.0cr own None% · playing · Δ3 -0.1 · L3/L10 16.7/20.1 · min 24.7/23.8 · R17 vsDUB 16.1 (diff 4/5) | R18 @MAD 15.1 (diff 2/5, B2B) · Δprice 0.0 · sig hold
 - Justin Robinson (BAR) 12.4cr own None% · playing · Δ3 -0.7 · L3/L10 8.7/13.5 · min 24.8/24.3 · R17 @BAS 15.1 (diff 4/5) | R18 vsVIR 15.6 (diff 3/5, B2B) · Δprice 0.1 · sig buy
@@ -181,6 +181,7 @@ Cost 115.4 · bank 0.1 · coach MIL · captain Elijah Bryant · clubs {'HTA': 1,
 
 ## Forwards — market
 **Top window score:**
+- Sasha Vezenkov (OLY) 19.8cr own None% · None · Δ3 -0.2 · L3/L10 17.7/24.7 · min 25.8/29.2 · R17 @PRS 17.9 (diff 1/5) | R18 vsPAR 16.4 (diff 1/5) · Δprice -0.5 · sig sell
 - Dwayne Bacon (DUB) 14.7cr own None% · playing · Δ3 0.1 · L3/L10 15/15.9 · min 25.4/27.2 · R17 @PAM 14.0 (diff 1/5) | R18 @ASV 15.6 (diff 3/5, B2B) · Δprice 0.0 · sig hold
 - Jordan Nwora (RED) 13.9cr own None% · playing · Δ3 0.0 · L3/L10 14.7/16.4 · min 26.3/24.9 · R17 @PAN 13.7 (diff 2/5) | R18 vsBES 15.5 (diff 2/5, B2B) · Δprice 0.1 · sig buy
 - Chima Moneke (RED) 14.6cr own None% · playing · Δ3 0.7 · L3/L10 19.7/15.5 · min 23.2/21 · R17 @PAN 14.0 (diff 2/5) | R18 vsBES 15.0 (diff 2/5, B2B) · Δprice 0.0 · sig hold
@@ -192,7 +193,6 @@ Cost 115.4 · bank 0.1 · coach MIL · captain Elijah Bryant · clubs {'HTA': 1,
 - Kameron Taylor (PAM) 12.1cr own None% · playing · Δ3 -0.1 · L3/L10 11.3/11.6 · min 25.4/24 · R17 vsDUB 12.9 (diff 5/5) | R18 @MAD 11.9 (diff 1/5, B2B) · Δprice 0.0 · sig buy
 - Zach Leday (HTA) 13.1cr own None% · playing · Δ3 0.2 · L3/L10 14.7/12.5 · min 20.4/22 · R17 @ULK 11.2 (diff 3/5) | R18 vsZAL 13.8 (diff 2/5, B2B) · Δprice 0.0 · sig hold
 - Jaylen Hoard (TEL) 12.4cr own None% · playing · Δ3 0.1 · L3/L10 13.3/10.5 · min 23.8/24.8 · R17 vsZAL 13.1 (diff 2/5) | R18 @ULK 11.0 (diff 3/5, B2B) · Δprice 0.0 · sig hold
-- Nikola Mirotic (PAM) 11.5cr own None% · playing · Δ3 -0.3 · L3/L10 10.3/12.4 · min 19.7/17.6 · R17 vsDUB 12.8 (diff 5/5) | R18 @MAD 10.8 (diff 1/5, B2B) · Δprice 0.0 · sig buy
 **Cheap value (≤9 cr):**
 - Gabriele Procida (MAD) 5.9cr own None% · playing · Δ3 1.1 · L3/L10 13.7/9.2 · min 19.2/16.4 · R17 vsMUN 8.0 (diff 5/5) | R18 vsPAM 7.6 (diff 1/5, B2B) · Δprice 0.2 · sig hold
 - Stefan Joksimovic (BAS) 5.2cr own None% · playing · Δ3 1.2 · L3/L10 13.3/6.5 · min 21.4/17.5 · R17 vsBAR 6.7 (diff 4/5) | R18 vsPRS 6.6 (diff 1/5, B2B) · Δprice 0.1 · sig buy
@@ -206,8 +206,8 @@ Cost 115.4 · bank 0.1 · coach MIL · captain Elijah Bryant · clubs {'HTA': 1,
 
 ## Centers — market
 **Top window score:**
+- Moses Wright (MIL) 16.4cr own None% · None · Δ3 2.2 · L3/L10 31.7/18.3 · min 27.7/24.4 · R17 @BES 21.9 (diff 2/5) | R18 @IST 20.0 (diff 1/5, B2B) · Δprice 0.0 · sig hold
 - Zacharie Perrin (BAS) 9.9cr own None% · playing · Δ3 2.2 · L3/L10 25/25 · min 24.5/24.5 · R17 vsBAR 18.4 (diff 5/5) | R18 vsPRS 18.5 (diff 2/5, B2B) · Δprice 0.4 · sig buy
-- Moses Wright (MIL) 16.4cr own None% · playing · Δ3 2.2 · L3/L10 31.7/18.3 · min 27.7/24.4 · R17 @BES 17.0 (diff 5/5) | R18 @IST 15.6 (diff 4/5, B2B) · Δprice 0.0 · sig hold
 - Mfiondu Kabengele (DUB) 16.1cr own None% · playing · Δ3 -0.1 · L3/L10 15/18.4 · min 20.5/24 · R17 @PAM 15.4 (diff 4/5) | R18 @ASV 17.5 (diff 3/5, B2B) · Δprice 0.0 · sig hold
 - Aliou Diarra (VIR) 13.2cr own None% · playing · Δ3 1.8 · L3/L10 26/20.7 · min 20.6/19.3 · R17 vsASV 16.8 (diff 3/5) | R18 @BAR 15.4 (diff 5/5) · Δprice 0.1 · sig hold
 - Jonas Valanciunas (ZAL) 16.5cr own None% · playing · Δ3 -0.7 · L3/L10 12.3/18.6 · min 17.2/20.7 · R17 @TEL 15.6 (diff 5/5) | R18 @HTA 14.7 (diff 1/5, B2B) · Δprice 0.0 · sig hold

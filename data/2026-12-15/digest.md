@@ -12,14 +12,14 @@ Target round: **R17** (R17 trades already made can still be changed until the de
 Cost 110.5 · bank 0.1 · coach MAD · captain Carlik Jones · clubs {'PAR': 1, 'PRS': 1, 'MAD': 2, 'BES': 1, 'ZAL': 1, 'PAN': 1, 'RED': 1, 'MIL': 1, 'BAS': 1}
 
 ### Carlik Jones — Partizan · Guard · 16.5 cr · owned None%
-- Status: **playing** · site signal hold (value+, dip-, price-) · grade A · data fresh today: True
+- Status: **None** · site signal hold (value+, dip-, price-) · grade A · data fresh today: True
 - Form PIR L3/L5/L10: 28/26.8/19.7 · minutes L3 30.2 vs L10 29.9 · PIR/min 0.66 · starts 100%
 - Season: 16 games, 18.8 PIR per game, 28.5 min
 - Domestic last game: ABA League, see the domestic alerts section
 - Last 5 games: R12 vs PAM L 64-76: 27 PIR, 31.4 min, 21p 2r 5a (start) · R13 vs BES W 91-87: 23 PIR, 32.1 min, 21p 3r 4a (start) · R14 @ DUB W 84-71: 25 PIR, 31.2 min, 21p 5r 6a (start) · R15 @ VIR W 89-83: 29 PIR, 29.8 min, 22p 7r 6a (start) · R16 vs BAR W 83-76: 30 PIR, 29.5 min, 20p 8r 8a (start)
 - Price Δ last 3/5/10 rounds: 1.7/2.6/2.3 · since start 2.9 · projected change after round 0.1 · PIR≥price 7/10
-- Schedule: R17 @IST 16.5 (diff 1/5) | R18 @OLY 16.8 (diff 2/5)
-- Window score (site proj, weighted): 28.26 · P10–P90 this round 5.4–27.2 · win prob 0.431
+- Schedule: R17 @IST 18.2 (diff 4/5) | R18 @OLY 18.0 (diff 4/5)
+- Window score (site proj, weighted): 30.8 · P10–P90 this round 6.6–33.2 · win prob 0.431
 - When Luca Vildoza, Lamar Stevens out (3 games): minutes +2, PIR +1.3 (avg min then 30.9)
 - Domestic league: ABA League
 
@@ -108,14 +108,14 @@ Cost 110.5 · bank 0.1 · coach MAD · captain Carlik Jones · clubs {'PAR': 1, 
 - Domestic league: ABA League
 
 ### Moses Wright — Olimpia Milano · Center · 16.4 cr · owned None%
-- Status: **playing** · site signal hold (value+, price-, minutes+) · grade A · data fresh today: True
+- Status: **None** · site signal hold (value+, price-, minutes+) · grade A · data fresh today: True
 - Form PIR L3/L5/L10: 31.7/29.6/18.3 · minutes L3 27.7 vs L10 24.4 · PIR/min 0.75 · starts 100%
 - Season: 16 games, 18.2 PIR per game, 23.8 min
 - Domestic last game: not auto-covered (research it)
 - Last 5 games: R12 vs RED W 91-77: 17 PIR, 25.9 min, 10p 5r 1a (start) · R13 vs ULK W 78-70: 36 PIR, 28.8 min, 22p 11r 2a (start) · R14 @ ASV W 95-91: 35 PIR, 30.7 min, 29p 8r 2a (start) · R15 @ HTA W 83-74: 25 PIR, 24.7 min, 19p 7r 0a (start) · R16 vs MUN W 81-66: 35 PIR, 27.7 min, 20p 6r 1a (start)
 - Price Δ last 3/5/10 rounds: 2.2/3.4/1.7 · since start 2.4 · projected change after round 0.0 · PIR≥price 5/10
-- Schedule: R17 @BES 17.0 (diff 5/5) | R18 @IST 15.6 (diff 4/5, B2B)
-- Window score (site proj, weighted): 27.92 · P10–P90 this round 5.8–29.5 · win prob 0.425
+- Schedule: R17 @BES 21.9 (diff 2/5) | R18 @IST 20.0 (diff 1/5, B2B)
+- Window score (site proj, weighted): 35.9 · P10–P90 this round 7.3–36.8 · win prob 0.425
 - Domestic league: LBA (Italy)
   - news [minutes_up] 2026-11-24:  {"m3": 28.5, "m10": 22.5}
 
@@ -132,7 +132,7 @@ Cost 110.5 · bank 0.1 · coach MAD · captain Carlik Jones · clubs {'PAR': 1, 
 - Domestic league: Liga ACB (Spain)
 
 ## Mechanical swap baseline (same position, budget & 6-per-club feasible — NOT advice)
-- OUT Carlik Jones (score 28.26): Theo Maledon (MAD, 14.0cr, score 28.44, gain +0.2, own None%); Justin Robinson (BAR, 12.4cr, score 26.02, gain -2.2, own None%); Kendrick Nunn (PAN, 14.4cr, score 24.52, gain -3.7, own None%); Wade Baldwin IV (ULK, 13.4cr, score 24.38, gain -3.9, own None%)
+- OUT Carlik Jones (score 30.8): Theo Maledon (MAD, 14.0cr, score 28.44, gain -2.4, own None%); Justin Robinson (BAR, 12.4cr, score 26.02, gain -4.8, own None%); Kendrick Nunn (PAN, 14.4cr, score 24.52, gain -6.3, own None%); Wade Baldwin IV (ULK, 13.4cr, score 24.38, gain -6.4, own None%)
 - OUT Nadir Hifi (score 32.13): Theo Maledon (MAD, 14.0cr, score 28.44, gain -3.7, own None%); Tj Shorts (PAM, 17.0cr, score 26.67, gain -5.5, own None%); Justin Robinson (BAR, 12.4cr, score 26.02, gain -6.1, own None%); Kendrick Nunn (PAN, 14.4cr, score 24.52, gain -7.6, own None%)
 - OUT Andres Feliz (score 20.26): Dj Stewart (BAS, 9.4cr, score 18.37, gain -1.9, own None%); Kobi Simmons (BAS, 9.2cr, score 18.2, gain -2.1, own None%); Codi Miller-Mcintyre (OLY, 9.6cr, score 17.94, gain -2.3, own None%); Leandro Bolmaro (MIL, 9.3cr, score 17.39, gain -2.9, own None%)
 - OUT Scottie Wilbekin (score 18.82): Dj Stewart (BAS, 9.4cr, score 18.37, gain -0.4, own None%); Kobi Simmons (BAS, 9.2cr, score 18.2, gain -0.6, own None%); Codi Miller-Mcintyre (OLY, 9.6cr, score 17.94, gain -0.9, own None%); Leandro Bolmaro (MIL, 9.3cr, score 17.39, gain -1.4, own None%)
@@ -140,14 +140,14 @@ Cost 110.5 · bank 0.1 · coach MAD · captain Carlik Jones · clubs {'PAR': 1, 
 - OUT Marius Grigonis (score 13.61): Robert Franks (PAR, 7.3cr, score 13.73, gain +0.1, own None%); Olivier Nkamhoua (BAR, 7.0cr, score 13.4, gain -0.2, own None%); Semi Ojeleye (RED, 7.4cr, score 12.91, gain -0.7, own None%); Justin Minaya (BAR, 6.5cr, score 12.49, gain -1.1, own None%)
 - OUT Nikolaos Rogkavopoulos (score 8.74): Edwin Jackson (ASV, 4.0cr, score 7.52, gain -1.2, own None%); Ognjen Dobric (RED, 4.0cr, score 7.25, gain -1.5, own None%); Awudu Abass (VIR, 4.5cr, score 6.9, gain -1.8, own None%); Niels Giffey (MUN, 4.3cr, score 6.76, gain -2.0, own None%)
 - OUT Dejan Davidovac (score 7.02): Edwin Jackson (ASV, 4.0cr, score 7.52, gain +0.5, own None%); Ognjen Dobric (RED, 4.0cr, score 7.25, gain +0.2, own None%); Awudu Abass (VIR, 4.5cr, score 6.9, gain -0.1, own None%); Niels Giffey (MUN, 4.3cr, score 6.76, gain -0.3, own None%)
-- OUT Moses Wright (score 27.92): Mfiondu Kabengele (DUB, 16.1cr, score 27.65, gain -0.3, own None%); Aliou Diarra (VIR, 13.2cr, score 27.58, gain -0.3, own None%); Jonas Valanciunas (ZAL, 16.5cr, score 25.89, gain -2.0, own None%); Walter Tavares (MAD, 14.6cr, score 24.98, gain -2.9, own None%)
+- OUT Moses Wright (score 35.9): Mfiondu Kabengele (DUB, 16.1cr, score 27.65, gain -8.2, own None%); Aliou Diarra (VIR, 13.2cr, score 27.58, gain -8.3, own None%); Jonas Valanciunas (ZAL, 16.5cr, score 25.89, gain -10.0, own None%); Walter Tavares (MAD, 14.6cr, score 24.98, gain -10.9, own None%)
 - OUT Zacharie Perrin (score 31.35): Kenan Kamenjas (BAS, 6.7cr, score 17.41, gain -13.9, own None%); Allan Dokossi (PRS, 9.7cr, score 17.21, gain -14.1, own None%); Olek Balcerowski (BAR, 8.2cr, score 16.69, gain -14.7, own None%); Mouhamet Diouf (VIR, 9.1cr, score 16.54, gain -14.8, own None%)
 
 ## Guards — market
 **Top window score:**
 - Nadir Hifi (PRS) 16.9cr own None% · playing · Δ3 0.3 · L3/L10 18.3/21.8 · min 26/25.1 · R17 vsOLY 18.9 (diff 2/5) | R18 @BAS 18.9 (diff 4/5) · Δprice 0.2 · sig buy
+- Carlik Jones (PAR) 16.5cr own None% · None · Δ3 1.7 · L3/L10 28/19.7 · min 30.2/29.9 · R17 @IST 18.2 (diff 4/5) | R18 @OLY 18.0 (diff 4/5) · Δprice 0.1 · sig hold
 - Theo Maledon (MAD) 14.0cr own None% · playing · Δ3 0.2 · L3/L10 20.3/20.3 · min 21.8/23.1 · R17 vsMUN 17.1 (diff 3/5) | R18 vsPAM 16.2 (diff 1/5, B2B) · Δprice 0.2 · sig buy
-- Carlik Jones (PAR) 16.5cr own None% · playing · Δ3 1.7 · L3/L10 28/19.7 · min 30.2/29.9 · R17 @IST 16.5 (diff 1/5) | R18 @OLY 16.8 (diff 2/5) · Δprice 0.1 · sig hold
 - Elijah Bryant (HTA) 17.3cr own None% · playing · Δ3 -0.1 · L3/L10 16.3/17.3 · min 23.6/27.3 · R17 @ULK 15.4 (diff 3/5) | R18 vsZAL 17.5 (diff 5/5, B2B) · Δprice -0.1 · sig hold
 - Tj Shorts (PAM) 17.0cr own None% · playing · Δ3 -0.1 · L3/L10 16.7/20.1 · min 24.7/23.8 · R17 vsDUB 16.1 (diff 4/5) | R18 @MAD 15.1 (diff 2/5, B2B) · Δprice 0.0 · sig hold
 - Justin Robinson (BAR) 12.4cr own None% · playing · Δ3 -0.7 · L3/L10 8.7/13.5 · min 24.8/24.3 · R17 @BAS 15.1 (diff 4/5) | R18 vsVIR 15.6 (diff 3/5, B2B) · Δprice 0.1 · sig buy
@@ -170,6 +170,7 @@ Cost 110.5 · bank 0.1 · coach MAD · captain Carlik Jones · clubs {'PAR': 1, 
 
 ## Forwards — market
 **Top window score:**
+- Sasha Vezenkov (OLY) 19.8cr own None% · None · Δ3 -0.2 · L3/L10 17.7/24.7 · min 25.8/29.2 · R17 @PRS 17.9 (diff 1/5) | R18 vsPAR 16.4 (diff 1/5) · Δprice -0.5 · sig sell
 - Dwayne Bacon (DUB) 14.7cr own None% · playing · Δ3 0.1 · L3/L10 15/15.9 · min 25.4/27.2 · R17 @PAM 14.0 (diff 1/5) | R18 @ASV 15.6 (diff 3/5, B2B) · Δprice 0.0 · sig hold
 - Jordan Nwora (RED) 13.9cr own None% · playing · Δ3 0.0 · L3/L10 14.7/16.4 · min 26.3/24.9 · R17 @PAN 13.7 (diff 2/5) | R18 vsBES 15.5 (diff 2/5, B2B) · Δprice 0.1 · sig buy
 - Chima Moneke (RED) 14.6cr own None% · playing · Δ3 0.7 · L3/L10 19.7/15.5 · min 23.2/21 · R17 @PAN 14.0 (diff 2/5) | R18 vsBES 15.0 (diff 2/5, B2B) · Δprice 0.0 · sig hold
@@ -181,7 +182,6 @@ Cost 110.5 · bank 0.1 · coach MAD · captain Carlik Jones · clubs {'PAR': 1, 
 - Kameron Taylor (PAM) 12.1cr own None% · playing · Δ3 -0.1 · L3/L10 11.3/11.6 · min 25.4/24 · R17 vsDUB 12.9 (diff 5/5) | R18 @MAD 11.9 (diff 1/5, B2B) · Δprice 0.0 · sig buy
 - Zach Leday (HTA) 13.1cr own None% · playing · Δ3 0.2 · L3/L10 14.7/12.5 · min 20.4/22 · R17 @ULK 11.2 (diff 3/5) | R18 vsZAL 13.8 (diff 2/5, B2B) · Δprice 0.0 · sig hold
 - Jaylen Hoard (TEL) 12.4cr own None% · playing · Δ3 0.1 · L3/L10 13.3/10.5 · min 23.8/24.8 · R17 vsZAL 13.1 (diff 2/5) | R18 @ULK 11.0 (diff 3/5, B2B) · Δprice 0.0 · sig hold
-- Nikola Mirotic (PAM) 11.5cr own None% · playing · Δ3 -0.3 · L3/L10 10.3/12.4 · min 19.7/17.6 · R17 vsDUB 12.8 (diff 5/5) | R18 @MAD 10.8 (diff 1/5, B2B) · Δprice 0.0 · sig buy
 **Cheap value (≤9 cr):**
 - Gabriele Procida (MAD) 5.9cr own None% · playing · Δ3 1.1 · L3/L10 13.7/9.2 · min 19.2/16.4 · R17 vsMUN 8.0 (diff 5/5) | R18 vsPAM 7.6 (diff 1/5, B2B) · Δprice 0.2 · sig hold
 - Stefan Joksimovic (BAS) 5.2cr own None% · playing · Δ3 1.2 · L3/L10 13.3/6.5 · min 21.4/17.5 · R17 vsBAR 6.7 (diff 4/5) | R18 vsPRS 6.6 (diff 1/5, B2B) · Δprice 0.1 · sig buy
@@ -195,8 +195,8 @@ Cost 110.5 · bank 0.1 · coach MAD · captain Carlik Jones · clubs {'PAR': 1, 
 
 ## Centers — market
 **Top window score:**
+- Moses Wright (MIL) 16.4cr own None% · None · Δ3 2.2 · L3/L10 31.7/18.3 · min 27.7/24.4 · R17 @BES 21.9 (diff 2/5) | R18 @IST 20.0 (diff 1/5, B2B) · Δprice 0.0 · sig hold
 - Zacharie Perrin (BAS) 9.9cr own None% · playing · Δ3 2.2 · L3/L10 25/25 · min 24.5/24.5 · R17 vsBAR 18.4 (diff 5/5) | R18 vsPRS 18.5 (diff 2/5, B2B) · Δprice 0.4 · sig buy
-- Moses Wright (MIL) 16.4cr own None% · playing · Δ3 2.2 · L3/L10 31.7/18.3 · min 27.7/24.4 · R17 @BES 17.0 (diff 5/5) | R18 @IST 15.6 (diff 4/5, B2B) · Δprice 0.0 · sig hold
 - Mfiondu Kabengele (DUB) 16.1cr own None% · playing · Δ3 -0.1 · L3/L10 15/18.4 · min 20.5/24 · R17 @PAM 15.4 (diff 4/5) | R18 @ASV 17.5 (diff 3/5, B2B) · Δprice 0.0 · sig hold
 - Aliou Diarra (VIR) 13.2cr own None% · playing · Δ3 1.8 · L3/L10 26/20.7 · min 20.6/19.3 · R17 vsASV 16.8 (diff 3/5) | R18 @BAR 15.4 (diff 5/5) · Δprice 0.1 · sig hold
 - Jonas Valanciunas (ZAL) 16.5cr own None% · playing · Δ3 -0.7 · L3/L10 12.3/18.6 · min 17.2/20.7 · R17 @TEL 15.6 (diff 5/5) | R18 @HTA 14.7 (diff 1/5, B2B) · Δprice 0.0 · sig hold
