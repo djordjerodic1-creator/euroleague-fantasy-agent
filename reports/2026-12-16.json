@@ -1,355 +1,355 @@
 {
-  "date": "2026-12-16",
-  "generated": "2026-12-16 13:15 UTC",
-  "round": 18,
-  "budget": {
-    "total": 111.6,
-    "bank": 0.1
+ "date": "2026-12-16",
+ "generated": "2026-12-16 17:12 UTC",
+ "round": 18,
+ "budget": {
+  "total": 111.6,
+  "bank": 0.1
+ },
+ "window": "R18 (Thu 17 – Fri 18 Dec): 4 trades, locked at Thu 17 Dec 20:00 Athens (19:00 CET, Hapoel–Zalgiris). Prices shown are still the official R17 ones: the R18 price page isn't out yet, so keep the bank buffer. Unlimited window 19–22 Dec before R19.",
+ "bottom_line": "Tonight (R17): move the armband from Jones (15) to Wright, and swap Perrin and Rogkavopoulos in for Feliz and the DNP Procida. For R18, sell Jones (away at Olympiacos, about 10-point underdogs) for Maledon (39 PIR on Tuesday), sell the doubtful Procida for Dobric, and swap Wilbekin for Wade Baldwin and Martinez (RMB) for Jasikevicius (FBB), whose team is a 12-point favourite at home to Maccabi. That gives about 8% (1 in 12) for 200: the squad's ceiling is thin until the 19–22 Dec rebuild.",
+ "current_fix": "R17 tonight (Wed): 2-1-2 Jones, Hifi / Rogkavopoulos / Wright, Perrin; 6th Grigonis (20, keeps it); bench Feliz (10), Procida (DNP), Wilbekin, Davidovac. Move the captaincy from Jones (15) to Wright before Besiktas–Milan at 19:00 Athens. Rogkavopoulos over Davidovac: Panathinaikos are 77% at home to Zvezda.",
+ "variations": [
+  {
+   "key": "A",
+   "name": "Maledon in, Fenerbahce coach, Wright as the Friday trump card",
+   "recommended": true,
+   "risk": "Medium",
+   "tagline": "Swap Partizan's tough road trip for Real's hottest guard, stack Fenerbahce's likely home win (Baldwin + Jasikevicius), and keep Wright and Perrin for Friday.",
+   "trades": [
+    {
+     "out": "Carlik Jones (16.6)",
+     "in": "Theo Maledon (14.2)",
+     "credits": "+2.4",
+     "why": "Jones goes to Olympiacos as a ~10-point underdog (Partizan win 21%), and the Pireaus defence is tough on guards (×0.93). Maledon had 29 pts / 39 PIR v Bayern and is back to full minutes; Valencia at home on Thursday. [dom: ACB 12 Dec @Breogán 19' Val 14, acb.com]"
+    },
+    {
+     "out": "Gabriele Procida (6.0)",
+     "in": "Ognjen Dobric (4.0)",
+     "credits": "+2.0",
+     "why": "Procida missed Tuesday and is listed uncertain (basketnews tracker). Dobric is the cheap enabler: Zvezda are without Ojeleye, Butler and Djurisic at forward, so his 12–17 minutes should grow. [dom: ABA no game 12–14 Dec (postponed), aba-liga.com]"
+    },
+    {
+     "out": "Scottie Wilbekin (9.6)",
+     "in": "Wade Baldwin IV (13.5)",
+     "credits": "−3.9",
+     "why": "Baldwin: 12 pts, 5 ast, 3 stl v Hapoel and 25 min a night; Fenerbahce host 4-13 Maccabi (Theis out, Lundberg out) as 12-point favourites. Thursday player, so he backs up the Friday guards. [dom: BSL 12 Dec @Bandırma 17' eval 12, bebasket.fr]"
+    },
+    {
+     "out": "Coach Martinez (RMB) (8.8)",
+     "in": "Coach Jasikevicius (FBB) (8.4)",
+     "credits": "+0.4",
+     "why": "Bookmakers have Madrid only −5 v Valencia but Fenerbahce about −12 v Maccabi (oddsportal, bet-experts): Jasikevicius is the best shot at the +20 bracket."
+    }
+   ],
+   "bank_after": 1.0,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Marius Grigonis",
+    "Moses Wright"
+   ],
+   "sixth": "Wade Baldwin IV",
+   "bench": [
+    "Ognjen Dobric",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Zacharie Perrin"
+   ],
+   "coach": "Fenerbahce",
+   "captain": "Theo Maledon",
+   "vice": "Moses Wright",
+   "captain_note": "Maledon plays Thursday at home with Campazzo as his only real rival for the ball, and has 20, 39 in his two games back. If he's quiet, the armband goes to Wright on Friday.",
+   "captain_plan": "Captain Maledon (Thu 21:45). If he scores under ~22 PIR, move the armband to Wright before Efes–Milan on Friday (19:30 Athens).",
+   "reasoning": [
+    "Fantasy lens: about 8% for 200 (mean ~158). The best plans all land at 7.5–8.5%; this one keeps the most upside on both nights.",
+    "Night shape (the user's rule): Thursday has Maledon, Feliz, Grigonis, Baldwin and the coach; Friday has Hifi, Wright, Perrin, Dobric, Rogkavopoulos, Davidovac. Swap rules after Thursday: Feliz under ~20 → Perrin, Grigonis under ~6 → Rogkavopoulos, Baldwin under ~5 → Davidovac.",
+    "Perrin starts on the bench only because the Feliz → Perrin swap almost always happens: he is the Friday banker (25 PIR a game, Paris concede ×1.11 to centres).",
+    "Coach lens: Wright stays. Three Round MVPs in four rounds (35, 25, 35), Booker and Guduric out, Peters a game-time call. Efes are a tough centre matchup (×0.92), so I override him to 19, not 25+.",
+    "Cheap upside watch: Dobric (Zvezda forwards out) is my pick for the bench. Kamenjas was the other option, but his minutes fell to 10 at the weekend (ACB Val 2), so he's out.",
+    "Gut: Jones is a good player in a bad spot. I'd rather have Maledon's Thursday ceiling than Partizan's road game at Olympiacos; conviction medium-high."
+   ],
+   "cancel_if": [
+    "If Maledon's R18 price jumps so far that the bank goes negative, swap trade 3 to Tyty Washington Jr (ASV, 9.2) instead of Baldwin.",
+    "If Wright is ruled out after tonight, sell him for Kabengele (DUB) instead of trading Wilbekin, and keep Wilbekin."
+   ]
   },
-  "window": "R18 (Thu 17 – Fri 18 Dec): 4 trades, locked at Thu 17 Dec 20:00 Athens (19:00 CET, Hapoel–Zalgiris). Prices shown are still the official R17 ones: the R18 price page isn't out yet, so keep the bank buffer. Unlimited window 19–22 Dec before R19.",
-  "bottom_line": "Tonight (R17): move the armband from Jones (15) to Wright, and swap Perrin and Rogkavopoulos in for Feliz and the DNP Procida. For R18, sell Jones (away at Olympiacos, about 10-point underdogs) for Maledon (39 PIR on Tuesday), sell the doubtful Procida for Dobric, and swap Wilbekin for Wade Baldwin and Martinez (RMB) for Jasikevicius (FBB), whose team is a 12-point favourite at home to Maccabi. That gives about 8% (1 in 12) for 200: the squad's ceiling is thin until the 19–22 Dec rebuild.",
-  "current_fix": "R17 tonight (Wed): 2-1-2 Jones, Hifi / Rogkavopoulos / Wright, Perrin; 6th Grigonis (20, keeps it); bench Feliz (10), Procida (DNP), Wilbekin, Davidovac. Move the captaincy from Jones (15) to Wright before Besiktas–Milan at 19:00 Athens. Rogkavopoulos over Davidovac: Panathinaikos are 77% at home to Zvezda.",
-  "variations": [
+  {
+   "key": "B",
+   "name": "Maledon and Justin Robinson, Perrin active from the start",
+   "recommended": false,
+   "risk": "Low",
+   "tagline": "Same core idea, but the late guard is Barcelona's Robinson (Friday) and Perrin plays from the tip.",
+   "trades": [
     {
-      "key": "A",
-      "name": "Maledon in, Fenerbahce coach, Wright as the Friday trump card",
-      "recommended": true,
-      "risk": "Medium",
-      "tagline": "Swap Partizan's tough road trip for Real's hottest guard, stack Fenerbahce's likely home win (Baldwin + Jasikevicius), and keep Wright and Perrin for Friday.",
-      "trades": [
-        {
-          "out": "Carlik Jones (16.6)",
-          "in": "Theo Maledon (14.2)",
-          "credits": "+2.4",
-          "why": "Jones goes to Olympiacos as a ~10-point underdog (Partizan win 21%), and the Pireaus defence is tough on guards (×0.93). Maledon had 29 pts / 39 PIR v Bayern and is back to full minutes; Valencia at home on Thursday. [dom: ACB 12 Dec @Breogán 19' Val 14, acb.com]"
-        },
-        {
-          "out": "Gabriele Procida (6.0)",
-          "in": "Ognjen Dobric (4.0)",
-          "credits": "+2.0",
-          "why": "Procida missed Tuesday and is listed uncertain (basketnews tracker). Dobric is the cheap enabler: Zvezda are without Ojeleye, Butler and Djurisic at forward, so his 12–17 minutes should grow. [dom: ABA no game 12–14 Dec (postponed), aba-liga.com]"
-        },
-        {
-          "out": "Scottie Wilbekin (9.6)",
-          "in": "Wade Baldwin IV (13.5)",
-          "credits": "−3.9",
-          "why": "Baldwin: 12 pts, 5 ast, 3 stl v Hapoel and 25 min a night; Fenerbahce host 4-13 Maccabi (Theis out, Lundberg out) as 12-point favourites. Thursday player, so he backs up the Friday guards. [dom: BSL 12 Dec @Bandırma 17' eval 12, bebasket.fr]"
-        },
-        {
-          "out": "Coach Martinez (RMB) (8.8)",
-          "in": "Coach Jasikevicius (FBB) (8.4)",
-          "credits": "+0.4",
-          "why": "Bookmakers have Madrid only −5 v Valencia but Fenerbahce about −12 v Maccabi (oddsportal, bet-experts): Jasikevicius is the best shot at the +20 bracket."
-        }
-      ],
-      "bank_after": 1.0,
-      "formation": "3-1-1",
-      "starters": [
-        "Theo Maledon",
-        "Nadir Hifi",
-        "Andres Feliz",
-        "Marius Grigonis",
-        "Moses Wright"
-      ],
-      "sixth": "Wade Baldwin IV",
-      "bench": [
-        "Ognjen Dobric",
-        "Nikolaos Rogkavopoulos",
-        "Dejan Davidovac",
-        "Zacharie Perrin"
-      ],
-      "coach": "Fenerbahce",
-      "captain": "Theo Maledon",
-      "vice": "Moses Wright",
-      "captain_note": "Maledon plays Thursday at home with Campazzo as his only real rival for the ball, and has 20, 39 in his two games back. If he's quiet, the armband goes to Wright on Friday.",
-      "captain_plan": "Captain Maledon (Thu 21:45). If he scores under ~22 PIR, move the armband to Wright before Efes–Milan on Friday (19:30 Athens).",
-      "reasoning": [
-        "Fantasy lens: about 8% for 200 (mean ~158). The best plans all land at 7.5–8.5%; this one keeps the most upside on both nights.",
-        "Night shape (the user's rule): Thursday has Maledon, Feliz, Grigonis, Baldwin and the coach; Friday has Hifi, Wright, Perrin, Dobric, Rogkavopoulos, Davidovac. Swap rules after Thursday: Feliz under ~20 → Perrin, Grigonis under ~6 → Rogkavopoulos, Baldwin under ~5 → Davidovac.",
-        "Perrin starts on the bench only because the Feliz → Perrin swap almost always happens: he is the Friday banker (25 PIR a game, Paris concede ×1.11 to centres).",
-        "Coach lens: Wright stays. Three Round MVPs in four rounds (35, 25, 35), Booker and Guduric out, Peters a game-time call. Efes are a tough centre matchup (×0.92), so I override him to 19, not 25+.",
-        "Cheap upside watch: Dobric (Zvezda forwards out) is my pick for the bench. Kamenjas was the other option, but his minutes fell to 10 at the weekend (ACB Val 2), so he's out.",
-        "Gut: Jones is a good player in a bad spot. I'd rather have Maledon's Thursday ceiling than Partizan's road game at Olympiacos; conviction medium-high."
-      ],
-      "cancel_if": [
-        "If Maledon's R18 price jumps so far that the bank goes negative, swap trade 3 to Tyty Washington Jr (ASV, 9.2) instead of Baldwin.",
-        "If Wright is ruled out after tonight, sell him for Kabengele (DUB) instead of trading Wilbekin, and keep Wilbekin."
-      ]
+     "out": "Carlik Jones (16.6)",
+     "in": "Theo Maledon (14.2)",
+     "credits": "+2.4",
+     "why": "As in A: Partizan are underdogs at Olympiacos; Maledon is in form. [dom: ACB 12 Dec @Breogán 19' Val 14, acb.com]"
     },
     {
-      "key": "B",
-      "name": "Maledon and Justin Robinson, Perrin active from the start",
-      "recommended": false,
-      "risk": "Low",
-      "tagline": "Same core idea, but the late guard is Barcelona's Robinson (Friday) and Perrin plays from the tip.",
-      "trades": [
-        {
-          "out": "Carlik Jones (16.6)",
-          "in": "Theo Maledon (14.2)",
-          "credits": "+2.4",
-          "why": "As in A: Partizan are underdogs at Olympiacos; Maledon is in form. [dom: ACB 12 Dec @Breogán 19' Val 14, acb.com]"
-        },
-        {
-          "out": "Gabriele Procida (6.0)",
-          "in": "Mikael Jantunen (5.4)",
-          "credits": "+0.6",
-          "why": "Jantunen is back from injury and takes Procida's forward minutes at Madrid while Procida is uncertain. [dom: ACB 12 Dec @Breogán, minutes not found, acb.com]"
-        },
-        {
-          "out": "Scottie Wilbekin (9.6)",
-          "in": "Justin Robinson (12.5)",
-          "credits": "−2.9",
-          "why": "Barça's lead guard while Punter is out (he may return Friday, the risk). 30 pts in ACB J11; home to Virtus as 6-point favourites. [dom: ACB 13 Dec @Burgos 15' Val 16 (blowout), acb.com]"
-        },
-        {
-          "out": "Coach Martinez (RMB) (8.8)",
-          "in": "Coach Jasikevicius (FBB) (8.4)",
-          "credits": "+0.4",
-          "why": "Fenerbahce about −12 v Maccabi; Madrid only −5."
-        }
-      ],
-      "bank_after": 0.6,
-      "formation": "2-1-2",
-      "starters": [
-        "Theo Maledon",
-        "Nadir Hifi",
-        "Marius Grigonis",
-        "Moses Wright",
-        "Zacharie Perrin"
-      ],
-      "sixth": "Andres Feliz",
-      "bench": [
-        "Justin Robinson",
-        "Mikael Jantunen",
-        "Nikolaos Rogkavopoulos",
-        "Dejan Davidovac"
-      ],
-      "coach": "Fenerbahce",
-      "captain": "Theo Maledon",
-      "vice": "Moses Wright",
-      "captain_note": "Maledon on Thursday, Wright as the Friday fallback.",
-      "reasoning": [
-        "About 8% for 200, the same as A but with a higher floor (p10 ~121 vs ~119): Perrin is active from the start.",
-        "Robinson is a Friday guard who covers Feliz: Feliz under ~16 → Robinson.",
-        "Jantunen keeps a Madrid forward on Thursday; Dobric (A) has the bigger minutes jump but a lower floor.",
-        "Use B if Punter is ruled out again on Thursday: Robinson's usage then stays high."
-      ],
-      "cancel_if": [
-        "If Punter is confirmed back for Friday, prefer A (Baldwin) over Robinson."
-      ]
+     "out": "Gabriele Procida (6.0)",
+     "in": "Mikael Jantunen (5.4)",
+     "credits": "+0.6",
+     "why": "Jantunen is back from injury and takes Procida's forward minutes at Madrid while Procida is uncertain. [dom: ACB 12 Dec @Breogán, minutes not found, acb.com]"
     },
     {
-      "key": "C",
-      "name": "Moonshot: Clyburn + Jasikevicius stack, Wright captain",
-      "recommended": false,
-      "risk": "High",
-      "tagline": "Double up on the Fenerbahce blowout with Clyburn and the coach, and put the armband on Wright straight away.",
-      "trades": [
-        {
-          "out": "Carlik Jones (16.6)",
-          "in": "Theo Maledon (14.2)",
-          "credits": "+2.4",
-          "why": "As in A. [dom: ACB 12 Dec @Breogán 19' Val 14, acb.com]"
-        },
-        {
-          "out": "Gabriele Procida (6.0)",
-          "in": "Ognjen Dobric (4.0)",
-          "credits": "+2.0",
-          "why": "As in A: Procida doubtful, Dobric's minutes rise with Zvezda's forwards out. [dom: ABA no game 12–14 Dec, aba-liga.com]"
-        },
-        {
-          "out": "Marius Grigonis (7.8)",
-          "in": "Will Clyburn (11.9)",
-          "credits": "−4.1",
-          "why": "Clyburn: 21 PIR over his last three at 29 minutes, and 12 pts 10 reb v Hapoel. Correlates with the coach pick. [dom: BSL 12 Dec @Bandırma 18' eval 10, bebasket.fr]"
-        },
-        {
-          "out": "Coach Martinez (RMB) (8.8)",
-          "in": "Coach Jasikevicius (FBB) (8.4)",
-          "credits": "+0.4",
-          "why": "Fenerbahce −12 at home to Maccabi."
-        }
-      ],
-      "bank_after": 0.8,
-      "formation": "2-1-2",
-      "starters": [
-        "Theo Maledon",
-        "Nadir Hifi",
-        "Will Clyburn",
-        "Moses Wright",
-        "Zacharie Perrin"
-      ],
-      "sixth": "Andres Feliz",
-      "bench": [
-        "Scottie Wilbekin",
-        "Ognjen Dobric",
-        "Nikolaos Rogkavopoulos",
-        "Dejan Davidovac"
-      ],
-      "coach": "Fenerbahce",
-      "captain": "Moses Wright",
-      "vice": "Theo Maledon",
-      "captain_note": "Wright is the biggest ceiling in the squad (three 35-ish nights in four). Captaining him from the start gives up the Thursday switch for raw upside.",
-      "captain_plan": "Captain Wright from the start (Fri 19:30 Athens); no switch.",
-      "reasoning": [
-        "About 8% for 200 but the widest spread (p10 ~113): more boom, more bust.",
-        "Unbalanced on purpose (3 Thursday actives, 7 Friday): it bets on Friday's Wright–Perrin–Hifi core.",
-        "Blowout risk: Fenerbahce stars may sit the 4th quarter if it's +20, which caps Clyburn but pays the coach +20/+25.",
-        "Wilbekin stays as a Friday bench guard at Zvezda."
-      ],
-      "cancel_if": [
-        "If Wright is a late scratch on Friday, move the armband to Perrin."
-      ]
+     "out": "Scottie Wilbekin (9.6)",
+     "in": "Justin Robinson (12.5)",
+     "credits": "−2.9",
+     "why": "Barça's lead guard while Punter is out (he may return Friday, the risk). 30 pts in ACB J11; home to Virtus as 6-point favourites. [dom: ACB 13 Dec @Burgos 15' Val 16 (blowout), acb.com]"
+    },
+    {
+     "out": "Coach Martinez (RMB) (8.8)",
+     "in": "Coach Jasikevicius (FBB) (8.4)",
+     "credits": "+0.4",
+     "why": "Fenerbahce about −12 v Maccabi; Madrid only −5."
     }
-  ],
-  "alerts": [
+   ],
+   "bank_after": 0.6,
+   "formation": "2-1-2",
+   "starters": [
+    "Theo Maledon",
+    "Nadir Hifi",
+    "Marius Grigonis",
+    "Moses Wright",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Justin Robinson",
+    "Mikael Jantunen",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "coach": "Fenerbahce",
+   "captain": "Theo Maledon",
+   "vice": "Moses Wright",
+   "captain_note": "Maledon on Thursday, Wright as the Friday fallback.",
+   "reasoning": [
+    "About 8% for 200, the same as A but with a higher floor (p10 ~121 vs ~119): Perrin is active from the start.",
+    "Robinson is a Friday guard who covers Feliz: Feliz under ~16 → Robinson.",
+    "Jantunen keeps a Madrid forward on Thursday; Dobric (A) has the bigger minutes jump but a lower floor.",
+    "Use B if Punter is ruled out again on Thursday: Robinson's usage then stays high."
+   ],
+   "cancel_if": [
+    "If Punter is confirmed back for Friday, prefer A (Baldwin) over Robinson."
+   ]
+  },
+  {
+   "key": "C",
+   "name": "Moonshot: Clyburn + Jasikevicius stack, Wright captain",
+   "recommended": false,
+   "risk": "High",
+   "tagline": "Double up on the Fenerbahce blowout with Clyburn and the coach, and put the armband on Wright straight away.",
+   "trades": [
     {
-      "level": "",
-      "text": "News update 15:10 (Budapest): nothing breaks the plan. Basketnews tracker (16 Dec 11:55 UTC): Procida still 'uncertain' for R18 (Real also without Deck, Garuba, Sarr, Shulga), Vezenkov 'uncertain' (Olympiacos also without Montero, Dorsey), Micic 'doubtful' at Hapoel, Theis out at Maccabi, Etienne 'doubtful' at Paris (good for Hifi's usage), Fenerbahce without Key and Melli, Mahmutoglu doubtful (no change to the Baldwin/Shields/Jasikevicius picks). Peters (Milan) still a game-time call tonight; Zizic, Walker, Gabriel out at Besiktas (Wright's matchup). Variations and overrides unchanged. Re-check Procida and Peters before the Thursday deadline."
+     "out": "Carlik Jones (16.6)",
+     "in": "Theo Maledon (14.2)",
+     "credits": "+2.4",
+     "why": "As in A. [dom: ACB 12 Dec @Breogán 19' Val 14, acb.com]"
     },
     {
-      "level": "high",
-      "text": "Prices are still the official R17 ones: basketballstats.eu hasn't published R18 prices yet (they change after tonight's games). Expect Maledon up (39 PIR) and Jones down (15): check the bank in the app before trading. A keeps 1.0 in hand. app_prices.json is for R17, so re-import R18 prices if you can (README: 'Exact prices from the official game')."
+     "out": "Gabriele Procida (6.0)",
+     "in": "Ognjen Dobric (4.0)",
+     "credits": "+2.0",
+     "why": "As in A: Procida doubtful, Dobric's minutes rise with Zvezda's forwards out. [dom: ABA no game 12–14 Dec, aba-liga.com]"
     },
     {
-      "level": "high",
-      "text": "R17 tonight: Procida did not play on Tuesday (listed uncertain, reportedly ill). Bench him and Feliz (10), and bring in Perrin and Rogkavopoulos (2-1-2). Move the armband from Jones (15) to Wright, who plays at Besiktas (19:00 Athens) without Zizic, Walker or Gabriel in front of him."
+     "out": "Marius Grigonis (7.8)",
+     "in": "Will Clyburn (11.9)",
+     "credits": "−4.1",
+     "why": "Clyburn: 21 PIR over his last three at 29 minutes, and 12 pts 10 reb v Hapoel. Correlates with the coach pick. [dom: BSL 12 Dec @Bandırma 18' eval 10, bebasket.fr]"
     },
     {
-      "level": "",
-      "text": "R18 trade deadline: Thu 17 Dec 20:00 Athens (19:00 CET), Hapoel–Zalgiris. Thursday games: Hapoel–Zalgiris, ASVEL–Dubai, Fenerbahce–Maccabi, Real–Valencia. All the others are on Friday."
-    },
-    {
-      "level": "",
-      "text": "Bank is assumed (0.1, worked out from your 14 Dec trades): bank_known is false. If the app shows something else, write it in inbox/team.md."
-    },
-    {
-      "level": "",
-      "text": "Betting lines (oddsportal moneylines, 16 Dec): Fenerbahce about −12 v Maccabi, Olympiacos −10 v Partizan, Zvezda −6.5 v Besiktas, Barça −6 v Virtus, Panathinaikos −6 at Bayern, Madrid −5 v Valencia, Baskonia–Paris a pick'em. The market agrees with the site on Fenerbahce and Olympiacos, and is less sure of Madrid than the site's 64%."
-    },
-    {
-      "level": "",
-      "text": "Overrides updated: Wright 19 for R18 (form over the model's 15.1), Procida 3 (doubtful). Removed the expired R17 entries (Kamenjas, Abalde, Brizuela, Vezenkov, Zizic, Jones)."
+     "out": "Coach Martinez (RMB) (8.8)",
+     "in": "Coach Jasikevicius (FBB) (8.4)",
+     "credits": "+0.4",
+     "why": "Fenerbahce −12 at home to Maccabi."
     }
-  ],
-  "rumours": [
-    {
-      "kind": "report",
-      "team": "Hapoel Tel Aviv",
-      "text": "Itoudis is expected to coach his last game on Thursday v Zalgiris. Scariolo arrives Friday, with a debut reportedly on 22 Dec. Micic has been dropped (feud) and is training in Belgrade.",
-      "impact": "Micic won't play R18, so Bryant keeps the ball. Coach pick Itoudis (HTA) is a coin flip anyway. Micic is a buy-low for the window if Scariolo brings him back.",
-      "source": "https://sportando.basketball/en/itoudis-is-still-coaching-hapoel-and-scariolo-is-expected-friday-whats-really-going-on/"
-    },
-    {
-      "kind": "confirmed",
-      "team": "Olympiacos",
-      "text": "Vezenkov is 'uncertain' for Friday v Partizan (biceps spasm; exams clean, staff precaution). Montero is out until April (meniscus). McKissic re-signed (1+1).",
-      "impact": "If Vezenkov plays he's a window target; McKissic trims Ward's minutes a little. Bartzokas (OLY) at −10 is the backup coach pick.",
-      "source": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html"
-    },
-    {
-      "kind": "confirmed",
-      "team": "Zalgiris",
-      "text": "Masiulis resigned 11 Dec; Sernius is interim coach and won his debut by 16 at Maccabi. Butkevicius is out about 4 weeks (foot).",
-      "impact": "Grigonis gets Butkevicius's forward minutes (started on Tuesday, 20 PIR).",
-      "source": "https://www.eurohoops.net/en/euroleague/2047864/"
-    },
-    {
-      "kind": "report",
-      "team": "Maccabi Tel Aviv",
-      "text": "Theis is expected to leave (out for R18); Maccabi are looking at Adama Sanogo.",
-      "impact": "More frontcourt minutes for Colson and Hoard. Fenerbahce's frontcourt has an easy night, which helps the Jasikevicius (FBB) pick.",
-      "source": "https://www.eurohoops.net/en/euroleague/2031084/"
-    },
-    {
-      "kind": "report",
-      "team": "Crvena Zvezda",
-      "text": "Zvezda confirm talks with Hapoel about Jared Butler (hamstring, out); Chris Jones is staying. Ojeleye, Djurisic and Miljenovic are also out.",
-      "impact": "Forward minutes for Davidovac and Dobric; Nwora's usage up.",
-      "source": "https://sportando.basketball/en/crvena-zvezda-confirms-hapoel-talks-for-jared-butler-rules-out-chris-jones-exit/"
-    },
-    {
-      "kind": "confirmed",
-      "team": "Barcelona",
-      "text": "Dain Dainja signed through June 2027, pending a medical. Punter (ankle) could return in R18.",
-      "impact": "Dainja covers Nebo's centre minutes (Balcerowski down); Punter back would cut Justin Robinson's usage.",
-      "source": "https://sportando.basketball/"
-    }
-  ],
-  "players": [
-    {
-      "name": "Carlik Jones",
-      "verdict": "SELL",
-      "read": "23, 25, 29, 30, then 15 at Efes on Tuesday (26.9'). Still Partizan's engine, but Friday is at Olympiacos as 10-point underdogs (21% win) against a defence that squeezes guards. Model 16.5 is fair, and I'd sell him for Maledon now and look again in the window. Conviction: medium. [dom: ABA no game 12–14 Dec (postponed); last 5 Dec @Ilirija 11 pts, aba-liga.com/novosti.rs]"
-    },
-    {
-      "name": "Nadir Hifi",
-      "verdict": "KEEP",
-      "read": "17 PIR in Tuesday's loss to Olympiacos (Ward shut him down in the half court). Paris's 9-game win streak is over, but Friday at Baskonia is a pick'em in a fast game, with Etienne (finger) out so Hifi has the ball more. Model 19.1, and I agree. Conviction: medium-high. [dom: LNB 13 Dec @ASVEL ≤21' 26 pts 8 ast, eurosport.fr]"
-    },
-    {
-      "name": "Andres Feliz",
-      "verdict": "KEEP",
-      "read": "10 PIR in 20' v Bayern ('Feliz estaba mal', encestando.es); 5 PIR a game over his last three. Campazzo and Maledon own the ball now. He stays as a cheap Thursday starter whose job is to be swapped out for Perrin. Model 11.3 looks a bit high to me. Conviction: low. [dom: ACB 12 Dec @Breogán 19.7' PIR 17, acb.com]"
-    },
-    {
-      "name": "Scottie Wilbekin",
-      "verdict": "SELL",
-      "read": "Besiktas are down to the bone (Walker, Zizic, Gabriel, Birsen out), so tonight's usage is high, but Friday is at Zvezda as 6.5-point underdogs and his minutes are trending down (22.5'). Sell for Baldwin. Conviction: medium. [dom: BSL 13 Dec v Denizli 13 pts, beinsports.com.tr]"
-    },
-    {
-      "name": "Gabriele Procida",
-      "verdict": "SELL",
-      "read": "DNP v Bayern on Tuesday, listed uncertain (basketnews tracker), possibly ill (unconfirmed). Jantunen is back and Abalde is returning, so his 25-minute role from R16 is gone even when he's fit. Sell. [dom: ACB 12 Dec @Breogán 21.9' PIR 12, acb.com]"
-    },
-    {
-      "name": "Marius Grigonis",
-      "verdict": "KEEP",
-      "read": "Started under the new interim coach Sernius and scored 20 PIR at Maccabi. Butkevicius is out about 4 weeks, so this role holds. Thursday at Hapoel (a coin flip) as a first-night starter. Model 8.7 is too low for a starter; I see 11–12. Conviction: medium. [dom: LKL 12 Dec @Tauragė 11 pts, tv3.lt]"
-    },
-    {
-      "name": "Nikolaos Rogkavopoulos",
-      "verdict": "KEEP",
-      "read": "Only 7–8' in EuroLeague with Obradovic going to Bonga and Yabusele, but 15 pts in 26' in the GBL on Sunday and Mitoglou/Mantzoukas still uncertain. Bench filler for Friday at Bayern; tonight he comes in for Procida. Override 5.0, and I agree. [dom: GBL 13 Dec v Iraklis 26' 15 pts, gazzetta.gr]"
-    },
-    {
-      "name": "Dejan Davidovac",
-      "verdict": "KEEP",
-      "read": "Fringe minutes (5.8' L3), but Zvezda are now without Ojeleye, Butler and Djurisic at forward, so tonight at PAO and Friday v Besiktas should bring more. A 4.7 bench slot until the window. [dom: ABA no game 12–14 Dec (postponed); last 6 Dec @Cedevita 7 pts, rtvslo.si]"
-    },
-    {
-      "name": "Moses Wright",
-      "verdict": "KEEP/CAPTAIN",
-      "read": "Three Round MVPs in four rounds (36, 35, 25, 35) as the starting five at 28'. Milan have won 5 straight; Booker and Guduric are out, and Peters (hip) is a game-time call, so the frontcourt runs through him. Friday at Efes is a tough centre matchup (Fernando, ×0.92). The model's 15.1 is too low: I override to 19. Captain tonight, vice-captain in R18. Conviction: high. [dom: LBA 13 Dec v Reggiana 17 pts 6 reb, sportando.basketball]"
-    },
-    {
-      "name": "Zacharie Perrin",
-      "verdict": "KEEP",
-      "read": "20, 23, 32 PIR in three EuroLeague games. Faried and Kurucs are still not training with the group and Kamenjas's minutes are gone, so he's the centre. Barça tonight, Paris (×1.11 to centres) on Friday. Model 19.1, and I agree. Must be active tonight. Conviction: high. [dom: ACB 13 Dec @Coruña 27.6' PIR 17, acb.com]"
-    }
-  ],
-  "watchlist": [
-    {
-      "name": "Sasha Vezenkov (OLY, 19.3)",
-      "why": "Window buy (19–22 Dec) if he plays Friday v Partizan with 25+ minutes; still 'uncertain' (biceps spasm)."
-    },
-    {
-      "name": "Mfiondu Kabengele (DUB, 16.1)",
-      "why": "Thursday at ASVEL, who concede ×1.13 to centres. The replacement if Wright gets hurt tonight."
-    },
-    {
-      "name": "Will Clyburn (ULK, 11.9)",
-      "why": "29 minutes a night, 21 PIR over his last three. Buy if a forward trade opens up (Variation C)."
-    },
-    {
-      "name": "Azuolas Tubelis (ZAL, 13.4)",
-      "why": "The rebuild planner's top forward for R19–21: 20 PIR on Tuesday, and Butkevicius is out."
-    },
-    {
-      "name": "Vasilije Micic (HTA)",
-      "why": "Dropped after a feud. Buy-low in the window only if Scariolo brings him back for 22 Dec."
-    }
-  ],
-  "review": "Scorecard: no newly finished round (R17 ends tonight), so the last scored round is still R16 (your team 145.6, Wright a 35-PIR captain). R17 so far (Tuesday): Jones (C) 15, Hifi 17, Grigonis 20 (6th), Feliz 10, Procida DNP, coach Martinez (RMB) −5 after a 99-100 loss to Bayern. That's a poor first night: the Madrid stack I backed lost at home as an 85% favourite, and Procida (picked on three good games after Abalde's injury) didn't play at all. The warning sign was that his minutes came from someone else's injury, and Abalde and Jantunen were coming back. Lesson: price in role-return risk for cheap 'injury-replacement' picks, and don't stack three players on one game where the bookmaker line (Madrid −5 here) is much weaker than the site's win probability. Wednesday can still rescue the round: Wright captain plus Perrin active. Team 2 got Maledon's 39 at 6th. Research: 88 searches, 68 pages read, 3 players unverified (Hayes-Davis, Nwora and Kabengele weekend lines).",
-  "window_plan": "The 19–22 Dec rebuild model (about 8% a round over R19–21 vs ~3% for today's squad) sells Jones, Feliz, Wilbekin, Procida and the two cheap forwards for Tubelis, Justin Robinson, Maledon, Ricci, Fodzo Dada and Dobric, with coach Navarro (CZV). Variation A already does half of that (Maledon, Dobric, Jones and Procida out), so R18's trades aren't wasted. I'd keep Wright and Perrin through the window whatever the model says, and watch Vezenkov's Friday minutes and Hapoel's coaching switch before committing. No price-rise buys are needed before the window."
+   ],
+   "bank_after": 0.8,
+   "formation": "2-1-2",
+   "starters": [
+    "Theo Maledon",
+    "Nadir Hifi",
+    "Will Clyburn",
+    "Moses Wright",
+    "Zacharie Perrin"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Scottie Wilbekin",
+    "Ognjen Dobric",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "coach": "Fenerbahce",
+   "captain": "Moses Wright",
+   "vice": "Theo Maledon",
+   "captain_note": "Wright is the biggest ceiling in the squad (three 35-ish nights in four). Captaining him from the start gives up the Thursday switch for raw upside.",
+   "captain_plan": "Captain Wright from the start (Fri 19:30 Athens); no switch.",
+   "reasoning": [
+    "About 8% for 200 but the widest spread (p10 ~113): more boom, more bust.",
+    "Unbalanced on purpose (3 Thursday actives, 7 Friday): it bets on Friday's Wright–Perrin–Hifi core.",
+    "Blowout risk: Fenerbahce stars may sit the 4th quarter if it's +20, which caps Clyburn but pays the coach +20/+25.",
+    "Wilbekin stays as a Friday bench guard at Zvezda."
+   ],
+   "cancel_if": [
+    "If Wright is a late scratch on Friday, move the armband to Perrin."
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "",
+   "text": "No news since 15:10 (Budapest), checked 18:12: re-checked the official R18 injury report and press for Vezenkov (uncertain), Procida (uncertain), Peters (game-time call), Micic (dropped), Baldwin, Hifi/Etienne and the Hapoel coaching change (Scariolo debut still reported for 22 Dec, deal not officially confirmed); nothing new or confirmed, variations unchanged. Earlier note: News update 15:10 (Budapest): nothing breaks the plan. Basketnews tracker (16 Dec 11:55 UTC): Procida still 'uncertain' for R18 (Real also without Deck, Garuba, Sarr, Shulga), Vezenkov 'uncertain' (Olympiacos also without Montero, Dorsey), Micic 'doubtful' at Hapoel, Theis out at Maccabi, Etienne 'doubtful' at Paris (good for Hifi's usage), Fenerbahce without Key and Melli, Mahmutoglu doubtful (no change to the Baldwin/Shields/Jasikevicius picks). Peters (Milan) still a game-time call tonight; Zizic, Walker, Gabriel out at Besiktas (Wright's matchup). Variations and overrides unchanged. Re-check Procida and Peters before the Thursday deadline."
+  },
+  {
+   "level": "high",
+   "text": "Prices are still the official R17 ones: basketballstats.eu hasn't published R18 prices yet (they change after tonight's games). Expect Maledon up (39 PIR) and Jones down (15): check the bank in the app before trading. A keeps 1.0 in hand. app_prices.json is for R17, so re-import R18 prices if you can (README: 'Exact prices from the official game')."
+  },
+  {
+   "level": "high",
+   "text": "R17 tonight: Procida did not play on Tuesday (listed uncertain, reportedly ill). Bench him and Feliz (10), and bring in Perrin and Rogkavopoulos (2-1-2). Move the armband from Jones (15) to Wright, who plays at Besiktas (19:00 Athens) without Zizic, Walker or Gabriel in front of him."
+  },
+  {
+   "level": "",
+   "text": "R18 trade deadline: Thu 17 Dec 20:00 Athens (19:00 CET), Hapoel–Zalgiris. Thursday games: Hapoel–Zalgiris, ASVEL–Dubai, Fenerbahce–Maccabi, Real–Valencia. All the others are on Friday."
+  },
+  {
+   "level": "",
+   "text": "Bank is assumed (0.1, worked out from your 14 Dec trades): bank_known is false. If the app shows something else, write it in inbox/team.md."
+  },
+  {
+   "level": "",
+   "text": "Betting lines (oddsportal moneylines, 16 Dec): Fenerbahce about −12 v Maccabi, Olympiacos −10 v Partizan, Zvezda −6.5 v Besiktas, Barça −6 v Virtus, Panathinaikos −6 at Bayern, Madrid −5 v Valencia, Baskonia–Paris a pick'em. The market agrees with the site on Fenerbahce and Olympiacos, and is less sure of Madrid than the site's 64%."
+  },
+  {
+   "level": "",
+   "text": "Overrides updated: Wright 19 for R18 (form over the model's 15.1), Procida 3 (doubtful). Removed the expired R17 entries (Kamenjas, Abalde, Brizuela, Vezenkov, Zizic, Jones)."
+  }
+ ],
+ "rumours": [
+  {
+   "kind": "report",
+   "team": "Hapoel Tel Aviv",
+   "text": "Itoudis is expected to coach his last game on Thursday v Zalgiris. Scariolo arrives Friday, with a debut reportedly on 22 Dec. Micic has been dropped (feud) and is training in Belgrade.",
+   "impact": "Micic won't play R18, so Bryant keeps the ball. Coach pick Itoudis (HTA) is a coin flip anyway. Micic is a buy-low for the window if Scariolo brings him back.",
+   "source": "https://sportando.basketball/en/itoudis-is-still-coaching-hapoel-and-scariolo-is-expected-friday-whats-really-going-on/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Olympiacos",
+   "text": "Vezenkov is 'uncertain' for Friday v Partizan (biceps spasm; exams clean, staff precaution). Montero is out until April (meniscus). McKissic re-signed (1+1).",
+   "impact": "If Vezenkov plays he's a window target; McKissic trims Ward's minutes a little. Bartzokas (OLY) at −10 is the backup coach pick.",
+   "source": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Zalgiris",
+   "text": "Masiulis resigned 11 Dec; Sernius is interim coach and won his debut by 16 at Maccabi. Butkevicius is out about 4 weeks (foot).",
+   "impact": "Grigonis gets Butkevicius's forward minutes (started on Tuesday, 20 PIR).",
+   "source": "https://www.eurohoops.net/en/euroleague/2047864/"
+  },
+  {
+   "kind": "report",
+   "team": "Maccabi Tel Aviv",
+   "text": "Theis is expected to leave (out for R18); Maccabi are looking at Adama Sanogo.",
+   "impact": "More frontcourt minutes for Colson and Hoard. Fenerbahce's frontcourt has an easy night, which helps the Jasikevicius (FBB) pick.",
+   "source": "https://www.eurohoops.net/en/euroleague/2031084/"
+  },
+  {
+   "kind": "report",
+   "team": "Crvena Zvezda",
+   "text": "Zvezda confirm talks with Hapoel about Jared Butler (hamstring, out); Chris Jones is staying. Ojeleye, Djurisic and Miljenovic are also out.",
+   "impact": "Forward minutes for Davidovac and Dobric; Nwora's usage up.",
+   "source": "https://sportando.basketball/en/crvena-zvezda-confirms-hapoel-talks-for-jared-butler-rules-out-chris-jones-exit/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Barcelona",
+   "text": "Dain Dainja signed through June 2027, pending a medical. Punter (ankle) could return in R18.",
+   "impact": "Dainja covers Nebo's centre minutes (Balcerowski down); Punter back would cut Justin Robinson's usage.",
+   "source": "https://sportando.basketball/"
+  }
+ ],
+ "players": [
+  {
+   "name": "Carlik Jones",
+   "verdict": "SELL",
+   "read": "23, 25, 29, 30, then 15 at Efes on Tuesday (26.9'). Still Partizan's engine, but Friday is at Olympiacos as 10-point underdogs (21% win) against a defence that squeezes guards. Model 16.5 is fair, and I'd sell him for Maledon now and look again in the window. Conviction: medium. [dom: ABA no game 12–14 Dec (postponed); last 5 Dec @Ilirija 11 pts, aba-liga.com/novosti.rs]"
+  },
+  {
+   "name": "Nadir Hifi",
+   "verdict": "KEEP",
+   "read": "17 PIR in Tuesday's loss to Olympiacos (Ward shut him down in the half court). Paris's 9-game win streak is over, but Friday at Baskonia is a pick'em in a fast game, with Etienne (finger) out so Hifi has the ball more. Model 19.1, and I agree. Conviction: medium-high. [dom: LNB 13 Dec @ASVEL ≤21' 26 pts 8 ast, eurosport.fr]"
+  },
+  {
+   "name": "Andres Feliz",
+   "verdict": "KEEP",
+   "read": "10 PIR in 20' v Bayern ('Feliz estaba mal', encestando.es); 5 PIR a game over his last three. Campazzo and Maledon own the ball now. He stays as a cheap Thursday starter whose job is to be swapped out for Perrin. Model 11.3 looks a bit high to me. Conviction: low. [dom: ACB 12 Dec @Breogán 19.7' PIR 17, acb.com]"
+  },
+  {
+   "name": "Scottie Wilbekin",
+   "verdict": "SELL",
+   "read": "Besiktas are down to the bone (Walker, Zizic, Gabriel, Birsen out), so tonight's usage is high, but Friday is at Zvezda as 6.5-point underdogs and his minutes are trending down (22.5'). Sell for Baldwin. Conviction: medium. [dom: BSL 13 Dec v Denizli 13 pts, beinsports.com.tr]"
+  },
+  {
+   "name": "Gabriele Procida",
+   "verdict": "SELL",
+   "read": "DNP v Bayern on Tuesday, listed uncertain (basketnews tracker), possibly ill (unconfirmed). Jantunen is back and Abalde is returning, so his 25-minute role from R16 is gone even when he's fit. Sell. [dom: ACB 12 Dec @Breogán 21.9' PIR 12, acb.com]"
+  },
+  {
+   "name": "Marius Grigonis",
+   "verdict": "KEEP",
+   "read": "Started under the new interim coach Sernius and scored 20 PIR at Maccabi. Butkevicius is out about 4 weeks, so this role holds. Thursday at Hapoel (a coin flip) as a first-night starter. Model 8.7 is too low for a starter; I see 11–12. Conviction: medium. [dom: LKL 12 Dec @Tauragė 11 pts, tv3.lt]"
+  },
+  {
+   "name": "Nikolaos Rogkavopoulos",
+   "verdict": "KEEP",
+   "read": "Only 7–8' in EuroLeague with Obradovic going to Bonga and Yabusele, but 15 pts in 26' in the GBL on Sunday and Mitoglou/Mantzoukas still uncertain. Bench filler for Friday at Bayern; tonight he comes in for Procida. Override 5.0, and I agree. [dom: GBL 13 Dec v Iraklis 26' 15 pts, gazzetta.gr]"
+  },
+  {
+   "name": "Dejan Davidovac",
+   "verdict": "KEEP",
+   "read": "Fringe minutes (5.8' L3), but Zvezda are now without Ojeleye, Butler and Djurisic at forward, so tonight at PAO and Friday v Besiktas should bring more. A 4.7 bench slot until the window. [dom: ABA no game 12–14 Dec (postponed); last 6 Dec @Cedevita 7 pts, rtvslo.si]"
+  },
+  {
+   "name": "Moses Wright",
+   "verdict": "KEEP/CAPTAIN",
+   "read": "Three Round MVPs in four rounds (36, 35, 25, 35) as the starting five at 28'. Milan have won 5 straight; Booker and Guduric are out, and Peters (hip) is a game-time call, so the frontcourt runs through him. Friday at Efes is a tough centre matchup (Fernando, ×0.92). The model's 15.1 is too low: I override to 19. Captain tonight, vice-captain in R18. Conviction: high. [dom: LBA 13 Dec v Reggiana 17 pts 6 reb, sportando.basketball]"
+  },
+  {
+   "name": "Zacharie Perrin",
+   "verdict": "KEEP",
+   "read": "20, 23, 32 PIR in three EuroLeague games. Faried and Kurucs are still not training with the group and Kamenjas's minutes are gone, so he's the centre. Barça tonight, Paris (×1.11 to centres) on Friday. Model 19.1, and I agree. Must be active tonight. Conviction: high. [dom: ACB 13 Dec @Coruña 27.6' PIR 17, acb.com]"
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Sasha Vezenkov (OLY, 19.3)",
+   "why": "Window buy (19–22 Dec) if he plays Friday v Partizan with 25+ minutes; still 'uncertain' (biceps spasm)."
+  },
+  {
+   "name": "Mfiondu Kabengele (DUB, 16.1)",
+   "why": "Thursday at ASVEL, who concede ×1.13 to centres. The replacement if Wright gets hurt tonight."
+  },
+  {
+   "name": "Will Clyburn (ULK, 11.9)",
+   "why": "29 minutes a night, 21 PIR over his last three. Buy if a forward trade opens up (Variation C)."
+  },
+  {
+   "name": "Azuolas Tubelis (ZAL, 13.4)",
+   "why": "The rebuild planner's top forward for R19–21: 20 PIR on Tuesday, and Butkevicius is out."
+  },
+  {
+   "name": "Vasilije Micic (HTA)",
+   "why": "Dropped after a feud. Buy-low in the window only if Scariolo brings him back for 22 Dec."
+  }
+ ],
+ "review": "Scorecard: no newly finished round (R17 ends tonight), so the last scored round is still R16 (your team 145.6, Wright a 35-PIR captain). R17 so far (Tuesday): Jones (C) 15, Hifi 17, Grigonis 20 (6th), Feliz 10, Procida DNP, coach Martinez (RMB) −5 after a 99-100 loss to Bayern. That's a poor first night: the Madrid stack I backed lost at home as an 85% favourite, and Procida (picked on three good games after Abalde's injury) didn't play at all. The warning sign was that his minutes came from someone else's injury, and Abalde and Jantunen were coming back. Lesson: price in role-return risk for cheap 'injury-replacement' picks, and don't stack three players on one game where the bookmaker line (Madrid −5 here) is much weaker than the site's win probability. Wednesday can still rescue the round: Wright captain plus Perrin active. Team 2 got Maledon's 39 at 6th. Research: 88 searches, 68 pages read, 3 players unverified (Hayes-Davis, Nwora and Kabengele weekend lines).",
+ "window_plan": "The 19–22 Dec rebuild model (about 8% a round over R19–21 vs ~3% for today's squad) sells Jones, Feliz, Wilbekin, Procida and the two cheap forwards for Tubelis, Justin Robinson, Maledon, Ricci, Fodzo Dada and Dobric, with coach Navarro (CZV). Variation A already does half of that (Maledon, Dobric, Jones and Procida out), so R18's trades aren't wasted. I'd keep Wright and Perrin through the window whatever the model says, and watch Vezenkov's Friday minutes and Hapoel's coaching switch before committing. No price-rise buys are needed before the window."
 }
