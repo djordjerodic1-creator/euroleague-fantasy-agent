@@ -1,14 +1,6 @@
 {
  "_how": "Manual fixes for news the data sources haven't caught up with. Each entry applies up to and including until_round, then is ignored. Fields: club (our code), pos, price, status (ok/doubtful/injured/out), pir (expected PIR per game, replaces the projection), why. The analyst adds entries from the user's news and removes expired ones.",
  "players": {
-  "Kenan Kamenjas": {
-   "club": "BAS",
-   "pos": "Center",
-   "status": "ok",
-   "pir": 10.0,
-   "until_round": 17,
-   "why": "On loan from Dubai at Baskonia (the site still lists him at Dubai). R12 31' PIR 19, R13 30' PIR 25, R14 v Efes only 15' PIR 5: knee knock near half-time (helped off, returned; klix.ba, gasteizhoy.com) and Zaccharie Perrin's debut (11 pts 12 reb, PIR 20) took the big minutes. Faried and Santos still out. 14.5 = shared frontcourt with Perrin plus a small knee risk. 27 Nov: left out of Bosnia's game in Iceland (26 Nov) with the knee knock from R14 (tuzlalive.ba, times.ba); a week of rest before R15, status still to confirm. 30 Nov: still no Baskonia update; times.ba says the knock stopped him playing at full strength, naiz.eus calls it an ankle twist. Kept at 14.5. 2 Dec: Marcio Santos is back from his calf strain and expected to play v Maccabi (Baskonia via sportando, 1 Dec), so three centres share 40 minutes; knee still unconfirmed. 14.5 -> 13.0. 4 Dec: came off the bench v Maccabi (17.8', PIR 12) behind Perrin (24.7', PIR 23) with Santos back at the 4; listed day-to-day with the knee before the game (n1info.ba). 13.0 -> 10.5 for R16 @Zalgiris. 8 Dec: Faried (left hamstring-area muscle injury since 13 Nov) and Sedekerskis are back in team training before Zalgiris (eurohoops.net/es, blogdebasket 8 Dec); Kamenjas had 5 PIR in 14' v Murcia behind Perrin. A fourth big back cuts his minutes further. 10.5 -> 9.0 for R16. 10 Dec: Baskonia ruled Faried (thigh) and Kurucs (virus) out of the Zalgiris trip (sportando.basketball 9 Dec); Perrin starts, Kamenjas and Santos share the backup minutes. 9.0 -> 10.0."
-  },
   "Nikolaos Rogkavopoulos": {
    "club": "PAN",
    "pos": "Forward",
@@ -17,25 +9,10 @@
    "until_round": 18,
    "why": "Mitoglou tore his left hamstring for Greece v Georgia (26 Nov) and is out until at least the 11 Dec derby; Kalaitzakis has a sprained ankle (eurohoops.net/el, 27 Nov). Rogkavopoulos played 17' (PIR 15) in R14, the last game without a full frontcourt. 8.0 = about 16' at his career PIR per minute (site/model 6.1). 3 Dec: Lessort is also out (paternity leave, novasports.gr 30 Nov) and Kalaitzakis still not training, so more frontcourt minutes at Besiktas. 8.0 -> 9.0. 4 Dec: no source confirms Lessort missed time (son born 30 Nov, not on the R15 injury list); Kalaitzakis travelled to Besiktas but doubtful; Mitoglou still out. 9.0 -> 7.5 for the derby v Olympiacos. 8 Dec: season-high 24 pts (4/4 threes) in 21' at Mykonos in the GBL on 6 Dec (eurohoops.net/el); Mitoglou still out for the derby, Mantzoukas not 100%, Juancho over a flu and available (athletiko.gr, tanea.gr). 7.5 -> 8.0. 10 Dec: Mitoglou confirmed out 2-3 weeks (groin/hamstring), Mantzoukas uncertain (eurofantasyhoops, athletiko.gr). Kept at 8.0. 11 Dec: Mitoglou (2-3 weeks) and Mantzoukas still out for the derby (eurohoops R16 injury report). Extended to R18 at 7.5. 12 Dec: only 6.8' (2 PIR) in the derby despite Mitoglou and Mantzoukas being out; Obradovic went to Bonga/Yabusele/Hernangomez. 7.5 -> 5.0."
   },
-  "Alberto Abalde": {
-   "club": "MAD",
-   "pos": "Forward",
-   "status": "out",
-   "until_round": 17,
-   "why": "Out v Barcelona (user 2 Dec; realmadrid.com: left big-toe flexor injury from Spain duty 29 Nov; media say 2-4 weeks). Kept out through R16. 11 Dec: no R16 status, still out (eurohoops). Extended to R17."
-  },
   "Tyler Dorsey": {
    "status": "out",
    "until_round": 18,
    "why": "4 Dec: Bartzokas said 'No' to Dorsey v ASVEL; back in practice but 'not in the coach's plans', last played R5 (eurohoops.net/el, in.gr 3 Dec). Out through R16. 11 Dec: out for the derby again (eurohoops). Extended to R18."
-  },
-  "Dario Brizuela": {
-   "club": "BAR",
-   "pos": "Guard",
-   "status": "out",
-   "pir": 0,
-   "until_round": 17,
-   "why": "11 Dec: corneal eye injury, out at Partizan in R16 (eurohoops.net 2047334). Out through R17 until Barça give a timeline."
   },
   "Marko Guduric": {
    "club": "MIL",
@@ -58,37 +35,21 @@
    "until_round": 18,
    "why": "11 Dec: ankle, out until the end of December (eurohoops Brizuela/Barça update)."
   },
-  "Sasha Vezenkov": {
-   "club": "OLY",
-   "pos": "Forward",
-   "status": "out",
-   "pir": 0,
-   "until_round": 17,
-   "why": "12 Dec: late muscle spasm (hamstring/biceps femoris per Greek press; 'bicep' per eurohoops) ruled him out of the R16 derby; MRI on 11 Dec, results due 12 Dec, absence length unknown (Bartzokas, in.gr/onsports.gr). Site lists him absent at Paris in R17. 6.0 = roughly a 1-in-3 chance he plays limited minutes. 14 Dec: MRI came back clean; Bartzokas calls it significant fatigue (biceps spasm), he did an individual workout before PAOK on 13 Dec and trains harder Monday; 'we hope he will play on Tuesday' at Paris, not confirmed (talkbasket, basketeurope, basketnews 13-14 Dec). 6.0 -> 13.0 (about 65% to play, limited minutes). 14 Dec (daily run): missed the GBL game v PAOK on 13 Dec; travels with the squad to Paris, final decision on Tuesday (pickandroll.gr, redfreaks.gr, athletiko.gr). Kept at 13.0. 14 Dec (18:00): Bartzokas confirmed he travels to Paris after a hard Monday session; medical staff decide on game day (basketballsphere, talkbasket). Kept at 13.0. 15 Dec (daily run): Olympiacos' confirmed R17 injury report lists him available at Paris (eurohoops 2049866; sportando: back in the 13-man squad). First game in ~12 days after a biceps spasm, so minutes may be managed. 13.0 -> 17.0, status ok. 15 Dec (22:00 Budapest news run): left off the 12-man squad for Paris on game day, 'we did not want to risk him' (Bartzokas; eurohoops 2050065, sportando, novasports 19:30); MRI clear, one full practice only. 17.0 -> 0 for R17 (Paris); R18 v Partizan (Fri) to be reassessed."
-  },
-  "Ante Zizic": {
-   "club": "BES",
-   "pos": "Center",
-   "status": "doubtful",
-   "pir": 5.0,
-   "until_round": 17,
-   "why": "12 Dec: hurt 4.5 minutes into the R16 loss at Dubai and did not return; Alimpijevic says Besiktas are without their first and second centres (sportando 11 Dec). No diagnosis yet. 14 Dec: Besiktas said the tests found nothing negative and he was discharged (Turkish press 12 Dec, fanatik/TRT); still no official R17 status v Efes. 3.0 -> 5.0. 15 Dec: R17 injury report (eurohoops 2049866) has no Besiktas club report yet; Zizic, Walker and Omoruyi all missed the Turkish weekend game. Kept at 5.0."
-  },
   "Moses Wright": {
    "club": "MIL",
    "pos": "Center",
    "status": "ok",
-   "pir": 21.0,
-   "until_round": 17,
-   "why": "15 Dec: model 17.0 lags his role: 35, 25, 35, 36 PIR in his last four, 27.7 min over the last 3 (0.75 PIR/min -> ~21). At Besiktas, whose first and second centres (Gabriel ACL; Zizic, Walker, Omoruyi missed the Turkish weekend game per the R17 injury report, eurohoops 2049866). 21.0 for R17 only."
-  },
-  "Carlik Jones": {
-   "club": "PAR",
-   "pos": "Guard",
-   "status": "ok",
    "pir": 19.0,
-   "until_round": 17,
-   "why": "15 Dec: model 16.5 lags 27/23/25/29/30 PIR in his last five at ~30 min. Lamar Stevens and Derek Willis are listed available for R17 (eurohoops 2049866), so a little less usage than with them out; at Efes (top-3 defence, Mike James out). 19.0 for R17 only."
+   "until_round": 18,
+   "why": "15 Dec: model 17.0 lags his role: 35, 25, 35, 36 PIR in his last four, 27.7 min over the last 3 (0.75 PIR/min -> ~21). At Besiktas, whose first and second centres (Gabriel ACL; Zizic, Walker, Omoruyi missed the Turkish weekend game per the R17 injury report, eurohoops 2049866). 21.0 for R17 only. 16 Dec: R18 @Efes (Fernando; Efes concede 0.92 to centres). Model 15.1 ignores three Round MVPs in four rounds (35, 25, 35 PIR at ~28 min; realolimpiamilano.com 12 Dec) and Booker/Guduric out; Peters a game-time call (eurohoops 16 Dec). Tough matchup trims it: 19.0 for R18."
+  },
+  "Gabriele Procida": {
+   "club": "MAD",
+   "pos": "Forward",
+   "status": "doubtful",
+   "pir": 3.0,
+   "until_round": 18,
+   "why": "16 Dec: DNP in R17 v Bayern; basketnews injury tracker (16 Dec) lists him 'uncertain', fans' reports say ill (encestando.es comments, unconfirmed). Jantunen back, Abalde returning. 3.0 for R18 v Valencia."
   }
  }
 }

@@ -1,0 +1,1220 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 133.4,
+  "p90": 175.6,
+  "p10": 91.7,
+  "p_target": 0.019
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Justin Robinson",
+     "in_price": 12.5
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Wade Baldwin IV",
+     "in_price": 13.5
+    },
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Will Clyburn",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.7,
+   "formation": "2-2-1",
+   "starters": [
+    "Andres Feliz",
+    "Wade Baldwin IV",
+    "Azuolas Tubelis",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Justin Robinson",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Moses Wright",
+   "mean": 154.4,
+   "p90": 198.8,
+   "p10": 110.2,
+   "p_target": 0.093,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Justin Robinson",
+      16.0
+     ],
+     [
+      "Azuolas Tubelis",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ],
+     [
+      "Wade Baldwin IV",
+      "Leopold Cavaliere",
+      3.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Tyty Washington Jr",
+     "in_price": 9.2
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Shavon Shields",
+     "in_price": 13.2
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Theo Maledon",
+    "Shavon Shields",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Nigel Hayes-Davis",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 158.1,
+   "p90": 198.9,
+   "p10": 116.9,
+   "p_target": 0.091,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Nigel Hayes-Davis",
+      13.6
+     ],
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Shavon Shields",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Justin Robinson",
+     "in_price": 12.5
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Wade Baldwin IV",
+     "in_price": 13.5
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Shavon Shields",
+     "in_price": 13.2
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.8,
+   "formation": "3-1-1",
+   "starters": [
+    "Justin Robinson",
+    "Andres Feliz",
+    "Wade Baldwin IV",
+    "Shavon Shields",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Nigel Hayes-Davis",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Moses Wright",
+   "mean": 153.6,
+   "p90": 197.8,
+   "p10": 109.6,
+   "p_target": 0.089,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Nigel Hayes-Davis",
+      13.6
+     ],
+     [
+      "Shavon Shields",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Wade Baldwin IV",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ],
+     [
+      "Theo Maledon",
+      "Leopold Cavaliere",
+      3.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Kobi Simmons",
+     "in_price": 9.3
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Will Clyburn",
+     "in_price": 11.9
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Theo Maledon",
+    "Azuolas Tubelis",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Kobi Simmons",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 158.3,
+   "p90": 197.9,
+   "p10": 118.0,
+   "p_target": 0.086,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kobi Simmons",
+      11.9
+     ],
+     [
+      "Azuolas Tubelis",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Tyson Carter",
+     "in_price": 8.9
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    },
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Will Clyburn",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.7,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Theo Maledon",
+    "Azuolas Tubelis",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Tyson Carter",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 157.3,
+   "p90": 197.6,
+   "p10": 116.1,
+   "p_target": 0.086,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Tyson Carter",
+      10.9
+     ],
+     [
+      "Azuolas Tubelis",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Hugo Besson",
+     "in_price": 9.4
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Shavon Shields",
+     "in_price": 13.2
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.3,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Theo Maledon",
+    "Shavon Shields",
+    "Moses Wright"
+   ],
+   "sixth": "Hugo Besson",
+   "bench": [
+    "Nigel Hayes-Davis",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 157.1,
+   "p90": 197.8,
+   "p10": 115.6,
+   "p_target": 0.086,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Hugo Besson",
+      "Nigel Hayes-Davis",
+      13.6
+     ],
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Shavon Shields",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Tyty Washington Jr",
+     "in_price": 9.2
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    },
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Will Clyburn",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.4,
+   "formation": "2-2-1",
+   "starters": [
+    "Andres Feliz",
+    "Tyty Washington Jr",
+    "Azuolas Tubelis",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Nadir Hifi",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Moses Wright",
+   "mean": 154.8,
+   "p90": 196.7,
+   "p10": 112.6,
+   "p_target": 0.082,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Nadir Hifi",
+      20.2
+     ],
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Azuolas Tubelis",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ],
+     [
+      "Will Clyburn",
+      "Leopold Cavaliere",
+      3.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Tyty Washington Jr",
+     "in_price": 9.2
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    },
+    {
+     "out": "Leopold Cavaliere",
+     "out_price": 4.0,
+     "in": "Ognjen Dobric",
+     "in_price": 4.0
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.3,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Theo Maledon",
+    "Azuolas Tubelis",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Nigel Hayes-Davis",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 157.5,
+   "p90": 196.4,
+   "p10": 117.4,
+   "p_target": 0.08,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Nigel Hayes-Davis",
+      13.6
+     ],
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Azuolas Tubelis",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Tyty Washington Jr",
+     "in_price": 9.2
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    },
+    {
+     "out": "Leopold Cavaliere",
+     "out_price": 4.0,
+     "in": "Edwin Jackson",
+     "in_price": 4.0
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.3,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Theo Maledon",
+    "Azuolas Tubelis",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Nigel Hayes-Davis",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Edwin Jackson"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 157.0,
+   "p90": 196.4,
+   "p10": 116.9,
+   "p_target": 0.077,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Nigel Hayes-Davis",
+      13.6
+     ],
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Azuolas Tubelis",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Tyson Carter",
+     "in_price": 8.9
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Shavon Shields",
+     "in_price": 13.2
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.8,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Theo Maledon",
+    "Shavon Shields",
+    "Nigel Hayes-Davis",
+    "Moses Wright"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Kenan Kamenjas",
+    "Tyson Carter",
+    "Nikolaos Rogkavopoulos",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Moses Wright",
+   "mean": 152.3,
+   "p90": 195.6,
+   "p10": 110.3,
+   "p_target": 0.077,
+   "nights": {
+    "count": {
+     "1": 3,
+     "2": 7
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 1"
+    ],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Tyson Carter",
+      10.9
+     ],
+     [
+      "Shavon Shields",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Tyty Washington Jr",
+     "in_price": 9.2
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Shavon Shields",
+     "in_price": 13.2
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Theo Maledon",
+    "Shavon Shields",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Nigel Hayes-Davis",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 158.1,
+   "p90": 198.9,
+   "p10": 116.9,
+   "p_target": 0.091,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Nigel Hayes-Davis",
+      13.6
+     ],
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Shavon Shields",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Justin Robinson",
+     "in_price": 12.5
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Wade Baldwin IV",
+     "in_price": 13.5
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Shavon Shields",
+     "in_price": 13.2
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.8,
+   "formation": "3-1-1",
+   "starters": [
+    "Justin Robinson",
+    "Andres Feliz",
+    "Wade Baldwin IV",
+    "Shavon Shields",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Nigel Hayes-Davis",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Moses Wright",
+   "mean": 153.6,
+   "p90": 197.8,
+   "p10": 109.6,
+   "p_target": 0.089,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Nigel Hayes-Davis",
+      13.6
+     ],
+     [
+      "Shavon Shields",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Wade Baldwin IV",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ],
+     [
+      "Theo Maledon",
+      "Leopold Cavaliere",
+      3.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Kobi Simmons",
+     "in_price": 9.3
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Will Clyburn",
+     "in_price": 11.9
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Theo Maledon",
+    "Azuolas Tubelis",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Kobi Simmons",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 158.3,
+   "p90": 197.9,
+   "p10": 118.0,
+   "p_target": 0.086,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kobi Simmons",
+      11.9
+     ],
+     [
+      "Azuolas Tubelis",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Tyson Carter",
+     "in_price": 8.9
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    },
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Will Clyburn",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.7,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Theo Maledon",
+    "Azuolas Tubelis",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Tyson Carter",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 157.3,
+   "p90": 197.6,
+   "p10": 116.1,
+   "p_target": 0.086,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Tyson Carter",
+      10.9
+     ],
+     [
+      "Azuolas Tubelis",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Hugo Besson",
+     "in_price": 9.4
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach ULK",
+     "in_price": 8.4
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Shavon Shields",
+     "in_price": 13.2
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "ULK",
+   "bank_after": 0.3,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Theo Maledon",
+    "Shavon Shields",
+    "Moses Wright"
+   ],
+   "sixth": "Hugo Besson",
+   "bench": [
+    "Nigel Hayes-Davis",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 157.1,
+   "p90": 197.8,
+   "p10": 115.6,
+   "p_target": 0.086,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Hugo Besson",
+      "Nigel Hayes-Davis",
+      13.6
+     ],
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      10.8
+     ],
+     [
+      "Shavon Shields",
+      "Nikolaos Rogkavopoulos",
+      5.8
+     ]
+    ]
+   }
+  }
+ ]
+}

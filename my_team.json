@@ -1,6 +1,6 @@
 {
   "_note": "Real squad from the user's screenshot (Round 11, 12 Nov 2026). Maintained by the agent: after each trade deadline it applies Variation A of the latest report unless the user reports otherwise (see PLAYBOOK.md, Team tracking).",
-  "round": 17,
+  "round": 18,
   "players": [
     "Carlik Jones",
     "Nadir Hifi",
@@ -33,8 +33,8 @@
   "coach": "Real Madrid",
   "bank": 0.1,
   "bank_known": false,
-  "total_budget": 110.6,
-  "trades_left_this_round": 0,
+  "total_budget": 111.6,
+  "trades_left_this_round": 4,
   "tracking": {
     "source": "user (screenshot)",
     "updated": "2026-12-14",
@@ -47,22 +47,5 @@
   },
   "round_scores": {
     "15": 163.4
-  },
-  "round_start": {
-    "round": 17,
-    "players": [
-      "Nadir Hifi",
-      "Andres Feliz",
-      "Marko Guduric",
-      "Scottie Wilbekin",
-      "Marius Grigonis",
-      "Sasha Vezenkov",
-      "Nikolaos Rogkavopoulos",
-      "Dejan Davidovac",
-      "Moses Wright",
-      "Kenan Kamenjas"
-    ],
-    "coach": "Olimpia Milano",
-    "bank": 1.1
   }
 }
