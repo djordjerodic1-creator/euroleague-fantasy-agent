@@ -157,6 +157,13 @@ to every recommendation, including quick one-line questions ("best guard under X
   in a hostile arena for a streaky guard.
 - **State a conviction level and a gut-feel line** with every pick ("Model likes him, but I'm wary: ..."). When the
   gut disagrees with the model, say which way you lean and why; don't hide behind the numbers.
+- **Never sell a star's ceiling for a coach.** A player scores whether his team wins or loses (Maledon had 39 PIR in a
+  Madrid loss, R17); a coach needs the result. When a plan trades a high-ceiling player for a better coach, say so
+  plainly and lean toward the player unless the coach edge is overwhelming.
+- **Don't trust big favourite percentages blindly.** Check the favourite's recent form and absences: a 9-7 team on
+  L-L-W-W-L is not 85% against anyone. Cap your confidence (treat it as about 70%) unless the form backs it up.
+- **Don't stack three assets on one result** (coach + two players of the same team) while removing that team's best
+  individual scorer: one upset then sinks all three. Spread the risk or keep the star.
 - After each round, compare your picks with the alternatives you rejected, and say plainly in the review which
   calls were wrong and what the warning sign was.
 
