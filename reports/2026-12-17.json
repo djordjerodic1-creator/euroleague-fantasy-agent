@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated": "2026-12-17 17:10 UTC",
+ "generated": "2026-12-17 21:10 UTC",
  "round": 18,
  "budget": {
   "total": 111.6,
@@ -211,7 +211,7 @@
  "alerts": [
   {
    "level": "",
-   "text": "News update 19:10 (Budapest): No news since 14:10. Checked Perrin (Baskonia still waiting for tests on the suspected left hamstring tear, press guess about a month; kept as out, Marcio Santos and Faried cover v Paris), Procida (still doubtful with illness for Valencia; Luwawu-Cabarrot out with an ankle sprain, Sarr and Garuba out), Vezenkov (Bartzokas: plays Friday v Partizan; MRI showed fatigue, not an injury), Besiktas (Dotson doubtful, Walker, Zizic, Gabriel, Birsen out; Wilbekin no new report), Maledon, Hifi, Jones (no new reports) and the transfer trackers (nothing new since 16 Dec). No variation changes."
+   "text": "News update 22:10 (Budapest): The R18 trade deadline (19:00 CET) has passed, so the plans below are final. New since 19:10: Panathinaikos will be without Nigel Hayes-Davis (back discomfort) against Bayern, Francisco questionable (Eurohoops, 22:02); Hapoel coach Itoudis would not discuss his future ('nothing official to say') while Scariolo is reportedly due in Tel Aviv on Friday (Eurohoops, 21:41); Paris want to extend Hifi once his contract ends (Eurohoops, 15:19). Checked with no new report: Perrin (no test result, kept out), Procida (virus), Vezenkov (plays Friday), Maledon, Wilbekin, Punter. No variation changes."
   },
   {
    "level": "high",
@@ -239,6 +239,20 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Panathinaikos",
+   "text": "Panathinaikos will be without Nigel Hayes-Davis (back discomfort) against Bayern; Francisco is questionable (Eurohoops headline, 17 Dec 22:02).",
+   "impact": "Hayes-Davis scores nothing in the R18 game, but the deadline has passed. For R19 (trades open 19 Dec) he is a sell candidate if the back keeps him out; check the R19 injury report.",
+   "source": "https://www.eurohoops.net/en/euroleague/"
+  },
+  {
+   "kind": "report",
+   "team": "Hapoel Tel Aviv",
+   "text": "Itoudis declined to discuss his future ('I have nothing official to say'); Scariolo reportedly due in Tel Aviv on Friday (Eurohoops, 17 Dec 21:41).",
+   "impact": "Itoudis (HTA) stays a coin-flip coach pick; a coaching change could land before R19.",
+   "source": "https://www.eurohoops.net/en/euroleague/"
+  },
   {
    "kind": "report",
    "team": "Zalgiris",
@@ -280,13 +294,6 @@
    "text": "Zvezda confirm talks with Hapoel over Jared Butler (hamstring, doubtful) and deny any exit for Chris Jones, who had 25 at Panathinaikos.",
    "impact": "Chris Jones and Tyson Carter keep big guard roles on Friday v Besiktas.",
    "source": "https://www.eurohoops.net/en/euroleague/2049980/"
-  },
-  {
-   "kind": "report",
-   "team": "Hapoel Tel Aviv",
-   "text": "Walla: Scariolo agreed 18 months (~€5M); Itoudis likely coaches Thursday v Zalgiris. Micic 'more likely out than in'.",
-   "impact": "Bryant keeps the ball tonight; Itoudis (HTA) is a coin-flip coach pick. Micic is a window buy-low only if Scariolo brings him back.",
-   "source": "https://que.es/2026/12/13/scariolo-hapoel-tel-aviv/"
   },
   {
    "kind": "confirmed",
