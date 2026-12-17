@@ -1,0 +1,355 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-17 10:55 UTC",
+ "round": 18,
+ "budget": {
+  "total": 116.0,
+  "bank": 1.8
+ },
+ "window": "R18 (Thu 17 – Fri 18 Dec): 4 trades, locked at Thu 17 Dec 20:00 Athens (19:00 CET, Hapoel–Zalgiris). Prices shown are still the official R17 ones (the R18 price page isn't out), so check the bank in the app. Unlimited window 19–22 Dec before R19.",
+ "bottom_line": "Sell Jones (at Olympiacos as big underdogs) for Hifi, and turn the two dead bench spots (Musa, Cavaliere) into ASVEL's busiest players, Fodzo Dada and Gach; coach Mumbru (VIR) → Navarro (CZV). Captain Maledon tonight, Wright on Friday if he's quiet. About 9–10% for 200; if R18 prices leave you short, do yesterday's plan (B) instead.",
+ "current_fix": null,
+ "variations": [
+  {
+   "key": "A",
+   "name": "Hifi for Jones, ASVEL pair for Musa and Cavaliere, coach Navarro (CZV)",
+   "recommended": true,
+   "risk": "Medium",
+   "tagline": "Turn two dead bench spots (Musa, Cavaliere) into ASVEL's two busiest players, upgrade Jones's tough road game to Hifi, and take the cheap Zvezda coach.",
+   "trades": [
+    {
+     "out": "Carlik Jones (16.6)",
+     "in": "Nadir Hifi (17.1)",
+     "credits": "−0.5",
+     "why": "Jones is at Olympiacos as a ~10-point underdog; Hifi plays a fast pick'em at Baskonia, who are without Perrin. [dom: LNB 13 Dec @ASVEL 18' 26 pts eval 33, insidebasketeurope.com]"
+    },
+    {
+     "out": "Dzanan Musa (11.9)",
+     "in": "Marc-Owen Fodzo Dada (5.2)",
+     "credits": "+6.7",
+     "why": "Musa comes off Dubai's bench for ~17' (10–12 PIR). Fodzo Dada plays 19' on Thursday for an ASVEL side missing Mills, Crowder and Pons, and funds the other moves. [dom: LNB 13 Dec v Paris 18' 11 pts eval 9, bebasket.fr]"
+    },
+    {
+     "out": "Leopold Cavaliere (4.0)",
+     "in": "Both Gach (9.0)",
+     "credits": "−5.0",
+     "why": "Cavaliere plays 8' a night. Gach is ASVEL's main forward with Mills, Crowder and Pons out: 15 pts/10 reb at Virtus on Tuesday; Thursday v Dubai in a fast game. [dom: LNB 13 Dec v Paris 27' 12 pts eval 8, bebasket.fr]"
+    },
+    {
+     "out": "Coach Mumbru (VIR) (4.7)",
+     "in": "Coach Navarro (CZV) (6.2)",
+     "credits": "−1.5",
+     "why": "Zvezda (~75%) host a Besiktas side with six players out (Dotson hurt his wrist on Wednesday); Virtus are big underdogs at Barcelona. Cheaper than Jasikevicius, which pays for Gach."
+    }
+   ],
+   "bank_after": 1.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Theo Maledon",
+    "Azuolas Tubelis",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Marc-Owen Fodzo Dada",
+    "Nigel Hayes-Davis",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "coach": "Crvena Zvezda",
+   "captain": "Theo Maledon",
+   "vice": "Moses Wright",
+   "captain_note": "Maledon plays Thursday at home (20 and 39 in two games back). If he's under ~22, the armband goes to Wright on Friday.",
+   "captain_plan": "Captain Maledon (Thu 21:45 Athens). Under ~22 PIR → move the armband to Wright before Efes–Milan on Friday.",
+   "reasoning": [
+    "Fantasy lens: about 9–10% for 200 (mean ~158), the best plan that still keeps a small bank (1.5) for the R18 price changes.",
+    "Night shape: Thursday Maledon, Tubelis, Gach, Feliz, Fodzo Dada; Friday Hifi, Wright and a Friday bench (Hayes-Davis, Kamenjas, Rogkavopoulos) plus the coach. After Thursday: Gach under ~14 → Hayes-Davis, Feliz under ~13 → Kamenjas.",
+    "Coach lens: ASVEL are depleted (Mills stuck in the USA with a visa issue, Crowder and Pons out), so Gach and Fodzo Dada get volume even in a loss. Both on the same side of one game is a small correlation risk on bench-level money.",
+    "Cheap upside watch: Gach and Fodzo Dada are the picks; Kamenjas (Perrin out) is already in the squad and moves into the Friday bench role.",
+    "Gut: I'd rather spend the coach money on Gach than on Jasikevicius; Navarro's Zvezda are at home to a team missing six. Conviction medium."
+   ],
+   "cancel_if": [
+    "If the bank is short after the R18 price update (Gach and Maledon probably rose), swap trade 3 to Hayes-Davis → Clyburn (B) instead of Cavaliere → Gach.",
+    "If Gach isn't in ASVEL's twelve tonight, use Joksimovic (BAS, 5.1) instead."
+   ]
+  },
+  {
+   "key": "B",
+   "name": "Yesterday's plan: Hifi, Clyburn, Fodzo Dada, coach Jasikevicius (FBB)",
+   "recommended": false,
+   "risk": "Low",
+   "tagline": "Hifi for Jones, Clyburn for Hayes-Davis, Fodzo Dada for Musa and the safest coach of the round, with 4.4 in hand.",
+   "trades": [
+    {
+     "out": "Carlik Jones (16.6)",
+     "in": "Nadir Hifi (17.1)",
+     "credits": "−0.5",
+     "why": "Jones is at Olympiacos as a ~10-point underdog; Hifi plays a fast pick'em at Baskonia, who are without Perrin. [dom: LNB 13 Dec @ASVEL 18' 26 pts eval 33, insidebasketeurope.com]"
+    },
+    {
+     "out": "Dzanan Musa (11.9)",
+     "in": "Marc-Owen Fodzo Dada (5.2)",
+     "credits": "+6.7",
+     "why": "Musa comes off Dubai's bench for ~17' (10–12 PIR). Fodzo Dada plays 19' on Thursday for an ASVEL side missing Mills, Crowder and Pons, and funds the other moves. [dom: LNB 13 Dec v Paris 18' 11 pts eval 9, bebasket.fr]"
+    },
+    {
+     "out": "Nigel Hayes-Davis (12.0)",
+     "in": "Will Clyburn (11.9)",
+     "credits": "+0.1",
+     "why": "Hayes-Davis: 0 and 13 PIR in his last two despite 29'. Clyburn: 29' a night, 12 pts/10 reb v Hapoel, at home to Maccabi on Thursday. [dom: BSL 12 Dec @Bandırma 18' eff 10, bebasket.fr]"
+    },
+    {
+     "out": "Coach Mumbru (VIR) (4.7)",
+     "in": "Coach Jasikevicius (FBB) (8.4)",
+     "credits": "−3.7",
+     "why": "Fenerbahce are −11.5/−12.5 at home to Maccabi; Virtus are big underdogs at Barcelona."
+    }
+   ],
+   "bank_after": 4.4,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Theo Maledon",
+    "Azuolas Tubelis",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Marc-Owen Fodzo Dada",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "coach": "Fenerbahce",
+   "captain": "Theo Maledon",
+   "vice": "Moses Wright",
+   "captain_note": "Same as A: Maledon Thursday, Wright Friday if Maledon is under ~22.",
+   "captain_plan": "Captain Maledon (Thu). Under ~22 PIR → armband to Wright on Friday.",
+   "reasoning": [
+    "Fantasy lens: about 9% for 200 (mean ~157). Almost as good as A, with no price risk at all (4.4 spare) and money carried into the window.",
+    "Fenerbahce coach + Clyburn: the market agrees (−11.5 to −12.5), Maccabi are without Lundberg and Theis.",
+    "Night shape is Thursday-heavy (Maledon, Tubelis, Clyburn, Feliz, Fodzo Dada + coach), but the Friday bench (Kamenjas, Rogkavopoulos) is thin: only two Friday subs.",
+    "Template-friendly: Maledon, Wright, Hifi are the hot, high-owned names."
+   ],
+   "cancel_if": [
+    "If Clyburn is missing tonight (no sign of it), take Shields (FBB, 13.2) if the bank allows."
+   ]
+  },
+  {
+   "key": "C",
+   "name": "Moonshot: Vezenkov captain on his return",
+   "recommended": false,
+   "risk": "High",
+   "tagline": "Sell Tubelis for Vezenkov and captain him on Friday at home to Partizan: the biggest single ceiling in the game, at the risk of a limited return.",
+   "trades": [
+    {
+     "out": "Dzanan Musa (11.9)",
+     "in": "Marc-Owen Fodzo Dada (5.2)",
+     "credits": "+6.7",
+     "why": "Musa comes off Dubai's bench for ~17' (10–12 PIR). Fodzo Dada plays 19' on Thursday for an ASVEL side missing Mills, Crowder and Pons, and funds the other moves. [dom: LNB 13 Dec v Paris 18' 11 pts eval 9, bebasket.fr]"
+    },
+    {
+     "out": "Azuolas Tubelis (13.4)",
+     "in": "Sasha Vezenkov (19.3)",
+     "credits": "−5.9",
+     "why": "Bartzokas: Vezenkov 'will definitely play' Friday v Partizan (in.gr) after two games out with a spasm; a 30+ ceiling at home as 1.18 favourites. Basketnews still lists him uncertain. [dom: GBL 6 Dec v Doxa 33' 27 pts, bebasket.fr; DNP 13 Dec v PAOK]"
+    },
+    {
+     "out": "Nigel Hayes-Davis (12.0)",
+     "in": "Will Clyburn (11.9)",
+     "credits": "+0.1",
+     "why": "Hayes-Davis: 0 and 13 PIR in his last two despite 29'. Clyburn: 29' a night, 12 pts/10 reb v Hapoel, at home to Maccabi on Thursday. [dom: BSL 12 Dec @Bandırma 18' eff 10, bebasket.fr]"
+    },
+    {
+     "out": "Coach Mumbru (VIR) (4.7)",
+     "in": "Coach Navarro (CZV) (6.2)",
+     "credits": "−1.5",
+     "why": "Zvezda (~75%) host a Besiktas side with six players out (Dotson hurt his wrist on Wednesday); Virtus are big underdogs at Barcelona. Cheaper than Jasikevicius, which pays for Gach."
+    }
+   ],
+   "bank_after": 1.2,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marc-Owen Fodzo Dada",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Leopold Cavaliere"
+   ],
+   "coach": "Crvena Zvezda",
+   "captain": "Sasha Vezenkov",
+   "vice": "Moses Wright",
+   "captain_note": "Vezenkov is a differential captain: 30+ nights at home, but he missed two games and could be on a minutes limit.",
+   "captain_plan": "Captain Vezenkov (Fri 20:30 Athens). If he's ruled out before tip-off, move the armband to Wright (Fri 19:30).",
+   "reasoning": [
+    "Fantasy lens: about 11% for 200, but the widest range (p10 ~110): the chase play for the user's ceiling-first goal.",
+    "Coach lens: a first game back from a spasm often means 20–24 minutes. If he plays 28+, this wins the round; if he's limited, it loses it.",
+    "Jones stays (no Hifi): he and Vezenkov play the same game, so they partly cancel. That's the price of keeping enough money for Vezenkov.",
+    "Night shape: Thursday Feliz, Clyburn, Maledon (6th), Fodzo Dada; Friday Jones, Vezenkov, Wright, Kamenjas, Rogkavopoulos + coach."
+   ],
+   "cancel_if": [
+    "If Olympiacos rule Vezenkov out before 19:00 CET tonight, don't make trade 2; use it on Jones → Hifi.",
+    "If the bank is short at R18 prices, swap the coach trade to Pascual (DUB) or keep Mumbru."
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "high",
+   "text": "Daily run 10:55 UTC. Changed since the 06:10 news update: Vezenkov 'will definitely play' Friday (Bartzokas, in.gr), Procida ill, Perrin still no test result (out), Besiktas lose Dotson (wrist), Punter may return Friday. A changes from yesterday: Gach for Cavaliere and coach Navarro (CZV) instead of Clyburn for Hayes-Davis and Jasikevicius (FBB); yesterday's plan is now B (only ~0.5% behind and safer on money)."
+  },
+  {
+   "level": "high",
+   "text": "Prices are still the official R17 ones (the R18 price page returns 404). Jones (15), Perrin (7) and Procida (DNP) probably fell; Maledon (39) and Kamenjas (17) probably rose. A ends at 0.5 at R17 prices, so do the coach trade last: if you can't afford Jasikevicius (FBB), take Navarro (CZV). app_prices.json is for R17: re-import R18 prices if you can (README: 'Exact prices from the official game')."
+  },
+  {
+   "level": "",
+   "text": "Trade deadline: Thu 17 Dec 20:00 Athens (19:00 CET), Hapoel–Zalgiris. Thursday: Hapoel–Zalgiris, ASVEL–Dubai, Fenerbahce–Maccabi, Real–Valencia. Friday: the other six."
+  },
+  {
+   "level": "",
+   "text": "Betting lines (sportsgambler/bet-experts/1xBet, 16–17 Dec): Fenerbahce −11.5 to −12.5 v Maccabi, Olympiacos ML 1.18 v Partizan, Dubai −7.5 at ASVEL, Real −6.5 v Valencia, Barça ML 1.38, Panathinaikos ML 1.39 at Bayern, Hapoel −1.5 v Zalgiris. No market yet for Zvezda–Besiktas, Efes–Milan or Baskonia–Paris (models: Zvezda ~75%, the other two near coin flips). The market agrees with the site on Fenerbahce, so Jasikevicius (FBB) is the coach."
+  },
+  {
+   "level": "",
+   "text": "Bank 1.8 is known (from the 15 Dec plan as applied). If you did something else in R17, write it in teams/team2/inbox.md."
+  }
+ ],
+ "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Baskonia",
+   "text": "Perrin left the win over Barcelona holding his left thigh; Perasovic spoke of a 'rotura fibrilar' pending tests and said Marcio Santos and Faried can cover. No test result yet.",
+   "impact": "Kamenjas is the centre to own for Friday v Paris; Santos is the other cheap option. Perrin is out of every plan.",
+   "source": "https://www.noticiasdealava.eus/baskonia/2026/12/16/perrin-prolonga-mal-fario-lesiones-euroliga-baskonia-11865199.html"
+  },
+  {
+   "kind": "report",
+   "team": "Olympiacos",
+   "text": "Bartzokas: Vezenkov 'will definitely play' Friday v Partizan after missing two games with a biceps femoris spasm; basketnews still lists him uncertain.",
+   "impact": "Ndiaye's and Ward's minutes shrink. Vezenkov is a 19–22 Dec window target if he gets 25+ minutes; Team 2's moonshot buys him now.",
+   "source": "https://www.in.gr/"
+  },
+  {
+   "kind": "report",
+   "team": "Real Madrid",
+   "text": "Procida is doubtful with a virus (EFE preview); Sarr (foot) and Garuba are out.",
+   "impact": "Tavares, Damian Jones and Jantunen get the minutes; Procida is a sell.",
+   "source": "https://unitel.bo/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Crvena Zvezda",
+   "text": "Zvezda confirm talks with Hapoel over Jared Butler (hamstring, doubtful) and deny any exit for Chris Jones, who had 25 at Panathinaikos.",
+   "impact": "Chris Jones and Tyson Carter keep big guard roles on Friday v Besiktas.",
+   "source": "https://www.eurohoops.net/en/euroleague/2049980/"
+  },
+  {
+   "kind": "report",
+   "team": "Hapoel Tel Aviv",
+   "text": "Walla: Scariolo agreed 18 months (~€5M); Itoudis likely coaches Thursday v Zalgiris. Micic 'more likely out than in'.",
+   "impact": "Bryant keeps the ball tonight; Itoudis (HTA) is a coin-flip coach pick. Micic is a window buy-low only if Scariolo brings him back.",
+   "source": "https://que.es/2026/12/13/scariolo-hapoel-tel-aviv/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Besiktas",
+   "text": "Dotson hurt his wrist early on Wednesday (about 5 minutes); Gabriel (ACL), Zizic, Walker, Birsen and Ugurlu are also out or doubtful.",
+   "impact": "Wilbekin's usage goes up on Friday at Zvezda; Navarro (CZV) becomes a stronger coach pick.",
+   "source": "https://www.basketfaul.com.tr/"
+  },
+  {
+   "kind": "report",
+   "team": "Barcelona",
+   "text": "Punter (ankle) is back in team training and 'could return Friday' v Virtus (Sekulic).",
+   "impact": "If he plays, Brizuela's and Robinson's minutes drop; avoid Brizuela this round.",
+   "source": "https://sportando.basketball/"
+  }
+ ],
+ "players": [
+  {
+   "name": "Carlik Jones",
+   "verdict": "SELL",
+   "read": "15 PIR at Efes on Tuesday (10 pts, 7 ast) after four 23+ nights. Still Partizan's engine, but Friday is at Olympiacos (ML 5.37 for Partizan) against a defence that squeezes guards, and Vezenkov is back for them. Model 16.5 is fair; sell for Maledon and look again in the window. Conviction: medium. [dom: ABA 13 Dec v Spartak postponed; last 5 Dec @Ilirija 14' 11 pts, aba-liga.com/b92.net]"
+  },
+  {
+   "name": "Andres Feliz",
+   "verdict": "KEEP",
+   "read": "10 PIR v Bayern, 5 a game over his last three; listed as a probable starter tonight (Infobae) but 'below his usual level'. Thursday 6th man whose job is to be swapped for Kamenjas if he's quiet. Model 11.3 is a bit high. Conviction: low. [dom: ACB 12 Dec @Breogán 19.7' PIR 17, acb.com]"
+  },
+  {
+   "name": "Dzanan Musa",
+   "verdict": "SELL",
+   "read": "10 PIR off the bench at Valencia (17'); three straight games as a reserve, 10–13 PIR. Thursday at ASVEL is a good matchup, but 17 minutes caps him. Sell to fund Gach. [dom: ABA 13 Dec v Ilirija 18' 12 pts eval 14, bebasket.fr]"
+  },
+  {
+   "name": "Theo Maledon",
+   "verdict": "KEEP/CAPTAIN",
+   "read": "29 pts / 39 PIR v Bayern; back from the hamstring with 20 and 39. Home to Valencia tonight (Real −6.5), Sarr out so Madrid play small. Model 18.0 is low; I see 20–22. Captain. Conviction: high. [dom: ACB 12 Dec @Breogán 19' val 14, acb.com]"
+  },
+  {
+   "name": "Azuolas Tubelis",
+   "verdict": "KEEP",
+   "read": "16 pts / 8 reb (20 PIR) at Maccabi, Zalgiris's leading scorer under Sernius; Butkevicius out. Thursday v Hapoel (−1.5) in Sofia. Model 13.8, I see 15. Conviction: medium. [dom: LKL 12 Dec @Tauragė 17' 13 pts eval 17, bebasket.fr]"
+  },
+  {
+   "name": "Nigel Hayes-Davis",
+   "verdict": "KEEP",
+   "read": "14 pts (13 PIR) v Zvezda after a 0-PIR derby; 29 minutes a night but low PIR per minute. Rested on the Greek weekend. Friday at Bayern (PAO ML 1.39): the Friday bench sub in A. Model 12.8, fair. [dom: GBL 13 Dec DNP (rest), eurohoops; 6 Dec @Mykonos 22' eval 11, bebasket.fr]"
+  },
+  {
+   "name": "Nikolaos Rogkavopoulos",
+   "verdict": "KEEP",
+   "read": "7 pts (3 PIR) in 11.6' v Zvezda; Mitoglou is training harder but has no return date, Mantzoukas doubtful. Friday bench filler at Bayern. Override 5.0, I agree. [dom: GBL 13 Dec v Iraklis 15 pts, sport-fm.gr]"
+  },
+  {
+   "name": "Moses Wright",
+   "verdict": "KEEP",
+   "read": "33 PIR (22 pts) at Besiktas: five straight 25+ games, Milan have won six in a row. Peters is back but only for a few minutes, Booker and Guduric are out. Efes are a tougher centre matchup (×0.92), so override 19, not 25+. Vice-captain: the armband goes to him on Friday if Maledon is quiet. Conviction: high. [dom: LBA 13 Dec v Reggiana 17 pts 6 reb val 25, sportando.basketball]"
+  },
+  {
+   "name": "Kenan Kamenjas",
+   "verdict": "KEEP",
+   "read": "27' and 17 PIR (11 reb) v Barcelona after Perrin went off; with Perrin (thigh) out and Faried doubtful, he's Baskonia's centre on Friday v Paris (×1.11 to centres). Model 12.3, I see 14. Conviction: medium-high. [dom: ACB 13 Dec @Coruña 10' val 2, acb.com]"
+  },
+  {
+   "name": "Leopold Cavaliere",
+   "verdict": "SELL",
+   "read": "8' and 6 PIR v Olympiacos; under 10 minutes in three of his last four. Dead bench spot: sell for Gach. [dom: LNB 13 Dec @ASVEL 17' 5 pts eval 8, bebasket.fr]"
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Sasha Vezenkov (OLY, 19.3)",
+   "why": "Bartzokas says he plays Friday v Partizan. Window buy (19–22 Dec) if he gets 25+ minutes."
+  },
+  {
+   "name": "Chris Jones (CZV, 11.8)",
+   "why": "25 at Panathinaikos, Butler leaving, Zvezda deny an exit. Window buy if he's over 20 PIR again on Friday."
+  },
+  {
+   "name": "Azuolas Tubelis (ZAL, 13.4)",
+   "why": "The rebuild planner's top forward for R19–21; Butkevicius out four weeks."
+  },
+  {
+   "name": "Justin Robinson (BAR, 12.5)",
+   "why": "Rebuild pick for R19–21, but only if Punter stays out on Friday."
+  },
+  {
+   "name": "Vasilije Micic (HTA)",
+   "why": "Buy-low in the window only if Scariolo brings him back for 22 Dec."
+  }
+ ],
+ "review": "R17 (scorecard): the 15 Dec Variation A scored 196.0 vs 157 predicted (Maledon 39 at 6th, Wright 33), B 179.2, C 180.0; your team scored about 134.5 with Jones (15) as captain. The best captain was Maledon (39), whom I had at 6th man: I should have captained the in-form player over the price-tier name. Lesson (same as the main team): captain the player with the hottest current role (Maledon/Wright), not the costliest guard, and don't trust site win probabilities the market doesn't back. Projections: our MAE 5.65 vs the site's 5.73. Research: 98 searches, 73 pages read, 3 players unverified (shared with the main team; Team 2's own players all verified).",
+ "window_plan": "The rebuild model (about 9% a round over R19–21 vs ~3% now) sells Jones, Feliz, Musa, Hayes-Davis, Rogkavopoulos and Cavaliere for Moneke, Justin Robinson, Fodzo Dada, Hifi, Dobric and Joksimovic with coach Navarro (CZV). A already does three of those (Hifi, Fodzo Dada, Navarro). I'd keep Wright and Maledon whatever happens, buy Vezenkov if he plays 25+ on Friday, and only take Robinson if Punter stays out. No price-rise buys needed before the window."
+}

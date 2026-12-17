@@ -1,10 +1,10 @@
 {
  "target": 200.0,
  "current_best_lineup": {
-  "mean": 137.7,
-  "p90": 179.4,
-  "p10": 96.7,
-  "p_target": 0.026
+  "mean": 138.0,
+  "p90": 180.7,
+  "p10": 96.0,
+  "p_target": 0.03
  },
  "plans": [
   {
@@ -12,8 +12,84 @@
     {
      "out": "Dzanan Musa",
      "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
+     "in": "Dario Brizuela",
+     "in_price": 6.4
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.3
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach BAS",
+     "in_price": 5.1
+    }
+   ],
+   "coach": "BAS",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Nadir Hifi",
+    "Theo Maledon",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Moses Wright"
+   ],
+   "sixth": "Nigel Hayes-Davis",
+   "bench": [
+    "Kenan Kamenjas",
+    "Dario Brizuela",
+    "Nikolaos Rogkavopoulos",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 150.8,
+   "p90": 197.3,
+   "p10": 104.4,
+   "p_target": 0.088,
+   "nights": {
+    "count": {
+     "1": 2,
+     "2": 8
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": false,
+    "reasons": [
+     "only 2 of 10 play on night 1"
+    ],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      12.9
+     ],
+     [
+      "Theo Maledon",
+      "Dario Brizuela",
+      9.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Dario Brizuela",
+     "in_price": 6.4
     },
     {
      "out": "Azuolas Tubelis",
@@ -24,62 +100,64 @@
     {
      "out": "Coach VIR",
      "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
+     "in": "Coach IST",
+     "in_price": 5.6
     },
     {
-     "out": "Carlik Jones",
-     "out_price": 16.6,
-     "in": "Elijah Bryant",
-     "in_price": 17.2
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Will Clyburn",
+     "in_price": 11.9
     }
    ],
-   "coach": "RED",
-   "bank_after": 0.5,
+   "coach": "IST",
+   "bank_after": 0.6,
    "formation": "3-1-1",
    "starters": [
-    "Elijah Bryant",
-    "Andres Feliz",
     "Theo Maledon",
+    "Carlik Jones",
+    "Andres Feliz",
     "Sasha Vezenkov",
     "Moses Wright"
    ],
-   "sixth": "Marc-Owen Fodzo Dada",
+   "sixth": "Will Clyburn",
    "bench": [
-    "Nigel Hayes-Davis",
-    "Nikolaos Rogkavopoulos",
     "Kenan Kamenjas",
+    "Dario Brizuela",
+    "Nikolaos Rogkavopoulos",
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 157.1,
-   "p90": 201.8,
-   "p10": 111.2,
-   "p_target": 0.108,
+   "mean": 152.2,
+   "p90": 196.1,
+   "p10": 108.1,
+   "p_target": 0.086,
    "nights": {
     "count": {
-     "1": 4,
-     "2": 6
+     "1": 3,
+     "2": 7
     },
     "starters": {
-     "1": 3,
-     "2": 2
+     "1": 2,
+     "2": 3
     },
-    "balanced": true,
-    "reasons": [],
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 1"
+    ],
     "plan": [
-     [
-      "Marc-Owen Fodzo Dada",
-      "Nigel Hayes-Davis",
-      13.7
-     ],
      [
       "Andres Feliz",
       "Kenan Kamenjas",
       12.9
      ],
      [
-      "Elijah Bryant",
+      "Will Clyburn",
+      "Dario Brizuela",
+      9.1
+     ],
+     [
+      "Theo Maledon",
       "Nikolaos Rogkavopoulos",
       5.7
      ]
@@ -91,8 +169,8 @@
     {
      "out": "Dzanan Musa",
      "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
+     "in": "Dario Brizuela",
+     "in_price": 6.4
     },
     {
      "out": "Azuolas Tubelis",
@@ -103,64 +181,66 @@
     {
      "out": "Coach VIR",
      "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
+     "in": "Coach PRS",
+     "in_price": 5.4
     },
     {
-     "out": "Nikolaos Rogkavopoulos",
-     "out_price": 4.6,
-     "in": "Mikael Jantunen",
-     "in_price": 5.4
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Will Clyburn",
+     "in_price": 11.9
     }
    ],
-   "coach": "RED",
-   "bank_after": 0.3,
+   "coach": "PRS",
+   "bank_after": 0.8,
    "formation": "3-1-1",
    "starters": [
+    "Theo Maledon",
     "Carlik Jones",
     "Andres Feliz",
-    "Marc-Owen Fodzo Dada",
     "Sasha Vezenkov",
     "Moses Wright"
    ],
-   "sixth": "Theo Maledon",
+   "sixth": "Will Clyburn",
    "bench": [
-    "Nigel Hayes-Davis",
-    "Mikael Jantunen",
     "Kenan Kamenjas",
+    "Dario Brizuela",
+    "Nikolaos Rogkavopoulos",
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 155.9,
-   "p90": 200.5,
-   "p10": 111.7,
-   "p_target": 0.102,
+   "mean": 151.5,
+   "p90": 197.4,
+   "p10": 107.0,
+   "p_target": 0.086,
    "nights": {
     "count": {
-     "1": 4,
-     "2": 6
+     "1": 3,
+     "2": 7
     },
     "starters": {
      "1": 2,
      "2": 3
     },
-    "balanced": true,
-    "reasons": [],
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 1"
+    ],
     "plan": [
-     [
-      "Marc-Owen Fodzo Dada",
-      "Nigel Hayes-Davis",
-      13.7
-     ],
      [
       "Andres Feliz",
       "Kenan Kamenjas",
       12.9
      ],
      [
+      "Will Clyburn",
+      "Dario Brizuela",
+      9.1
+     ],
+     [
       "Theo Maledon",
-      "Leopold Cavaliere",
-      3.8
+      "Nikolaos Rogkavopoulos",
+      5.7
      ]
     ]
    }
@@ -170,8 +250,8 @@
     {
      "out": "Dzanan Musa",
      "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
+     "in": "Kamar Baldwin",
+     "in_price": 6.3
     },
     {
      "out": "Azuolas Tubelis",
@@ -182,8 +262,8 @@
     {
      "out": "Coach VIR",
      "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
+     "in": "Coach PRS",
+     "in_price": 5.4
     },
     {
      "out": "Carlik Jones",
@@ -192,8 +272,8 @@
      "in_price": 17.1
     }
    ],
-   "coach": "RED",
-   "bank_after": 0.6,
+   "coach": "PRS",
+   "bank_after": 0.3,
    "formation": "2-2-1",
    "starters": [
     "Nadir Hifi",
@@ -205,15 +285,15 @@
    "sixth": "Kenan Kamenjas",
    "bench": [
     "Andres Feliz",
-    "Marc-Owen Fodzo Dada",
+    "Kamar Baldwin",
     "Nikolaos Rogkavopoulos",
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 155.7,
-   "p90": 199.5,
-   "p10": 111.0,
-   "p_target": 0.098,
+   "mean": 149.5,
+   "p90": 196.1,
+   "p10": 103.2,
+   "p_target": 0.085,
    "nights": {
     "count": {
      "1": 3,
@@ -241,8 +321,8 @@
     {
      "out": "Dzanan Musa",
      "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
+     "in": "Dario Brizuela",
+     "in_price": 6.4
     },
     {
      "out": "Azuolas Tubelis",
@@ -253,8 +333,545 @@
     {
      "out": "Coach VIR",
      "out_price": 4.7,
+     "in": "Coach PRS",
+     "in_price": 5.4
+    },
+    {
+     "out": "Leopold Cavaliere",
+     "out_price": 4.0,
+     "in": "Ognjen Dobric",
+     "in_price": 4.0
+    }
+   ],
+   "coach": "PRS",
+   "bank_after": 0.7,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Moses Wright"
+   ],
+   "sixth": "Nigel Hayes-Davis",
+   "bench": [
+    "Kenan Kamenjas",
+    "Dario Brizuela",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 150.0,
+   "p90": 196.3,
+   "p10": 104.4,
+   "p_target": 0.082,
+   "nights": {
+    "count": {
+     "1": 2,
+     "2": 8
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": false,
+    "reasons": [
+     "only 2 of 10 play on night 1"
+    ],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      12.9
+     ],
+     [
+      "Theo Maledon",
+      "Dario Brizuela",
+      9.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Dario Brizuela",
+     "in_price": 6.4
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.3
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach IST",
+     "in_price": 5.6
+    },
+    {
+     "out": "Leopold Cavaliere",
+     "out_price": 4.0,
+     "in": "Ognjen Dobric",
+     "in_price": 4.0
+    }
+   ],
+   "coach": "IST",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Moses Wright"
+   ],
+   "sixth": "Nigel Hayes-Davis",
+   "bench": [
+    "Kenan Kamenjas",
+    "Dario Brizuela",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 150.7,
+   "p90": 195.2,
+   "p10": 105.8,
+   "p_target": 0.081,
+   "nights": {
+    "count": {
+     "1": 2,
+     "2": 8
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": false,
+    "reasons": [
+     "only 2 of 10 play on night 1"
+    ],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      12.9
+     ],
+     [
+      "Theo Maledon",
+      "Dario Brizuela",
+      9.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
      "in": "Coach RED",
      "in_price": 6.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Will Clyburn",
+     "in_price": 11.9
+    },
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Justin Robinson",
+     "in_price": 12.5
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.7,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Theo Maledon",
+    "Will Clyburn",
+    "Nigel Hayes-Davis",
+    "Moses Wright"
+   ],
+   "sixth": "Justin Robinson",
+   "bench": [
+    "Kenan Kamenjas",
+    "Andres Feliz",
+    "Nikolaos Rogkavopoulos",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Moses Wright",
+   "mean": 154.6,
+   "p90": 197.2,
+   "p10": 113.1,
+   "p_target": 0.079,
+   "nights": {
+    "count": {
+     "1": 3,
+     "2": 7
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 1"
+    ],
+    "plan": [
+     [
+      "Will Clyburn",
+      "Kenan Kamenjas",
+      12.9
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Kamar Baldwin",
+     "in_price": 6.3
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.3
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach IST",
+     "in_price": 5.6
+    },
+    {
+     "out": "Leopold Cavaliere",
+     "out_price": 4.0,
+     "in": "Ognjen Dobric",
+     "in_price": 4.0
+    }
+   ],
+   "coach": "IST",
+   "bank_after": 0.6,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Moses Wright"
+   ],
+   "sixth": "Nigel Hayes-Davis",
+   "bench": [
+    "Kenan Kamenjas",
+    "Kamar Baldwin",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 149.9,
+   "p90": 194.4,
+   "p10": 105.3,
+   "p_target": 0.079,
+   "nights": {
+    "count": {
+     "1": 3,
+     "2": 7
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 1"
+    ],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      12.9
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Dario Brizuela",
+     "in_price": 6.4
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.3
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach IST",
+     "in_price": 5.6
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.6,
+     "in": "Dejan Davidovac",
+     "in_price": 4.7
+    }
+   ],
+   "coach": "IST",
+   "bank_after": 0.4,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Moses Wright"
+   ],
+   "sixth": "Nigel Hayes-Davis",
+   "bench": [
+    "Kenan Kamenjas",
+    "Dario Brizuela",
+    "Dejan Davidovac",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 150.1,
+   "p90": 195.2,
+   "p10": 105.5,
+   "p_target": 0.078,
+   "nights": {
+    "count": {
+     "1": 2,
+     "2": 8
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": false,
+    "reasons": [
+     "only 2 of 10 play on night 1"
+    ],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      12.9
+     ],
+     [
+      "Theo Maledon",
+      "Dario Brizuela",
+      9.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Dario Brizuela",
+     "in_price": 6.4
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.3
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach IST",
+     "in_price": 5.6
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.6,
+     "in": "Ognjen Dobric",
+     "in_price": 4.0
+    }
+   ],
+   "coach": "IST",
+   "bank_after": 1.1,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Moses Wright"
+   ],
+   "sixth": "Nigel Hayes-Davis",
+   "bench": [
+    "Kenan Kamenjas",
+    "Dario Brizuela",
+    "Ognjen Dobric",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 149.8,
+   "p90": 194.9,
+   "p10": 105.4,
+   "p_target": 0.076,
+   "nights": {
+    "count": {
+     "1": 2,
+     "2": 8
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": false,
+    "reasons": [
+     "only 2 of 10 play on night 1"
+    ],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      12.9
+     ],
+     [
+      "Theo Maledon",
+      "Dario Brizuela",
+      9.1
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach RED",
+     "in_price": 6.2
+    },
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Dario Brizuela",
+     "in_price": 6.4
+    },
+    {
+     "out": "Leopold Cavaliere",
+     "out_price": 4.0,
+     "in": "Both Gach",
+     "in_price": 9.0
+    },
+    {
+     "out": "Carlik Jones",
+     "out_price": 16.6,
+     "in": "Nadir Hifi",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Theo Maledon",
+    "Azuolas Tubelis",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Andres Feliz",
+   "bench": [
+    "Dario Brizuela",
+    "Nigel Hayes-Davis",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 159.4,
+   "p90": 200.0,
+   "p10": 118.5,
+   "p_target": 0.1,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Both Gach",
+      "Nigel Hayes-Davis",
+      13.7
+     ],
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      12.9
+     ],
+     [
+      "Azuolas Tubelis",
+      "Dario Brizuela",
+      9.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dzanan Musa",
+     "out_price": 11.9,
+     "in": "Kamar Baldwin",
+     "in_price": 6.3
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.4,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.3
+    },
+    {
+     "out": "Coach VIR",
+     "out_price": 4.7,
+     "in": "Coach PRS",
+     "in_price": 5.4
     },
     {
      "out": "Nigel Hayes-Davis",
@@ -263,8 +880,8 @@
      "in_price": 11.9
     }
    ],
-   "coach": "RED",
-   "bank_after": 1.2,
+   "coach": "PRS",
+   "bank_after": 0.9,
    "formation": "2-2-1",
    "starters": [
     "Carlik Jones",
@@ -275,16 +892,16 @@
    ],
    "sixth": "Theo Maledon",
    "bench": [
-    "Marc-Owen Fodzo Dada",
+    "Kamar Baldwin",
     "Nikolaos Rogkavopoulos",
     "Kenan Kamenjas",
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 156.2,
-   "p90": 199.0,
-   "p10": 112.5,
-   "p_target": 0.095,
+   "mean": 150.1,
+   "p90": 194.9,
+   "p10": 105.2,
+   "p_target": 0.078,
    "nights": {
     "count": {
      "1": 4,
@@ -320,8 +937,8 @@
     {
      "out": "Dzanan Musa",
      "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
+     "in": "Kamar Baldwin",
+     "in_price": 6.3
     },
     {
      "out": "Azuolas Tubelis",
@@ -332,752 +949,8 @@
     {
      "out": "Coach VIR",
      "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
-    },
-    {
-     "out": "Andres Feliz",
-     "out_price": 9.6,
-     "in": "Kobi Simmons",
-     "in_price": 9.3
-    }
-   ],
-   "coach": "RED",
-   "bank_after": 1.4,
-   "formation": "3-1-1",
-   "starters": [
-    "Theo Maledon",
-    "Carlik Jones",
-    "Kobi Simmons",
-    "Sasha Vezenkov",
-    "Moses Wright"
-   ],
-   "sixth": "Nigel Hayes-Davis",
-   "bench": [
-    "Kenan Kamenjas",
-    "Marc-Owen Fodzo Dada",
-    "Nikolaos Rogkavopoulos",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Sasha Vezenkov",
-   "mean": 153.1,
-   "p90": 197.4,
-   "p10": 109.5,
-   "p_target": 0.086,
-   "nights": {
-    "count": {
-     "1": 2,
-     "2": 8
-    },
-    "starters": {
-     "1": 1,
-     "2": 4
-    },
-    "balanced": false,
-    "reasons": [
-     "only 2 of 10 play on night 1"
-    ],
-    "plan": [
-     [
-      "Theo Maledon",
-      "Kenan Kamenjas",
-      12.9
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Dzanan Musa",
-     "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
-    },
-    {
-     "out": "Azuolas Tubelis",
-     "out_price": 13.4,
-     "in": "Sasha Vezenkov",
-     "in_price": 19.3
-    },
-    {
-     "out": "Coach VIR",
-     "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
-    },
-    {
-     "out": "Leopold Cavaliere",
-     "out_price": 4.0,
-     "in": "Dejan Davidovac",
-     "in_price": 4.7
-    }
-   ],
-   "coach": "RED",
-   "bank_after": 0.4,
-   "formation": "2-2-1",
-   "starters": [
-    "Theo Maledon",
-    "Carlik Jones",
-    "Sasha Vezenkov",
-    "Nigel Hayes-Davis",
-    "Moses Wright"
-   ],
-   "sixth": "Kenan Kamenjas",
-   "bench": [
-    "Andres Feliz",
-    "Marc-Owen Fodzo Dada",
-    "Nikolaos Rogkavopoulos",
-    "Dejan Davidovac"
-   ],
-   "captain": "Sasha Vezenkov",
-   "mean": 153.2,
-   "p90": 196.3,
-   "p10": 109.2,
-   "p_target": 0.083,
-   "nights": {
-    "count": {
-     "1": 3,
-     "2": 7
-    },
-    "starters": {
-     "1": 1,
-     "2": 4
-    },
-    "balanced": false,
-    "reasons": [
-     "only 3 of 10 play on night 1"
-    ],
-    "plan": [
-     [
-      "Theo Maledon",
-      "Dejan Davidovac",
-      5.7
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Dzanan Musa",
-     "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
-    },
-    {
-     "out": "Azuolas Tubelis",
-     "out_price": 13.4,
-     "in": "Sasha Vezenkov",
-     "in_price": 19.3
-    },
-    {
-     "out": "Coach VIR",
-     "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
-    },
-    {
-     "out": "Nikolaos Rogkavopoulos",
-     "out_price": 4.6,
-     "in": "Stefan Joksimovic",
-     "in_price": 5.1
-    }
-   ],
-   "coach": "RED",
-   "bank_after": 0.6,
-   "formation": "2-2-1",
-   "starters": [
-    "Theo Maledon",
-    "Carlik Jones",
-    "Sasha Vezenkov",
-    "Nigel Hayes-Davis",
-    "Moses Wright"
-   ],
-   "sixth": "Kenan Kamenjas",
-   "bench": [
-    "Andres Feliz",
-    "Marc-Owen Fodzo Dada",
-    "Stefan Joksimovic",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Sasha Vezenkov",
-   "mean": 153.0,
-   "p90": 195.9,
-   "p10": 109.3,
-   "p_target": 0.083,
-   "nights": {
-    "count": {
-     "1": 3,
-     "2": 7
-    },
-    "starters": {
-     "1": 1,
-     "2": 4
-    },
-    "balanced": false,
-    "reasons": [
-     "only 3 of 10 play on night 1"
-    ],
-    "plan": [
-     [
-      "Theo Maledon",
-      "Stefan Joksimovic",
-      6.9
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Dzanan Musa",
-     "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
-    },
-    {
-     "out": "Azuolas Tubelis",
-     "out_price": 13.4,
-     "in": "Sasha Vezenkov",
-     "in_price": 19.3
-    },
-    {
-     "out": "Coach VIR",
-     "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
-    },
-    {
-     "out": "Nikolaos Rogkavopoulos",
-     "out_price": 4.6,
-     "in": "Dejan Davidovac",
-     "in_price": 4.7
-    }
-   ],
-   "coach": "RED",
-   "bank_after": 1.0,
-   "formation": "2-2-1",
-   "starters": [
-    "Theo Maledon",
-    "Carlik Jones",
-    "Sasha Vezenkov",
-    "Nigel Hayes-Davis",
-    "Moses Wright"
-   ],
-   "sixth": "Kenan Kamenjas",
-   "bench": [
-    "Andres Feliz",
-    "Marc-Owen Fodzo Dada",
-    "Dejan Davidovac",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Sasha Vezenkov",
-   "mean": 152.3,
-   "p90": 195.2,
-   "p10": 108.1,
-   "p_target": 0.082,
-   "nights": {
-    "count": {
-     "1": 3,
-     "2": 7
-    },
-    "starters": {
-     "1": 1,
-     "2": 4
-    },
-    "balanced": false,
-    "reasons": [
-     "only 3 of 10 play on night 1"
-    ],
-    "plan": [
-     [
-      "Theo Maledon",
-      "Dejan Davidovac",
-      5.7
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Dzanan Musa",
-     "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
-    },
-    {
-     "out": "Azuolas Tubelis",
-     "out_price": 13.4,
-     "in": "Sasha Vezenkov",
-     "in_price": 19.3
-    },
-    {
-     "out": "Coach VIR",
-     "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
-    },
-    {
-     "out": "Leopold Cavaliere",
-     "out_price": 4.0,
-     "in": "Ognjen Dobric",
-     "in_price": 4.0
-    }
-   ],
-   "coach": "RED",
-   "bank_after": 1.1,
-   "formation": "2-2-1",
-   "starters": [
-    "Theo Maledon",
-    "Carlik Jones",
-    "Sasha Vezenkov",
-    "Nigel Hayes-Davis",
-    "Moses Wright"
-   ],
-   "sixth": "Kenan Kamenjas",
-   "bench": [
-    "Andres Feliz",
-    "Marc-Owen Fodzo Dada",
-    "Nikolaos Rogkavopoulos",
-    "Ognjen Dobric"
-   ],
-   "captain": "Sasha Vezenkov",
-   "mean": 152.9,
-   "p90": 195.9,
-   "p10": 108.9,
-   "p_target": 0.081,
-   "nights": {
-    "count": {
-     "1": 3,
-     "2": 7
-    },
-    "starters": {
-     "1": 1,
-     "2": 4
-    },
-    "balanced": false,
-    "reasons": [
-     "only 3 of 10 play on night 1"
-    ],
-    "plan": [
-     [
-      "Theo Maledon",
-      "Nikolaos Rogkavopoulos",
-      5.7
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Dzanan Musa",
-     "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
-    },
-    {
-     "out": "Azuolas Tubelis",
-     "out_price": 13.4,
-     "in": "Sasha Vezenkov",
-     "in_price": 19.3
-    },
-    {
-     "out": "Coach VIR",
-     "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
-    },
-    {
-     "out": "Andres Feliz",
-     "out_price": 9.6,
-     "in": "Tyson Carter",
-     "in_price": 8.9
-    }
-   ],
-   "coach": "RED",
-   "bank_after": 1.8,
-   "formation": "2-2-1",
-   "starters": [
-    "Theo Maledon",
-    "Carlik Jones",
-    "Sasha Vezenkov",
-    "Nigel Hayes-Davis",
-    "Moses Wright"
-   ],
-   "sixth": "Kenan Kamenjas",
-   "bench": [
-    "Tyson Carter",
-    "Marc-Owen Fodzo Dada",
-    "Nikolaos Rogkavopoulos",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Sasha Vezenkov",
-   "mean": 152.3,
-   "p90": 195.3,
-   "p10": 108.2,
-   "p_target": 0.079,
-   "nights": {
-    "count": {
-     "1": 2,
-     "2": 8
-    },
-    "starters": {
-     "1": 1,
-     "2": 4
-    },
-    "balanced": false,
-    "reasons": [
-     "only 2 of 10 play on night 1"
-    ],
-    "plan": [
-     [
-      "Theo Maledon",
-      "Tyson Carter",
-      11.8
-     ]
-    ]
-   }
-  }
- ],
- "balanced_plans": [
-  {
-   "trades": [
-    {
-     "out": "Dzanan Musa",
-     "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
-    },
-    {
-     "out": "Azuolas Tubelis",
-     "out_price": 13.4,
-     "in": "Sasha Vezenkov",
-     "in_price": 19.3
-    },
-    {
-     "out": "Coach VIR",
-     "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
-    },
-    {
-     "out": "Carlik Jones",
-     "out_price": 16.6,
-     "in": "Elijah Bryant",
-     "in_price": 17.2
-    }
-   ],
-   "coach": "RED",
-   "bank_after": 0.5,
-   "formation": "3-1-1",
-   "starters": [
-    "Elijah Bryant",
-    "Andres Feliz",
-    "Theo Maledon",
-    "Sasha Vezenkov",
-    "Moses Wright"
-   ],
-   "sixth": "Marc-Owen Fodzo Dada",
-   "bench": [
-    "Nigel Hayes-Davis",
-    "Nikolaos Rogkavopoulos",
-    "Kenan Kamenjas",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Sasha Vezenkov",
-   "mean": 157.1,
-   "p90": 201.8,
-   "p10": 111.2,
-   "p_target": 0.108,
-   "nights": {
-    "count": {
-     "1": 4,
-     "2": 6
-    },
-    "starters": {
-     "1": 3,
-     "2": 2
-    },
-    "balanced": true,
-    "reasons": [],
-    "plan": [
-     [
-      "Marc-Owen Fodzo Dada",
-      "Nigel Hayes-Davis",
-      13.7
-     ],
-     [
-      "Andres Feliz",
-      "Kenan Kamenjas",
-      12.9
-     ],
-     [
-      "Elijah Bryant",
-      "Nikolaos Rogkavopoulos",
-      5.7
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Dzanan Musa",
-     "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
-    },
-    {
-     "out": "Azuolas Tubelis",
-     "out_price": 13.4,
-     "in": "Sasha Vezenkov",
-     "in_price": 19.3
-    },
-    {
-     "out": "Coach VIR",
-     "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
-    },
-    {
-     "out": "Nikolaos Rogkavopoulos",
-     "out_price": 4.6,
-     "in": "Mikael Jantunen",
-     "in_price": 5.4
-    }
-   ],
-   "coach": "RED",
-   "bank_after": 0.3,
-   "formation": "3-1-1",
-   "starters": [
-    "Carlik Jones",
-    "Andres Feliz",
-    "Marc-Owen Fodzo Dada",
-    "Sasha Vezenkov",
-    "Moses Wright"
-   ],
-   "sixth": "Theo Maledon",
-   "bench": [
-    "Nigel Hayes-Davis",
-    "Mikael Jantunen",
-    "Kenan Kamenjas",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Sasha Vezenkov",
-   "mean": 155.9,
-   "p90": 200.5,
-   "p10": 111.7,
-   "p_target": 0.102,
-   "nights": {
-    "count": {
-     "1": 4,
-     "2": 6
-    },
-    "starters": {
-     "1": 2,
-     "2": 3
-    },
-    "balanced": true,
-    "reasons": [],
-    "plan": [
-     [
-      "Marc-Owen Fodzo Dada",
-      "Nigel Hayes-Davis",
-      13.7
-     ],
-     [
-      "Andres Feliz",
-      "Kenan Kamenjas",
-      12.9
-     ],
-     [
-      "Theo Maledon",
-      "Leopold Cavaliere",
-      3.8
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Dzanan Musa",
-     "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
-    },
-    {
-     "out": "Azuolas Tubelis",
-     "out_price": 13.4,
-     "in": "Sasha Vezenkov",
-     "in_price": 19.3
-    },
-    {
-     "out": "Coach VIR",
-     "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
-    },
-    {
-     "out": "Carlik Jones",
-     "out_price": 16.6,
-     "in": "Wade Baldwin IV",
-     "in_price": 13.5
-    }
-   ],
-   "coach": "RED",
-   "bank_after": 4.2,
-   "formation": "3-1-1",
-   "starters": [
-    "Wade Baldwin IV",
-    "Andres Feliz",
-    "Theo Maledon",
-    "Sasha Vezenkov",
-    "Moses Wright"
-   ],
-   "sixth": "Marc-Owen Fodzo Dada",
-   "bench": [
-    "Nigel Hayes-Davis",
-    "Nikolaos Rogkavopoulos",
-    "Kenan Kamenjas",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Sasha Vezenkov",
-   "mean": 155.0,
-   "p90": 200.1,
-   "p10": 109.2,
-   "p_target": 0.1,
-   "nights": {
-    "count": {
-     "1": 4,
-     "2": 6
-    },
-    "starters": {
-     "1": 3,
-     "2": 2
-    },
-    "balanced": true,
-    "reasons": [],
-    "plan": [
-     [
-      "Marc-Owen Fodzo Dada",
-      "Nigel Hayes-Davis",
-      13.7
-     ],
-     [
-      "Andres Feliz",
-      "Kenan Kamenjas",
-      12.9
-     ],
-     [
-      "Wade Baldwin IV",
-      "Nikolaos Rogkavopoulos",
-      5.7
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Dzanan Musa",
-     "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
-    },
-    {
-     "out": "Azuolas Tubelis",
-     "out_price": 13.4,
-     "in": "Sasha Vezenkov",
-     "in_price": 19.3
-    },
-    {
-     "out": "Coach VIR",
-     "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
-    },
-    {
-     "out": "Carlik Jones",
-     "out_price": 16.6,
-     "in": "Tj Shorts",
-     "in_price": 17.0
-    }
-   ],
-   "coach": "RED",
-   "bank_after": 0.7,
-   "formation": "3-1-1",
-   "starters": [
-    "Tj Shorts",
-    "Andres Feliz",
-    "Theo Maledon",
-    "Sasha Vezenkov",
-    "Moses Wright"
-   ],
-   "sixth": "Marc-Owen Fodzo Dada",
-   "bench": [
-    "Nigel Hayes-Davis",
-    "Nikolaos Rogkavopoulos",
-    "Kenan Kamenjas",
-    "Leopold Cavaliere"
-   ],
-   "captain": "Sasha Vezenkov",
-   "mean": 154.4,
-   "p90": 198.7,
-   "p10": 109.3,
-   "p_target": 0.096,
-   "nights": {
-    "count": {
-     "1": 4,
-     "2": 6
-    },
-    "starters": {
-     "1": 3,
-     "2": 2
-    },
-    "balanced": true,
-    "reasons": [],
-    "plan": [
-     [
-      "Marc-Owen Fodzo Dada",
-      "Nigel Hayes-Davis",
-      13.7
-     ],
-     [
-      "Andres Feliz",
-      "Kenan Kamenjas",
-      12.9
-     ],
-     [
-      "Tj Shorts",
-      "Nikolaos Rogkavopoulos",
-      5.7
-     ]
-    ]
-   }
-  },
-  {
-   "trades": [
-    {
-     "out": "Dzanan Musa",
-     "out_price": 11.9,
-     "in": "Marc-Owen Fodzo Dada",
-     "in_price": 5.2
-    },
-    {
-     "out": "Azuolas Tubelis",
-     "out_price": 13.4,
-     "in": "Sasha Vezenkov",
-     "in_price": 19.3
-    },
-    {
-     "out": "Coach VIR",
-     "out_price": 4.7,
-     "in": "Coach RED",
-     "in_price": 6.2
+     "in": "Coach IST",
+     "in_price": 5.6
     },
     {
      "out": "Nigel Hayes-Davis",
@@ -1086,8 +959,8 @@
      "in_price": 11.9
     }
    ],
-   "coach": "RED",
-   "bank_after": 1.2,
+   "coach": "IST",
+   "bank_after": 0.7,
    "formation": "2-2-1",
    "starters": [
     "Carlik Jones",
@@ -1098,16 +971,16 @@
    ],
    "sixth": "Theo Maledon",
    "bench": [
-    "Marc-Owen Fodzo Dada",
+    "Kamar Baldwin",
     "Nikolaos Rogkavopoulos",
     "Kenan Kamenjas",
     "Leopold Cavaliere"
    ],
    "captain": "Sasha Vezenkov",
-   "mean": 156.2,
-   "p90": 199.0,
-   "p10": 112.5,
-   "p_target": 0.095,
+   "mean": 150.8,
+   "p90": 194.5,
+   "p10": 106.8,
+   "p_target": 0.073,
    "nights": {
     "count": {
      "1": 4,

@@ -2442,6 +2442,435 @@
      }
     ]
    }
+  },
+  "17": {
+   "round": 17,
+   "report_date": "2026-12-14",
+   "variations": [
+    {
+     "total": 188.4,
+     "coach_pts": 20,
+     "players": [
+      {
+       "name": "Nadir Hifi",
+       "pir": 17,
+       "mult": 2.0,
+       "pts": 34.0
+      },
+      {
+       "name": "Andres Feliz",
+       "pir": 10,
+       "mult": 1.0,
+       "pts": 10.0
+      },
+      {
+       "name": "Nigel Hayes-Davis",
+       "pir": 13,
+       "mult": 1.0,
+       "pts": 13.0
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 33,
+       "mult": 1.0,
+       "pts": 36.3
+      },
+      {
+       "name": "Zacharie Perrin",
+       "pir": 7,
+       "mult": 1.0,
+       "pts": 7.7
+      },
+      {
+       "name": "Theo Maledon",
+       "pir": 39,
+       "mult": 1.0,
+       "pts": 39.0
+      },
+      {
+       "name": "Scottie Wilbekin",
+       "pir": 22,
+       "mult": 0.5,
+       "pts": 11.0
+      },
+      {
+       "name": "Marius Grigonis",
+       "pir": 20,
+       "mult": 0.5,
+       "pts": 11.0
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 3,
+       "mult": 0.5,
+       "pts": 1.5
+      },
+      {
+       "name": "Dejan Davidovac",
+       "pir": 9,
+       "mult": 0.5,
+       "pts": 5.0
+      }
+     ],
+     "captain": "Nadir Hifi",
+     "captain_pir": 17,
+     "best_captain": "Moses Wright",
+     "best_captain_pir": 33,
+     "key": "A",
+     "name": "Keep Maledon and Perrin, switch Jones to Hayes-Davis, coach Mumbru (VIR)",
+     "recommended": true,
+     "pred_mean": 159.0,
+     "pred_p90": 195.8,
+     "pred_p_target": 0.074
+    },
+    {
+     "total": 176.8,
+     "coach_pts": 10,
+     "players": [
+      {
+       "name": "Carlik Jones",
+       "pir": 15,
+       "mult": 2.0,
+       "pts": 30.0
+      },
+      {
+       "name": "Nadir Hifi",
+       "pir": 17,
+       "mult": 1.0,
+       "pts": 17.0
+      },
+      {
+       "name": "Marius Grigonis",
+       "pir": 20,
+       "mult": 1.0,
+       "pts": 22.0
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 33,
+       "mult": 1.0,
+       "pts": 36.3
+      },
+      {
+       "name": "Zacharie Perrin",
+       "pir": 7,
+       "mult": 1.0,
+       "pts": 7.7
+      },
+      {
+       "name": "Theo Maledon",
+       "pir": 39,
+       "mult": 1.0,
+       "pts": 39.0
+      },
+      {
+       "name": "Andres Feliz",
+       "pir": 10,
+       "mult": 0.5,
+       "pts": 5.0
+      },
+      {
+       "name": "Stefan Joksimovic",
+       "pir": 6,
+       "mult": 0.5,
+       "pts": 3.3
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 3,
+       "mult": 0.5,
+       "pts": 1.5
+      },
+      {
+       "name": "Dejan Davidovac",
+       "pir": 9,
+       "mult": 0.5,
+       "pts": 5.0
+      }
+     ],
+     "captain": "Carlik Jones",
+     "captain_pir": 15,
+     "best_captain": "Moses Wright",
+     "best_captain_pir": 33,
+     "key": "B",
+     "name": "Keep your trades exactly: Jones captain",
+     "recommended": false,
+     "pred_mean": 146.1,
+     "pred_p90": 187.1,
+     "pred_p_target": 0.045
+    },
+    {
+     "total": 175.4,
+     "coach_pts": -5,
+     "players": [
+      {
+       "name": "Nadir Hifi",
+       "pir": 17,
+       "mult": 1.0,
+       "pts": 17.0
+      },
+      {
+       "name": "Theo Maledon",
+       "pir": 39,
+       "mult": 2.0,
+       "pts": 78.0
+      },
+      {
+       "name": "Jaime Pradilla",
+       "pir": 3,
+       "mult": 1.0,
+       "pts": 3.0
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 33,
+       "mult": 1.0,
+       "pts": 36.3
+      },
+      {
+       "name": "Zacharie Perrin",
+       "pir": 7,
+       "mult": 1.0,
+       "pts": 7.7
+      },
+      {
+       "name": "Andres Feliz",
+       "pir": 10,
+       "mult": 1.0,
+       "pts": 10.0
+      },
+      {
+       "name": "Scottie Wilbekin",
+       "pir": 22,
+       "mult": 0.5,
+       "pts": 11.0
+      },
+      {
+       "name": "Marius Grigonis",
+       "pir": 20,
+       "mult": 0.5,
+       "pts": 11.0
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 3,
+       "mult": 0.5,
+       "pts": 1.5
+      },
+      {
+       "name": "Dejan Davidovac",
+       "pir": 9,
+       "mult": 0.5,
+       "pts": 5.0
+      }
+     ],
+     "captain": "Theo Maledon",
+     "captain_pir": 39,
+     "best_captain": "Theo Maledon",
+     "best_captain_pir": 39,
+     "key": "C",
+     "name": "Moonshot: Madrid stack with coach Martinez (MAD)",
+     "recommended": false,
+     "pred_mean": 155.2,
+     "pred_p90": 196.3,
+     "pred_p_target": 0.082
+    }
+   ],
+   "team": {
+    "total": 131.6,
+    "coach_pts": -5,
+    "players": [
+     {
+      "name": "Carlik Jones",
+      "pir": 15,
+      "mult": 2.0,
+      "pts": 30.0
+     },
+     {
+      "name": "Nadir Hifi",
+      "pir": 17,
+      "mult": 1.0,
+      "pts": 17.0
+     },
+     {
+      "name": "Andres Feliz",
+      "pir": 10,
+      "mult": 1.0,
+      "pts": 10.0
+     },
+     {
+      "name": "Gabriele Procida",
+      "pir": null,
+      "mult": 1.0,
+      "pts": 0.0
+     },
+     {
+      "name": "Moses Wright",
+      "pir": 33,
+      "mult": 1.0,
+      "pts": 36.3
+     },
+     {
+      "name": "Marius Grigonis",
+      "pir": 20,
+      "mult": 1.0,
+      "pts": 22.0
+     },
+     {
+      "name": "Zacharie Perrin",
+      "pir": 7,
+      "mult": 0.5,
+      "pts": 3.9
+     },
+     {
+      "name": "Scottie Wilbekin",
+      "pir": 22,
+      "mult": 0.5,
+      "pts": 11.0
+     },
+     {
+      "name": "Nikolaos Rogkavopoulos",
+      "pir": 3,
+      "mult": 0.5,
+      "pts": 1.5
+     },
+     {
+      "name": "Dejan Davidovac",
+      "pir": 9,
+      "mult": 0.5,
+      "pts": 5.0
+     }
+    ],
+    "captain": "Carlik Jones",
+    "captain_pir": 15,
+    "best_captain": "Moses Wright",
+    "best_captain_pir": 33,
+    "source": "user (screenshot)"
+   },
+   "projections": {
+    "n": 215,
+    "bias": -0.03,
+    "mae": 5.65,
+    "inside_p10_p90": 0.814,
+    "below_p10": 24,
+    "above_p90": 16,
+    "by_tier": {
+     "15+": {
+      "n": 11,
+      "bias": 3.06
+     },
+     "8-15": {
+      "n": 103,
+      "bias": 0.06
+     },
+     "<8": {
+      "n": 101,
+      "bias": -0.47
+     }
+    },
+    "site_mae": 5.73,
+    "site_n": 215,
+    "minutes_mae": 4.2,
+    "minutes_bias": 0.1,
+    "by_pos": {
+     "Guard": {
+      "n": 95,
+      "bias": 0.28
+     },
+     "Center": {
+      "n": 48,
+      "bias": 0.05
+     },
+     "Forward": {
+      "n": 72,
+      "bias": -0.5
+     }
+    },
+    "upside_misses": [
+     {
+      "name": "Theo Maledon",
+      "t": "MAD",
+      "price": 14.0,
+      "owned": null,
+      "proj": 17.1,
+      "pir": 39,
+      "min": 22.6,
+      "kind": "upside"
+     },
+     {
+      "name": "Facundo Campazzo",
+      "t": "MAD",
+      "price": 12.3,
+      "owned": null,
+      "proj": 11.7,
+      "pir": 30,
+      "min": 26.2,
+      "kind": "upside"
+     },
+     {
+      "name": "Chris Jones",
+      "t": "RED",
+      "price": 12.1,
+      "owned": null,
+      "proj": 11.6,
+      "pir": 28,
+      "min": 25.4,
+      "kind": "upside"
+     },
+     {
+      "name": "Marcus Carr",
+      "t": "VIR",
+      "price": 9.3,
+      "owned": null,
+      "proj": 0.8,
+      "pir": 16,
+      "min": 19.9,
+      "kind": "upside"
+     }
+    ],
+    "downside_misses": [
+     {
+      "name": "Talen Horton Tucker",
+      "t": "ULK",
+      "price": 13.4,
+      "owned": null,
+      "proj": 13.5,
+      "pir": -4,
+      "min": 18.6,
+      "kind": "downside"
+     },
+     {
+      "name": "Yam Madar",
+      "t": "TEL",
+      "price": 11.3,
+      "owned": null,
+      "proj": 11.4,
+      "pir": -5,
+      "min": 17.9,
+      "kind": "downside"
+     },
+     {
+      "name": "Killian Hayes",
+      "t": "BAR",
+      "price": 8.5,
+      "owned": null,
+      "proj": 6.9,
+      "pir": -7,
+      "min": 19.0,
+      "kind": "downside"
+     },
+     {
+      "name": "Ethan Thompson",
+      "t": "PAR",
+      "price": 9.0,
+      "owned": null,
+      "proj": 8.6,
+      "pir": -3,
+      "min": 19.1,
+      "kind": "downside"
+     }
+    ]
+   }
   }
  }
 }
