@@ -1,5 +1,5 @@
 # Evidence digest — 2026-12-17
-Target round: **R18** · decision horizon: R18 · rounds in progress today: [18] · projections file is for R18
+Target round: **R18** (R18 trades already made can still be changed until the deadline: planning from your pre-R18 squad) · decision horizon: R18 · rounds in progress today: [18] · projections file is for R18
 
 ## Calendar
 - R17: 2026-12-15 → 2026-12-16 · DOUBLE WEEK · 4 trades
