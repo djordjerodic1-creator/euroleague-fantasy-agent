@@ -33,7 +33,7 @@
   "coach": "Real Madrid",
   "bank": 0.1,
   "bank_known": false,
-  "total_budget": 111.6,
+  "total_budget": 111.7,
   "trades_left_this_round": 4,
   "tracking": {
     "source": "user (screenshot)",
@@ -48,5 +48,22 @@
   "round_scores": {
     "15": 163.4,
     "17": 153.25
+  },
+  "round_start": {
+    "round": 18,
+    "players": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Andres Feliz",
+      "Scottie Wilbekin",
+      "Gabriele Procida",
+      "Marius Grigonis",
+      "Nikolaos Rogkavopoulos",
+      "Dejan Davidovac",
+      "Moses Wright",
+      "Zacharie Perrin"
+    ],
+    "coach": "Real Madrid",
+    "bank": null
   }
 }
