@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated": "2026-12-17 10:55 UTC",
+ "generated": "2026-12-17 13:10 UTC",
  "round": 18,
  "budget": {
   "total": 116.0,
@@ -205,6 +205,10 @@
  ],
  "alerts": [
   {
+   "level": "",
+   "text": "News update 14:10 (Budapest): No news since 11:45. Checked Perrin (still no test result, treated as out), the Real Madrid and Valencia game (Procida still listed uncertain, Sarr out), Vezenkov (Bartzokas: plays Friday; one Serbian report says an MRI showed fatigue, not an injury), Fenerbahce–Maccabi absences (Melli, Key; Lundberg), Besiktas (Dotson out, Wilbekin scored 20 on Wednesday) and the rumours. No variation changes."
+  },
+  {
    "level": "high",
    "text": "Daily run 10:55 UTC. Changed since the 06:10 news update: Vezenkov 'will definitely play' Friday (Bartzokas, in.gr), Procida ill, Perrin still no test result (out), Besiktas lose Dotson (wrist), Punter may return Friday. A changes from yesterday: Gach for Cavaliere and coach Navarro (CZV) instead of Clyburn for Hayes-Davis and Jasikevicius (FBB); yesterday's plan is now B (only ~0.5% behind and safer on money)."
   },
@@ -226,6 +230,20 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "report",
+   "team": "Zalgiris",
+   "text": "Basketnews' transfer tracker (updated 16 Dec) lists Zalgiris without a head coach after Masiulis resigned following four straight losses; no replacement named yet.",
+   "impact": "Hapoel–Zalgiris (the deadline game) is played under an interim set-up; nobody in our squads or coach picks is affected.",
+   "source": "https://basketnews.com/news-248207-euroleague-transfer-market-2026-rosters-signings-rumors.html"
+  },
+  {
+   "kind": "report",
+   "team": "Baskonia",
+   "text": "Same tracker: Baskonia can release Faried before 29 Dec, so he is likely to leave.",
+   "impact": "With Perrin hurt, Kamenjas and Marcio Santos keep the centre minutes v Paris; no change to the plan.",
+   "source": "https://basketnews.com/news-248207-euroleague-transfer-market-2026-rosters-signings-rumors.html"
+  },
   {
    "kind": "confirmed",
    "team": "Baskonia",
