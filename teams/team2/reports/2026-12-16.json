@@ -1,21 +1,21 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-17 01:15 UTC",
+ "generated": "2026-12-17 05:10 UTC",
  "round": 18,
  "budget": {
   "total": 116.0,
   "bank": 1.8
  },
  "window": "R18 (Thu 17 – Fri 18 Dec): 4 trades, locked at Thu 17 Dec 20:00 Athens (19:00 CET, Hapoel–Zalgiris). Prices shown are still the official R17 ones: the R18 price page isn't out yet, so keep the bank buffer. Unlimited window 19–22 Dec before R19.",
- "bottom_line": "Tonight (R17): move the armband from Jones (15) to Wright, and bring Hayes-Davis in for Musa (2-2-1). For R18, sell Jones (at Olympiacos as underdogs) for Hifi, sell Kamenjas (10 minutes at the weekend) for Perrin, swap Musa for cheap Fodzo Dada, and swap Mumbru for Jasikevicius (FBB), whose team are 12-point favourites at home. That's about 10% (1 in 10) for 200, the best of both teams.",
+ "bottom_line": "Tonight (R17): move the armband from Jones (15) to Wright, and bring Hayes-Davis in for Musa (2-2-1). For R18, sell Jones (at Olympiacos as underdogs) for Hifi, keep Kamenjas (Perrin is hurt, so he gets the Baskonia centre minutes), swap Hayes-Davis for Clyburn, swap Musa for cheap Fodzo Dada, and swap Mumbru for Jasikevicius (FBB), whose team are 12-point favourites at home. That's about 9–10% for 200.",
  "current_fix": "R17 tonight (Wed): 2-2-1 Jones, Feliz / Tubelis, Hayes-Davis / Wright; 6th Maledon (39, keeps it); bench Musa (10), Kamenjas, Rogkavopoulos, Cavaliere. Move the captaincy from Jones (15) to Wright before Besiktas–Milan at 19:00 Athens. This assumes you made the 15 Dec Variation A trades: if not, tell me in teams/team2/inbox.md.",
  "variations": [
   {
    "key": "A",
-   "name": "Hifi and Perrin in, Fenerbahce coach",
+   "name": "Hifi in, Kamenjas stays, Fenerbahce coach",
    "recommended": true,
    "risk": "Medium",
-   "tagline": "Swap Partizan's road trip for Hifi, replace a fading backup centre with the starting one, and fund it by turning Musa into Fodzo Dada.",
+   "tagline": "Swap Partizan's road trip for Hifi, keep Kamenjas as Baskonia's centre now that Perrin is hurt, and fund it by turning Musa into Fodzo Dada.",
    "trades": [
     {
      "out": "Carlik Jones (16.6)",
@@ -24,16 +24,16 @@
      "why": "Jones is at Olympiacos as a 10-point underdog; Hifi plays Friday at Baskonia (pick'em, fast game) with Etienne out. [dom: LNB 13 Dec @ASVEL ≤21' 26 pts 8 ast, eurosport.fr]"
     },
     {
-     "out": "Kenan Kamenjas (6.8)",
-     "in": "Zacharie Perrin (10.3)",
-     "credits": "−3.5",
-     "why": "Kamenjas played 9'40 at the weekend (ACB Val 2); Perrin has 20, 23, 32 PIR and plays Paris (×1.11 to centres). [dom: ACB 13 Dec @Coruña 27.6' PIR 17, acb.com]"
-    },
-    {
      "out": "Dzanan Musa (11.9)",
      "in": "Marc-Owen Fodzo Dada (5.2)",
      "credits": "+6.7",
      "why": "Musa is on modest minutes (17') and scored 10 PIR on Tuesday. Fodzo Dada is a Thursday enabler: 19' over his last three with Mills doubtful, at home to Dubai. [dom: LNB 13 Dec v Paris (L 89-108), line not checked]"
+    },
+    {
+     "out": "Nigel Hayes-Davis (12.0)",
+     "in": "Will Clyburn (11.9)",
+     "credits": "+0.1",
+     "why": "Clyburn plays Thursday at home to Maccabi with Fenerbahce 12-point favourites (model 13.9 v Hayes-Davis 12.8 at Munich on Friday); it also stacks with the coach. Replaces the Perrin trade after his hamstring injury. [dom: not checked, EuroLeague only]"
     },
     {
      "out": "Coach Mumbru (VIR) (4.7)",
@@ -42,19 +42,19 @@
      "why": "Virtus go to Barça as 6-point underdogs (−2 expected); Fenerbahce are −12 at home to Maccabi."
     }
    ],
-   "bank_after": 0.8,
+   "bank_after": 4.4,
    "formation": "2-1-2",
    "starters": [
     "Nadir Hifi",
     "Theo Maledon",
     "Azuolas Tubelis",
     "Moses Wright",
-    "Zacharie Perrin"
+    "Kenan Kamenjas"
    ],
    "sixth": "Andres Feliz",
    "bench": [
     "Marc-Owen Fodzo Dada",
-    "Nigel Hayes-Davis",
+    "Will Clyburn",
     "Nikolaos Rogkavopoulos",
     "Leopold Cavaliere"
    ],
@@ -64,11 +64,11 @@
    "captain_note": "Maledon (Thursday, home to Valencia) after his 39-PIR night; the armband moves to Wright on Friday if he's quiet.",
    "captain_plan": "Captain Maledon (Thu 21:45). If he scores under ~22 PIR, move the armband to Wright before Efes–Milan on Friday.",
    "reasoning": [
-    "About 10% for 200 (mean ~162). The best of the balanced plans once Wright's form override is in.",
-    "Night shape: Thursday has Maledon, Tubelis, Feliz, Fodzo Dada and the coach; Friday has Hifi, Wright, Perrin, Hayes-Davis, Rogkavopoulos and Cavaliere. Feliz under ~14 → Hayes-Davis, Tubelis under ~6 → Rogkavopoulos.",
-    "Coach lens: Kamenjas's minutes disappeared when Perrin arrived, and Faried and Kurucs are still out of team practice, so Perrin is Baskonia's centre.",
+    "About 9–10% for 200 (mean ~160) before the news; the page shows the re-simulated figure. The best of the balanced plans once Wright's form override is in.",
+    "Night shape: Thursday has Maledon, Tubelis, Feliz, Fodzo Dada, Clyburn and the coach; Friday has Hifi, Wright, Kamenjas, Rogkavopoulos and Cavaliere. Feliz under ~14 → Kamenjas stays a starter, Tubelis under ~6 → Rogkavopoulos.",
+    "News 17 Dec: Perrin is out (probable hamstring fibre tear, tests pending). Kamenjas keeps the centre minutes at Baskonia (model 12.3 v Paris), so the Kamenjas → Perrin swap is cancelled and Kamenjas starts.",
     "Cheap upside watch: Fodzo Dada (ASVEL guard minutes with Mills out) is the bench pick. Kamenjas, the other upside name, is the one we're selling.",
-    "Gut: Wright plus Perrin on Friday is the strongest centre pair available; conviction medium-high."
+    "Gut: Wright plus Kamenjas on Friday is a decent centre pair; the 4.4 bank is spare, so a better 4th trade (e.g. Baldwin for Hayes-Davis) is possible. Conviction medium."
    ],
    "cancel_if": [
     "If Hifi's R18 price rises and the bank goes negative, swap trade 3 to Alvaro Cardenas (PAM, 4.6).",
@@ -201,8 +201,8 @@
  ],
  "alerts": [
   {
-   "level": "",
-   "text": "No news since 22:15 (Budapest), checked 02:15 on 17 Dec: re-ran the data collection (R18 prices still not published, official R17 prices in use), re-checked Procida (still ill/uncertain for Real v Valencia, infobae 16 Dec), Vezenkov (uncertain for Friday v Partizan, biceps spasm), Wright/Peters, Carlik Jones, Hifi, Feliz, Perrin and Wilbekin (no new absences found) and the rumours sweep (Scariolo to Hapoel still reported, not confirmed; Micic move unlikely per Basketnews). Variations and overrides unchanged. Re-check Procida and Vezenkov before the Thursday deadline."
+   "level": "high",
+   "text": "News update 06:10 (Budapest): Zacharie Perrin hurt his left hamstring in Wednesday's win over Barcelona (probable muscle fibre tear, tests pending; noticiasdealava.eus, eldebate.com; basketnews 'uncertain'). Variation A had him as a starter, so I changed it: keep Kamenjas (now Baskonia's centre) instead of buying Perrin, add Hayes-Davis → Clyburn as the fourth trade, Kamenjas starts; bank after 4.4 (spare). B and C already kept Kamenjas and are unchanged. Also checked Procida (uncertain), Vezenkov (uncertain Friday), Wright/Peters (Peters back, 6 min), and rumours (Scariolo to Hapoel; Itoudis coaches Thursday v Zalgiris)."
   },
   {
    "level": "high",
@@ -230,6 +230,13 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Baskonia",
+   "text": "Perrin left the win over Barcelona in the 3rd quarter with a left hamstring problem; the coach spoke of a muscle fibre tear pending tests. Basketnews lists him uncertain for Friday at home to Paris.",
+   "impact": "Kamenjas, Kurucs and Sedekerskis cover the minutes; Kamenjas is the cheap centre to own. Perrin is out of every plan until tests say otherwise.",
+   "source": "https://www.noticiasdealava.eus/baskonia/2026/12/16/perrin-prolonga-mal-fario-lesiones-euroliga-baskonia-11865199.html"
+  },
   {
    "kind": "report",
    "team": "Hapoel Tel Aviv",
@@ -264,13 +271,6 @@
    "text": "Zvezda confirm talks with Hapoel about Jared Butler (hamstring, out); Chris Jones is staying. Ojeleye, Djurisic and Miljenovic are also out.",
    "impact": "Forward minutes for Davidovac and Dobric; Nwora's usage up.",
    "source": "https://sportando.basketball/en/crvena-zvezda-confirms-hapoel-talks-for-jared-butler-rules-out-chris-jones-exit/"
-  },
-  {
-   "kind": "confirmed",
-   "team": "Barcelona",
-   "text": "Dain Dainja signed through June 2027, pending a medical. Punter (ankle) could return in R18.",
-   "impact": "Dainja covers Nebo's centre minutes (Balcerowski down); Punter back would cut Justin Robinson's usage.",
-   "source": "https://sportando.basketball/"
   }
  ],
  "players": [
@@ -302,7 +302,7 @@
   {
    "name": "Dzanan Musa",
    "verdict": "SELL",
-   "read": "10 PIR in a 17-point loss at Valencia; minutes are modest (17'). Thursday at ASVEL is a good matchup, but the money is better spent on Perrin. [dom: ABA 13 Dec v Ilirija 17'40 12 pts, eval 14, gulfnews.com/bebasket.fr]"
+   "read": "10 PIR in a 17-point loss at Valencia; minutes are modest (17'). Thursday at ASVEL is a good matchup, and the money goes to Fodzo Dada/Clyburn since Perrin is hurt. [dom: ABA 13 Dec v Ilirija 17'40 12 pts, eval 14, gulfnews.com/bebasket.fr]"
   },
   {
    "name": "Azuolas Tubelis",
@@ -316,8 +316,8 @@
   },
   {
    "name": "Kenan Kamenjas",
-   "verdict": "SELL",
-   "read": "9'40 and Val 2 at Coruña. Perrin has the role and Santos is back; Faried's eventual return cuts him further. Sell. [dom: ACB 13 Dec @Coruña 9'40 5 pts Val 2, acb.com]"
+   "verdict": "KEEP",
+   "read": "9'40 at Coruña, but Perrin (the starting centre) left Wednesday's win over Barcelona with a left hamstring problem, probable fibre tear (noticiasdealava.eus, eldebate.com 16-17 Dec), so Kamenjas, Kurucs and Sedekerskis share the minutes. Model 12.3 at Paris. Keep him as a Friday starter. Conviction: medium."
   },
   {
    "name": "Leopold Cavaliere",
@@ -344,5 +344,5 @@
   }
  ],
  "review": "Scorecard: no newly finished round (R17 ends tonight). R17 so far for this team (assuming the 15 Dec Variation A): Maledon 39 at 6th was the hit of the night, Tubelis 20, Jones (C) 15, Feliz 10, Musa 10, Cavaliere 6 on the bench, and coach Mumbru (VIR) +20 after Virtus beat ASVEL by 13. Selling Vezenkov before his late scratch at Paris was right. Captaining Jones over Maledon was the miss: Maledon's role was clearly back after his R16 return, and I let Jones's five-game streak decide it. Tonight Wright can take the armband. Research: 88 searches, 68 pages read, 3 players unverified (shared with the main team's run); Fodzo Dada's and Washington's domestic lines were not checked.",
- "window_plan": "The rebuild model for 19–22 Dec (about 9% a round over R19–21) sells Jones, Feliz, Musa, Hayes-Davis, Rogkavopoulos, Kamenjas and Cavaliere for Hifi, Perrin, Justin Robinson, Grigonis, Joksimovic, Nkamhoua and Fodzo Dada, with coach Navarro (CZV). Variation A already brings in Hifi, Perrin and Fodzo Dada, so the window only has to finish the job. Keep Maledon and Wright whatever the model says; watch Vezenkov and Hapoel's guard situation (Micic) before buying."
+ "window_plan": "The rebuild model for 19–22 Dec (about 9% a round over R19–21) sells Jones, Feliz, Musa, Hayes-Davis, Rogkavopoulos, and Cavaliere for Hifi, Justin Robinson, Grigonis, Joksimovic, Nkamhoua and Fodzo Dada, with coach Navarro (CZV). Variation A already brings in Hifi and Fodzo Dada (Perrin is hurt, so ignore him), so the window only has to finish the job. Keep Maledon and Wright whatever the model says; watch Vezenkov and Hapoel's guard situation (Micic) before buying."
 }

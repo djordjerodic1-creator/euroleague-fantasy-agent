@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:11",
+ "generated": "2026-12-17T05:13",
  "today": "2026-12-17",
  "source_round": 18,
  "rounds_in_progress": [
@@ -501,14 +501,14 @@
   },
   {
    "out": "Zacharie Perrin",
-   "out_score": 15.9,
+   "out_score": 0.0,
    "options": [
     {
      "name": "Kenan Kamenjas",
      "team": "BAS",
      "price": 6.8,
      "score": 12.3,
-     "gain": -3.6,
+     "gain": 12.3,
      "owned": null
     },
     {
@@ -516,7 +516,7 @@
      "team": "MUN",
      "price": 10.3,
      "score": 12.0,
-     "gain": -3.9,
+     "gain": 12.0,
      "owned": null
     },
     {
@@ -524,7 +524,7 @@
      "team": "IST",
      "price": 10.3,
      "score": 10.8,
-     "gain": -5.1,
+     "gain": 10.8,
      "owned": null
     },
     {
@@ -532,7 +532,7 @@
      "team": "PRS",
      "price": 9.7,
      "score": 10.1,
-     "gain": -5.8,
+     "gain": 10.1,
      "owned": null
     },
     {
@@ -540,7 +540,7 @@
      "team": "ASV",
      "price": 9.1,
      "score": 10.1,
-     "gain": -5.8,
+     "gain": 10.1,
      "owned": null
     }
    ]
@@ -881,7 +881,8 @@
    "pir_per_min": 0.66,
    "est_pir_if_role_holds": 15.6,
    "reasons": [
-    "Kenneth Faried (injured) was playing 23 min at center"
+    "Kenneth Faried (injured) was playing 23 min at center",
+    "Zacharie Perrin (out) was playing 22 min at center"
    ]
   },
   {
@@ -1002,7 +1003,8 @@
    "pir_per_min": 0.57,
    "est_pir_if_role_holds": 9.2,
    "reasons": [
-    "Kenneth Faried (injured) was playing 23 min at center"
+    "Kenneth Faried (injured) was playing 23 min at center",
+    "Zacharie Perrin (out) was playing 22 min at center"
    ]
   },
   {
@@ -9545,7 +9547,7 @@
    "c": "011579",
    "n": "PERRIN, ZACHARIE",
    "price_src": "est",
-   "status": "playing",
+   "status": "out",
    "status_src": "none",
    "l5": 20.5,
    "l10": 20.5,
@@ -9710,7 +9712,8 @@
    "price_d5": null,
    "price_d10": null,
    "price_official": 9.9,
-   "score": 15.9,
+   "override": "17 Dec: left the 78-72 win over Barcelona (R17) in the 3rd quarter with a left thigh/hamstring problem; Baskonia coach said 'rotura fibrilar' (muscle fibre tear) pending tests (noticiasdealava.eus 16 Dec, eldebate 17 Dec); basketnews tracker lists him uncertain for R18 (home v Paris, Fri 18 Dec). Treat as out R18-R20 until tests say otherwise. Kamenjas/Kurucs/Sedekerskis covered his minutes.",
+   "score": 0.0,
    "fresh": true,
    "g5": [
     [

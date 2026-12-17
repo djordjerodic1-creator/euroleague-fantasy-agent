@@ -140,7 +140,7 @@ Cost 114.2 · bank 1.8 · coach VIR · captain Carlik Jones · clubs {'PAR': 1, 
 - OUT Azuolas Tubelis (score 13.8): Chima Moneke (RED, 14.6cr, score 16.1, gain +2.3, own None%); Jordan Nwora (RED, 13.9cr, score 15.6, gain +1.8, own None%); Dwayne Bacon (DUB, 14.7cr, score 15.3, gain +1.5, own None%); Dario Saric (IST, 14.3cr, score 15.0, gain +1.2, own None%)
 - OUT Nigel Hayes-Davis (score 12.8): Shavon Shields (ULK, 13.2cr, score 14.3, gain +1.5, own None%); Will Clyburn (ULK, 11.9cr, score 13.9, gain +1.1, own None%); Zach Leday (HTA, 13.1cr, score 13.6, gain +0.8, own None%); Kameron Taylor (PAM, 12.1cr, score 11.9, gain -0.9, own None%)
 - OUT Nikolaos Rogkavopoulos (score 5.3): Rodions Kurucs (BAS, 5.7cr, score 6.9, gain +1.6, own None%); Alberto Abalde (MAD, 5.7cr, score 6.7, gain +1.4, own None%); Mikael Jantunen (MAD, 5.4cr, score 6.7, gain +1.4, own None%); Stefan Joksimovic (BAS, 5.1cr, score 6.6, gain +1.3, own None%)
-- OUT Moses Wright (score 18.5): Mfiondu Kabengele (DUB, 16.1cr, score 17.4, gain -1.1, own None%); Jonas Valanciunas (ZAL, 16.5cr, score 16.2, gain -2.3, own None%); Dan Oturu (HTA, 14.0cr, score 16.1, gain -2.4, own None%); Zacharie Perrin (BAS, 10.3cr, score 15.9, gain -2.6, own None%)
+- OUT Moses Wright (score 18.5): Mfiondu Kabengele (DUB, 16.1cr, score 17.4, gain -1.1, own None%); Jonas Valanciunas (ZAL, 16.5cr, score 16.2, gain -2.3, own None%); Dan Oturu (HTA, 14.0cr, score 16.1, gain -2.4, own None%); Aliou Diarra (VIR, 13.3cr, score 15.2, gain -3.3, own None%)
 - OUT Kenan Kamenjas (score 12.3): Olek Balcerowski (BAR, 8.3cr, score 8.6, gain -3.7, own None%); Damian Jones (MAD, 7.6cr, score 8.2, gain -4.1, own None%); Dwight Powell (ULK, 8.0cr, score 8.0, gain -4.3, own None%); Ebuka Izundu (RED, 6.6cr, score 7.5, gain -4.8, own None%)
 - OUT Leopold Cavaliere (score 3.6): Rodions Kurucs (BAS, 5.7cr, score 6.9, gain +3.3, own None%); Alberto Abalde (MAD, 5.7cr, score 6.7, gain +3.1, own None%); Mikael Jantunen (MAD, 5.4cr, score 6.7, gain +3.1, own None%); Stefan Joksimovic (BAS, 5.1cr, score 6.6, gain +3.0, own None%)
 
@@ -200,7 +200,6 @@ Cost 114.2 · bank 1.8 · coach VIR · captain Carlik Jones · clubs {'PAR': 1, 
 - Mfiondu Kabengele (DUB) 16.1cr own None% · playing · Δ3 -0.1 · L3/L10 17.3/17.2 · min 20.1/23.6 · R18 @ASV 17.4 (diff 3/5, B2B) · Δprice None · sig hold
 - Jonas Valanciunas (ZAL) 16.5cr own None% · playing · Δ3 -0.7 · L3/L10 18.7/18.9 · min 20.5/21.2 · R18 @HTA 16.2 (diff 1/5, B2B) · Δprice None · sig hold
 - Dan Oturu (HTA) 14.0cr own None% · playing · Δ3 0.2 · L3/L10 21/17 · min 25.8/23.1 · R18 vsZAL 16.1 (diff 5/5, B2B) · Δprice None · sig hold
-- Zacharie Perrin (BAS) 10.3cr own None% · playing · Δ3 2.2 · L3/L10 20.7/20.5 · min 20.7/21.6 · R18 vsPRS 15.9 (diff 1/5, B2B) · Δprice None · sig buy
 - Aliou Diarra (VIR) 13.3cr own None% · playing · Δ3 1.8 · L3/L10 23.7/20.5 · min 20.1/19.3 · R18 @BAR 15.2 (diff 5/5) · Δprice None · sig hold
 - Mathias Lessort (PAN) 14.5cr own None% · playing · Δ3 -0.9 · L3/L10 15.3/14.3 · min 22.3/22.7 · R18 @MUN 14.5 (diff 2/5, B2B) · Δprice None · sig hold
 - Walter Tavares (MAD) 14.6cr own None% · playing · Δ3 0.6 · L3/L10 15.7/14.6 · min 21.2/20.5 · R18 vsPAM 13.9 (diff 4/5, B2B) · Δprice None · sig hold
@@ -208,6 +207,7 @@ Cost 114.2 · bank 1.8 · coach VIR · captain Carlik Jones · clubs {'PAR': 1, 
 - Kenan Kamenjas (BAS) 6.8cr own None% · playing · Δ3 0.5 · L3/L10 13.3/14.8 · min 19.3/22.4 · R18 vsPRS 12.3 (diff 1/5, B2B) · Δprice None · sig buy
 - Johannes Thiemann (MUN) 10.3cr own None% · playing · Δ3 -1.2 · L3/L10 9/12.4 · min 19.4/20.7 · R18 vsPAN 12.0 (diff 1/5) · Δprice None · sig buy
 - Bruno Fernando (IST) 10.3cr own None% · playing · Δ3 -0.4 · L3/L10 13/14.7 · min 17.3/18.6 · R18 vsMIL 10.8 (diff 4/5) · Δprice None · sig hold
+- Tyrique Jones (OLY) 10.6cr own None% · playing · Δ3 -0.1 · L3/L10 13.3/11.7 · min 16.4/15.8 · R18 vsPAR 10.5 (diff 1/5) · Δprice None · sig buy
 **Cheap value (≤9 cr):**
 - Kenan Kamenjas (BAS) 6.8cr own None% · playing · Δ3 0.5 · L3/L10 13.3/14.8 · min 19.3/22.4 · R18 vsPRS 12.3 (diff 1/5, B2B) · Δprice None · sig buy
 - Ebuka Izundu (RED) 6.6cr own None% · playing · Δ3 -0.4 · L3/L10 5.7/3.5 · min 11.8/12.6 · R18 vsBES 7.5 (diff 5/5, B2B) · Δprice None · sig hold
@@ -302,7 +302,7 @@ https://basketballstats.eu/en/game/real-madrid-valencia-18/
 
 ## Cheap upside watch: role just grew (price ≤ 9)
 Projections lag role changes; these are the likeliest upside misses. Consider them for the 6th-man and bench slots.
-- Kenan Kamenjas (BAS, Center, 6.8 cr, owned None%): Kenneth Faried (injured) was playing 23 min at center · PIR last 2: 14.0 · 0.66 PIR/min → ~15.6 if the role holds
+- Kenan Kamenjas (BAS, Center, 6.8 cr, owned None%): Kenneth Faried (injured) was playing 23 min at center; Zacharie Perrin (out) was playing 22 min at center · PIR last 2: 14.0 · 0.66 PIR/min → ~15.6 if the role holds
 - Mbaye Ndiaye (OLY, Forward, 8.5 cr, owned None%): minutes 14 → 24 over the last 2 games · PIR last 2: 14.5 · 0.57 PIR/min → ~13.8 if the role holds
 - Tyson Ward (OLY, Forward, 9.0 cr, owned None%): minutes 24 → 34 over the last 2 games · PIR last 2: 11.5 · 0.39 PIR/min → ~13.3 if the role holds
 - Marius Grigonis (ZAL, Forward, 7.8 cr, owned None%): Arnas Butkevicius (injured) was playing 21 min at forward · PIR last 2: 12.5 · 0.54 PIR/min → ~11.6 if the role holds
@@ -310,7 +310,7 @@ Projections lag role changes; these are the likeliest upside misses. Consider th
 - Tremont Waters (ASV, Guard, 8.8 cr, owned None%): minutes 16 → 23 over the last 2 games; Patty Mills (injured) was playing 22 min at guard · PIR last 2: 6.0 · 0.44 PIR/min → ~10.1 if the role holds
 - Oscar Da Silva (MUN, Forward, 7.9 cr, owned None%): Marjon Beauchamp (injured) was playing 22 min at forward · PIR last 2: 0.0 · 0.5 PIR/min → ~10.1 if the role holds
 - Joel Parra (BAR, Forward, 8.0 cr, owned None%): Justin Minaya (injured) was playing 21 min at forward · PIR last 2: 13.5 · 0.39 PIR/min → ~9.5 if the role holds
-- Marcio Santos (BAS, Center, 7.6 cr, owned None%): Kenneth Faried (injured) was playing 23 min at center · PIR last 2: 6.5 · 0.57 PIR/min → ~9.2 if the role holds
+- Marcio Santos (BAS, Center, 7.6 cr, owned None%): Kenneth Faried (injured) was playing 23 min at center; Zacharie Perrin (out) was playing 22 min at center · PIR last 2: 6.5 · 0.57 PIR/min → ~9.2 if the role holds
 - Rj Cole (MIL, Guard, 8.3 cr, owned None%): Marko Guduric (out) was playing 22 min at guard · PIR last 2: 6.5 · 0.49 PIR/min → ~8.9 if the role holds
 - Olek Balcerowski (BAR, Center, 8.3 cr, owned None%): Josh Nebo (injured) was playing 24 min at center · PIR last 2: 3.5 · 0.51 PIR/min → ~8.9 if the role holds
 - Conor Morgan (BES, Forward, 7.3 cr, owned None%): minutes 16 → 23 over the last 2 games · PIR last 2: 14.0 · 0.38 PIR/min → ~8.9 if the role holds

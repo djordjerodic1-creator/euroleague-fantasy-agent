@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:12",
+ "generated": "2026-12-17T05:14",
  "today": "2026-12-17",
  "source_round": 18,
  "rounds_in_progress": [
@@ -435,19 +435,19 @@
      "owned": null
     },
     {
-     "name": "Zacharie Perrin",
-     "team": "BAS",
-     "price": 10.3,
-     "score": 15.9,
-     "gain": -2.6,
-     "owned": null
-    },
-    {
      "name": "Aliou Diarra",
      "team": "VIR",
      "price": 13.3,
      "score": 15.2,
      "gain": -3.3,
+     "owned": null
+    },
+    {
+     "name": "Mathias Lessort",
+     "team": "PAN",
+     "price": 14.5,
+     "score": 14.5,
+     "gain": -4.0,
      "owned": null
     }
    ]
@@ -880,7 +880,8 @@
    "pir_per_min": 0.66,
    "est_pir_if_role_holds": 15.6,
    "reasons": [
-    "Kenneth Faried (injured) was playing 23 min at center"
+    "Kenneth Faried (injured) was playing 23 min at center",
+    "Zacharie Perrin (out) was playing 22 min at center"
    ]
   },
   {
@@ -1001,7 +1002,8 @@
    "pir_per_min": 0.57,
    "est_pir_if_role_holds": 9.2,
    "reasons": [
-    "Kenneth Faried (injured) was playing 23 min at center"
+    "Kenneth Faried (injured) was playing 23 min at center",
+    "Zacharie Perrin (out) was playing 22 min at center"
    ]
   },
   {
@@ -8920,7 +8922,7 @@
     }
    ],
    "season_summary": "6 games, 14.8 PIR per game, 22.4 min",
-   "rj": "Kenneth Faried (injured) was playing 23 min at center",
+   "rj": "Kenneth Faried (injured) was playing 23 min at center; Zacharie Perrin (out) was playing 22 min at center",
    "dom": {
     "league": "ACB",
     "date": "2026-12-13",
