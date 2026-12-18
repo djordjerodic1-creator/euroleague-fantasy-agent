@@ -1,0 +1,1208 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 152.4,
+  "p90": 190.2,
+  "p10": 114.4,
+  "p_target": 0.054
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Tyson Ward",
+     "in_price": 9.0
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.9,
+   "formation": "2-2-1",
+   "starters": [
+    "Elijah Bryant",
+    "Justin Robinson",
+    "Tyson Ward",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Azuolas Tubelis",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Elijah Bryant",
+   "mean": 164.5,
+   "p90": 204.2,
+   "p10": 125.5,
+   "p_target": 0.124,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Ward",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Justin Robinson",
+      "Marcelinho Huertas",
+      8.8
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      4.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Joel Parra",
+     "in_price": 8.5
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Mikael Jantunen",
+     "in_price": 5.7
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Justin Robinson",
+    "Joel Parra",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Azuolas Tubelis",
+    "Mikael Jantunen",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Justin Robinson",
+   "mean": 164.4,
+   "p90": 200.9,
+   "p10": 128.2,
+   "p_target": 0.107,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Joel Parra",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Theo Maledon",
+      "Marcelinho Huertas",
+      8.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Joel Parra",
+     "in_price": 8.5
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Alberto Abalde",
+     "in_price": 5.7
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Justin Robinson",
+    "Joel Parra",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Azuolas Tubelis",
+    "Alberto Abalde",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Justin Robinson",
+   "mean": 164.1,
+   "p90": 200.6,
+   "p10": 127.8,
+   "p_target": 0.105,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Joel Parra",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Theo Maledon",
+      "Marcelinho Huertas",
+      8.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Tyson Ward",
+     "in_price": 9.0
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Ognjen Dobric",
+     "in_price": 4.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Justin Robinson",
+    "Tyson Ward",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Azuolas Tubelis",
+    "Ognjen Dobric",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Justin Robinson",
+   "mean": 164.0,
+   "p90": 200.7,
+   "p10": 127.7,
+   "p_target": 0.104,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Ward",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Theo Maledon",
+      "Marcelinho Huertas",
+      8.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Tyson Ward",
+     "in_price": 9.0
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Justin Robinson",
+    "Tyson Ward",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Azuolas Tubelis",
+    "Giampaolo Ricci",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Justin Robinson",
+   "mean": 163.8,
+   "p90": 200.8,
+   "p10": 127.6,
+   "p_target": 0.104,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Ward",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Theo Maledon",
+      "Marcelinho Huertas",
+      8.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Tyson Ward",
+     "in_price": 9.0
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Awudu Abass",
+     "in_price": 5.0
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Justin Robinson",
+    "Tyson Ward",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Azuolas Tubelis",
+    "Awudu Abass",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Justin Robinson",
+   "mean": 163.9,
+   "p90": 200.4,
+   "p10": 128.1,
+   "p_target": 0.103,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Ward",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Theo Maledon",
+      "Marcelinho Huertas",
+      8.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Tyrese Martin",
+     "in_price": 8.2
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Mikael Jantunen",
+     "in_price": 5.7
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.6,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Justin Robinson",
+    "Tyrese Martin",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Azuolas Tubelis",
+    "Mikael Jantunen",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Justin Robinson",
+   "mean": 163.5,
+   "p90": 200.3,
+   "p10": 127.2,
+   "p_target": 0.101,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyrese Martin",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Theo Maledon",
+      "Marcelinho Huertas",
+      8.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Joel Parra",
+     "in_price": 8.5
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Stefan Joksimovic",
+     "in_price": 5.3
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.7,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Justin Robinson",
+    "Joel Parra",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Azuolas Tubelis",
+    "Stefan Joksimovic",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Justin Robinson",
+   "mean": 163.8,
+   "p90": 199.5,
+   "p10": 128.1,
+   "p_target": 0.097,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Joel Parra",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Theo Maledon",
+      "Marcelinho Huertas",
+      8.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.4,
+     "in": "Mikael Jantunen",
+     "in_price": 5.7
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Shavon Shields",
+     "in_price": 13.2
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Justin Robinson",
+    "Azuolas Tubelis",
+    "Shavon Shields",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas",
+    "Mikael Jantunen"
+   ],
+   "captain": "Justin Robinson",
+   "mean": 162.4,
+   "p90": 199.3,
+   "p10": 124.7,
+   "p_target": 0.096,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Shavon Shields",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Theo Maledon",
+      "Marcelinho Huertas",
+      8.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Joel Parra",
+     "in_price": 8.5
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Rodions Kurucs",
+     "in_price": 5.5
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Justin Robinson",
+    "Joel Parra",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Azuolas Tubelis",
+    "Rodions Kurucs",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Justin Robinson",
+   "mean": 163.5,
+   "p90": 199.3,
+   "p10": 127.9,
+   "p_target": 0.095,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Joel Parra",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Theo Maledon",
+      "Marcelinho Huertas",
+      8.8
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Tyson Ward",
+     "in_price": 9.0
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.9,
+   "formation": "2-2-1",
+   "starters": [
+    "Elijah Bryant",
+    "Justin Robinson",
+    "Tyson Ward",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Azuolas Tubelis",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Elijah Bryant",
+   "mean": 164.5,
+   "p90": 204.2,
+   "p10": 125.5,
+   "p_target": 0.124,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Ward",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Justin Robinson",
+      "Marcelinho Huertas",
+      8.8
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      4.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Tyson Ward",
+     "in_price": 9.0
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Stefan Joksimovic",
+     "in_price": 5.3
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Elijah Bryant",
+    "Justin Robinson",
+    "Tyson Ward",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marc-Owen Fodzo Dada",
+    "Azuolas Tubelis",
+    "Stefan Joksimovic",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Elijah Bryant",
+   "mean": 164.0,
+   "p90": 203.4,
+   "p10": 124.8,
+   "p_target": 0.118,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Ward",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Justin Robinson",
+      "Stefan Joksimovic",
+      6.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Tyson Ward",
+     "in_price": 9.0
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Rodions Kurucs",
+     "in_price": 5.5
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Elijah Bryant",
+    "Justin Robinson",
+    "Tyson Ward",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marc-Owen Fodzo Dada",
+    "Azuolas Tubelis",
+    "Rodions Kurucs",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Elijah Bryant",
+   "mean": 163.8,
+   "p90": 203.2,
+   "p10": 124.6,
+   "p_target": 0.117,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Ward",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Justin Robinson",
+      "Rodions Kurucs",
+      5.7
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Tyson Ward",
+     "in_price": 9.0
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.6,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Justin Robinson",
+    "Tyson Ward",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Azuolas Tubelis",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 164.1,
+   "p90": 202.4,
+   "p10": 126.3,
+   "p_target": 0.116,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Ward",
+      "Azuolas Tubelis",
+      16.1
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Justin Robinson",
+      "Marcelinho Huertas",
+      8.8
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      4.6
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Tyson Ward",
+     "in_price": 9.0
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Jordan Nwora",
+     "in_price": 14.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Justin Robinson",
+    "Tyson Ward",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Jordan Nwora",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Justin Robinson",
+   "mean": 164.2,
+   "p90": 202.2,
+   "p10": 126.8,
+   "p_target": 0.115,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Ward",
+      "Jordan Nwora",
+      16.5
+     ],
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      11.8
+     ],
+     [
+      "Theo Maledon",
+      "Marcelinho Huertas",
+      8.8
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "budget": 115.7,
+ "rounds": [
+  19,
+  20,
+  21
+ ],
+ "current": [
+  {
+   "rd": 19,
+   "mean": 152.4,
+   "p90": 190.2,
+   "p10": 114.4,
+   "p_target": 0.054
+  },
+  {
+   "rd": 20,
+   "mean": 137.2,
+   "p90": 172.2,
+   "p10": 101.3,
+   "p_target": 0.012
+  },
+  {
+   "rd": 21,
+   "mean": 155.5,
+   "p90": 194.4,
+   "p10": 116.8,
+   "p_target": 0.071
+  }
+ ],
+ "plans": [
+  {
+   "players": [
+    "Azuolas Tubelis",
+    "Justin Robinson",
+    "Kenan Kamenjas",
+    "Marcelinho Huertas",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Ognjen Dobric",
+    "Olivier Nkamhoua",
+    "Theo Maledon",
+    "Tyson Ward"
+   ],
+   "coach": "RED",
+   "cost": 115.6,
+   "bank_after": 0.1,
+   "sell": [
+    "Andres Feliz",
+    "Marc-Owen Fodzo Dada",
+    "Nigel Hayes-Davis",
+    "Nikolaos Rogkavopoulos",
+    "Both Gach"
+   ],
+   "buy": [
+    "Justin Robinson",
+    "Marcelinho Huertas",
+    "Ognjen Dobric",
+    "Olivier Nkamhoua",
+    "Tyson Ward"
+   ],
+   "coach_change": false,
+   "avg_p_target": 0.063,
+   "avg_mean": 152.7,
+   "rounds": [
+    {
+     "rd": 19,
+     "formation": "2-1-2",
+     "starters": [
+      "Nadir Hifi",
+      "Theo Maledon",
+      "Azuolas Tubelis",
+      "Moses Wright",
+      "Kenan Kamenjas"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Tyson Ward",
+      "Olivier Nkamhoua",
+      "Marcelinho Huertas",
+      "Ognjen Dobric"
+     ],
+     "captain": "Moses Wright",
+     "mean": 158.0,
+     "p90": 195.9,
+     "p10": 120.4,
+     "p_target": 0.079
+    },
+    {
+     "rd": 20,
+     "formation": "2-2-1",
+     "starters": [
+      "Nadir Hifi",
+      "Theo Maledon",
+      "Azuolas Tubelis",
+      "Tyson Ward",
+      "Moses Wright"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Kenan Kamenjas",
+      "Marcelinho Huertas",
+      "Olivier Nkamhoua",
+      "Ognjen Dobric"
+     ],
+     "captain": "Nadir Hifi",
+     "mean": 140.1,
+     "p90": 174.9,
+     "p10": 105.9,
+     "p_target": 0.013
+    },
+    {
+     "rd": 21,
+     "formation": "2-1-2",
+     "starters": [
+      "Nadir Hifi",
+      "Theo Maledon",
+      "Azuolas Tubelis",
+      "Moses Wright",
+      "Kenan Kamenjas"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Tyson Ward",
+      "Olivier Nkamhoua",
+      "Marcelinho Huertas",
+      "Ognjen Dobric"
+     ],
+     "captain": "Moses Wright",
+     "mean": 160.1,
+     "p90": 199.6,
+     "p10": 121.1,
+     "p_target": 0.098
+    }
+   ]
+  },
+  {
+   "players": [
+    "Azuolas Tubelis",
+    "Both Gach",
+    "Carlik Jones",
+    "Justin Robinson",
+    "Kenan Kamenjas",
+    "Marcelinho Huertas",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Nikolaos Rogkavopoulos",
+    "Stefan Joksimovic"
+   ],
+   "coach": "RED",
+   "cost": 115.7,
+   "bank_after": 0.0,
+   "sell": [
+    "Andres Feliz",
+    "Marc-Owen Fodzo Dada",
+    "Theo Maledon",
+    "Nigel Hayes-Davis"
+   ],
+   "buy": [
+    "Carlik Jones",
+    "Justin Robinson",
+    "Marcelinho Huertas",
+    "Stefan Joksimovic"
+   ],
+   "coach_change": false,
+   "avg_p_target": 0.058,
+   "avg_mean": 152.1,
+   "rounds": [
+    {
+     "rd": 19,
+     "formation": "2-1-2",
+     "starters": [
+      "Nadir Hifi",
+      "Carlik Jones",
+      "Azuolas Tubelis",
+      "Moses Wright",
+      "Kenan Kamenjas"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Both Gach",
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos"
+     ],
+     "captain": "Moses Wright",
+     "mean": 156.3,
+     "p90": 193.6,
+     "p10": 119.6,
+     "p_target": 0.065
+    },
+    {
+     "rd": 20,
+     "formation": "2-1-2",
+     "starters": [
+      "Nadir Hifi",
+      "Carlik Jones",
+      "Azuolas Tubelis",
+      "Moses Wright",
+      "Kenan Kamenjas"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Both Gach",
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos"
+     ],
+     "captain": "Carlik Jones",
+     "mean": 141.3,
+     "p90": 175.8,
+     "p10": 105.7,
+     "p_target": 0.019
+    },
+    {
+     "rd": 21,
+     "formation": "2-1-2",
+     "starters": [
+      "Nadir Hifi",
+      "Carlik Jones",
+      "Azuolas Tubelis",
+      "Moses Wright",
+      "Kenan Kamenjas"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Both Gach",
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos"
+     ],
+     "captain": "Moses Wright",
+     "mean": 158.8,
+     "p90": 198.0,
+     "p10": 119.6,
+     "p_target": 0.089
+    }
+   ]
+  },
+  {
+   "players": [
+    "Azuolas Tubelis",
+    "Justin Robinson",
+    "Kenan Kamenjas",
+    "Marcelinho Huertas",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Ognjen Dobric",
+    "Olivier Nkamhoua",
+    "Stefan Joksimovic",
+    "Theo Maledon"
+   ],
+   "coach": "OLY",
+   "cost": 115.7,
+   "bank_after": 0.0,
+   "sell": [
+    "Andres Feliz",
+    "Marc-Owen Fodzo Dada",
+    "Nigel Hayes-Davis",
+    "Nikolaos Rogkavopoulos",
+    "Both Gach"
+   ],
+   "buy": [
+    "Justin Robinson",
+    "Marcelinho Huertas",
+    "Ognjen Dobric",
+    "Olivier Nkamhoua",
+    "Stefan Joksimovic"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.051,
+   "avg_mean": 150.5,
+   "rounds": [
+    {
+     "rd": 19,
+     "formation": "2-1-2",
+     "starters": [
+      "Nadir Hifi",
+      "Theo Maledon",
+      "Azuolas Tubelis",
+      "Moses Wright",
+      "Kenan Kamenjas"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Olivier Nkamhoua",
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Ognjen Dobric"
+     ],
+     "captain": "Moses Wright",
+     "mean": 156.6,
+     "p90": 195.0,
+     "p10": 117.4,
+     "p_target": 0.076
+    },
+    {
+     "rd": 20,
+     "formation": "2-1-2",
+     "starters": [
+      "Nadir Hifi",
+      "Theo Maledon",
+      "Azuolas Tubelis",
+      "Moses Wright",
+      "Kenan Kamenjas"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Marcelinho Huertas",
+      "Olivier Nkamhoua",
+      "Stefan Joksimovic",
+      "Ognjen Dobric"
+     ],
+     "captain": "Nadir Hifi",
+     "mean": 148.5,
+     "p90": 184.3,
+     "p10": 112.5,
+     "p_target": 0.034
+    },
+    {
+     "rd": 21,
+     "formation": "2-1-2",
+     "starters": [
+      "Nadir Hifi",
+      "Theo Maledon",
+      "Azuolas Tubelis",
+      "Moses Wright",
+      "Kenan Kamenjas"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Olivier Nkamhoua",
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Ognjen Dobric"
+     ],
+     "captain": "Moses Wright",
+     "mean": 146.3,
+     "p90": 185.1,
+     "p10": 106.7,
+     "p_target": 0.043
+    }
+   ]
+  }
+ ],
+ "window_before": 19,
+ "window": "19 Dec – 22 Dec"
+}
