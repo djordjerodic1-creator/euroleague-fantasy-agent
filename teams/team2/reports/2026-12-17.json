@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated": "2026-12-18 01:10 UTC",
+ "generated": "2026-12-18 05:10 UTC",
  "round": 18,
  "budget": {
   "total": 116.0,
@@ -206,6 +206,10 @@
  "alerts": [
   {
    "level": "",
+   "text": "News update 06:10 (Budapest): Thursday's games are done (deadline passed): Real beat Valencia 107-101 (Maledon 17 pts), Zalgiris edged Hapoel 110-109. Official R18 injury report lists Vezenkov available (Bartzokas confirmed); Procida questionable (broken nose per EuroLeague, illness per Spanish press; override 3.0 stays); Perrin still no official diagnosis ('rotura fibrilar' pending tests, override out stays). Itoudis' Thursday game at Hapoel was reportedly his last: Scariolo is reported to have agreed terms, with a possible debut 22 Dec v Partizan (R19: Jones plays there). No variation changes; R19 trades open 19 Dec."
+  },
+  {
+   "level": "",
    "text": "No news since 22:10 (Budapest), checked 02:10: no new reports on Perrin's test result (still treated as out), Procida's virus, Vezenkov (plays Friday), Maledon, Wilbekin, Punter, Hayes-Davis (out v Bayern, Francisco questionable) or the Itoudis/Scariolo story; searches found nothing newer than the 17 Dec 22:02 Eurohoops items. Overrides unchanged. No variation changes. Team 2 plan unchanged."
   },
   {
@@ -231,17 +235,17 @@
  ],
  "rumours": [
   {
+   "kind": "report",
+   "team": "Hapoel Tel Aviv",
+   "text": "Sportando (18 Dec): Itoudis's Thursday game v Zalgiris (110-109 loss) is reportedly his last; Scariolo has agreed terms (about EUR 5M, 18 months) but no club announcement, and an eye operation could delay him; possible debut 22 Dec v Partizan.",
+   "impact": "HTA coach pick is now unreliable (interim or new coach for R19); Jones's R19 game @HTA could be played v a new-coach team. Re-check before the R19 trade window closes on 22 Dec.",
+   "source": "https://sportando.basketball/en/scariolo-reportedly-signs-with-hapoel-tel-aviv-as-itoudis-coaches-his-final-game/"
+  },
+  {
    "kind": "confirmed",
    "team": "Panathinaikos",
    "text": "Panathinaikos will be without Nigel Hayes-Davis (back discomfort) against Bayern; Francisco is questionable (Eurohoops headline, 17 Dec 22:02).",
    "impact": "Hayes-Davis scores nothing in the R18 game, but the deadline has passed. For R19 (trades open 19 Dec) he is a sell candidate if the back keeps him out; check the R19 injury report.",
-   "source": "https://www.eurohoops.net/en/euroleague/"
-  },
-  {
-   "kind": "report",
-   "team": "Hapoel Tel Aviv",
-   "text": "Itoudis declined to discuss his future ('I have nothing official to say'); Scariolo reportedly due in Tel Aviv on Friday (Eurohoops, 17 Dec 21:41).",
-   "impact": "Itoudis (HTA) stays a coin-flip coach pick; a coaching change could land before R19.",
    "source": "https://www.eurohoops.net/en/euroleague/"
   },
   {
