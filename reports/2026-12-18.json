@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated": "2026-12-18 17:10 UTC",
+ "generated": "2026-12-18 21:10 UTC",
  "round": 19,
  "budget": {
   "total": 114.7,
@@ -207,7 +207,7 @@
  "alerts": [
   {
    "level": "",
-   "text": "No news since 14:10 (Budapest): checked 18:10 Budapest. Re-searched injury and lineup news for the squads, the Vezenkov, Robinson, Parra, Bryant and Huertas buys, the captains and Efes–Milan (Wright). Nothing new: Vezenkov's status is still the Paris caution (15 Dec) with no fresh report, Hapoel's new coach (Scariolo) is still unofficial, and the R18 injury list is unchanged. Variations unchanged. Vezenkov still needs the fitness check before you trade."
+   "text": "News update 22:10 (Budapest): Efes–Milan finished 77-72 to Milan (seventh straight win); Wright had 21 PIR (14 pts, 8 reb), so the Wright armband call paid. New rumour: Hapoel are close to signing Zvezda guard Jared Butler (about €1M buyout, Zvezda confirmed talks, Hapoel's owner says a 'breakthrough', maybe finalised by Monday), on top of the expected Scariolo hire (announcement possibly Sunday/Monday): another small risk to Bryant's usage. Checked and unchanged: Vezenkov (no new injury report; the Partizan-game minutes are not in the data yet, so the 20-minute fitness check still stands), Barcelona (Punter, Minaya and Nebo out), the R18 injury list. I could not find a Barcelona–Virtus result this evening. Variations unchanged."
   },
   {
    "level": "high",
@@ -235,6 +235,20 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "report",
+   "team": "Hapoel Tel Aviv",
+   "text": "Hapoel are close to signing Crvena Zvezda guard Jared Butler: Zvezda confirmed the talks, Hapoel are reportedly ready to pay about €1M (Zvezda first asked $2M); the owner talks of a breakthrough and a deal by Monday, before the 29 Dec transfer deadline.",
+   "impact": "Another guard for Hapoel with a new coach: Bryant's usage could shrink. Keep Bryant buyers (Variation C) flexible until it is official.",
+   "source": "https://sportando.basketball/en/crvena-zvezda-confirms-hapoel-talks-for-jared-butler-rules-out-chris-jones-exit/"
+  },
+  {
+   "kind": "report",
+   "team": "Maccabi Tel Aviv",
+   "text": "Daniel Theis is reportedly set to leave Maccabi after signing a two-year deal this summer (Israeli media); Olympiacos are linked with Zvezda guard Chris Jones, whom Zvezda rule out selling.",
+   "impact": "No effect on our squads for now.",
+   "source": "https://basketnews.com/"
+  },
   {
    "kind": "confirmed",
    "team": "Hapoel Tel Aviv",
