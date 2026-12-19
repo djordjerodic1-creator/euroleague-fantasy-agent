@@ -1,0 +1,356 @@
+{
+ "budget": 114.7,
+ "rounds": [
+  19,
+  20,
+  21
+ ],
+ "current": [
+  {
+   "rd": 19,
+   "mean": 131.9,
+   "p90": 164.2,
+   "p10": 100.7,
+   "p_target": 0.002
+  },
+  {
+   "rd": 20,
+   "mean": 126.8,
+   "p90": 157.0,
+   "p10": 97.3,
+   "p_target": 0.001
+  },
+  {
+   "rd": 21,
+   "mean": 129.6,
+   "p90": 160.6,
+   "p10": 99.4,
+   "p_target": 0.002
+  }
+ ],
+ "plans": [
+  {
+   "players": [
+    "Aliou Diarra",
+    "Justin Robinson",
+    "Marcelinho Huertas",
+    "Moses Wright",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric",
+    "Sasha Vezenkov",
+    "Scottie Wilbekin",
+    "Stefan Joksimovic",
+    "Theo Maledon"
+   ],
+   "coach": "RED",
+   "cost": 114.6,
+   "bank_after": 0.1,
+   "sell": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Will Clyburn",
+    "Marius Grigonis",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "buy": [
+    "Aliou Diarra",
+    "Justin Robinson",
+    "Marcelinho Huertas",
+    "Ognjen Dobric",
+    "Sasha Vezenkov",
+    "Stefan Joksimovic"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.005,
+   "avg_mean": 137.0,
+   "rounds": [
+    {
+     "rd": 19,
+     "formation": "2-1-2",
+     "starters": [
+      "Theo Maledon",
+      "Justin Robinson",
+      "Sasha Vezenkov",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Scottie Wilbekin",
+     "bench": [
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos",
+      "Ognjen Dobric"
+     ],
+     "captain": "Sasha Vezenkov",
+     "mean": 142.0,
+     "p90": 175.8,
+     "p10": 107.2,
+     "p_target": 0.01
+    },
+    {
+     "rd": 20,
+     "formation": "2-1-2",
+     "starters": [
+      "Theo Maledon",
+      "Scottie Wilbekin",
+      "Sasha Vezenkov",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos",
+      "Ognjen Dobric"
+     ],
+     "captain": "Sasha Vezenkov",
+     "mean": 135.2,
+     "p90": 167.5,
+     "p10": 103.2,
+     "p_target": 0.003
+    },
+    {
+     "rd": 21,
+     "formation": "2-1-2",
+     "starters": [
+      "Theo Maledon",
+      "Justin Robinson",
+      "Sasha Vezenkov",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Scottie Wilbekin",
+     "bench": [
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos",
+      "Ognjen Dobric"
+     ],
+     "captain": "Moses Wright",
+     "mean": 133.8,
+     "p90": 165.8,
+     "p10": 101.5,
+     "p_target": 0.002
+    }
+   ]
+  },
+  {
+   "players": [
+    "Aliou Diarra",
+    "Justin Robinson",
+    "Marcelinho Huertas",
+    "Moses Wright",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric",
+    "Sasha Vezenkov",
+    "Scottie Wilbekin",
+    "Stefan Joksimovic",
+    "Theo Maledon"
+   ],
+   "coach": "HTA",
+   "cost": 114.6,
+   "bank_after": 0.1,
+   "sell": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Will Clyburn",
+    "Marius Grigonis",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "buy": [
+    "Aliou Diarra",
+    "Justin Robinson",
+    "Marcelinho Huertas",
+    "Ognjen Dobric",
+    "Sasha Vezenkov",
+    "Stefan Joksimovic"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.005,
+   "avg_mean": 137.0,
+   "rounds": [
+    {
+     "rd": 19,
+     "formation": "2-1-2",
+     "starters": [
+      "Theo Maledon",
+      "Justin Robinson",
+      "Sasha Vezenkov",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Scottie Wilbekin",
+     "bench": [
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos",
+      "Ognjen Dobric"
+     ],
+     "captain": "Sasha Vezenkov",
+     "mean": 142.0,
+     "p90": 175.8,
+     "p10": 107.2,
+     "p_target": 0.01
+    },
+    {
+     "rd": 20,
+     "formation": "2-1-2",
+     "starters": [
+      "Theo Maledon",
+      "Scottie Wilbekin",
+      "Sasha Vezenkov",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Justin Robinson",
+     "bench": [
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos",
+      "Ognjen Dobric"
+     ],
+     "captain": "Sasha Vezenkov",
+     "mean": 135.2,
+     "p90": 167.5,
+     "p10": 103.2,
+     "p_target": 0.003
+    },
+    {
+     "rd": 21,
+     "formation": "2-1-2",
+     "starters": [
+      "Theo Maledon",
+      "Justin Robinson",
+      "Sasha Vezenkov",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Scottie Wilbekin",
+     "bench": [
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos",
+      "Ognjen Dobric"
+     ],
+     "captain": "Moses Wright",
+     "mean": 133.8,
+     "p90": 165.8,
+     "p10": 101.5,
+     "p_target": 0.002
+    }
+   ]
+  },
+  {
+   "players": [
+    "Aliou Diarra",
+    "Andres Feliz",
+    "Carlik Jones",
+    "Marcelinho Huertas",
+    "Moses Wright",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric",
+    "Sasha Vezenkov",
+    "Scottie Wilbekin",
+    "Stefan Joksimovic"
+   ],
+   "coach": "ULK",
+   "cost": 114.6,
+   "bank_after": 0.1,
+   "sell": [
+    "Theo Maledon",
+    "Nadir Hifi",
+    "Will Clyburn",
+    "Marius Grigonis",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "buy": [
+    "Aliou Diarra",
+    "Carlik Jones",
+    "Marcelinho Huertas",
+    "Ognjen Dobric",
+    "Sasha Vezenkov",
+    "Stefan Joksimovic"
+   ],
+   "coach_change": false,
+   "avg_p_target": 0.004,
+   "avg_mean": 135.4,
+   "rounds": [
+    {
+     "rd": 19,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Scottie Wilbekin",
+      "Sasha Vezenkov",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Andres Feliz",
+     "bench": [
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos",
+      "Ognjen Dobric"
+     ],
+     "captain": "Sasha Vezenkov",
+     "mean": 139.2,
+     "p90": 172.8,
+     "p10": 104.4,
+     "p_target": 0.007
+    },
+    {
+     "rd": 20,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Scottie Wilbekin",
+      "Sasha Vezenkov",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Andres Feliz",
+     "bench": [
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos",
+      "Ognjen Dobric"
+     ],
+     "captain": "Sasha Vezenkov",
+     "mean": 135.5,
+     "p90": 168.2,
+     "p10": 103.2,
+     "p_target": 0.004
+    },
+    {
+     "rd": 21,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Andres Feliz",
+      "Sasha Vezenkov",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Scottie Wilbekin",
+     "bench": [
+      "Marcelinho Huertas",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos",
+      "Ognjen Dobric"
+     ],
+     "captain": "Moses Wright",
+     "mean": 131.6,
+     "p90": 163.6,
+     "p10": 99.5,
+     "p_target": 0.001
+    }
+   ]
+  }
+ ],
+ "window_before": 19,
+ "window": "19 Dec – 22 Dec"
+}

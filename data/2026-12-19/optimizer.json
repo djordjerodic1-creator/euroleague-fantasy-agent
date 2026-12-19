@@ -1,0 +1,1268 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 152.5,
+  "p90": 191.0,
+  "p10": 113.3,
+  "p_target": 0.055
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.8,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Andres Feliz",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Marius Grigonis",
+    "Giampaolo Ricci",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.8,
+   "p90": 199.9,
+   "p10": 119.6,
+   "p_target": 0.1,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Justin Robinson",
+      "Dejan Davidovac",
+      5.5
+     ],
+     [
+      "Carlik Jones",
+      "Giampaolo Ricci",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Ognjen Dobric",
+     "in_price": 4.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.8,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Andres Feliz",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Marius Grigonis",
+    "Ognjen Dobric",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.6,
+   "p90": 200.1,
+   "p10": 119.4,
+   "p_target": 0.1,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Justin Robinson",
+      "Dejan Davidovac",
+      5.5
+     ],
+     [
+      "Carlik Jones",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Leandro Bolmaro",
+     "in_price": 9.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Leandro Bolmaro",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Justin Robinson",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.3,
+   "p90": 199.9,
+   "p10": 118.9,
+   "p_target": 0.1,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Will Clyburn",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Justin Robinson",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Theo Maledon",
+      "Dejan Davidovac",
+      5.5
+     ],
+     [
+      "Carlik Jones",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Devon Hall",
+     "in_price": 9.6
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.4,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Devon Hall",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Justin Robinson",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.7,
+   "p90": 199.7,
+   "p10": 117.8,
+   "p_target": 0.099,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Will Clyburn",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Justin Robinson",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Theo Maledon",
+      "Dejan Davidovac",
+      5.5
+     ],
+     [
+      "Carlik Jones",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Tyson Carter",
+     "in_price": 9.3
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.7,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Tyson Carter",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Justin Robinson",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.6,
+   "p90": 199.9,
+   "p10": 117.3,
+   "p_target": 0.099,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Will Clyburn",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Justin Robinson",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Theo Maledon",
+      "Dejan Davidovac",
+      5.5
+     ],
+     [
+      "Carlik Jones",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 4.9,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.2,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Andres Feliz",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Giampaolo Ricci",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.6,
+   "p90": 199.3,
+   "p10": 119.7,
+   "p_target": 0.096,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Justin Robinson",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Carlik Jones",
+      "Giampaolo Ricci",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 4.9,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.2
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Andres Feliz",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Elijah Bryant",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Giampaolo Ricci",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.7,
+   "p90": 198.8,
+   "p10": 120.2,
+   "p_target": 0.095,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Justin Robinson",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Elijah Bryant",
+      "Giampaolo Ricci",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 4.9,
+     "in": "Ognjen Dobric",
+     "in_price": 4.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.2,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Andres Feliz",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.5,
+   "p90": 199.1,
+   "p10": 119.6,
+   "p_target": 0.095,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Justin Robinson",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Carlik Jones",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 4.9,
+     "in": "Ognjen Dobric",
+     "in_price": 4.2
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Elijah Bryant",
+     "in_price": 17.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Andres Feliz",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Elijah Bryant",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.6,
+   "p90": 198.5,
+   "p10": 119.9,
+   "p_target": 0.094,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Justin Robinson",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Elijah Bryant",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Marius Grigonis",
+     "out_price": 8.3,
+     "in": "Joel Parra",
+     "in_price": 8.5
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Andres Feliz",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Justin Robinson",
+   "bench": [
+    "Joel Parra",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.6,
+   "p90": 198.2,
+   "p10": 118.9,
+   "p_target": 0.092,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Dejan Davidovac",
+      5.5
+     ],
+     [
+      "Justin Robinson",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.8,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Andres Feliz",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Marius Grigonis",
+    "Giampaolo Ricci",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.8,
+   "p90": 199.9,
+   "p10": 119.6,
+   "p_target": 0.1,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Justin Robinson",
+      "Dejan Davidovac",
+      5.5
+     ],
+     [
+      "Carlik Jones",
+      "Giampaolo Ricci",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.5,
+     "in": "Ognjen Dobric",
+     "in_price": 4.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.8,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Andres Feliz",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Marius Grigonis",
+    "Ognjen Dobric",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.6,
+   "p90": 200.1,
+   "p10": 119.4,
+   "p_target": 0.1,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Justin Robinson",
+      "Dejan Davidovac",
+      5.5
+     ],
+     [
+      "Carlik Jones",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Leandro Bolmaro",
+     "in_price": 9.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Leandro Bolmaro",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Justin Robinson",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.3,
+   "p90": 199.9,
+   "p10": 118.9,
+   "p_target": 0.1,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Will Clyburn",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Justin Robinson",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Theo Maledon",
+      "Dejan Davidovac",
+      5.5
+     ],
+     [
+      "Carlik Jones",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Devon Hall",
+     "in_price": 9.6
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.4,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Devon Hall",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Justin Robinson",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.7,
+   "p90": 199.7,
+   "p10": 117.8,
+   "p_target": 0.099,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Will Clyburn",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Justin Robinson",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Theo Maledon",
+      "Dejan Davidovac",
+      5.5
+     ],
+     [
+      "Carlik Jones",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 8.4,
+     "in": "Coach RED",
+     "in_price": 6.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 12.6
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Tyson Carter",
+     "in_price": 9.3
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.7,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Tyson Carter",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Justin Robinson",
+   "bench": [
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.6,
+   "p90": 199.9,
+   "p10": 117.3,
+   "p_target": 0.099,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Will Clyburn",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Justin Robinson",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Theo Maledon",
+      "Dejan Davidovac",
+      5.5
+     ],
+     [
+      "Carlik Jones",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  }
+ ]
+}

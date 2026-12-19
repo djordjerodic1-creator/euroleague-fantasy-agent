@@ -1,0 +1,1195 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 149.7,
+  "p90": 187.0,
+  "p10": 111.4,
+  "p_target": 0.042
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Ognjen Dobric",
+     "in_price": 4.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Both Gach",
+     "out_price": 9.4,
+     "in": "Will Clyburn",
+     "in_price": 12.0
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Ognjen Dobric",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 169.1,
+   "p90": 207.8,
+   "p10": 129.6,
+   "p_target": 0.158,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Olivier Nkamhoua",
+     "in_price": 7.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Olivier Nkamhoua",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 169.0,
+   "p90": 208.5,
+   "p10": 128.1,
+   "p_target": 0.158,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Both Gach",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Both Gach",
+     "out_price": 9.4,
+     "in": "Will Clyburn",
+     "in_price": 12.0
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Giampaolo Ricci",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 169.2,
+   "p90": 208.2,
+   "p10": 129.8,
+   "p_target": 0.156,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Olivier Nkamhoua",
+     "in_price": 7.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Sebastian Herrera",
+     "in_price": 5.9
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Sebastian Herrera",
+    "Olivier Nkamhoua",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.4,
+   "p90": 208.0,
+   "p10": 128.0,
+   "p_target": 0.154,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Both Gach",
+      "Sebastian Herrera",
+      7.2
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Both Gach",
+     "out_price": 9.4,
+     "in": "Will Clyburn",
+     "in_price": 12.0
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Tyty Washington Jr",
+     "in_price": 9.9
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Tyty Washington Jr",
+    "Sasha Vezenkov",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marc-Owen Fodzo Dada",
+    "Giampaolo Ricci",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.7,
+   "p90": 207.7,
+   "p10": 129.0,
+   "p_target": 0.152,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Theo Maledon",
+      "Giampaolo Ricci",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Olivier Nkamhoua",
+     "in_price": 7.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Tyty Washington Jr",
+     "in_price": 9.9
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Olivier Nkamhoua",
+    "Kenan Kamenjas",
+    "Marc-Owen Fodzo Dada",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.4,
+   "p90": 208.1,
+   "p10": 127.5,
+   "p_target": 0.152,
+   "nights": {
+    "count": {
+     "1": 7,
+     "2": 3
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 2"
+    ],
+    "plan": [
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Tyty Washington Jr",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Ognjen Dobric",
+     "in_price": 4.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Both Gach",
+     "out_price": 9.4,
+     "in": "Will Clyburn",
+     "in_price": 12.0
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Tyty Washington Jr",
+     "in_price": 9.9
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Tyty Washington Jr",
+    "Sasha Vezenkov",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marc-Owen Fodzo Dada",
+    "Ognjen Dobric",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.6,
+   "p90": 207.7,
+   "p10": 128.7,
+   "p_target": 0.15,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Evan Fournier",
+     "in_price": 11.8
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.6,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Evan Fournier",
+    "Sasha Vezenkov",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Giampaolo Ricci",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.4,
+   "p90": 207.8,
+   "p10": 128.3,
+   "p_target": 0.149,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Evan Fournier",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Nathan Sestina",
+     "in_price": 6.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Tyty Washington Jr",
+     "in_price": 9.9
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Tyty Washington Jr",
+    "Sasha Vezenkov",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Nathan Sestina",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.3,
+   "p90": 207.0,
+   "p10": 128.7,
+   "p_target": 0.149,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Tyty Washington Jr",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Mikael Jantunen",
+     "in_price": 5.7
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Tyty Washington Jr",
+     "in_price": 9.9
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Tyty Washington Jr",
+    "Sasha Vezenkov",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Mikael Jantunen",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.2,
+   "p90": 207.2,
+   "p10": 128.5,
+   "p_target": 0.149,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Both Gach",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Tyty Washington Jr",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Ognjen Dobric",
+     "in_price": 4.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Both Gach",
+     "out_price": 9.4,
+     "in": "Will Clyburn",
+     "in_price": 12.0
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Ognjen Dobric",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 169.1,
+   "p90": 207.8,
+   "p10": 129.6,
+   "p_target": 0.158,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Olivier Nkamhoua",
+     "in_price": 7.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Olivier Nkamhoua",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 169.0,
+   "p90": 208.5,
+   "p10": 128.1,
+   "p_target": 0.158,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Both Gach",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Both Gach",
+     "out_price": 9.4,
+     "in": "Will Clyburn",
+     "in_price": 12.0
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Marcelinho Huertas",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marcelinho Huertas",
+    "Giampaolo Ricci",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 169.2,
+   "p90": 208.2,
+   "p10": 129.8,
+   "p_target": 0.156,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Olivier Nkamhoua",
+     "in_price": 7.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 17.0,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 5.3,
+     "in": "Sebastian Herrera",
+     "in_price": 5.9
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Andres Feliz",
+    "Sasha Vezenkov",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Sebastian Herrera",
+    "Olivier Nkamhoua",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.4,
+   "p90": 208.0,
+   "p10": 128.0,
+   "p_target": 0.154,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Andres Feliz",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Both Gach",
+      "Sebastian Herrera",
+      7.2
+     ],
+     [
+      "Theo Maledon",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nigel Hayes-Davis",
+     "out_price": 12.0,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.2
+    },
+    {
+     "out": "Azuolas Tubelis",
+     "out_price": 13.6,
+     "in": "Sasha Vezenkov",
+     "in_price": 19.6
+    },
+    {
+     "out": "Both Gach",
+     "out_price": 9.4,
+     "in": "Will Clyburn",
+     "in_price": 12.0
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 9.5,
+     "in": "Tyty Washington Jr",
+     "in_price": 9.9
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Nadir Hifi",
+    "Tyty Washington Jr",
+    "Sasha Vezenkov",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Marc-Owen Fodzo Dada",
+    "Giampaolo Ricci",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "captain": "Sasha Vezenkov",
+   "mean": 168.7,
+   "p90": 207.7,
+   "p10": 129.0,
+   "p_target": 0.152,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Theo Maledon",
+      "Giampaolo Ricci",
+      5.3
+     ]
+    ]
+   }
+  }
+ ]
+}
