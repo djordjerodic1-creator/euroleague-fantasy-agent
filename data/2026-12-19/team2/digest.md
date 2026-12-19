@@ -285,7 +285,7 @@ https://basketballstats.eu/en/game/zalgiris-valencia-19/
 - Ibon Navarro (RED) 7.1cr exp 11.48 · win 0.753 · vs BAS home
 - Dimitris Itoudis (HTA) 6.3cr exp 8.79 · win 0.67 · vs PAR home
 - Georgios Bartzokas (OLY) 10.4cr exp 8.6 · win 0.657 · vs MUN away
-- Oded Kattash (TEL) 4.0cr exp 6.79 · win 0.61 · vs IST home
+- Oded Kattash (TEL) 4cr exp 6.79 · win 0.61 · vs IST home
 - Pedro Martinez (MAD) 8.5cr exp 6.29 · win 0.589 · vs VIR away
 - Aleksander Sekulic (BAR) 5.9cr exp 5.47 · win 0.569 · vs ASV away
 - Saras Jasikevicius (ULK) 8.7cr exp 5.37 · win 0.556 · vs BES away
@@ -295,11 +295,11 @@ https://basketballstats.eu/en/game/zalgiris-valencia-19/
 - Xavier Albert (PAM) 7.8cr exp 2.1 · win 0.484 · vs ZAL away
 - Zeljko Obradovic (PAN) 10.2cr exp 1.9 · win 0.479 · vs DUB away
 - Maxime Lefevre (PRS) 4.7cr exp 1.29 · win 0.454 · vs MIL away
-- Dusan Alimpijevic (BES) 4.0cr exp 1.09 · win 0.444 · vs ULK home
-- Tony Parker (ASV) 4.0cr exp 0.99 · win 0.431 · vs BAR home
+- Dusan Alimpijevic (BES) 4cr exp 1.09 · win 0.444 · vs ULK home
+- Tony Parker (ASV) 4cr exp 0.99 · win 0.431 · vs BAR home
 - Alex Mumbru (VIR) 5.2cr exp 0.19 · win 0.411 · vs MAD home
 - Pablo Laso (IST) 5.7cr exp -0.3 · win 0.39 · vs TEL away
-- Anton Gavel (MUN) 4.0cr exp -2.04 · win 0.343 · vs OLY home
+- Anton Gavel (MUN) 4cr exp -2.04 · win 0.343 · vs OLY home
 - Joan Penarroya (PAR) 6.1cr exp -2.23 · win 0.33 · vs HTA away
 - Velimir Perasovic (BAS) 5.6cr exp -4.8 · win 0.247 · vs RED away
 
