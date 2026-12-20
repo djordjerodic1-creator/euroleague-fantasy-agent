@@ -1,0 +1,1218 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 155.5,
+  "p90": 192.7,
+  "p10": 118.0,
+  "p_target": 0.065
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.6,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Chris Jones",
+     "in_price": 13.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    },
+    {
+     "out": "Marius Grigonis",
+     "out_price": 8.3,
+     "in": "Both Gach",
+     "in_price": 9.5
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.1,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Chris Jones",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "captain": "Moses Wright",
+   "mean": 160.7,
+   "p90": 201.2,
+   "p10": 121.0,
+   "p_target": 0.108,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Both Gach",
+      "Chris Jones",
+      16.4
+     ],
+     [
+      "Tyty Washington Jr",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Dejan Davidovac",
+      5.6
+     ],
+     [
+      "Justin Robinson",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.6,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Chris Jones",
+     "in_price": 13.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.2,
+     "in": "Nathan Sestina",
+     "in_price": 6.5
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.0,
+   "formation": "3-1-1",
+   "starters": [
+    "Chris Jones",
+    "Theo Maledon",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Nathan Sestina"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.4,
+   "p90": 198.7,
+   "p10": 119.5,
+   "p_target": 0.092,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Justin Robinson",
+      "Kenan Kamenjas",
+      8.5
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.6,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Chris Jones",
+     "in_price": 13.7
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.2,
+     "in": "Derek Willis",
+     "in_price": 6.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.1,
+   "formation": "3-1-1",
+   "starters": [
+    "Chris Jones",
+    "Theo Maledon",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Derek Willis"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.4,
+   "p90": 198.6,
+   "p10": 119.6,
+   "p_target": 0.091,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Justin Robinson",
+      "Kenan Kamenjas",
+      8.5
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Marius Grigonis",
+     "out_price": 8.3,
+     "in": "Stefan Joksimovic",
+     "in_price": 5.2
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.6,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Evan Fournier",
+     "in_price": 11.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": -0.0,
+   "formation": "3-1-1",
+   "starters": [
+    "Justin Robinson",
+    "Theo Maledon",
+    "Evan Fournier",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Kenan Kamenjas",
+    "Stefan Joksimovic",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.4,
+   "p90": 197.5,
+   "p10": 119.4,
+   "p_target": 0.086,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Evan Fournier",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Stefan Joksimovic",
+      6.5
+     ],
+     [
+      "Justin Robinson",
+      "Dejan Davidovac",
+      5.6
+     ],
+     [
+      "Carlik Jones",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Marius Grigonis",
+     "out_price": 8.3,
+     "in": "Derek Willis",
+     "in_price": 6.4
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.6,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Justin Robinson",
+    "Theo Maledon",
+    "Carlik Jones",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Derek Willis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "captain": "Moses Wright",
+   "mean": 157.8,
+   "p90": 196.4,
+   "p10": 118.3,
+   "p_target": 0.082,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Dejan Davidovac",
+      5.6
+     ],
+     [
+      "Justin Robinson",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Marius Grigonis",
+     "out_price": 8.3,
+     "in": "Nathan Sestina",
+     "in_price": 6.5
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    },
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.6,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.4,
+   "formation": "3-1-1",
+   "starters": [
+    "Justin Robinson",
+    "Theo Maledon",
+    "Carlik Jones",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Nathan Sestina",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "captain": "Moses Wright",
+   "mean": 157.8,
+   "p90": 196.7,
+   "p10": 118.8,
+   "p_target": 0.081,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Dejan Davidovac",
+      5.6
+     ],
+     [
+      "Justin Robinson",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Marius Grigonis",
+     "out_price": 8.3,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.3
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.2,
+     "in": "Robert Franks",
+     "in_price": 7.2
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.4,
+   "formation": "3-1-1",
+   "starters": [
+    "Justin Robinson",
+    "Theo Maledon",
+    "Nadir Hifi",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Giampaolo Ricci",
+    "Nikolaos Rogkavopoulos",
+    "Robert Franks"
+   ],
+   "captain": "Moses Wright",
+   "mean": 157.9,
+   "p90": 194.8,
+   "p10": 120.5,
+   "p_target": 0.074,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Justin Robinson",
+      "Giampaolo Ricci",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Marius Grigonis",
+     "out_price": 8.3,
+     "in": "Ognjen Dobric",
+     "in_price": 4.5
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.2,
+     "in": "Olivier Nkamhoua",
+     "in_price": 7.3
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.1,
+   "formation": "3-1-1",
+   "starters": [
+    "Justin Robinson",
+    "Theo Maledon",
+    "Nadir Hifi",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Ognjen Dobric",
+    "Nikolaos Rogkavopoulos",
+    "Olivier Nkamhoua"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.1,
+   "p90": 195.0,
+   "p10": 120.2,
+   "p_target": 0.073,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Justin Robinson",
+      "Ognjen Dobric",
+      5.2
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Marius Grigonis",
+     "out_price": 8.3,
+     "in": "Ognjen Dobric",
+     "in_price": 4.5
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.2,
+     "in": "Robert Franks",
+     "in_price": 7.2
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.2,
+   "formation": "3-1-1",
+   "starters": [
+    "Justin Robinson",
+    "Theo Maledon",
+    "Nadir Hifi",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Ognjen Dobric",
+    "Nikolaos Rogkavopoulos",
+    "Robert Franks"
+   ],
+   "captain": "Moses Wright",
+   "mean": 157.9,
+   "p90": 195.1,
+   "p10": 120.2,
+   "p_target": 0.073,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Justin Robinson",
+      "Ognjen Dobric",
+      5.2
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Marius Grigonis",
+     "out_price": 8.3,
+     "in": "Giampaolo Ricci",
+     "in_price": 4.3
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.2,
+     "in": "Olivier Nkamhoua",
+     "in_price": 7.3
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "3-1-1",
+   "starters": [
+    "Justin Robinson",
+    "Theo Maledon",
+    "Nadir Hifi",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Giampaolo Ricci",
+    "Nikolaos Rogkavopoulos",
+    "Olivier Nkamhoua"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.2,
+   "p90": 195.3,
+   "p10": 120.2,
+   "p_target": 0.072,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Justin Robinson",
+      "Giampaolo Ricci",
+      5.3
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.6,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Chris Jones",
+     "in_price": 13.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    },
+    {
+     "out": "Marius Grigonis",
+     "out_price": 8.3,
+     "in": "Both Gach",
+     "in_price": 9.5
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.1,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Chris Jones",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "captain": "Moses Wright",
+   "mean": 160.7,
+   "p90": 201.2,
+   "p10": 121.0,
+   "p_target": 0.108,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Both Gach",
+      "Chris Jones",
+      16.4
+     ],
+     [
+      "Tyty Washington Jr",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Will Clyburn",
+      "Dejan Davidovac",
+      5.6
+     ],
+     [
+      "Justin Robinson",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.6,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Chris Jones",
+     "in_price": 13.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.3,
+     "in": "Carlik Jones",
+     "in_price": 16.4
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.2,
+   "formation": "3-1-1",
+   "starters": [
+    "Chris Jones",
+    "Carlik Jones",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Dejan Davidovac"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.7,
+   "p90": 199.2,
+   "p10": 118.2,
+   "p_target": 0.095,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Dejan Davidovac",
+      5.6
+     ],
+     [
+      "Justin Robinson",
+      "Kenan Kamenjas",
+      8.5
+     ],
+     [
+      "Carlik Jones",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.6,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Chris Jones",
+     "in_price": 13.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.2,
+     "in": "Mikael Jantunen",
+     "in_price": 6.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "3-1-1",
+   "starters": [
+    "Chris Jones",
+    "Theo Maledon",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Mikael Jantunen"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.4,
+   "p90": 198.6,
+   "p10": 119.3,
+   "p_target": 0.093,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Justin Robinson",
+      "Kenan Kamenjas",
+      8.5
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.6,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Chris Jones",
+     "in_price": 13.7
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.2,
+     "in": "Nathan Sestina",
+     "in_price": 6.5
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.0,
+   "formation": "3-1-1",
+   "starters": [
+    "Chris Jones",
+    "Theo Maledon",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Nathan Sestina"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.4,
+   "p90": 198.7,
+   "p10": 119.5,
+   "p_target": 0.092,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Justin Robinson",
+      "Kenan Kamenjas",
+      8.5
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Nadir Hifi",
+     "out_price": 16.6,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Chris Jones",
+     "in_price": 13.7
+    },
+    {
+     "out": "Dejan Davidovac",
+     "out_price": 5.2,
+     "in": "Derek Willis",
+     "in_price": 6.4
+    },
+    {
+     "out": "Scottie Wilbekin",
+     "out_price": 10.2,
+     "in": "Tyty Washington Jr",
+     "in_price": 10.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.1,
+   "formation": "3-1-1",
+   "starters": [
+    "Chris Jones",
+    "Theo Maledon",
+    "Justin Robinson",
+    "Will Clyburn",
+    "Moses Wright"
+   ],
+   "sixth": "Tyty Washington Jr",
+   "bench": [
+    "Kenan Kamenjas",
+    "Marius Grigonis",
+    "Nikolaos Rogkavopoulos",
+    "Derek Willis"
+   ],
+   "captain": "Moses Wright",
+   "mean": 159.4,
+   "p90": 198.6,
+   "p10": 119.6,
+   "p_target": 0.091,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyty Washington Jr",
+      "Marius Grigonis",
+      10.4
+     ],
+     [
+      "Will Clyburn",
+      "Nikolaos Rogkavopoulos",
+      5.3
+     ],
+     [
+      "Justin Robinson",
+      "Kenan Kamenjas",
+      8.5
+     ]
+    ]
+   }
+  }
+ ]
+}
