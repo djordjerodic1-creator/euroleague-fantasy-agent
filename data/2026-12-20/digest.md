@@ -57,7 +57,7 @@ Cost 113.8 · bank 0.0 · coach RED · captain Moses Wright · clubs {'MIL': 1, 
 - Status: **playing** · site signal buy (value+, price-) · grade A · data fresh today: True
 - Form PIR L3/L5/L10: 10.7/12.2/13.2 · minutes L3 24.4 vs L10 24.4 · PIR/min 0.54 · starts 80%
 - Season: 18 games, 13.4 PIR per game, 22.5 min
-- Domestic last game (auto, ACB): 2026-12-12 @ Rio Breogan: 19.7' 12 pts 6 reb 3 ast, league PIR 17 · https://live.acb.com/partidos/rio-breogan-vs-real-madrid-105475/estadisticas
+- Domestic last game (auto, ACB): 2026-12-20 @ Casademont Zaragoza: 21.9' 8 pts 1 reb 3 ast, league PIR 10 · https://live.acb.com/partidos/casademont-zaragoza-vs-real-madrid-105491/estadisticas
 - Last 5 games: R14 vs ZAL W 108-93: 21 PIR, 20.6 min, 20p 5r 2a (bench) · R15 vs BAR W 89-77: 8 PIR, 26.6 min, 16p 5r 4a (start) · R16 @ PRS L 75-80: -3 PIR, 27.9 min, 6p 6r 3a (start) · R17 vs MUN L 99-100: 10 PIR, 20.2 min, 6p 3r 1a (start) · R18 vs PAM W 107-101: 25 PIR, 25.2 min, 24p 5r 4a (start)
 - Price Δ last 3/5/10 rounds: 0.2/0.6/1.6 · since start 4.0 · projected change after round 0.1 · PIR≥price 5/10
 - Schedule: R19 @VIR 11.1 (diff 3/5) | R20 vsDUB 11.3 (diff 4/5) | R21 vsOLY 11.8 (diff 2/5) | R22 @RED 11.2 (diff 3/5)
@@ -69,7 +69,7 @@ Cost 113.8 · bank 0.0 · coach RED · captain Moses Wright · clubs {'MIL': 1, 
 - Status: **playing** · site signal hold (value+, price-, minutes-) · grade B+ · data fresh today: True
 - Form PIR L3/L5/L10: 27.3/24.6/23 · minutes L3 22.5 vs L10 23 · PIR/min 1.001 · starts 60%
 - Season: 15 games, 22.2 PIR per game, 22.9 min
-- Domestic last game (auto, ACB): 2026-12-12 @ Rio Breogan: 19.2' 6 pts 4 reb 7 ast, league PIR 14 · https://live.acb.com/partidos/rio-breogan-vs-real-madrid-105475/estadisticas
+- Domestic last game (auto, ACB): 2026-12-20 @ Casademont Zaragoza: 21.7' 13 pts 2 reb 6 ast, league PIR 17 (bench) · https://live.acb.com/partidos/casademont-zaragoza-vs-real-madrid-105491/estadisticas
 - Last 5 games: R13 @ OLY L 76-92: 24 PIR, 23.6 min, 17p 3r 7a (start) · R14 vs ZAL W 108-93: 17 PIR, 19.5 min, 15p 2r 2a (start) · R16 @ PRS L 75-80: 20 PIR, 22.5 min, 23p 4r 1a (start) · R17 vs MUN L 99-100: 39 PIR, 22.6 min, 29p 4r 6a (start) · R18 vs PAM W 107-101: 23 PIR, 22.2 min, 17p 3r 4a (bench)
 - Price Δ last 3/5/10 rounds: 1.5/1.5/3.2 · since start 5.5 · projected change after round 0.1 · PIR≥price 9/10
 - Schedule: R19 @VIR 16.9 (diff 3/5) | R20 vsDUB 16.8 (diff 4/5) | R21 vsOLY 16.5 (diff 2/5) | R22 @RED 16.0 (diff 3/5)
