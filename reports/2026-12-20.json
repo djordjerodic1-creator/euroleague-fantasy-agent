@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20 09:40 UTC",
+ "generated": "2026-12-20 13:10 UTC",
  "round": 19,
  "budget": {
   "total": 113.8,
@@ -241,6 +241,10 @@
  "alerts": [
   {
    "level": "high",
+   "text": "News update 14:10 (Budapest): Yabusele has bone edema in the left knee (not serious), will miss Wednesday at Dubai, no return date (eurohoops, basketnews) - not in your squad, helps Dubai's matchups slightly. Butler to Hapoel expected to be finalised Monday 21 Dec; he may join for Tuesday but is not expected to play, so Chris Jones keeps the ball. No new news on Vezenkov (MRI clean, fatigue; Bartzokas hopeful for Tuesday), Wright, Maledon, Feliz, Gach, Clyburn, Huertas, Diop, Dobric or Navarro since 09:40 UTC. No variation changed."
+  },
+  {
+   "level": "high",
    "text": "Daily run 20 Dec (09:40 UTC): this report is rebuilt on your real team from the 19 Dec afternoon update (coach Navarro (CZV), bank 0, value 113.8). Yesterday's variations still assumed coach Jasikevicius (FBB) and a 0.5 bank, so they no longer fit. Use these."
   },
   {
@@ -308,10 +312,10 @@
    "source": "https://www.eurohoops.net/en/euroleague/2051737/zacharie-perrin-injury-update-baskonia-euroleague/"
   },
   {
-   "kind": "report",
+   "kind": "confirmed",
    "team": "Panathinaikos",
-   "text": "Yabusele (knee discomfort) is still waiting on test results, and Hayes-Davis (back) has no return date.",
-   "impact": "Rogkavopoulos has an upside case at Dubai. Hayes-Davis is a sell for Team 2.",
+   "text": "Yabusele has bone edema in the left knee, less serious than feared. He will miss Wednesday at Dubai and is reassessed daily, no return date (eurohoops, basketnews 20 Dec).",
+   "impact": "Out for R19 at least; more frontcourt minutes for Lessort and Rogkavopoulos.",
    "source": "https://www.eurohoops.net/en/euroleague/2051502/panathinaikos-without-hayes-davis-against-bayern-francisco-questionable/"
   }
  ],
