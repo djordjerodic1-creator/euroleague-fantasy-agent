@@ -118,7 +118,7 @@ Cost 118.2 · bank 1.5 · coach RED · captain Theo Maledon · clubs {'PRS': 1, 
 - Status: **playing** · site signal hold (value+, schedule-, minutes-) · grade B+ · data fresh today: True
 - Form PIR L3/L5/L10: 10/9.4/13 · minutes L3 15.6 vs L10 20.1 · PIR/min 0.646 · starts 60%
 - Season: 7 games, 13.0 PIR per game, 20.1 min
-- Domestic last game (auto, ACB): 2026-12-13 @ Leyma Coruna: 9.7' 5 pts 2 reb 0 ast, league PIR 2 · https://live.acb.com/partidos/leyma-coruna-vs-kosner-baskonia-105480/estadisticas
+- Domestic last game (auto, ACB): 2026-12-20 vs Morabanc Andorra: 19.2' 13 pts 9 reb 0 ast, league PIR 22 · https://live.acb.com/partidos/kosner-baskonia-vs-morabanc-andorra-105490/estadisticas
 - Last 5 games: R14 vs IST W 86-81: 5 PIR, 15.3 min, 8p 2r 0a (start) · R15 vs TEL W 89-64: 12 PIR, 17.8 min, 3p 5r 4a (bench) · R16 @ ZAL W 107-93: 11 PIR, 13.0 min, 8p 4r 3a (start) · R17 vs BAR W 78-72: 17 PIR, 27.2 min, 6p 11r 1a (bench) · R18 vs PRS W 100-83: 2 PIR, 6.5 min, 2p 2r 1a (start)
 - Price Δ last 3/5/10 rounds: 0.5/0.8/None · since start 1.1 · projected change after round -0.1 · PIR≥price 5/7
 - Schedule: R19 @RED 8.3 (diff 4/5) | R20 vsPAM 8.7 (diff 4/5) | R21 vsVIR 9.4 (diff 5/5) | R22 @OLY 7.8 (diff 3/5)
