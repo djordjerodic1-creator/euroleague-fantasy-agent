@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21 13:10 UTC",
+ "generated": "2026-12-21 17:15 UTC",
  "round": 19,
  "budget": {
   "total": 113.8,
@@ -241,7 +241,7 @@
  "alerts": [
   {
    "level": "",
-   "text": "News update 14:10 (Budapest): Nothing new since the 10:40 run. The official Round 19 injury report is still not out. Searches found no new injury, rest or lineup news for the squad, the Variation A/B/C buys, the captains or the coach picks. Butler's move to Hapoel is still unconfirmed, and Papanikolaou, Ward, Hayes-Davis and Yabusele have no update. Variations unchanged."
+   "text": "News update 18:15 (Budapest): Jared Butler's exit is now official: Zvezda confirmed he has left and Hapoel signed him through 2029 (€1M buyout). He was not playing for Zvezda anyway, so Chris Jones and Dobric keep their roles and A/B/C stay as they are. Papanikolaou is listed out for R19 (COVID-19); Ward is 'expected' and travelling to Munich. Hapoel (Scariolo) get Butler for later rounds, not R19. Hayes-Davis is not in this squad. The official R19 injury report is still not out; no new news on Vezenkov, Wright or the rest of the squad. Variations unchanged."
   },
   {
    "level": "high",
@@ -266,11 +266,11 @@
  ],
  "rumours": [
   {
-   "kind": "report",
+   "kind": "confirmed",
    "team": "Crvena Zvezda / Hapoel Tel Aviv",
-   "text": "Hapoel's owner expected to finish the Butler deal on Monday. Butler has a hamstring strain and was left out of Zvezda's twelve again on Saturday. He is not expected to play in Round 19 for either club.",
-   "impact": "Chris Jones keeps the ball at home to Baskonia, and Dobric (20 PIR on Saturday) and Davidovac get wing minutes. Supports A's Jones buy and Navarro (CZV).",
-   "source": "https://sportando.basketball/en/hapoel-moves-closer-to-jared-butler-deal-yannay-targets-monday-completion/"
+   "text": "Jared Butler has officially left Zvezda and signed with Hapoel through 2029 after a reported €1M buyout. Hamstring strain kept him out of Zvezda's last games.",
+   "impact": "No change for R19: Chris Jones keeps the ball at Zvezda, Dobric and Davidovac keep the wing minutes. Butler is unlikely to play for Hapoel in R19.",
+   "source": "https://basketnews.com/news-261662-jared-butler-officially-leaves-crvena-zvezda-set-to-join-euroleague-rival.html"
   },
   {
    "kind": "report",
@@ -327,6 +327,13 @@
    "text": "T.J. Warren has left Paris after half a season.",
    "impact": "He was already out. A little more usage for Hifi and Carlik Jones, and Paris's front line stays thin for Wright on Wednesday.",
    "source": "https://www.eurohoops.net/en/euroleague/2052435/t-j-warren-leaves-paris-euroleague/"
+  },
+  {
+   "kind": "report",
+   "team": "Barcelona",
+   "text": "Spanish media say coach Sekulic faces dismissal after a seventh straight EuroLeague loss; not confirmed.",
+   "impact": "Barcelona assets are a new-coach coin flip; no change to the plan.",
+   "source": "https://www.newsminimalist.com/articles/barcelona-coach-sekulic-faces-dismissal-after-seventh-straight-euroleague-loss-d0cbc566"
   }
  ],
  "players": [
