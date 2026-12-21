@@ -1,5 +1,5 @@
 # Evidence digest — 2026-12-21
-Target round: **R19** · decision horizon: R19, R20, R21, R22 · rounds in progress today: none · projections file is for R19
+Target round: **R19** (R19 trades already made can still be changed until the deadline: planning from your pre-R19 squad) · decision horizon: R19, R20, R21, R22 · rounds in progress today: none · projections file is for R19
 
 ## Calendar
 - R18: 2026-12-17 → 2026-12-18 · DOUBLE WEEK · 4 trades
@@ -9,61 +9,46 @@ Target round: **R19** · decision horizon: R19, R20, R21, R22 · rounds in progr
 - R22: 2027-01-12 → 2027-01-13 · DOUBLE WEEK · 4 trades
 
 ## My team
-Cost 113.8 · bank 0.0 · coach RED · captain Moses Wright · clubs {'MIL': 1, 'BAS': 1, 'ULK': 1, 'MAD': 2, 'PRS': 1, 'ZAL': 1, 'BES': 1, 'PAN': 1, 'RED': 1}
+Cost 113.8 · bank 0.0 · coach RED · captain Theo Maledon · clubs {'OLY': 1, 'ULK': 1, 'BAR': 1, 'MAD': 3, 'MIL': 1, 'DUB': 1, 'RED': 2}
 
-### Moses Wright — Olimpia Milano · Center · 17.3 cr · owned None%
-- Status: **playing** · site signal buy (value+, dip-, price-) · grade A+ · data fresh today: True
-- Form PIR L3/L5/L10: 29.7/29.8/22 · minutes L3 30.6 vs L10 26.3 · PIR/min 0.837 · starts 100%
-- Season: 18 games, 19.2 PIR per game, 24.7 min
+### Nikola Milutinov — Olympiacos · Center · 12.5 cr · owned None%
+- Status: **playing** · site signal hold (value+, dip-, minutes+) · grade B+ · data fresh today: True
+- Form PIR L3/L5/L10: 13.7/10.2/9.7 · minutes L3 17.5 vs L10 15.4 · PIR/min 0.631 · starts 40%
+- Season: 12 games, 9.6 PIR per game, 14.8 min
+- Domestic last game (auto, GBL): 2026-12-20 : 23.9' 12 pts 13 reb 0 ast, league PIR 21 · https://www.esake.gr/el/action/EsakegameView?idgame=910DB48C&mode=3
+- Last 5 games: R14 vs HTA W 104-79: 2 PIR, 8.4 min, 2p 2r 0a (bench) · R15 vs ASV W 97-81: 8 PIR, 13.6 min, 4p 3r 0a (bench) · R16 @ PAN L 76-83: 3 PIR, 6.6 min, 0p 1r 1a (bench) · R17 @ PRS W 71-64: 22 PIR, 30.4 min, 7p 12r 5a (start) · R18 vs PAR W 80-71: 16 PIR, 15.5 min, 3p 8r 2a (start)
+- Price Δ last 3/5/10 rounds: 0.2/-0.5/-2.1 · since start -2.8 · projected change after round 0.0 · PIR≥price 4/10
+- Schedule: R19 @MUN 12.1 (diff 3/5) | R20 @ASV 12.3 (diff 3/5) | R21 @MAD 10.5 (diff 4/5) | R22 vsBAS 12.4 (diff 2/5)
+- Window score (site proj, weighted): 30.11 · P10–P90 this round 4.0–23.2 · win prob 0.681
+- Domestic league: GBL (Greece)
+  - news [projection_change] 2026-12-15:  
+
+### Shavon Shields — Fenerbahce · Forward · 13.7 cr · owned None%
+- Status: **playing** · site signal hold (value+, dip-, minutes+) · grade B+ · data fresh today: True
+- Form PIR L3/L5/L10: 18/20.2/13.9 · minutes L3 27.7 vs L10 25.6 · PIR/min 0.543 · starts 100%
+- Season: 18 games, 14.4 PIR per game, 24.9 min
 - Domestic last game: not auto-covered (research it)
-- Last 5 games: R14 @ ASV W 95-91: 35 PIR, 30.7 min, 29p 8r 2a (start) · R15 @ HTA W 83-74: 25 PIR, 24.7 min, 19p 7r 0a (start) · R16 vs MUN W 81-66: 35 PIR, 27.7 min, 20p 6r 1a (start) · R17 @ BES W 84-77: 33 PIR, 31.4 min, 22p 7r 2a (start) · R18 @ IST W 77-72: 21 PIR, 32.7 min, 14p 8r 2a (start)
-- Price Δ last 3/5/10 rounds: 1.8/3.1/3.2 · since start 3.3 · projected change after round 0.3 · PIR≥price 6/10
-- Schedule: R19 vsPRS 22.1 (diff 1/5) | R20 @VIR 19.0 (diff 5/5) | R21 vsHTA 21.0 (diff 2/5) | R22 @BAR 18.8 (diff 5/5)
-- Window score (site proj, weighted): 52.14 · P10–P90 this round 11.7–33.0 · win prob 0.574
-- When Devin Booker, Marko Guduric out (2 games): minutes +3.7, PIR +2.9 (avg min then 32)
-- Domestic league: LBA (Italy)
-  - news [projection_change] 2026-12-16:  
-
-### Kenan Kamenjas — Baskonia · Center · 7.0 cr · owned None%
-- Status: **playing** · site signal hold (value+, schedule-, minutes-) · grade B+ · data fresh today: True
-- Form PIR L3/L5/L10: 10/9.4/13 · minutes L3 15.6 vs L10 20.1 · PIR/min 0.646 · starts 60%
-- Season: 7 games, 13.0 PIR per game, 20.1 min
-- Domestic last game (auto, ACB): 2026-12-20 vs Morabanc Andorra: 19.2' 13 pts 9 reb 0 ast, league PIR 22 · https://live.acb.com/partidos/kosner-baskonia-vs-morabanc-andorra-105490/estadisticas
-- Last 5 games: R14 vs IST W 86-81: 5 PIR, 15.3 min, 8p 2r 0a (start) · R15 vs TEL W 89-64: 12 PIR, 17.8 min, 3p 5r 4a (bench) · R16 @ ZAL W 107-93: 11 PIR, 13.0 min, 8p 4r 3a (start) · R17 vs BAR W 78-72: 17 PIR, 27.2 min, 6p 11r 1a (bench) · R18 vs PRS W 100-83: 2 PIR, 6.5 min, 2p 2r 1a (start)
-- Price Δ last 3/5/10 rounds: 0.5/0.8/None · since start 1.1 · projected change after round -0.1 · PIR≥price 5/7
-- Schedule: R19 @RED 8.3 (diff 4/5) | R20 vsPAM 8.7 (diff 4/5) | R21 vsVIR 9.4 (diff 5/5) | R22 @OLY 7.8 (diff 3/5)
-- Window score (site proj, weighted): 21.67 · P10–P90 this round -4.8–27.0 · win prob 0.241
-- When Zacharie Perrin out (1 games): minutes -1.7, PIR -0.9 (avg min then 6.5)
-- Domestic league: Liga ACB (Spain)
-  - news [projection_change] 2026-12-19:  
-  - news [projection_change] 2026-12-16:  
-  - news [minutes_drop] 2026-12-15:  {"m3": 15.4, "m10": 21.4}
-  - news [minutes_drop] 2026-12-10:  {"m3": 15.4, "m10": 21.4}
-
-### Will Clyburn — Fenerbahce · Forward · 12.0 cr · owned None%
-- Status: **playing** · site signal buy (value+, minutes+, dip-) · grade A · data fresh today: True
-- Form PIR L3/L5/L10: 15.7/17/13.4 · minutes L3 29.5 vs L10 24.1 · PIR/min 0.556 · starts 100%
-- Season: 18 games, 11.6 PIR per game, 22.8 min
-- Domestic last game: not auto-covered (research it)
-- Last 5 games: R14 @ BAR W 83-77: 7 PIR, 15.9 min, 7p 4r 0a (start) · R15 vs RED W 95-85: 31 PIR, 27.8 min, 24p 5r 3a (start) · R16 vs IST W 86-79: 19 PIR, 27.9 min, 14p 7r 1a (start) · R17 vs HTA W 75-65: 14 PIR, 32.2 min, 12p 12r 0a (start) · R18 vs TEL W 98-85: 14 PIR, 28.3 min, 13p 3r 5a (start)
-- Price Δ last 3/5/10 rounds: 0.5/1.2/0.6 · since start -0.4 · projected change after round 0.1 · PIR≥price 5/10
-- Schedule: R19 @BES 14.0 (diff 3/5) | R20 vsPAN 14.0 (diff 2/5) | R21 @IST 12.2 (diff 5/5) | R22 @DUB 12.4 (diff 5/5)
-- Window score (site proj, weighted): 34.03 · P10–P90 this round 5.3–24.4 · win prob 0.579
-- When Nicolo Melli, Braxton Key, Wade Baldwin IV out (1 games): minutes +1.2, PIR +0.7 (avg min then 28.3)
+- Last 5 games: R14 @ BAR W 83-77: 28 PIR, 34.3 min, 26p 6r 1a (start) · R15 vs RED W 95-85: 19 PIR, 31.3 min, 10p 5r 2a (start) · R16 vs IST W 86-79: 16 PIR, 24.8 min, 14p 2r 1a (start) · R17 vs HTA W 75-65: 13 PIR, 27.6 min, 14p 3r 1a (start) · R18 vs TEL W 98-85: 25 PIR, 30.6 min, 22p 4r 0a (start)
+- Price Δ last 3/5/10 rounds: 0.6/1.6/0.3 · since start 1.3 · projected change after round 0.1 · PIR≥price 4/10
+- Schedule: R19 @BES 14.1 (diff 3/5) | R20 vsPAN 13.3 (diff 2/5) | R21 @IST 12.8 (diff 5/5) | R22 @DUB 12.8 (diff 5/5)
+- Window score (site proj, weighted): 34.07 · P10–P90 this round 4.3–24.5 · win prob 0.579
+- When Nicolo Melli, Braxton Key, Wade Baldwin IV out (1 games): minutes +2, PIR +1 (avg min then 30.6)
 - Domestic league: BSL (Turkey)
-  - news [minutes_up] 2026-12-17:  {"m3": 29.3, "m10": 23.6}
+  - news [minutes_up] 2026-12-15:  {"m3": 30.2, "m10": 25.2}
+  - news [minutes_up] 2026-12-10:  {"m3": 30.2, "m10": 25.2}
 
-### Andres Feliz — Real Madrid · Guard · 10.2 cr · owned None%
-- Status: **playing** · site signal buy (value+, price-) · grade A · data fresh today: True
-- Form PIR L3/L5/L10: 10.7/12.2/13.2 · minutes L3 24.4 vs L10 24.4 · PIR/min 0.54 · starts 80%
-- Season: 18 games, 13.4 PIR per game, 22.5 min
-- Domestic last game (auto, ACB): 2026-12-20 @ Casademont Zaragoza: 21.9' 8 pts 1 reb 3 ast, league PIR 10 · https://live.acb.com/partidos/casademont-zaragoza-vs-real-madrid-105491/estadisticas
-- Last 5 games: R14 vs ZAL W 108-93: 21 PIR, 20.6 min, 20p 5r 2a (bench) · R15 vs BAR W 89-77: 8 PIR, 26.6 min, 16p 5r 4a (start) · R16 @ PRS L 75-80: -3 PIR, 27.9 min, 6p 6r 3a (start) · R17 vs MUN L 99-100: 10 PIR, 20.2 min, 6p 3r 1a (start) · R18 vs PAM W 107-101: 25 PIR, 25.2 min, 24p 5r 4a (start)
-- Price Δ last 3/5/10 rounds: 0.2/0.6/1.6 · since start 4.0 · projected change after round 0.1 · PIR≥price 5/10
-- Schedule: R19 @VIR 11.1 (diff 3/5) | R20 vsDUB 11.3 (diff 4/5) | R21 vsOLY 11.8 (diff 2/5) | R22 @RED 11.2 (diff 3/5)
-- Window score (site proj, weighted): 28.63 · P10–P90 this round 2.1–22.1 · win prob 0.584
-- When Gabriel Deck, Olivier Sarr, Timothe Luwawu-Cabarrot out (1 games): minutes +1.3, PIR +0.7 (avg min then 25.2)
+### Olivier Nkamhoua — Barcelona · Forward · 7.3 cr · owned None%
+- Status: **playing** · site signal hold (value+, dip-, schedule-) · grade A+ · data fresh today: True
+- Form PIR L3/L5/L10: 12/10.4/8.8 · minutes L3 18.1 vs L10 17.4 · PIR/min 0.505 · starts 20%
+- Season: 18 games, 7.0 PIR per game, 15.2 min
+- Domestic last game (auto, ACB): 2026-12-20 @ Surne Bilbao: 14.5' 4 pts 4 reb 0 ast, league PIR 4 (bench) · https://live.acb.com/partidos/surne-bilbao-vs-barca-105489/estadisticas
+- Last 5 games: R14 vs ULK L 77-83: 3 PIR, 23.9 min, 3p 4r 0a (start) · R15 @ MAD L 77-89: 13 PIR, 24.4 min, 9p 5r 0a (bench) · R16 @ PAR L 76-83: 13 PIR, 15.3 min, 13p 4r 0a (bench) · R17 @ BAS L 72-78: 11 PIR, 23.2 min, 6p 8r 1a (bench) · R18 vs VIR L 97-106: 12 PIR, 15.8 min, 9p 5r 1a (bench)
+- Price Δ last 3/5/10 rounds: 0.5/0.5/0.5 · since start -0.5 · projected change after round 0.1 · PIR≥price 7/10
+- Schedule: R19 @ASV 8.6 (diff 3/5) | R20 @IST 7.8 (diff 5/5) | R21 vsBES 9.4 (diff 3/5) | R22 vsMIL 8.6 (diff 4/5)
+- Window score (site proj, weighted): 21.62 · P10–P90 this round 0.4–17.6 · win prob 0.572
+- When Justin Minaya, Josh Nebo out (2 games): minutes +1.5, PIR +0.7 (avg min then 19.5)
 - Domestic league: Liga ACB (Spain)
+  - news [minutes_up] 2026-12-10:  {"m3": 20.3, "m10": 15.2}
 
 ### Theo Maledon — Real Madrid · Guard · 15.3 cr · owned None%
 - Status: **playing** · site signal hold (value+, price-, minutes-) · grade B+ · data fresh today: True
@@ -80,77 +65,95 @@ Cost 113.8 · bank 0.0 · coach RED · captain Moses Wright · clubs {'MIL': 1, 
   - news [return] 2026-12-10:  
   - news [doubtful] 2026-12-09:  
 
-### Nadir Hifi — Paris Basketball · Guard · 16.6 cr · owned None%
-- Status: **playing** · site signal hold (value+, schedule-, price+) · grade B+ · data fresh today: True
-- Form PIR L3/L5/L10: 16.3/17/21 · minutes L3 25 vs L10 25.8 · PIR/min 0.815 · starts 100%
-- Season: 15 games, 19.0 PIR per game, 25.4 min
-- Domestic last game: not auto-covered (research it)
-- Last 5 games: R14 @ BES W 88-76: 16 PIR, 26.0 min, 15p 3r 4a (start) · R15 @ MUN W 87-77: 20 PIR, 26.4 min, 19p 1r 11a (start) · R16 vs MAD W 80-75: 19 PIR, 25.6 min, 25p 0r 0a (start) · R17 vs OLY L 64-71: 17 PIR, 25.6 min, 13p 2r 4a (start) · R18 @ BAS L 83-100: 13 PIR, 23.7 min, 16p 1r 5a (start)
-- Price Δ last 3/5/10 rounds: -0.2/0.0/2.2 · since start 1.8 · projected change after round 0.1 · PIR≥price 7/10
-- Schedule: R19 @MIL 17.4 (diff 4/5) | R20 vsRED 17.9 (diff 3/5) | R21 @ZAL 17.5 (diff 5/5) | R22 @HTA 17.2 (diff 5/5)
-- Window score (site proj, weighted): 44.4 · P10–P90 this round 8.1–28.1 · win prob 0.426
-- When Tyson Etienne out (5 games): minutes +1.3, PIR +0.9 (avg min then 25.5)
-- Domestic league: LNB Élite (France)
+### Andres Feliz — Real Madrid · Guard · 10.2 cr · owned None%
+- Status: **playing** · site signal buy (value+, price-) · grade A · data fresh today: True
+- Form PIR L3/L5/L10: 10.7/12.2/13.2 · minutes L3 24.4 vs L10 24.4 · PIR/min 0.54 · starts 80%
+- Season: 18 games, 13.4 PIR per game, 22.5 min
+- Domestic last game (auto, ACB): 2026-12-20 @ Casademont Zaragoza: 21.9' 8 pts 1 reb 3 ast, league PIR 10 · https://live.acb.com/partidos/casademont-zaragoza-vs-real-madrid-105491/estadisticas
+- Last 5 games: R14 vs ZAL W 108-93: 21 PIR, 20.6 min, 20p 5r 2a (bench) · R15 vs BAR W 89-77: 8 PIR, 26.6 min, 16p 5r 4a (start) · R16 @ PRS L 75-80: -3 PIR, 27.9 min, 6p 6r 3a (start) · R17 vs MUN L 99-100: 10 PIR, 20.2 min, 6p 3r 1a (start) · R18 vs PAM W 107-101: 25 PIR, 25.2 min, 24p 5r 4a (start)
+- Price Δ last 3/5/10 rounds: 0.2/0.6/1.6 · since start 4.0 · projected change after round 0.1 · PIR≥price 5/10
+- Schedule: R19 @VIR 11.1 (diff 3/5) | R20 vsDUB 11.3 (diff 4/5) | R21 vsOLY 11.8 (diff 2/5) | R22 @RED 11.2 (diff 3/5)
+- Window score (site proj, weighted): 28.63 · P10–P90 this round 2.1–22.1 · win prob 0.584
+- When Gabriel Deck, Olivier Sarr, Timothe Luwawu-Cabarrot out (1 games): minutes +1.3, PIR +0.7 (avg min then 25.2)
+- Domestic league: Liga ACB (Spain)
 
-### Marius Grigonis — Zalgiris · Forward · 8.3 cr · owned None%
-- Status: **playing** · site signal buy (value+, schedule+, dip-) · grade A+ · data fresh today: True
-- Form PIR L3/L5/L10: 11.7/13/11 · minutes L3 18.4 vs L10 19.8 · PIR/min 0.555 · starts 40%
-- Season: 18 games, 10.1 PIR per game, 18.7 min
-- Domestic last game: not auto-covered (research it)
-- Last 5 games: R14 @ MAD L 93-108: 26 PIR, 24.6 min, 24p 1r 2a (bench) · R15 vs DUB L 90-109: 4 PIR, 19.2 min, 5p 1r 3a (bench) · R16 vs BAS L 93-107: 5 PIR, 13.9 min, 9p 2r 0a (bench) · R17 @ TEL W 93-77: 20 PIR, 21.3 min, 14p 2r 4a (start) · R18 @ HTA W 110-109: 10 PIR, 20.1 min, 11p 2r 2a (start)
-- Price Δ last 3/5/10 rounds: 0.5/1.0/1.3 · since start 2.0 · projected change after round 0.1 · PIR≥price 5/10
-- Schedule: R19 vsPAM 9.9 (diff 1/5) | R20 @PAR 8.3 (diff 4/5) | R21 vsPRS 9.7 (diff 1/5) | R22 @ASV 9.7 (diff 4/5)
-- Window score (site proj, weighted): 23.79 · P10–P90 this round 1.6–19.4 · win prob 0.52
-- When Arnas Butkevicius out (2 games): minutes +1.4, PIR +0.8 (avg min then 20.7)
-- Domestic league: LKL (Lithuania)
+### Mikael Jantunen — Real Madrid · Forward · 6.2 cr · owned None%
+- Status: **playing** · site signal hold (value+, dip-, price-) · grade A · data fresh today: True
+- Form PIR L3/L5/L10: 8.3/8.8/8 · minutes L3 18.1 vs L10 18.4 · PIR/min 0.434 · starts 0%
+- Season: 11 games, 8.2 PIR per game, 18.6 min
+- Domestic last game (auto, ACB): 2026-12-20 @ Casademont Zaragoza: 17.6' 12 pts 2 reb 1 ast, league PIR 11 (bench) · https://live.acb.com/partidos/casademont-zaragoza-vs-real-madrid-105491/estadisticas
+- Last 5 games: R7 @ TEL W 113-99: 5 PIR, 18.2 min, 6p 3r 3a (start) · R8 @ BAS W 104-86: 14 PIR, 16.6 min, 13p 2r 1a (start) · R9 vs ULK W 95-76: 2 PIR, 7.9 min, 0p 3r 0a (start) · R17 vs MUN L 99-100: 5 PIR, 23.9 min, 9p 2r 0a (bench) · R18 vs PAM W 107-101: 18 PIR, 22.4 min, 14p 3r 0a (bench)
+- Price Δ last 3/5/10 rounds: 0.5/0.3/-0.3 · since start 0.2 · projected change after round 0.1 · PIR≥price 5/10
+- Schedule: R19 @VIR 6.8 (diff 2/5) | R20 vsDUB 7.0 (diff 5/5) | R21 vsOLY 5.8 (diff 3/5) | R22 @RED 6.5 (diff 1/5)
+- Window score (site proj, weighted): 16.77 · P10–P90 this round 1.1–15.4 · win prob 0.584
+- When Gabriel Deck, Olivier Sarr, Timothe Luwawu-Cabarrot out (1 games): minutes +1.6, PIR +0.6 (avg min then 22.4)
+- Domestic league: Liga ACB (Spain)
+  - news [return] 2026-12-15:  
+  - news [doubtful] 2026-12-15:  
 
-### Scottie Wilbekin — Besiktas · Guard · 10.2 cr · owned None%
-- Status: **playing** · site signal buy (value+, schedule+, price-) · grade A · data fresh today: True
-- Form PIR L3/L5/L10: 16.7/13.6/13 · minutes L3 25.5 vs L10 24.2 · PIR/min 0.538 · starts 60%
-- Season: 18 games, 12.7 PIR per game, 23.8 min
+### Moses Wright — Olimpia Milano · Center · 17.3 cr · owned None%
+- Status: **playing** · site signal buy (value+, dip-, price-) · grade A+ · data fresh today: True
+- Form PIR L3/L5/L10: 29.7/29.8/22 · minutes L3 30.6 vs L10 26.3 · PIR/min 0.837 · starts 100%
+- Season: 18 games, 19.2 PIR per game, 24.7 min
 - Domestic last game: not auto-covered (research it)
-- Last 5 games: R14 vs PRS L 76-88: 9 PIR, 18.3 min, 12p 1r 2a (start) · R15 vs PAN L 72-84: 9 PIR, 24.5 min, 13p 1r 3a (bench) · R16 @ DUB L 82-103: 15 PIR, 24.7 min, 10p 3r 4a (start) · R17 vs MIL L 77-84: 22 PIR, 31.0 min, 20p 4r 5a (start) · R18 @ RED L 73-113: 13 PIR, 20.9 min, 14p 0r 4a (bench)
-- Price Δ last 3/5/10 rounds: 0.8/0.6/1.3 · since start 2.7 · projected change after round 0.1 · PIR≥price 7/10
-- Schedule: R19 vsULK 11.5 (diff 3/5) | R20 @MUN 13.0 (diff 2/5) | R21 @BAR 11.7 (diff 2/5) | R22 vsPAR 11.8 (diff 4/5)
-- Window score (site proj, weighted): 30.38 · P10–P90 this round 1.9–23.0 · win prob 0.421
-- When Berk Ugurlu, Metecan Birsen, Wenyen Gabriel, Lonnie Walker IV, Devon Dotson, Ante Zizic out (1 games): minutes -0.9, PIR -0.5 (avg min then 20.9)
-- Domestic league: BSL (Turkey)
+- Last 5 games: R14 @ ASV W 95-91: 35 PIR, 30.7 min, 29p 8r 2a (start) · R15 @ HTA W 83-74: 25 PIR, 24.7 min, 19p 7r 0a (start) · R16 vs MUN W 81-66: 35 PIR, 27.7 min, 20p 6r 1a (start) · R17 @ BES W 84-77: 33 PIR, 31.4 min, 22p 7r 2a (start) · R18 @ IST W 77-72: 21 PIR, 32.7 min, 14p 8r 2a (start)
+- Price Δ last 3/5/10 rounds: 1.8/3.1/3.2 · since start 3.3 · projected change after round 0.3 · PIR≥price 6/10
+- Schedule: R19 vsPRS 22.1 (diff 1/5) | R20 @VIR 19.0 (diff 5/5) | R21 vsHTA 21.0 (diff 2/5) | R22 @BAR 18.8 (diff 5/5)
+- Window score (site proj, weighted): 52.14 · P10–P90 this round 11.7–33.0 · win prob 0.574
+- When Devin Booker, Marko Guduric out (2 games): minutes +3.7, PIR +2.9 (avg min then 32)
+- Domestic league: LBA (Italy)
+  - news [projection_change] 2026-12-16:  
 
-### Nikolaos Rogkavopoulos — Panathinaikos · Forward · 4.6 cr · owned None%
-- Status: **playing** · site signal buy (value+, schedule-, minutes-) · grade A · data fresh today: True
-- Form PIR L3/L5/L10: 3.7/6/6.7 · minutes L3 10.8 vs L10 11.3 · PIR/min 0.589 · starts 0%
-- Season: 9 games, 6.7 PIR per game, 11.3 min
-- Domestic last game: not auto-covered (research it)
-- Last 5 games: R14 @ PAM W 86-83: 15 PIR, 17.2 min, 10p 3r 2a (bench) · R15 @ BES W 84-72: 4 PIR, 7.8 min, 3p 2r 0a (bench) · R16 vs OLY W 83-76: 2 PIR, 6.8 min, 3p 0r 0a (bench) · R17 vs RED L 91-103: 3 PIR, 11.6 min, 7p 1r 0a (bench) · R18 @ MUN W 85-70: 6 PIR, 14.0 min, 7p 2r 0a (bench)
-- Price Δ last 3/5/10 rounds: -0.1/0.4/-0.2 · since start 0.1 · projected change after round 0.1 · PIR≥price 4/9
-- Schedule: R19 @DUB 5.4 (diff 5/5) | R20 @ULK 5.0 (diff 2/5) | R21 @TEL 5.6 (diff 3/5) | R22 vsPAM 5.5 (diff 1/5)
-- Window score (site proj, weighted): 13.53 · P10–P90 this round -0.8–14.5 · win prob 0.476
-- When Guerschon Yabusele, Nigel Hayes-Davis out (None games): minutes +2.8, PIR +1.2 (avg min then None)
-- Domestic league: GBL (Greece)
-
-### Dejan Davidovac — Crvena Zvezda · Forward · 5.2 cr · owned None%
-- Status: **playing** · site signal hold (value+, price-, minutes+) · grade B · data fresh today: True
-- Form PIR L3/L5/L10: 8.7/5.4/6.9 · minutes L3 12.6 vs L10 11.5 · PIR/min 0.602 · starts 0%
-- Season: 15 games, 6.3 PIR per game, 12.0 min
+### Marcelinho Huertas — Dubai Basketball · Guard · 6.0 cr · owned None%
+- Status: **playing** · site signal buy (value+, dip-, minutes+) · grade A+ · data fresh today: True
+- Form PIR L3/L5/L10: 10.3/9.6/7.7 · minutes L3 14.3 vs L10 12.1 · PIR/min 0.636 · starts 60%
+- Season: 7 games, 7.7 PIR per game, 12.1 min
 - Domestic last game: ABA League, see the domestic alerts section
-- Last 5 games: R14 vs VIR L 84-108: 2 PIR, 8.2 min, 3p 1r 0a (bench) · R15 @ ULK L 85-95: -1 PIR, 2.0 min, 0p 0r 0a (bench) · R16 @ PAM W 117-104: 5 PIR, 7.0 min, 4p 2r 1a (bench) · R17 @ PAN W 103-91: 9 PIR, 14.7 min, 3p 5r 4a (bench) · R18 vs BES W 113-73: 12 PIR, 16.2 min, 12p 3r 0a (bench)
-- Price Δ last 3/5/10 rounds: 0.5/0.1/0.8 · since start 0.8 · projected change after round 0.0 · PIR≥price 5/10
-- Schedule: R19 vsBAS 5.1 (diff 5/5) | R20 @PRS 5.2 (diff 1/5) | R21 vsASV 5.5 (diff 3/5) | R22 vsMAD 5.1 (diff 2/5)
-- Window score (site proj, weighted): 13.18 · P10–P90 this round -1.0–14.5 · win prob 0.759
-- When Nikola Djurisic out (7 games): minutes -0.9, PIR -0.4 (avg min then 11.5)
+- Last 5 games: R14 vs PAR L 71-84: 6 PIR, 14.3 min, 2p 2r 5a (bench) · R15 @ ZAL W 109-90: 11 PIR, 19.7 min, 7p 4r 6a (start) · R16 vs BES W 103-82: -1 PIR, 4.7 min, 0p 0r 0a (start) · R17 @ PAM L 77-94: 18 PIR, 16.3 min, 9p 3r 8a (bench) · R18 @ ASV W 101-85: 14 PIR, 21.9 min, 4p 1r 12a (start)
+- Price Δ last 3/5/10 rounds: None/None/None · since start 0.7 · projected change after round 0.1 · PIR≥price 4/7
+- Schedule: R19 vsPAN 7.6 (diff 4/5) | R20 @MAD 7.4 (diff 2/5) | R21 vsMUN 8.5 (diff 2/5) | R22 vsULK 7.7 (diff 3/5)
+- Window score (site proj, weighted): 19.59 · P10–P90 this round -0.4–16.5 · win prob 0.524
+- Domestic league: ABA League
+  - news [projection_change] 2026-12-15:  
+
+### Chris Jones — Crvena Zvezda · Guard · 13.7 cr · owned None%
+- Status: **playing** · site signal hold (value+, dip-, price-) · grade B+ · data fresh today: True
+- Form PIR L3/L5/L10: 28.7/19.2/15.5 · minutes L3 25.1 vs L10 20.9 · PIR/min 0.742 · starts 80%
+- Season: 17 games, 14.9 PIR per game, 20.6 min
+- Domestic last game: ABA League, see the domestic alerts section
+- Last 5 games: R13 @ BAR W 103-100: 1 PIR, 17.0 min, 0p 2r 3a (start) · R14 vs VIR L 84-108: 9 PIR, 18.5 min, 6p 1r 6a (start) · R16 @ PAM W 117-104: 24 PIR, 24.9 min, 16p 1r 8a (start) · R17 @ PAN W 103-91: 28 PIR, 25.4 min, 25p 0r 3a (start) · R18 vs BES W 113-73: 34 PIR, 25.0 min, 19p 4r 12a (start)
+- Price Δ last 3/5/10 rounds: 2.2/1.9/0.9 · since start 1.6 · projected change after round 0.1 · PIR≥price 4/10
+- Schedule: R19 vsBAS 14.5 (diff 4/5) | R20 @PRS 13.0 (diff 1/5) | R21 vsASV 14.7 (diff 4/5) | R22 vsMAD 13.6 (diff 2/5)
+- Window score (site proj, weighted): 35.47 · P10–P90 this round 5.0–26.3 · win prob 0.759
+- Domestic league: ABA League
+  - news [return] 2026-12-16:  
+  - news [doubtful] 2026-12-15:  
+  - news [projection_change] 2026-12-10:  
+  - news [return] 2026-12-10:  
+
+### Ognjen Dobric — Crvena Zvezda · Forward · 4.5 cr · owned None%
+- Status: **playing** · site signal buy (value+, minutes+, price-) · grade A+ · data fresh today: True
+- Form PIR L3/L5/L10: 5.7/3.4/3.7 · minutes L3 15.7 vs L10 13.5 · PIR/min 0.274 · starts 0%
+- Season: 17 games, 4.1 PIR per game, 12.2 min
+- Domestic last game: ABA League, see the domestic alerts section
+- Last 5 games: R14 vs VIR L 84-108: 1 PIR, 18.8 min, 4p 0r 0a (bench) · R15 @ ULK L 85-95: -1 PIR, 14.2 min, 2p 0r 1a (bench) · R16 @ PAM W 117-104: -2 PIR, 17.0 min, 4p 1r 0a (bench) · R17 @ PAN W 103-91: 9 PIR, 13.5 min, 8p 2r 0a (bench) · R18 vs BES W 113-73: 10 PIR, 16.5 min, 11p 0r 3a (bench)
+- Price Δ last 3/5/10 rounds: 0.2/-0.2/-0.3 · since start -0.5 · projected change after round 0.0 · PIR≥price 3/10
+- Schedule: R19 vsBAS 4.7 (diff 5/5) | R20 @PRS 5.0 (diff 1/5) | R21 vsASV 5.4 (diff 3/5) | R22 vsMAD 4.9 (diff 2/5)
+- Window score (site proj, weighted): 12.53 · P10–P90 this round -1.2–12.0 · win prob 0.759
+- When Nikola Djurisic out (7 games): minutes +0.9, PIR +0.3 (avg min then 15.1)
 - Domestic league: ABA League
 
 ## Mechanical swap baseline (same position, budget & 6-per-club feasible — NOT advice)
+- OUT Nikola Milutinov (score 30.11): Johannes Thiemann (MUN, 11.1cr, score 30.2, gain +0.1, own None%); Bruno Fernando (IST, 11.1cr, score 28.55, gain -1.6, own None%); Roman Sorkin (TEL, 10.9cr, score 26.75, gain -3.4, own None%); Tyrique Jones (OLY, 11.1cr, score 26.73, gain -3.4, own None%)
+- OUT Shavon Shields (score 34.07): Will Clyburn (ULK, 12.0cr, score 34.03, gain -0.0, own None%); Kameron Taylor (PAM, 12.2cr, score 31.48, gain -2.6, own None%); Jaylen Hoard (TEL, 12.2cr, score 31.18, gain -2.9, own None%); Zach Leday (HTA, 12.5cr, score 30.29, gain -3.8, own None%)
+- OUT Olivier Nkamhoua (score 21.62): Robert Franks (PAR, 7.2cr, score 20.34, gain -1.3, own None%); Oscar Da Silva (MUN, 7.3cr, score 19.44, gain -2.2, own None%); Daquan Jeffries (BES, 6.9cr, score 18.5, gain -3.1, own None%); Dustin Sleva (ZAL, 6.8cr, score 17.21, gain -4.4, own None%)
+- OUT Theo Maledon (score 42.23): Justin Robinson (BAR, 11.9cr, score 36.01, gain -6.2, own None%); Sylvain Francisco (PAN, 14.2cr, score 34.97, gain -7.3, own None%); Evan Fournier (OLY, 11.8cr, score 34.73, gain -7.5, own None%); Talen Horton Tucker (ULK, 13.3cr, score 34.72, gain -7.5, own None%)
+- OUT Andres Feliz (score 28.63): Tyty Washington Jr (ASV, 10.1cr, score 30.56, gain +1.9, own None%); Scottie Wilbekin (BES, 10.2cr, score 30.38, gain +1.8, own None%); Leandro Bolmaro (MIL, 9.6cr, score 27.84, gain -0.8, own None%); Tomas Satoransky (HTA, 9.5cr, score 27.59, gain -1.0, own None%)
+- OUT Mikael Jantunen (score 16.77): Gabriele Procida (MAD, 5.8cr, score 16.64, gain -0.1, own None%); Stefan Joksimovic (BAS, 5.2cr, score 16.58, gain -0.2, own None%); Edgaras Ulanovas (ZAL, 6.1cr, score 15.49, gain -1.3, own None%); Alberto Abalde (MAD, 5.6cr, score 15.0, gain -1.8, own None%)
 - OUT Moses Wright (score 52.14): Aliou Diarra (VIR, 13.8cr, score 39.32, gain -12.8, own None%); Mfiondu Kabengele (DUB, 15.8cr, score 37.89, gain -14.2, own None%); Dan Oturu (HTA, 13.8cr, score 37.83, gain -14.3, own None%); Jonas Valanciunas (ZAL, 16.9cr, score 37.78, gain -14.4, own None%)
-- OUT Kenan Kamenjas (score 21.67): Ebuka Izundu (RED, 7.0cr, score 16.41, gain -5.3, own None%); Tai Odiase (HTA, 6.7cr, score 16.41, gain -5.3, own None%); Ousmane Diop (MIL, 5.6cr, score 16.3, gain -5.4, own None%); Johannes Voigtmann (MUN, 6.6cr, score 16.25, gain -5.4, own None%)
-- OUT Will Clyburn (score 34.03): Nikola Mirotic (PAM, 11.2cr, score 29.06, gain -5.0, own None%); Both Gach (ASV, 9.5cr, score 28.15, gain -5.9, own None%); Tadas Sedekerskis (BAS, 10.5cr, score 27.07, gain -7.0, own None%); Tyson Ward (OLY, 8.7cr, score 26.92, gain -7.1, own None%)
-- OUT Andres Feliz (score 28.63): Tyty Washington Jr (ASV, 10.1cr, score 30.56, gain +1.9, own None%); Leandro Bolmaro (MIL, 9.6cr, score 27.84, gain -0.8, own None%); Tomas Satoransky (HTA, 9.5cr, score 27.59, gain -1.0, own None%); Kobi Simmons (BAS, 9.5cr, score 27.22, gain -1.4, own None%)
-- OUT Theo Maledon (score 42.23): Justin Robinson (BAR, 11.9cr, score 36.01, gain -6.2, own None%); Chris Jones (RED, 13.7cr, score 35.47, gain -6.8, own None%); Sylvain Francisco (PAN, 14.2cr, score 34.97, gain -7.3, own None%); Evan Fournier (OLY, 11.8cr, score 34.73, gain -7.5, own None%)
-- OUT Nadir Hifi (score 44.4): Carlik Jones (PAR, 16.4cr, score 44.75, gain +0.4, own None%); Justin Robinson (BAR, 11.9cr, score 36.01, gain -8.4, own None%); Chris Jones (RED, 13.7cr, score 35.47, gain -8.9, own None%); Sylvain Francisco (PAN, 14.2cr, score 34.97, gain -9.4, own None%)
-- OUT Marius Grigonis (score 23.79): Joel Parra (BAR, 8.2cr, score 23.25, gain -0.5, own None%); Lamar Stevens (PAR, 8.2cr, score 22.55, gain -1.2, own None%); Olivier Nkamhoua (BAR, 7.3cr, score 21.62, gain -2.2, own None%); Conor Morgan (BES, 7.7cr, score 21.32, gain -2.5, own None%)
-- OUT Scottie Wilbekin (score 30.38): Tyty Washington Jr (ASV, 10.1cr, score 30.56, gain +0.2, own None%); Leandro Bolmaro (MIL, 9.6cr, score 27.84, gain -2.5, own None%); Tomas Satoransky (HTA, 9.5cr, score 27.59, gain -2.8, own None%); Kobi Simmons (BAS, 9.5cr, score 27.22, gain -3.2, own None%)
-- OUT Nikolaos Rogkavopoulos (score 13.53): Ognjen Dobric (RED, 4.5cr, score 12.53, gain -1.0, own None%); Giampaolo Ricci (MIL, 4.3cr, score 11.68, gain -1.8, own None%); Leopold Cavaliere (PRS, 4.3cr, score 10.46, gain -3.1, own None%); Daulton Hommes (PRS, 4.5cr, score 10.18, gain -3.3, own None%)
-- OUT Dejan Davidovac (score 13.18): Stefan Joksimovic (BAS, 5.2cr, score 16.58, gain +3.4, own None%); Ognjen Dobric (RED, 4.5cr, score 12.53, gain -0.7, own None%); Awudu Abass (VIR, 5.0cr, score 12.37, gain -0.8, own None%); Bodian Massa (ASV, 5.0cr, score 11.72, gain -1.5, own None%)
+- OUT Marcelinho Huertas (score 19.59): Dario Brizuela (BAR, 6.0cr, score 17.71, gain -1.9, own None%); Sebastian Herrera (PRS, 5.8cr, score 16.71, gain -2.9, own None%); Pj Dozier (IST, 5.3cr, score 14.71, gain -4.9, own None%); Marc-Owen Fodzo Dada (ASV, 4.9cr, score 13.99, gain -5.6, own None%)
+- OUT Chris Jones (score 35.47): Justin Robinson (BAR, 11.9cr, score 36.01, gain +0.5, own None%); Evan Fournier (OLY, 11.8cr, score 34.73, gain -0.7, own None%); Talen Horton Tucker (ULK, 13.3cr, score 34.72, gain -0.8, own None%); Matthew Strazel (IST, 12.0cr, score 31.25, gain -4.2, own None%)
+- OUT Ognjen Dobric (score 12.53): Giampaolo Ricci (MIL, 4.3cr, score 11.68, gain -0.8, own None%); Leopold Cavaliere (PRS, 4.3cr, score 10.46, gain -2.1, own None%); Daulton Hommes (PRS, 4.5cr, score 10.18, gain -2.3, own None%); Eli Ndiaye (MAD, 4.5cr, score 9.97, gain -2.6, own None%)
 
 ## Guards — market
 **Top window score:**
