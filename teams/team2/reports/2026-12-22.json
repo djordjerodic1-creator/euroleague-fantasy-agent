@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-22",
+ "generated": "2026-12-22 09:45 UTC",
+ "round": 19,
+ "budget": {
+  "total": 119.7,
+  "bank": 1.5
+ },
+ "window": "Unlimited trades until R19's first tip-off: Tue 22 Dec, 19:00 Athens (18:00 CET), Besiktas–Fenerbahce. R19 is Tue 22 – Wed 23 Dec.",
+ "bottom_line": "Sell Hayes-Davis (out with his back) and Tubelis (rested again, a fitness worry) and bring in Vezenkov as captain. Also swap Hifi for Justin Robinson, which removes the Hifi–Wright clash in the same game, Hayes-Davis for Saric, and Feliz for Cory Joseph. That's about a 1 in 5.5 chance of 200; the current squad is about 1 in 25.",
+ "current_fix": "Hayes-Davis is out: if you make no trades, bench him and start 2-2-1 Hifi, Maledon / Tubelis, Gach / Wright, with Feliz at 6th and Wright as captain.",
+ "variations": [
+  {
+   "key": "A",
+   "name": "Vezenkov captain, Robinson for Hifi, Saric and Joseph",
+   "recommended": true,
+   "risk": "Medium-High",
+   "tagline": "Vezenkov on Tuesday and Wright on Wednesday as the two captain options, with Saric as a Wednesday 20-PIR bench bat. Selling Hifi removes the Paris–Milano clash.",
+   "trades": [
+    {
+     "out": "Azuolas Tubelis (13.8)",
+     "in": "Sasha Vezenkov (19.7)",
+     "credits": "−5.9",
+     "why": "Tubelis skipped the LKL again and his coach talks about managing him. Vezenkov has the ball at Bayern with Papanikolaou, Dorsey and Montero out. [dom: GBL 20 Dec @AEK 28' 19 pts, gazzetta.gr]"
+    },
+    {
+     "out": "Nadir Hifi (16.6)",
+     "in": "Justin Robinson (11.9)",
+     "credits": "+4.7",
+     "why": "Hifi plays at Wright's Milano, so you'd hold both sides of one game. Robinson rested on Sunday and gets ASVEL, who give guards the most (×1.12). Medium conviction: streaky. [dom: ACB 20 Dec @Bilbao DNP (rest), casasdeapuestas.com / acb.com]"
+    },
+    {
+     "out": "Nigel Hayes-Davis (11.9)",
+     "in": "Dario Saric (14.8)",
+     "credits": "−2.9",
+     "why": "Hayes-Davis is out (back). Saric has 20 PIR over his last three at 31' and plays at Maccabi on Wednesday, a Wednesday bench big with a 25+ ceiling. [dom: unverified after 2 searches (not on Efes' weekend DNP list)]"
+    },
+    {
+     "out": "Andres Feliz (10.2)",
+     "in": "Cory Joseph (6.9)",
+     "credits": "+3.3",
+     "why": "Olympiacos' only healthy point guard (26.8' over his last three), at 6th man on Tuesday. Funds the chain. Low PIR lately, so this is the weak link. [dom: GBL 20 Dec @AEK played, hit the clinching floater, fosonline.gr]"
+    }
+   ],
+   "bank_after": 0.7,
+   "formation": "2-2-1",
+   "starters": [
+    "Justin Robinson",
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Marc-Owen Fodzo Dada",
+    "Dario Saric",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "coach": "Crvena Zvezda",
+   "captain": "Sasha Vezenkov",
+   "vice": "Moses Wright",
+   "captain_note": "Vezenkov on Tuesday. If he's under ~22, move the armband to Wright (rested at the weekend, Paris at home) on Wednesday.",
+   "captain_plan": "Captain Vezenkov on Tuesday. If he scores under ~22, move the armband to Wright on Wednesday.",
+   "reasoning": [
+    "Fantasy lens: about 18% for 200, against about 4% if you make no trades. The optimiser's own best (Dobric, Robinson, Brizuela) is about 16%.",
+    "Coach lens: Olympiacos at Bayern have no Papanikolaou, Dorsey or Montero, so Vezenkov and Joseph both get the minutes. A blowout lifts both.",
+    "Night shape: Robinson, Maledon, Vezenkov, Gach and Joseph play Tuesday. Wright and the whole bench (Saric, Rogkavopoulos, Kamenjas, plus Fodzo Dada on Tuesday) can come in on Wednesday.",
+    "Cheap upside watch: Kamenjas (Perrin out, 13 pts and 9 reb in ACB) stays as a Wednesday bench centre, though he plays against our coach.",
+    "Correlation: Navarro (CZV) is coach and Kamenjas is on the bench for the other side. That's a small hedge, not a stack."
+   ],
+   "cancel_if": [
+    "Vezenkov isn't in Olympiacos' twelve → keep Tubelis; still sell Hayes-Davis→Saric and make the other two trades (bank 6.6)",
+    "Robinson is left out → keep Hifi and Feliz; make Tubelis→Vezenkov, Hayes-Davis→Ricci and Fodzo Dada→Huertas (bank 2.1)",
+    "Joseph is quiet early or Ward/Joseph look limited in warm-ups: no change possible after the deadline; he's at 6th, so Saric or Kamenjas replace him on Wednesday"
+   ]
+  },
+  {
+   "key": "B",
+   "name": "Vezenkov, keep Hifi (optimiser's pick)",
+   "recommended": false,
+   "risk": "Medium",
+   "tagline": "Keeps Hifi as a Wednesday bench swap-in and spends the Hayes-Davis money on Robinson and Brizuela. Closer to the template, lower ceiling.",
+   "trades": [
+    {
+     "out": "Azuolas Tubelis (13.8)",
+     "in": "Sasha Vezenkov (19.7)",
+     "credits": "−5.9",
+     "why": "The captain. [dom: GBL 20 Dec @AEK 28' 19 pts, gazzetta.gr]"
+    },
+    {
+     "out": "Nigel Hayes-Davis (11.9)",
+     "in": "Ognjen Dobric (4.5)",
+     "credits": "+7.4",
+     "why": "Hayes-Davis is out. Dobric plays real wing minutes at Zvezda with Nwora out. [dom: ABA 20 Dec v FMP 17' 20 PIR, aba-liga.com]"
+    },
+    {
+     "out": "Andres Feliz (10.2)",
+     "in": "Justin Robinson (11.9)",
+     "credits": "−1.7",
+     "why": "ASVEL give guards ×1.12, and Robinson is rested. [dom: ACB 20 Dec @Bilbao DNP (rest), casasdeapuestas.com]"
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada (4.9)",
+     "in": "Dario Brizuela (6.0)",
+     "credits": "−1.1",
+     "why": "Fodzo Dada's EuroLeague minutes shrink with Mills back. Brizuela plays behind Punter at ASVEL. [dom: ACB 20 Dec @Bilbao 12.4' val 5 (7 pts), acb.com]"
+    }
+   ],
+   "bank_after": 0.2,
+   "formation": "2-2-1",
+   "starters": [
+    "Justin Robinson",
+    "Dario Brizuela",
+    "Sasha Vezenkov",
+    "Both Gach",
+    "Moses Wright"
+   ],
+   "sixth": "Theo Maledon",
+   "bench": [
+    "Nadir Hifi",
+    "Ognjen Dobric",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "coach": "Crvena Zvezda",
+   "captain": "Sasha Vezenkov",
+   "vice": "Moses Wright",
+   "captain_note": "Vezenkov on Tuesday, with Wright as the Wednesday switch if he's under ~22.",
+   "reasoning": [
+    "Fantasy lens: about 15% for 200, the optimiser's best balanced plan.",
+    "Keeps Hifi (19.8 ppg, more usage without Warren) as a Wednesday swap-in for any quiet Tuesday starter (Brizuela under ~18 → Hifi).",
+    "Coach lens: Brizuela's minutes depend on Punter's load, so he's the weak spot.",
+    "Cheap upside watch: Dobric (Nwora out) is the bench pick.",
+    "Safer for rank: you keep Hifi and Maledon, the template guards."
+   ],
+   "cancel_if": [
+    "Vezenkov isn't in the twelve → keep Tubelis; make the other three trades (bank 6.1)",
+    "Robinson is left out → Feliz stays; do Fodzo Dada→Huertas instead of Brizuela (bank 1.9)"
+   ]
+  },
+  {
+   "key": "C",
+   "name": "Olympiacos stack plus Chris Jones",
+   "recommended": false,
+   "risk": "High",
+   "tagline": "Vezenkov, Ward and Joseph all at Bayern on Tuesday, and Chris Jones on Wednesday for Hifi. Big if Olympiacos run away with it, flat if not.",
+   "trades": [
+    {
+     "out": "Azuolas Tubelis (13.8)",
+     "in": "Sasha Vezenkov (19.7)",
+     "credits": "−5.9",
+     "why": "The captain. [dom: GBL 20 Dec @AEK 28' 19 pts, gazzetta.gr]"
+    },
+    {
+     "out": "Nadir Hifi (16.6)",
+     "in": "Chris Jones (13.7)",
+     "credits": "+2.9",
+     "why": "Zvezda's offence is his with Butler gone and Nwora out: 24, 28, 34 over his last three. [dom: ABA 20 Dec v FMP 17' 8 PIR (blowout), aba-liga.com]"
+    },
+    {
+     "out": "Nigel Hayes-Davis (11.9)",
+     "in": "Tyson Ward (8.7)",
+     "credits": "+3.2",
+     "why": "31.5' over his last three, plus Papanikolaou's minutes. Back discomfort at AEK, but he travelled. [dom: GBL 20 Dec @AEK left with back discomfort, gazzetta.gr]"
+    },
+    {
+     "out": "Andres Feliz (10.2)",
+     "in": "Cory Joseph (6.9)",
+     "credits": "+3.3",
+     "why": "Olympiacos' only healthy point guard. [dom: GBL 20 Dec @AEK played, fosonline.gr]"
+    }
+   ],
+   "bank_after": 5.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Cory Joseph",
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Tyson Ward",
+    "Moses Wright"
+   ],
+   "sixth": "Both Gach",
+   "bench": [
+    "Chris Jones",
+    "Marc-Owen Fodzo Dada",
+    "Nikolaos Rogkavopoulos",
+    "Kenan Kamenjas"
+   ],
+   "coach": "Crvena Zvezda",
+   "captain": "Sasha Vezenkov",
+   "vice": "Moses Wright",
+   "captain_note": "Vezenkov captain. If Olympiacos stumble, Jones (Wednesday) comes in for the quiet Tuesday guard, and the armband goes to Wright.",
+   "reasoning": [
+    "Fantasy lens: about 14% for 200. The correlation is the point: an Olympiacos blowout lifts three slots at once.",
+    "Coach lens: Ward's back and Joseph's form are the risks the model can't see.",
+    "It leaves 5.0 in the bank, which goes toward R20 (the R20 bank becomes a free upgrade).",
+    "Night shape: five Tuesday actives, with Wright, Jones and the bench on Wednesday.",
+    "Cheap upside watch: Joseph's minutes jump is the bet."
+   ],
+   "cancel_if": [
+    "Ward is held out → do A instead",
+    "Vezenkov isn't in the twelve → do B's fallback"
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "high",
+   "text": "Daily run 22 Dec: same core as yesterday (Vezenkov for Tubelis, sell Hayes-Davis and Hifi), rebuilt as 4 trades. The official R19 injury report confirms Hayes-Davis, Yabusele and Kalaitzakis are out for Panathinaikos, and Tubelis sat out the LKL again. A is about 18% for 200."
+  },
+  {
+   "level": "high",
+   "text": "Squad and bank (1.5) are assumed from report 17 Dec (Variation A), not confirmed by you. If the app shows something else, write it in teams/team2/inbox.md before 18:00 CET today."
+  },
+  {
+   "level": "",
+   "text": "It's an unlimited window: if you have more than 4 trades left, a 5th trade Kamenjas→Diop (+1.4) lifts A to about 19% (Kamenjas plays at Zvezda, against your coach). Optional."
+  },
+  {
+   "level": "",
+   "text": "Official R19 injury report (Mon): Butler has left Zvezda, and Nwora and Bjelic are not in Zvezda's squad, so Chris Jones has the ball. Papanikolaou (COVID) and Dorsey are out for Olympiacos. Yabusele, Hayes-Davis and Kalaitzakis are out for Panathinaikos. Wright was rested in the LBA (load management, not injured). Mintz and McKinley Wright IV are not in Dubai's squad."
+  },
+  {
+   "level": "",
+   "text": "Itoudis is no longer the Hapoel coach: Scariolo took over on 20 Dec. Don't pick HTA as coach this round (new-coach coin flip)."
+  },
+  {
+   "level": "",
+   "text": "No betting line found for Zvezda–Baskonia (no ODDS_API_KEY; the searches only returned old seasons). The site says 76%. Baskonia have won five in a row and Zvezda are short-handed, so I read it as about 65–70%. Navarro (CZV) is still the best coach value. Barça are about 1.5–1.7 favourites at ASVEL (casasdeapuestas.com)."
+  },
+  {
+   "level": "",
+   "text": "Prices: official R19 prices (site round-19 page plus your app import), so budgets are exact. If the app shows a different bank from 0.0, send it via the inbox."
+  }
+ ],
+ "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Crvena Zvezda / Hapoel Tel Aviv",
+   "text": "Butler left Zvezda on Monday (the official injury report lists him as gone), after a reported €1M buyout. The club says Chris Jones stays.",
+   "impact": "Jones is Zvezda's only lead guard on Wednesday, with Nwora and Bjelic also out of the squad. That's good for Jones and Dobric. Zvezda's depth is thin, which is a small risk for Navarro (CZV).",
+   "source": "https://www.eurohoops.net/en/euroleague/2053537/injury-report-round-19-zizic-returns-alston-marinkovic-out/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Hapoel Tel Aviv",
+   "text": "Scariolo replaced Itoudis (sacked 18 Dec). His debut is v Partizan in Sofia on Tuesday. Micic, Carrington and Timor are back.",
+   "impact": "Bryant loses some of the ball to Micic. Avoid the HTA coach pick in R19.",
+   "source": "https://www.talkbasket.net/235291-sergio-scariolo-takes-charge-of-hapoel-tel-aviv"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Bayern Munich",
+   "text": "Bayern signed Eugene German (ex-Hapoel) to the end of the season. He isn't registered for R19 yet.",
+   "impact": "Nothing for R19. More guard depth later, which makes Bayern a little tougher for Olympiacos' guards from R20.",
+   "source": "https://www.eurohoops.net/en/euroleague/2053262/eugene-german-to-bayern-euroleague/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Paris Basketball",
+   "text": "TJ Warren left for personal reasons (19 Dec). Rhoden is not in the squad, and Ntilikina has a minor hamstring problem.",
+   "impact": "Paris are thin at forward in Milan, which helps Wright (Paris give centres ×1.10). It also means more usage for Hifi.",
+   "source": "https://basketnews.com/news-261575-tj-warren-officially-leaves-paris-basketball-after-short-stint.html"
+  },
+  {
+   "kind": "report",
+   "team": "Olympiacos",
+   "text": "Papanikolaou is out with COVID. Ward had back discomfort at AEK but travelled to Munich with a 13-man squad.",
+   "impact": "More forward minutes for Vezenkov and Ward. Ward (in C) is a small doubt.",
+   "source": "https://eurohoops.net/el/euroleague-el-2/2053555/olimpiakos-me-tin-bagern-sto-monacho-gia-tin-monachiki-paramoni-stin-korifi"
+  },
+  {
+   "kind": "report",
+   "team": "Barcelona",
+   "text": "Justin Robinson rested in Barça's 92-91 ACB loss at Bilbao. Punter is back (24 pts, val 28). Reports say Killian Hayes was signed partly to manage Robinson's minutes.",
+   "impact": "Robinson is fresh for ASVEL, but his share of the ball is lower now that Punter is back. That's why A only gets medium conviction.",
+   "source": "https://www.casasdeapuestas.com/pronosticos/asvel-barcelona-20261222/"
+  },
+  {
+   "kind": "report",
+   "team": "Zalgiris",
+   "text": "Tubelis didn't play in the LKL at the weekend. Earlier this month Masiulis said he needs rest whenever possible and might not get through the season without it.",
+   "impact": "Risky as a captain. Team 2 sells him for Vezenkov.",
+   "source": "https://www.krepsinis.net/naujiena/t-masiulis-apie-a-tubelio-trauma-yra-signalu-kad-gali-neistraukti-iki-sezono-galo/354989"
+  }
+ ],
+ "players": [
+  {
+   "name": "Moses Wright",
+   "verdict": "KEEP/CAPTAIN",
+   "read": "35, 25, 35, 33, 21 in his last five, at 30+ minutes with Booker and Guduric out. Paris at home on Wednesday: Warren has left, Rhoden is out, and Paris give centres ×1.10. Vice-captain in A, and the armband moves to him if Vezenkov is quiet. Conviction: high. [dom: LBA 20 Dec @Venezia DNP (load management per the official report), realolimpiamilano.com]"
+  },
+  {
+   "name": "Theo Maledon",
+   "verdict": "KEEP",
+   "read": "24, 17, 20, 39, 23: Madrid's best scorer while Deck, Sarr and Luwawu-Cabarrot are out. At Virtus (no Alston) on Tuesday in a fast game. Model 16.9; I'd say 19. Conviction: high. [dom: ACB 20 Dec @Zaragoza 21.7' PIR 17 (13 pts 6 ast, bench), acb.com]"
+  },
+  {
+   "name": "Andres Feliz",
+   "verdict": "SELL",
+   "read": "25 in R18, but −3 and 10 before that, and Campazzo starts. He funds Joseph in A, or Robinson in B. [dom: ACB 20 Dec @Zaragoza 21.9' PIR 10 (8 pts), acb.com]"
+  },
+  {
+   "name": "Nadir Hifi",
+   "verdict": "SELL (A/C) / KEEP (B)",
+   "read": "Paris' top scorer (19.8 ppg), with more usage now Warren has left. But he plays at Milano against your captain option Wright, so holding both sides of one game caps the upside. 13 PIR in R18. Conviction to sell: medium. [dom: LNB 20 Dec v Dijon (won 97-68), line unverified after 2 searches]"
+  },
+  {
+   "name": "Azuolas Tubelis",
+   "verdict": "SELL",
+   "read": "Didn't play in the LKL at the weekend. Masiulis says he needs rest whenever possible, with doctors warning he might not last the season. Zalgiris–Valencia is a coin flip. The cleanest money for Vezenkov. [dom: LKL weekend DNP (reason unverified after 2 searches), official injury report via eurohoops.net]"
+  },
+  {
+   "name": "Nigel Hayes-Davis",
+   "verdict": "SELL",
+   "read": "Out with a lower-back spasm, and not travelling to Dubai (Obradovic). He has to go. [dom: GBL 20 Dec DNP (injured), eurohoops.net]"
+  },
+  {
+   "name": "Both Gach",
+   "verdict": "KEEP",
+   "read": "18 and 15 PIR in his last two as a starter, at home to a Barça side on seven straight losses. Pons out two months. Conviction: medium. [dom: LNB 20 Dec v Nanterre 11 pts (won 80-74), eurohoops.net]"
+  },
+  {
+   "name": "Kenan Kamenjas",
+   "verdict": "KEEP",
+   "read": "Perrin out a month, and Faried fouled out in 8' in ACB. A Wednesday bench centre, though he's at Zvezda against your coach. [dom: ACB 20 Dec @Andorra 13 pts 9 reb (won 100-81), noticiasdealava.eus]"
+  },
+  {
+   "name": "Nikolaos Rogkavopoulos",
+   "verdict": "KEEP",
+   "read": "Three Panathinaikos forwards are out in Dubai. 24' in the GBL on Saturday, a cheap Wednesday bench option. [dom: GBL 20 Dec v Doxa 24' 12 pts, paobc.gr]"
+  },
+  {
+   "name": "Marc-Owen Fodzo Dada",
+   "verdict": "KEEP (A/C) / SELL (B)",
+   "read": "15 pts in the LNB win over Nanterre, but EuroLeague minutes shrink with Mills and Crowder back. Bench filler on Tuesday. [dom: LNB 20 Dec v Nanterre 15 pts, eurohoops.net]"
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Leandro Bolmaro (MIL, 9.6)",
+   "why": "21 pts in 22' at Venezia. The Robinson swap if Barça leave Robinson out (avoid if you keep Hifi)."
+  },
+  {
+   "name": "Ousmane Diop (MIL, 5.6)",
+   "why": "The 5th-trade option for Kamenjas if your window has trades left."
+  },
+  {
+   "name": "Dan Oturu (HTA, 13.8)",
+   "why": "Starting centre under Scariolo. R20 option."
+  }
+ ],
+ "review": "Scorecard: no new round to score (R18 isn't in it yet). Yesterday's calls held: Hayes-Davis is confirmed out, Tubelis was rested again, Butler is gone and Nwora is out (so Jones' role grows). Change from yesterday: the plan is now 4 trades, not 6, and Clyburn, Huertas and Balcerowski are dropped for Saric and Joseph, which re-simulates higher. That's new evidence (Saric's minutes and Olympiacos' guard shortage), not flip-flopping. Research: 28 searches, 5 pages read (shared with the main team), 5 players unverified (Hifi, Saric, Joseph and Ward's weekend lines, and the reason Tubelis sat out).",
+ "window_plan": "The rebuild model points the same way (Vezenkov, Robinson and Carlik Jones over R19–21) with under 1% extra. A takes its core and keeps Wright and Maledon. R19 prices are fixed, so there's no price-rise buy to make before the deadline."
+}

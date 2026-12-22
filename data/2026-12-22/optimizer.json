@@ -1,0 +1,1203 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 152.5,
+  "p90": 194.6,
+  "p10": 110.8,
+  "p_target": 0.076
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.7,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Dan Oturu",
+     "in_price": 13.8
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Leandro Bolmaro",
+     "in_price": 9.6
+    },
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Dario Saric",
+     "in_price": 14.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": -0.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Dario Saric",
+    "Olivier Nkamhoua",
+    "Moses Wright"
+   ],
+   "sixth": "Dan Oturu",
+   "bench": [
+    "Leandro Bolmaro",
+    "Mikael Jantunen",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.5,
+   "p90": 200.0,
+   "p10": 116.9,
+   "p_target": 0.1,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olivier Nkamhoua",
+      "Leandro Bolmaro",
+      12.4
+     ],
+     [
+      "Dan Oturu",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Justin Robinson",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.7,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Aliou Diarra",
+     "in_price": 13.8
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Leandro Bolmaro",
+     "in_price": 9.6
+    },
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Dario Saric",
+     "in_price": 14.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": -0.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Dario Saric",
+    "Olivier Nkamhoua",
+    "Moses Wright"
+   ],
+   "sixth": "Aliou Diarra",
+   "bench": [
+    "Leandro Bolmaro",
+    "Mikael Jantunen",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.6,
+   "p90": 199.8,
+   "p10": 117.8,
+   "p_target": 0.099,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olivier Nkamhoua",
+      "Leandro Bolmaro",
+      12.4
+     ],
+     [
+      "Aliou Diarra",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Justin Robinson",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.7,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Aliou Diarra",
+     "in_price": 13.8
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Devon Hall",
+     "in_price": 9.3
+    },
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Dario Saric",
+     "in_price": 14.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Dario Saric",
+    "Olivier Nkamhoua",
+    "Moses Wright"
+   ],
+   "sixth": "Aliou Diarra",
+   "bench": [
+    "Devon Hall",
+    "Mikael Jantunen",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.1,
+   "p90": 199.7,
+   "p10": 116.8,
+   "p_target": 0.099,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olivier Nkamhoua",
+      "Devon Hall",
+      11.7
+     ],
+     [
+      "Aliou Diarra",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Justin Robinson",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.7,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Dan Oturu",
+     "in_price": 13.8
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Devon Hall",
+     "in_price": 9.3
+    },
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Dario Saric",
+     "in_price": 14.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Dario Saric",
+    "Olivier Nkamhoua",
+    "Moses Wright"
+   ],
+   "sixth": "Dan Oturu",
+   "bench": [
+    "Devon Hall",
+    "Mikael Jantunen",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 157.9,
+   "p90": 199.9,
+   "p10": 116.3,
+   "p_target": 0.099,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olivier Nkamhoua",
+      "Devon Hall",
+      11.7
+     ],
+     [
+      "Dan Oturu",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Justin Robinson",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.7,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Aliou Diarra",
+     "in_price": 13.8
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Tyson Carter",
+     "in_price": 9.6
+    },
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Dario Saric",
+     "in_price": 14.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": -0.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Dario Saric",
+    "Olivier Nkamhoua",
+    "Moses Wright"
+   ],
+   "sixth": "Aliou Diarra",
+   "bench": [
+    "Tyson Carter",
+    "Mikael Jantunen",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 157.9,
+   "p90": 199.6,
+   "p10": 115.6,
+   "p_target": 0.098,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olivier Nkamhoua",
+      "Tyson Carter",
+      11.6
+     ],
+     [
+      "Aliou Diarra",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Justin Robinson",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Both Gach",
+     "in_price": 9.5
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Aliou Diarra",
+     "in_price": 13.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.2,
+     "in": "Robert Franks",
+     "in_price": 7.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.2,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Both Gach",
+    "Robert Franks",
+    "Moses Wright"
+   ],
+   "sixth": "Aliou Diarra",
+   "bench": [
+    "Olivier Nkamhoua",
+    "Marcelinho Huertas",
+    "Chris Jones",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 157.5,
+   "p90": 198.8,
+   "p10": 115.9,
+   "p_target": 0.097,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Robert Franks",
+      "Chris Jones",
+      15.6
+     ],
+     [
+      "Both Gach",
+      "Ognjen Dobric",
+      5.1
+     ],
+     [
+      "Aliou Diarra",
+      "Marcelinho Huertas",
+      8.0
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.7,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Aliou Diarra",
+     "in_price": 13.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.2,
+     "in": "Alberto Abalde",
+     "in_price": 5.6
+    },
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Dario Saric",
+     "in_price": 14.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": -0.0,
+   "formation": "2-1-2",
+   "starters": [
+    "Theo Maledon",
+    "Andres Feliz",
+    "Olivier Nkamhoua",
+    "Aliou Diarra",
+    "Moses Wright"
+   ],
+   "sixth": "Justin Robinson",
+   "bench": [
+    "Dario Saric",
+    "Alberto Abalde",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.5,
+   "p90": 199.1,
+   "p10": 118.4,
+   "p_target": 0.096,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olivier Nkamhoua",
+      "Dario Saric",
+      17.2
+     ],
+     [
+      "Andres Feliz",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Aliou Diarra",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.7,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Aliou Diarra",
+     "in_price": 13.8
+    },
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Azuolas Tubelis",
+     "in_price": 13.8
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Leandro Bolmaro",
+     "in_price": 9.6
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Azuolas Tubelis",
+    "Olivier Nkamhoua",
+    "Moses Wright"
+   ],
+   "sixth": "Aliou Diarra",
+   "bench": [
+    "Leandro Bolmaro",
+    "Mikael Jantunen",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 157.4,
+   "p90": 198.7,
+   "p10": 116.4,
+   "p_target": 0.095,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olivier Nkamhoua",
+      "Leandro Bolmaro",
+      12.4
+     ],
+     [
+      "Aliou Diarra",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Justin Robinson",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Both Gach",
+     "in_price": 9.5
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Aliou Diarra",
+     "in_price": 13.8
+    },
+    {
+     "out": "Ognjen Dobric",
+     "out_price": 4.5,
+     "in": "Stefan Joksimovic",
+     "in_price": 5.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Both Gach",
+    "Olivier Nkamhoua",
+    "Moses Wright"
+   ],
+   "sixth": "Aliou Diarra",
+   "bench": [
+    "Mikael Jantunen",
+    "Marcelinho Huertas",
+    "Chris Jones",
+    "Stefan Joksimovic"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.0,
+   "p90": 198.0,
+   "p10": 117.6,
+   "p_target": 0.093,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olivier Nkamhoua",
+      "Chris Jones",
+      15.6
+     ],
+     [
+      "Both Gach",
+      "Stefan Joksimovic",
+      6.4
+     ],
+     [
+      "Aliou Diarra",
+      "Marcelinho Huertas",
+      8.0
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.7,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Aliou Diarra",
+     "in_price": 13.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.2,
+     "in": "Stefan Joksimovic",
+     "in_price": 5.2
+    },
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Dario Saric",
+     "in_price": 14.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.4,
+   "formation": "2-1-2",
+   "starters": [
+    "Theo Maledon",
+    "Andres Feliz",
+    "Olivier Nkamhoua",
+    "Aliou Diarra",
+    "Moses Wright"
+   ],
+   "sixth": "Justin Robinson",
+   "bench": [
+    "Dario Saric",
+    "Stefan Joksimovic",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.6,
+   "p90": 198.4,
+   "p10": 119.3,
+   "p_target": 0.09,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olivier Nkamhoua",
+      "Dario Saric",
+      17.2
+     ],
+     [
+      "Andres Feliz",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Aliou Diarra",
+      "Stefan Joksimovic",
+      6.4
+     ],
+     [
+      "Justin Robinson",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.7,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Dan Oturu",
+     "in_price": 13.8
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Leandro Bolmaro",
+     "in_price": 9.6
+    },
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Dario Saric",
+     "in_price": 14.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": -0.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Dario Saric",
+    "Olivier Nkamhoua",
+    "Moses Wright"
+   ],
+   "sixth": "Dan Oturu",
+   "bench": [
+    "Leandro Bolmaro",
+    "Mikael Jantunen",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.5,
+   "p90": 200.0,
+   "p10": 116.9,
+   "p_target": 0.1,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olivier Nkamhoua",
+      "Leandro Bolmaro",
+      12.4
+     ],
+     [
+      "Dan Oturu",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Justin Robinson",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.7,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Aliou Diarra",
+     "in_price": 13.8
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Leandro Bolmaro",
+     "in_price": 9.6
+    },
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Dario Saric",
+     "in_price": 14.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": -0.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Dario Saric",
+    "Olivier Nkamhoua",
+    "Moses Wright"
+   ],
+   "sixth": "Aliou Diarra",
+   "bench": [
+    "Leandro Bolmaro",
+    "Mikael Jantunen",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.6,
+   "p90": 199.8,
+   "p10": 117.8,
+   "p_target": 0.099,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olivier Nkamhoua",
+      "Leandro Bolmaro",
+      12.4
+     ],
+     [
+      "Aliou Diarra",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Justin Robinson",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.7,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Aliou Diarra",
+     "in_price": 13.8
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Devon Hall",
+     "in_price": 9.3
+    },
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Dario Saric",
+     "in_price": 14.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Dario Saric",
+    "Olivier Nkamhoua",
+    "Moses Wright"
+   ],
+   "sixth": "Aliou Diarra",
+   "bench": [
+    "Devon Hall",
+    "Mikael Jantunen",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.1,
+   "p90": 199.7,
+   "p10": 116.8,
+   "p_target": 0.099,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olivier Nkamhoua",
+      "Devon Hall",
+      11.7
+     ],
+     [
+      "Aliou Diarra",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Justin Robinson",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.7,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Aliou Diarra",
+     "in_price": 13.8
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Devon Hall",
+     "in_price": 9.3
+    },
+    {
+     "out": "Olivier Nkamhoua",
+     "out_price": 7.3,
+     "in": "Tyson Ward",
+     "in_price": 8.7
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Shavon Shields",
+    "Tyson Ward",
+    "Moses Wright"
+   ],
+   "sixth": "Aliou Diarra",
+   "bench": [
+    "Devon Hall",
+    "Mikael Jantunen",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 158.4,
+   "p90": 199.6,
+   "p10": 116.7,
+   "p_target": 0.098,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 4,
+     "2": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Tyson Ward",
+      "Devon Hall",
+      11.7
+     ],
+     [
+      "Shavon Shields",
+      "Ognjen Dobric",
+      5.1
+     ],
+     [
+      "Aliou Diarra",
+      "Marcelinho Huertas",
+      8.0
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.7,
+     "in": "Justin Robinson",
+     "in_price": 11.9
+    },
+    {
+     "out": "Nikola Milutinov",
+     "out_price": 12.5,
+     "in": "Aliou Diarra",
+     "in_price": 13.8
+    },
+    {
+     "out": "Andres Feliz",
+     "out_price": 10.2,
+     "in": "Tyson Carter",
+     "in_price": 9.6
+    },
+    {
+     "out": "Shavon Shields",
+     "out_price": 13.7,
+     "in": "Dario Saric",
+     "in_price": 14.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": -0.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Justin Robinson",
+    "Dario Saric",
+    "Olivier Nkamhoua",
+    "Moses Wright"
+   ],
+   "sixth": "Aliou Diarra",
+   "bench": [
+    "Tyson Carter",
+    "Mikael Jantunen",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 157.9,
+   "p90": 199.6,
+   "p10": 115.6,
+   "p_target": 0.098,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Olivier Nkamhoua",
+      "Tyson Carter",
+      11.6
+     ],
+     [
+      "Aliou Diarra",
+      "Marcelinho Huertas",
+      8.0
+     ],
+     [
+      "Justin Robinson",
+      "Ognjen Dobric",
+      5.1
+     ]
+    ]
+   }
+  }
+ ]
+}
