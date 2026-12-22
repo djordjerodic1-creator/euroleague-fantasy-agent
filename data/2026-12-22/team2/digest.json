@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T09:12",
+ "generated": "2026-12-22T13:12",
  "today": "2026-12-22",
  "source_round": 19,
  "rounds_in_progress": [
@@ -145,6 +145,14 @@
      "owned": null
     },
     {
+     "name": "Scottie Wilbekin",
+     "team": "BES",
+     "price": 10.2,
+     "score": 30.88,
+     "gain": 2.2,
+     "owned": null
+    },
+    {
      "name": "Tyty Washington Jr",
      "team": "ASV",
      "price": 10.1,
@@ -153,27 +161,19 @@
      "owned": null
     },
     {
-     "name": "Scottie Wilbekin",
-     "team": "BES",
-     "price": 10.2,
-     "score": 30.38,
-     "gain": 1.8,
-     "owned": null
-    },
-    {
-     "name": "Duane Washington",
-     "team": "MUN",
-     "price": 11.0,
-     "score": 29.94,
-     "gain": 1.3,
-     "owned": null
-    },
-    {
      "name": "Shane Larkin",
      "team": "ULK",
      "price": 11.6,
      "score": 27.92,
      "gain": -0.7,
+     "owned": null
+    },
+    {
+     "name": "Leandro Bolmaro",
+     "team": "MIL",
+     "price": 9.6,
+     "score": 27.84,
+     "gain": -0.8,
      "owned": null
     }
    ]
@@ -294,16 +294,16 @@
      "name": "Shavon Shields",
      "team": "ULK",
      "price": 13.7,
-     "score": 34.07,
-     "gain": -4.1,
+     "score": 33.67,
+     "gain": -4.5,
      "owned": null
     },
     {
      "name": "Will Clyburn",
      "team": "ULK",
      "price": 12.0,
-     "score": 34.03,
-     "gain": -4.2,
+     "score": 33.63,
+     "gain": -4.6,
      "owned": null
     },
     {
@@ -324,8 +324,8 @@
      "name": "Will Clyburn",
      "team": "ULK",
      "price": 12.0,
-     "score": 34.03,
-     "gain": 34.0,
+     "score": 33.63,
+     "gain": 33.6,
      "owned": null
     },
     {
@@ -513,14 +513,6 @@
      "owned": null
     },
     {
-     "name": "Tyson Ward",
-     "team": "OLY",
-     "price": 8.7,
-     "score": 26.92,
-     "gain": -1.2,
-     "owned": null
-    },
-    {
      "name": "O'Shae J Brissett",
      "team": "TEL",
      "price": 10.3,
@@ -543,14 +535,22 @@
      "score": 24.25,
      "gain": -3.9,
      "owned": null
+    },
+    {
+     "name": "Marius Grigonis",
+     "team": "ZAL",
+     "price": 8.3,
+     "score": 23.79,
+     "gain": -4.4,
+     "owned": null
     }
    ]
   }
  ],
  "previews": {
   "asvel-barcelona-19": {
-   "summary": "Preview ASVEL vs Barcelona: the EuroLeague 2026-27 Round 19 game tips off Tuesday 22 December at 21:00 (Athens time) at Ldlc Arena. ASVEL: 20th place, 4-14, form LLLLL. Barcelona: 13th place, 8-10, form LLLLL. Our model projects 88-93. Favourite: Barcelona, with a 64% chance to win. Players to watch: Patty Mills (15.2 points, 13.1 PIR) and Kevin Punter (14.9 points, 13.7 PIR). Absences: ASVEL: Edwin Jackson, Yves Pons and Mathis Dossou-Yovo · Barcelona: Justin Minaya and Josh Nebo. Matchup Center ASV ASVEL 36% 64% Barcelona BAR Projected score 88-93 Margin -5.5 Projected total 181.2 Pace 77.5 Model confidence Medium Barcelona 64% win probability | Projected score: 88-93 | Projected total: 181 | Pace: 77.5 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 22 Dec, 08:44 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Patty Mills (13.1 PIR) – Kevin Punter (13.7 PIR) Forward: Both Gach (10.4 PIR) – Joel Parra (9.2 PIR) Center: Joel Bolomboy (8.5 PIR) – Josh Nebo (12.1 PIR) Top scorer vs defense: Patty Mills (15.2 pts) vs a defense with DRtg 115.4 (11) · Kevin Punter (14.9 pts) vs a defense with DRtg 125.9 (20) Rebounding battle: ASVEL OREB% 28.2% vs DREB% 67.7% Barcelona · Barcelona OREB% 32.9% vs DREB% 62.3% ASVEL Pace battle: ASVEL 77.0 – Barcelona 75.6 · projected 77.5 Bench (PIR from reserves per game): ASVEL 63.1 – Barcelona 52.6 Coaches: Tony Parker – Aleksander Sekulic Players to watch ASVEL Barcelona Projected PIR Tyty Washington Jr 13.7 PIR Both Gach 12.3 PIR Joel Bolomboy 11.1 PIR Tremont Waters 11.0 PIR Hugo Besson 10.1 PIR Justin Robinson 14.3 PIR Kevin Punter 10.7 PIR Joel Parra 10.1 PIR Umoja Gibson 10.0 PIR Olek Balcerowski 9.0 PIR Scorers Patty Mills 15.2 pts Hugo Be",
+   "summary": "Preview ASVEL vs Barcelona: the EuroLeague 2026-27 Round 19 game tips off Tuesday 22 December at 21:00 (Athens time) at Ldlc Arena. ASVEL: 20th place, 4-14, form LLLLL. Barcelona: 13th place, 8-10, form LLLLL. Our model projects 88-94. Favourite: Barcelona, with a 64% chance to win. Players to watch: Patty Mills (15.2 points, 13.1 PIR) and Kevin Punter (14.9 points, 13.7 PIR). Absences: ASVEL: Edwin Jackson, Yves Pons, Mathis Dossou-Yovo and Tremont Waters · Barcelona: Justin Minaya and Josh Nebo. Matchup Center ASV ASVEL 36% 64% Barcelona BAR Projected score 88-94 Margin -6.1 Projected total 182.0 Pace 77.5 Model confidence Medium Barcelona 64% win probability | Projected score: 88-94 | Projected total: 182 | Pace: 77.5 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 22 Dec, 13:32 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Patty Mills (13.1 PIR) – Kevin Punter (13.7 PIR) Forward: Both Gach (10.4 PIR) – Joel Parra (9.2 PIR) Center: Joel Bolomboy (8.5 PIR) – Josh Nebo (12.1 PIR) Top scorer vs defense: Patty Mills (15.2 pts) vs a defense with DRtg 115.4 (11) · Kevin Punter (14.9 pts) vs a defense with DRtg 125.9 (20) Rebounding battle: ASVEL OREB% 28.2% vs DREB% 67.7% Barcelona · Barcelona OREB% 32.9% vs DREB% 62.3% ASVEL Pace battle: ASVEL 77.0 – Barcelona 75.6 · projected 77.5 Bench (PIR from reserves per game): ASVEL 63.1 – Barcelona 52.6 Coaches: Tony Parker – Aleksander Sekulic Players to watch ASVEL Barcelona Projected PIR Tyty Washington Jr 13.7 PIR Both Gach 12.3 PIR Joel Bolomboy 11.1 PIR Hugo Besson 10.1 PIR Nathan Sestina 9.5 PIR Justin Robinson 14.3 PIR Kevin Punter 10.7 PIR Joel Parra 10.1 PIR Umoja Gibson 10.0 PIR Olek Balcerowski 9.0 PIR Scorers Patty Mills 15.2 pts Hugo Bes",
    "favourite": "Barcelona",
    "fav_pct": 64,
    "home": "ASV",
@@ -560,14 +560,14 @@
    "time": "21:00",
    "score": [
     88,
-    93
+    94
    ],
    "player_proj": {
     "Tyty Washington Jr": 13.7,
     "Both Gach": 12.3,
     "Joel Bolomboy": 11.1,
-    "Tremont Waters": 11.0,
     "Hugo Besson": 10.1,
+    "Nathan Sestina": 9.5,
     "Justin Robinson": 14.3,
     "Kevin Punter": 10.7,
     "Joel Parra": 10.1,
@@ -581,8 +581,8 @@
    "url": "https://basketballstats.eu/en/game/asvel-barcelona-19/"
   },
   "bayern-munich-olympiacos-19": {
-   "summary": "Preview Bayern Munich vs Olympiacos: the EuroLeague 2026-27 Round 19 game tips off Tuesday 22 December at 21:00 (Athens time) at Sap Garden. Bayern Munich: 18th place, 5-13, form LLLWL. Olympiacos: 1st place, 14-4, form WWLWW. Our model projects 82-92. Favourite: Olympiacos, with a 75% chance to win. Players to watch: Duane Washington (16.6 points, 12.4 PIR) and Sasha Vezenkov (19.7 points, 23.0 PIR). Absences: Bayern Munich: Niels Giffey and Marjon Beauchamp · Olympiacos: Bryant Dunston, Kostas Papanikolaou, Tyler Dorsey and Jean Montero. Matchup Center MUN Bayern Munich 25% 75% Olympiacos OLY Projected score 82-92 Margin -10.7 Projected total 173.6 Pace 74.3 Model confidence High Olympiacos 75% win probability | Projected score: 82-92 | Projected total: 174 | Pace: 74.3 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 22 Dec, 08:44 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Duane Washington (12.4 PIR) – Jean Montero (20.3 PIR) Forward: Vladimir Lucic (9.4 PIR) – Sasha Vezenkov (23.0 PIR) Center: Johannes Thiemann (12.3 PIR) – Nikola Milutinov (9.6 PIR) Top scorer vs defense: Duane Washington (16.6 pts) vs a defense with DRtg 106.5 (3) · Sasha Vezenkov (19.7 pts) vs a defense with DRtg 122.4 (18) Rebounding battle: Bayern Munich OREB% 31.4% vs DREB% 68.1% Olympiacos · Olympiacos OREB% 33.7% vs DREB% 67.2% Bayern Munich Pace battle: Bayern Munich 75.9 – Olympiacos 73.4 · projected 74.3 Bench (PIR from reserves per game): Bayern Munich 54.6 – Olympiacos 62.0 Coaches: Anton Gavel – Georgios Bartzokas Players to watch Bayern Munich Olympiacos Projected PIR Duane Washington 12.3 PIR Johannes Thiemann 11.9 PIR Vladimir Lucic 10.8 PIR Andreas Obst 10.8 PIR Austin Wiley 10.3 PIR Sasha Vezenkov 20.5 PIR Evan Fournier 14.2 PIR Nikola Milutinov 12.0",
+   "summary": "Preview Bayern Munich vs Olympiacos: the EuroLeague 2026-27 Round 19 game tips off Tuesday 22 December at 21:00 (Athens time) at Sap Garden. Bayern Munich: 18th place, 5-13, form LLLWL. Olympiacos: 1st place, 14-4, form WWLWW. Our model projects 83-93. Favourite: Olympiacos, with a 75% chance to win. Players to watch: Johannes Thiemann (10.3 points, 12.3 PIR) and Sasha Vezenkov (19.7 points, 23.0 PIR). Absences: Bayern Munich: Justus Hollatz, Niels Giffey, Marjon Beauchamp and Duane Washington · Olympiacos: Bryant Dunston, Kostas Papanikolaou, Tyler Dorsey, Jean Montero and Tyson Ward. Matchup Center MUN Bayern Munich 25% 75% Olympiacos OLY Projected score 83-93 Margin -10.4 Projected total 175.8 Pace 74.3 Model confidence High Olympiacos 75% win probability | Projected score: 83-93 | Projected total: 176 | Pace: 74.3 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 22 Dec, 13:32 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Duane Washington (12.4 PIR) – Jean Montero (20.3 PIR) Forward: Vladimir Lucic (9.4 PIR) – Sasha Vezenkov (23.0 PIR) Center: Johannes Thiemann (12.3 PIR) – Nikola Milutinov (9.6 PIR) Top scorer vs defense: Duane Washington (16.6 pts) vs a defense with DRtg 106.5 (3) · Sasha Vezenkov (19.7 pts) vs a defense with DRtg 122.4 (18) Rebounding battle: Bayern Munich OREB% 31.4% vs DREB% 68.1% Olympiacos · Olympiacos OREB% 33.7% vs DREB% 67.2% Bayern Munich Pace battle: Bayern Munich 75.9 – Olympiacos 73.4 · projected 74.3 Bench (PIR from reserves per game): Bayern Munich 54.6 – Olympiacos 62.0 Coaches: Anton Gavel – Georgios Bartzokas Players to watch Bayern Munich Olympiacos Projected PIR Johannes Thiemann 11.9 PIR Vladimir Lucic 10.8 PIR Andreas Obst 10.8 PIR Austin Wiley 10.3 PIR Justinian Jessup 8.0 PIR Sasha Vezenkov 20.5 PIR Evan Fournier 14.2 PIR Nikola Milutinov 12.0 ",
    "favourite": "Olympiacos",
    "fav_pct": 75,
    "home": "MUN",
@@ -591,15 +591,15 @@
    "date": "22 Dec",
    "time": "21:00",
    "score": [
-    82,
-    92
+    83,
+    93
    ],
    "player_proj": {
-    "Duane Washington": 12.3,
     "Johannes Thiemann": 11.9,
     "Vladimir Lucic": 10.8,
     "Andreas Obst": 10.8,
     "Austin Wiley": 10.3,
+    "Justinian Jessup": 8.0,
     "Sasha Vezenkov": 20.5,
     "Evan Fournier": 14.2,
     "Nikola Milutinov": 12.0,
@@ -613,8 +613,8 @@
    "url": "https://basketballstats.eu/en/game/bayern-munich-olympiacos-19/"
   },
   "besiktas-fenerbahce-19": {
-   "summary": "Preview Besiktas vs Fenerbahce: the EuroLeague 2026-27 Round 19 game tips off Tuesday 22 December at 19:00 (Athens time) at Turkcell Basketball Development Center. Besiktas: 17th place, 6-12, form LLLLL. Fenerbahce: 2nd place, 13-5, form WWWWW. Our model projects 80-88. Favourite: Fenerbahce, with a 70% chance to win. Players to watch: Scottie Wilbekin (13.7 points, 12.7 PIR) and Shavon Shields (12.3 points, 14.4 PIR). Absences: Besiktas: Berk Ugurlu, Metecan Birsen, Wenyen Gabriel, Lonnie Walker IV, Devon Dotson and Ante Zizic · Fenerbahce: Nicolo Melli, Braxton Key and Wade Baldwin IV. Matchup Center BES Besiktas 30% 70% Fenerbahce ULK Projected score 80-88 Margin -7.6 Projected total 168.4 Pace 74.2 Model confidence High Fenerbahce 70% win probability | Projected score: 80-88 | Projected total: 168 | Pace: 74.2 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 22 Dec, 08:44 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Lonnie Walker IV (12.9 PIR) – Talen Horton Tucker (13.8 PIR) Forward: Anthony Brown (6.9 PIR) – Shavon Shields (14.4 PIR) Center: Ante Zizic (10.2 PIR) – Dwight Powell (7.6 PIR) Top scorer vs defense: Lonnie Walker IV (14.1 pts) vs a defense with DRtg 105.8 (1) · Talen Horton Tucker (13.6 pts) vs a defense with DRtg 119.8 (17) Rebounding battle: Besiktas OREB% 29.3% vs DREB% 68.7% Fenerbahce · Fenerbahce OREB% 33.9% vs DREB% 68.5% Besiktas Pace battle: Besiktas 75.6 – Fenerbahce 73.8 · projected 74.2 Bench (PIR from reserves per game): Besiktas 60.7 – Fenerbahce 48.2 Coaches: Dusan Alimpijevic – Saras Jasikevicius Players to watch Besiktas Fenerbahce Projected PIR Scottie Wilbekin 11.4 PIR David Dejulius 10.5 PIR Conor Morgan 10.1 PIR Eugene Omoruyi 8.8 PIR Jaylen Nowell 8.1 PIR Talen Horton Tucker 16.9 PIR Will Clyburn 15.2 PIR Shavon Shields 14.5 PIR Shane Larkin 11",
+   "summary": "Preview Besiktas vs Fenerbahce: the EuroLeague 2026-27 Round 19 game tips off Tuesday 22 December at 19:00 (Athens time) at Turkcell Basketball Development Center. Besiktas: 17th place, 6-12, form LLLLL. Fenerbahce: 2nd place, 13-5, form WWWWW. Our model projects 80-88. Favourite: Fenerbahce, with a 70% chance to win. Players to watch: Scottie Wilbekin (13.7 points, 12.7 PIR) and Shavon Shields (12.3 points, 14.4 PIR). Absences: Besiktas: Berk Ugurlu, Metecan Birsen, Wenyen Gabriel and Lonnie Walker IV · Fenerbahce: Nicolo Melli and Braxton Key. Matchup Center BES Besiktas 30% 70% Fenerbahce ULK Projected score 80-88 Margin -7.8 Projected total 168.2 Pace 74.3 Model confidence High Fenerbahce 70% win probability | Projected score: 80-88 | Projected total: 168 | Pace: 74.3 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 22 Dec, 13:32 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Lonnie Walker IV (12.9 PIR) – Talen Horton Tucker (13.8 PIR) Forward: Anthony Brown (6.9 PIR) – Shavon Shields (14.4 PIR) Center: Ante Zizic (10.2 PIR) – Dwight Powell (7.6 PIR) Top scorer vs defense: Lonnie Walker IV (14.1 pts) vs a defense with DRtg 105.8 (1) · Talen Horton Tucker (13.6 pts) vs a defense with DRtg 119.8 (17) Rebounding battle: Besiktas OREB% 29.3% vs DREB% 68.7% Fenerbahce · Fenerbahce OREB% 33.9% vs DREB% 68.5% Besiktas Pace battle: Besiktas 75.6 – Fenerbahce 73.8 · projected 74.3 Bench (PIR from reserves per game): Besiktas 60.7 – Fenerbahce 48.2 Coaches: Dusan Alimpijevic – Saras Jasikevicius Players to watch Besiktas Fenerbahce Projected PIR Scottie Wilbekin 12.7 PIR Conor Morgan 10.8 PIR David Dejulius 10.5 PIR Eugene Omoruyi 8.5 PIR Daquan Jeffries 7.9 PIR Talen Horton Tucker 15.3 PIR Will Clyburn 14.1 PIR Shavon Shields 13.5 PIR Wade Baldwin ",
    "favourite": "Fenerbahce",
    "fav_pct": 70,
    "home": "BES",
@@ -627,16 +627,16 @@
     88
    ],
    "player_proj": {
-    "Scottie Wilbekin": 11.4,
+    "Scottie Wilbekin": 12.7,
+    "Conor Morgan": 10.8,
     "David Dejulius": 10.5,
-    "Conor Morgan": 10.1,
-    "Eugene Omoruyi": 8.8,
-    "Jaylen Nowell": 8.1,
-    "Talen Horton Tucker": 16.9,
-    "Will Clyburn": 15.2,
-    "Shavon Shields": 14.5,
-    "Shane Larkin": 11.2,
-    "Dwight Powell": 8.2
+    "Eugene Omoruyi": 8.5,
+    "Daquan Jeffries": 7.9,
+    "Talen Horton Tucker": 15.3,
+    "Will Clyburn": 14.1,
+    "Shavon Shields": 13.5,
+    "Wade Baldwin IV": 11.4,
+    "Shane Larkin": 11.2
    },
    "coaches": [
     "Dusan Alimpijevic",
@@ -645,7 +645,7 @@
    "url": "https://basketballstats.eu/en/game/besiktas-fenerbahce-19/"
   },
   "crvena-zvezda-baskonia-19": {
-   "summary": "Preview Crvena Zvezda vs Baskonia: the EuroLeague 2026-27 Round 19 game tips off Wednesday 23 December at 21:00 (Athens time) at Belgrade Arena. Crvena Zvezda: 6th place, 11-7, form LLWWW. Baskonia: 16th place, 6-12, form WWWWW. Our model projects 94-84. Favourite: Crvena Zvezda, with a 77% chance to win. Players to watch: Chris Jones (10.2 points, 14.9 PIR) and Kenneth Faried (9.2 points, 13.9 PIR). Absences: Crvena Zvezda: Stefan Miljenovic, Nikola Djurisic, Jared Butler, Semi Ojeleye and Jordan Nwora · Baskonia: Clement Frisch, Damion Baugh and Zacharie Perrin. Matchup Center RED Crvena Zvezda 77% 23% Baskonia BAS Projected score 94-84 Margin +10.7 Projected total 178.1 Pace 76.3 Model confidence High Crvena Zvezda 77% win probability | Projected score: 94-84 | Projected total: 178 | Pace: 76.3 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 22 Dec, 08:44 · how accurate it is ",
+   "summary": "Preview Crvena Zvezda vs Baskonia: the EuroLeague 2026-27 Round 19 game tips off Wednesday 23 December at 21:00 (Athens time) at Belgrade Arena. Crvena Zvezda: 6th place, 11-7, form LLWWW. Baskonia: 16th place, 6-12, form WWWWW. Our model projects 95-84. Favourite: Crvena Zvezda, with a 77% chance to win. Players to watch: Chris Jones (10.2 points, 14.9 PIR) and Kenneth Faried (9.2 points, 13.9 PIR). Absences: Crvena Zvezda: Stefan Miljenovic, Nikola Djurisic, Jared Butler, Semi Ojeleye and Jordan Nwora · Baskonia: Clement Frisch, Damion Baugh, Marcio Santos and Zacharie Perrin. Matchup Center RED Crvena Zvezda 77% 23% Baskonia BAS Projected score 95-84 Margin +10.8 Projected total 178.2 Pace 76.3 Model confidence High Crvena Zvezda 77% win probability | Projected score: 95-84 | Projected total: 178 | Pace: 76.3 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 22 Dec, 13:32 · how accurate it is ",
    "key_matchups": "Key matchups Guard: Chris Jones (14.9 PIR) – Kobi Simmons (8.7 PIR) Forward: Jordan Nwora (14.9 PIR) – Tadas Sedekerskis (12.9 PIR) Center: Christian Koloko (9.8 PIR) – Zacharie Perrin (20.5 PIR) Top scorer vs defense: Jordan Nwora (14.2 pts) vs a defense with DRtg 116.5 (14) · Zacharie Perrin (13.0 pts) vs a defense with DRtg 110.9 (5) Rebounding battle: Crvena Zvezda OREB% 32.9% vs DREB% 69.0% Baskonia · Baskonia OREB% 32.8% vs DREB% 64.6% Crvena Zvezda Pace battle: Crvena Zvezda 75.0 – Baskonia 75.8 · projected 76.3 Bench (PIR from reserves per game): Crvena Zvezda 37.5 – Baskonia 48.6 Coaches: Ibon Navarro – Velimir Perasovic Players to watch Crvena Zvezda Baskonia Projected PIR Chima Moneke 14.3 PIR Chris Jones 14.3 PIR Tyson Carter 10.5 PIR Christian Koloko 9.3 PIR Nick Weiler-Babb 7.6 PIR Tadas Sedekerskis 12.4 PIR Kobi Simmons 11.6 PIR Chris Duarte 10.4 PIR Kenneth Faried 10.2 PI",
    "favourite": "Crvena Zvezda",
    "fav_pct": 77,
@@ -655,7 +655,7 @@
    "date": "23 Dec",
    "time": "21:00",
    "score": [
-    94,
+    95,
     84
    ],
    "player_proj": {
@@ -677,10 +677,10 @@
    "url": "https://basketballstats.eu/en/game/crvena-zvezda-baskonia-19/"
   },
   "dubai-panathinaikos-19": {
-   "summary": "Preview Dubai Basketball vs Panathinaikos: the EuroLeague 2026-27 Round 19 game tips off Wednesday 23 December at 18:00 (Athens time) at Coca-Cola Arena. Dubai Basketball: 5th place, 12-6, form LWWLW. Panathinaikos: 3rd place, 13-5, form WWWLW. Our model projects 86-83. Favourite: Dubai Basketball, with a 52% chance to win. Players to watch: Mfiondu Kabengele (13.0 points, 17.2 PIR) and Mathias Lessort (10.9 points, 16.7 PIR). Absences: Dubai Basketball: Davion Mintz, Mckinley Wright IV and Dwayne Bacon · Panathinaikos: Panagiotis Kalaitzakis, Eleftherios Mantzoukas, Guerschon Yabusele and Nigel Hayes-Davis. Matchup Center DUB Dubai Basketball 52% 48% Panathinaikos PAN Projected score 86-83 Margin +2.3 Projected total 168.8 Pace 73.3 Model confidence Low Dubai Basketball 52% win probability | Projected score: 86-83 | Projected total: 169 | Pace: 73.3 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 22 Dec, 08:44 · how accurate it is ",
+   "summary": "Preview Dubai Basketball vs Panathinaikos: the EuroLeague 2026-27 Round 19 game tips off Wednesday 23 December at 18:00 (Athens time) at Coca-Cola Arena. Dubai Basketball: 5th place, 12-6, form LWWLW. Panathinaikos: 3rd place, 13-5, form WWWLW. Our model projects 86-83. Favourite: Dubai Basketball, with a 51% chance to win. Players to watch: Mfiondu Kabengele (13.0 points, 17.2 PIR) and Mathias Lessort (10.9 points, 16.7 PIR). Absences: Dubai Basketball: Davion Mintz, Mckinley Wright IV and Dwayne Bacon · Panathinaikos: Panagiotis Kalaitzakis, Eleftherios Mantzoukas, Guerschon Yabusele and Nigel Hayes-Davis. Matchup Center DUB Dubai Basketball 51% 49% Panathinaikos PAN Projected score 86-83 Margin +2.3 Projected total 168.8 Pace 73.3 Model confidence Low Dubai Basketball 51% win probability | Projected score: 86-83 | Projected total: 169 | Pace: 73.3 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 22 Dec, 13:32 · how accurate it is ",
    "key_matchups": "Key matchups Guard: Elie Okobo (11.9 PIR) – Kendrick Nunn (14.6 PIR) Forward: Dwayne Bacon (15.6 PIR) – Nigel Hayes-Davis (11.3 PIR) Center: Mfiondu Kabengele (17.2 PIR) – Mathias Lessort (16.7 PIR) Top scorer vs defense: Dwayne Bacon (15.2 pts) vs a defense with DRtg 106.0 (2) · Kendrick Nunn (16.8 pts) vs a defense with DRtg 115.7 (12) Rebounding battle: Dubai Basketball OREB% 35.2% vs DREB% 69.0% Panathinaikos · Panathinaikos OREB% 32.4% vs DREB% 68.8% Dubai Basketball Pace battle: Dubai Basketball 73.3 – Panathinaikos 74.1 · projected 73.3 Bench (PIR from reserves per game): Dubai Basketball 55.3 – Panathinaikos 60.5 Coaches: Xavi Pascual – Zeljko Obradovic Players to watch Dubai Basketball Panathinaikos Projected PIR Mfiondu Kabengele 14.0 PIR Filip Petrusev 12.9 PIR Dzanan Musa 11.8 PIR Elie Okobo 11.0 PIR Tornike Shengelia 10.4 PIR Sylvain Francisco 14.1 PIR Kendrick Nunn 12.9 PIR",
    "favourite": "Dubai Basketball",
-   "fav_pct": 52,
+   "fav_pct": 51,
    "home": "DUB",
    "away": "PAN",
    "fav_code": "DUB",
@@ -709,8 +709,8 @@
    "url": "https://basketballstats.eu/en/game/dubai-panathinaikos-19/"
   },
   "hapoel-tel-aviv-partizan-19": {
-   "summary": "Preview Hapoel Tel Aviv vs Partizan: the EuroLeague 2026-27 Round 19 game tips off Tuesday 22 December at 20:45 (Athens time) at Arena 8888 Sofia. Hapoel Tel Aviv: 12th place, 8-10, form LLWLL. Partizan: 8th place, 10-8, form WWWLL. Our model projects 86-82. Favourite: Hapoel Tel Aviv, with a 63% chance to win. Players to watch: Elijah Bryant (14.5 points, 19.9 PIR) and Carlik Jones (15.4 points, 18.6 PIR). Absences: Hapoel Tel Aviv: Bruno Caboclo and Vasilije Micic · Partizan: Mario Nakic, Joffrey Lauvergne, Antonio Reeves, Vanja Marinkovic and Luca Vildoza. Matchup Center HTA Hapoel Tel Aviv 63% 37% Partizan PAR Projected score 86-82 Margin +3.3 Projected total 167.8 Pace 73.1 Model confidence Low Hapoel Tel Aviv 63% win probability | Projected score: 86-82 | Projected total: 168 | Pace: 73.1 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 22 Dec, 08:44 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Elijah Bryant (19.9 PIR) – Carlik Jones (18.6 PIR) Forward: Zach Leday (12.4 PIR) – Lamar Stevens (10.4 PIR) Center: Dan Oturu (14.3 PIR) – Kevarrius Hayes (12.2 PIR) Top scorer vs defense: Elijah Bryant (14.5 pts) vs a defense with DRtg 107.9 (4) · Carlik Jones (15.4 pts) vs a defense with DRtg 116.7 (15) Rebounding battle: Hapoel Tel Aviv OREB% 26.9% vs DREB% 68.4% Partizan · Partizan OREB% 28.0% vs DREB% 66.9% Hapoel Tel Aviv Pace battle: Hapoel Tel Aviv 75.7 – Partizan 71.9 · projected 73.1 Bench (PIR from reserves per game): Hapoel Tel Aviv 37.0 – Partizan 62.0 Coaches: Dimitris Itoudis – Joan Penarroya Players to watch Hapoel Tel Aviv Partizan Projected PIR Elijah Bryant 17.0 PIR Dan Oturu 14.7 PIR Tomas Satoransky 11.1 PIR Zach Leday 10.5 PIR Antonio Blakeney 9.2 PIR Carlik Jones 17.4 PIR Kevarrius Hayes 11.3 PIR Kyle Allman 9.3 PIR Lamar Stevens 8.7 PIR Ethan ",
+   "summary": "Preview Hapoel Tel Aviv vs Partizan: the EuroLeague 2026-27 Round 19 game tips off Tuesday 22 December at 20:45 (Athens time) at Arena 8888 Sofia. Hapoel Tel Aviv: 12th place, 8-10, form LLWLL. Partizan: 8th place, 10-8, form WWWLL. Our model projects 86-82. Favourite: Hapoel Tel Aviv, with a 63% chance to win. Players to watch: Elijah Bryant (14.5 points, 19.9 PIR) and Carlik Jones (15.4 points, 18.6 PIR). Absences: Hapoel Tel Aviv: Bruno Caboclo and Vasilije Micic · Partizan: Joffrey Lauvergne, Vanja Marinkovic and Luca Vildoza. Matchup Center HTA Hapoel Tel Aviv 63% 37% Partizan PAR Projected score 86-82 Margin +3.2 Projected total 167.9 Pace 73.1 Model confidence Low Hapoel Tel Aviv 63% win probability | Projected score: 86-82 | Projected total: 168 | Pace: 73.1 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 22 Dec, 13:32 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Elijah Bryant (19.9 PIR) – Carlik Jones (18.6 PIR) Forward: Zach Leday (12.4 PIR) – Lamar Stevens (10.4 PIR) Center: Dan Oturu (14.3 PIR) – Kevarrius Hayes (12.2 PIR) Top scorer vs defense: Elijah Bryant (14.5 pts) vs a defense with DRtg 107.9 (4) · Carlik Jones (15.4 pts) vs a defense with DRtg 116.7 (15) Rebounding battle: Hapoel Tel Aviv OREB% 26.9% vs DREB% 68.4% Partizan · Partizan OREB% 28.0% vs DREB% 66.9% Hapoel Tel Aviv Pace battle: Hapoel Tel Aviv 75.7 – Partizan 71.9 · projected 73.1 Bench (PIR from reserves per game): Hapoel Tel Aviv 37.0 – Partizan 62.0 Coaches: Dimitris Itoudis – Joan Penarroya Players to watch Hapoel Tel Aviv Partizan Projected PIR Elijah Bryant 17.0 PIR Dan Oturu 14.7 PIR Tomas Satoransky 11.1 PIR Zach Leday 10.5 PIR Antonio Blakeney 9.2 PIR Carlik Jones 17.4 PIR Kevarrius Hayes 11.3 PIR Kyle Allman 9.0 PIR Lamar Stevens 8.7 PIR Ethan ",
    "favourite": "Hapoel Tel Aviv",
    "fav_pct": 63,
    "home": "HTA",
@@ -730,9 +730,9 @@
     "Antonio Blakeney": 9.2,
     "Carlik Jones": 17.4,
     "Kevarrius Hayes": 11.3,
-    "Kyle Allman": 9.3,
+    "Kyle Allman": 9.0,
     "Lamar Stevens": 8.7,
-    "Ethan Thompson": 8.4
+    "Ethan Thompson": 8.1
    },
    "coaches": [
     "Dimitris Itoudis",
@@ -741,8 +741,8 @@
    "url": "https://basketballstats.eu/en/game/hapoel-tel-aviv-partizan-19/"
   },
   "maccabi-tel-aviv-anadolu-efes-19": {
-   "summary": "Preview Maccabi Tel Aviv vs Anadolu Efes: the EuroLeague 2026-27 Round 19 game tips off Wednesday 23 December at 21:05 (Athens time) at Aleksandar Nikolic Hall. Maccabi Tel Aviv: 19th place, 4-14, form WLLLL. Anadolu Efes: 15th place, 7-11, form LLLWL. Our model projects 86-89. Favourite: Maccabi Tel Aviv, with a 52% chance to win. Players to watch: Yam Madar (11.7 points, 13.9 PIR) and Dario Saric (12.1 points, 15.4 PIR). Absences: Maccabi Tel Aviv: Iffe Lundberg, Kamar Baldwin and Daniel Theis · Anadolu Efes: Ercan Osmani, Mike James and Collin Malcolm. Matchup Center TEL Maccabi Tel Aviv 52% 48% Anadolu Efes IST Projected score 86-89 Margin -2.7 Projected total 174.8 Pace 74.6 Model confidence Medium Maccabi Tel Aviv 52% win probability | Projected score: 86-89 | Projected total: 175 | Pace: 74.6 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 22 Dec, 08:44 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Yam Madar (13.9 PIR) – Mike James (14.0 PIR) Forward: O'Shae J Brissett (10.8 PIR) – Dario Saric (15.4 PIR) Center: Daniel Theis (8.9 PIR) – Bruno Fernando (12.0 PIR) Top scorer vs defense: Jimmy Clark III (12.7 pts) vs a defense with DRtg 112.2 (6) · Mike James (15.0 pts) vs a defense with DRtg 123.0 (19) Rebounding battle: Maccabi Tel Aviv OREB% 32.2% vs DREB% 70.0% Anadolu Efes · Anadolu Efes OREB% 28.5% vs DREB% 66.0% Maccabi Tel Aviv Pace battle: Maccabi Tel Aviv 74.0 – Anadolu Efes 75.6 · projected 74.6 Bench (PIR from reserves per game): Maccabi Tel Aviv 44.2 – Anadolu Efes 36.2 Coaches: Oded Kattash – Pablo Laso Players to watch Maccabi Tel Aviv Anadolu Efes Projected PIR Jaylen Hoard 11.6 PIR Roman Sorkin 11.1 PIR Yam Madar 11.1 PIR O'Shae J Brissett 10.5 PIR Jimmy Clark III 9.9 PIR Dario Saric 17.8 PIR Jordan Loyd 14.0 PIR Matthew Strazel 12.8 PIR Bruno Fern",
+   "summary": "Preview Maccabi Tel Aviv vs Anadolu Efes: the EuroLeague 2026-27 Round 19 game tips off Wednesday 23 December at 21:05 (Athens time) at Aleksandar Nikolic Hall. Maccabi Tel Aviv: 19th place, 4-14, form WLLLL. Anadolu Efes: 15th place, 7-11, form LLLWL. Our model projects 86-89. Favourite: Maccabi Tel Aviv, with a 52% chance to win. Players to watch: O'Shae J Brissett (7.7 points, 10.8 PIR) and Dario Saric (12.1 points, 15.4 PIR). Absences: Maccabi Tel Aviv: Iffe Lundberg, Kamar Baldwin, Daniel Theis and Yam Madar · Anadolu Efes: Ercan Osmani, Mike James and Collin Malcolm. Matchup Center TEL Maccabi Tel Aviv 52% 48% Anadolu Efes IST Projected score 86-89 Margin -2.8 Projected total 175.2 Pace 74.6 Model confidence Medium Maccabi Tel Aviv 52% win probability | Projected score: 86-89 | Projected total: 175 | Pace: 74.6 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 22 Dec, 13:32 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Yam Madar (13.9 PIR) – Mike James (14.0 PIR) Forward: O'Shae J Brissett (10.8 PIR) – Dario Saric (15.4 PIR) Center: Daniel Theis (8.9 PIR) – Bruno Fernando (12.0 PIR) Top scorer vs defense: Jimmy Clark III (12.7 pts) vs a defense with DRtg 112.2 (6) · Mike James (15.0 pts) vs a defense with DRtg 123.0 (19) Rebounding battle: Maccabi Tel Aviv OREB% 32.2% vs DREB% 70.0% Anadolu Efes · Anadolu Efes OREB% 28.5% vs DREB% 66.0% Maccabi Tel Aviv Pace battle: Maccabi Tel Aviv 74.0 – Anadolu Efes 75.6 · projected 74.6 Bench (PIR from reserves per game): Maccabi Tel Aviv 44.2 – Anadolu Efes 36.2 Coaches: Oded Kattash – Pablo Laso Players to watch Maccabi Tel Aviv Anadolu Efes Projected PIR Jaylen Hoard 11.6 PIR Roman Sorkin 11.1 PIR O'Shae J Brissett 10.5 PIR Jimmy Clark III 9.9 PIR Bonzie Colson 8.6 PIR Dario Saric 17.8 PIR Jordan Loyd 14.0 PIR Matthew Strazel 12.8 PIR Bruno F",
    "favourite": "Maccabi Tel Aviv",
    "fav_pct": 52,
    "home": "TEL",
@@ -757,9 +757,9 @@
    "player_proj": {
     "Jaylen Hoard": 11.6,
     "Roman Sorkin": 11.1,
-    "Yam Madar": 11.1,
     "O'Shae J Brissett": 10.5,
     "Jimmy Clark III": 9.9,
+    "Bonzie Colson": 8.6,
     "Dario Saric": 17.8,
     "Jordan Loyd": 14.0,
     "Matthew Strazel": 12.8,
@@ -773,17 +773,17 @@
    "url": "https://basketballstats.eu/en/game/maccabi-tel-aviv-anadolu-efes-19/"
   },
   "olimpia-milano-paris-19": {
-   "summary": "Preview Olimpia Milano vs Paris Basketball: the EuroLeague 2026-27 Round 19 game tips off Wednesday 23 December at 21:30 (Athens time) at Unipol Forum. Olimpia Milano: 14th place, 8-10, form WWWWW. Paris Basketball: 10th place, 10-8, form WWWLL. Our model projects 90-85. Favourite: Olimpia Milano, with a 57% chance to win. Players to watch: Moses Wright (14.6 points, 19.2 PIR) and Nadir Hifi (19.8 points, 19.0 PIR). Absences: Olimpia Milano: Devin Booker and Marko Guduric · Paris Basketball: Maozinha Pereira, Tyson Etienne and Jared Rhoden. Matchup Center MIL Olimpia Milano 57% 43% Paris Basketball PRS Projected score 90-85 Margin +4.9 Projected total 175.7 Pace 76.1 Model confidence Medium Olimpia Milano 57% win probability | Projected score: 90-85 | Projected total: 176 | Pace: 76.1 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 22 Dec, 08:44 · how accurate it is ",
+   "summary": "Preview Olimpia Milano vs Paris Basketball: the EuroLeague 2026-27 Round 19 game tips off Wednesday 23 December at 21:30 (Athens time) at Unipol Forum. Olimpia Milano: 14th place, 8-10, form WWWWW. Paris Basketball: 10th place, 10-8, form WWWLL. Our model projects 91-85. Favourite: Olimpia Milano, with a 58% chance to win. Players to watch: Moses Wright (14.6 points, 19.2 PIR) and Nadir Hifi (19.8 points, 19.0 PIR). Absences: Olimpia Milano: Devin Booker and Marko Guduric · Paris Basketball: Maozinha Pereira, Frank Ntilikina, Tyson Etienne and Jared Rhoden. Matchup Center MIL Olimpia Milano 58% 42% Paris Basketball PRS Projected score 91-85 Margin +5.4 Projected total 175.6 Pace 76.1 Model confidence Medium Olimpia Milano 58% win probability | Projected score: 91-85 | Projected total: 176 | Pace: 76.1 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 22 Dec, 13:32 · how accurate it is ",
    "key_matchups": "Key matchups Guard: Devon Hall (10.7 PIR) – Nadir Hifi (19.0 PIR) Forward: Alec Peters (7.9 PIR) – Tj Warren (8.8 PIR) Center: Moses Wright (19.2 PIR) – Allan Dokossi (11.6 PIR) Top scorer vs defense: Moses Wright (14.6 pts) vs a defense with DRtg 114.3 (10) · Nadir Hifi (19.8 pts) vs a defense with DRtg 113.9 (7) Rebounding battle: Olimpia Milano OREB% 31.4% vs DREB% 63.6% Paris Basketball · Paris Basketball OREB% 33.0% vs DREB% 68.2% Olimpia Milano Pace battle: Olimpia Milano 73.6 – Paris Basketball 78.0 · projected 76.1 Bench (PIR from reserves per game): Olimpia Milano 46.1 – Paris Basketball 60.2 Coaches: Luca Banchi – Maxime Lefevre Players to watch Olimpia Milano Paris Basketball Projected PIR Moses Wright 23.0 PIR Leandro Bolmaro 13.1 PIR Devon Hall 10.1 PIR Darius Thompson 9.8 PIR Jason Burnell 9.2 PIR Nadir Hifi 18.4 PIR Allan Dokossi 9.6 PIR Mouhamed Faye 8.0 PIR Alize Johnson",
    "favourite": "Olimpia Milano",
-   "fav_pct": 57,
+   "fav_pct": 58,
    "home": "MIL",
    "away": "PRS",
    "fav_code": "MIL",
    "date": "23 Dec",
    "time": "21:30",
    "score": [
-    90,
+    91,
     85
    ],
    "player_proj": {
@@ -805,7 +805,7 @@
    "url": "https://basketballstats.eu/en/game/olimpia-milano-paris-19/"
   },
   "virtus-bologna-real-madrid-19": {
-   "summary": "Preview Virtus Bologna vs Real Madrid: the EuroLeague 2026-27 Round 19 game tips off Tuesday 22 December at 21:30 (Athens time) at Unipol Hall. Virtus Bologna: 11th place, 9-9, form WLWWW. Real Madrid: 7th place, 10-8, form WWLLW. Our model projects 91-94. Favourite: Real Madrid, with a 64% chance to win. Players to watch: Aliou Diarra (12.7 points, 20.0 PIR) and Theo Maledon (18.0 points, 22.2 PIR). Absences: Virtus Bologna: Davide Casarin · Real Madrid: Gabriel Deck, Olivier Sarr, Nick Smith Jr and Timothe Luwawu-Cabarrot. Matchup Center VIR Virtus Bologna 36% 64% Real Madrid MAD Projected score 91-94 Margin -3.1 Projected total 185.3 Pace 78.5 Model confidence Medium Real Madrid 64% win probability | Projected score: 91-94 | Projected total: 185 | Pace: 78.5 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 22 Dec, 08:44 · how accurate it is ",
+   "summary": "Preview Virtus Bologna vs Real Madrid: the EuroLeague 2026-27 Round 19 game tips off Tuesday 22 December at 21:30 (Athens time) at Unipol Hall. Virtus Bologna: 11th place, 9-9, form WLWWW. Real Madrid: 7th place, 10-8, form WWLLW. Our model projects 91-94. Favourite: Real Madrid, with a 64% chance to win. Players to watch: Aliou Diarra (12.7 points, 20.0 PIR) and Theo Maledon (18.0 points, 22.2 PIR). Absences: Virtus Bologna: Davide Casarin and Derrick Alston Jr. · Real Madrid: Gabriel Deck, Olivier Sarr, Nick Smith Jr and Timothe Luwawu-Cabarrot. Matchup Center VIR Virtus Bologna 36% 64% Real Madrid MAD Projected score 91-94 Margin -3.2 Projected total 185.5 Pace 78.5 Model confidence Medium Real Madrid 64% win probability | Projected score: 91-94 | Projected total: 186 | Pace: 78.5 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 22 Dec, 13:32 · how accurate it is ",
    "key_matchups": "Key matchups Guard: Wendell Moore (11.6 PIR) – Theo Maledon (22.2 PIR) Forward: Derrick Alston Jr. (8.4 PIR) – Mikael Jantunen (8.2 PIR) Center: Aliou Diarra (20.0 PIR) – Walter Tavares (14.4 PIR) Top scorer vs defense: Aliou Diarra (12.7 pts) vs a defense with DRtg 114.2 (9) · Theo Maledon (18.0 pts) vs a defense with DRtg 116.4 (13) Rebounding battle: Virtus Bologna OREB% 36.7% vs DREB% 70.1% Real Madrid · Real Madrid OREB% 33.8% vs DREB% 65.6% Virtus Bologna Pace battle: Virtus Bologna 76.8 – Real Madrid 78.1 · projected 78.5 Bench (PIR from reserves per game): Virtus Bologna 50.4 – Real Madrid 61.1 Coaches: Alex Mumbru – Pedro Martinez Players to watch Virtus Bologna Real Madrid Projected PIR Aliou Diarra 14.8 PIR Wendell Moore 10.2 PIR Mouhamet Diouf 9.8 PIR Trent Frazier 9.1 PIR Marcus Carr 8.8 PIR Theo Maledon 17.7 PIR Facundo Campazzo 12.7 PIR Andres Feliz 11.5 PIR Walter Tavares",
    "favourite": "Real Madrid",
    "fav_pct": 64,
@@ -837,10 +837,10 @@
    "url": "https://basketballstats.eu/en/game/virtus-bologna-real-madrid-19/"
   },
   "zalgiris-valencia-19": {
-   "summary": "Preview Zalgiris vs Valencia Basket: the EuroLeague 2026-27 Round 19 game tips off Wednesday 23 December at 20:00 (Athens time) at Zalgirio Arena. Zalgiris: 9th place, 10-8, form LLLWW. Valencia Basket: 4th place, 12-6, form LWLWL. Our model projects 93-92. Favourite: Zalgiris, with a 51% chance to win. Players to watch: Jonas Valanciunas (12.2 points, 18.7 PIR) and Nikola Mirotic (11.6 points, 12.6 PIR). Absences: Zalgiris: Dovydas Giedraitis, Kaodirichi Akobundu-Ehiogu, Maodo Lo and Arnas Butkevicius · Valencia Basket: Omari Moore, Nathan Reuvers and Tj Shorts. Matchup Center ZAL Zalgiris 51% 49% Valencia Basket PAM Projected score 93-92 Margin +0.4 Projected total 184.7 Pace 78.0 Model confidence Low Zalgiris 51% win probability | Projected score: 93-92 | Projected total: 185 | Pace: 78.0 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 22 Dec, 08:44 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Carsen Edwards (11.6 PIR) – Tj Shorts (19.2 PIR) Forward: Azuolas Tubelis (16.5 PIR) – Nikola Mirotic (12.6 PIR) Center: Jonas Valanciunas (18.7 PIR) – Neal Sako (11.4 PIR) Top scorer vs defense: Carsen Edwards (15.8 pts) vs a defense with DRtg 114.0 (8) · Tj Shorts (16.6 pts) vs a defense with DRtg 117.3 (16) Rebounding battle: Zalgiris OREB% 36.2% vs DREB% 68.4% Valencia Basket · Valencia Basket OREB% 36.8% vs DREB% 71.2% Zalgiris Pace battle: Zalgiris 76.0 – Valencia Basket 77.1 · projected 78.0 Bench (PIR from reserves per game): Zalgiris 48.2 – Valencia Basket 59.9 Coaches: Mantas Sernius – Xavier Albert Players to watch Zalgiris Valencia Basket Projected PIR Azuolas Tubelis 15.7 PIR Jonas Valanciunas 13.1 PIR Marius Grigonis 10.7 PIR Sterling Brown 9.6 PIR Carsen Edwards 9.3 PIR Kameron Taylor 13.1 PIR Armoni Brooks 11.4 PIR Nikola Mirotic 11.3 PIR Neal Sako 10.",
+   "summary": "Preview Zalgiris vs Valencia Basket: the EuroLeague 2026-27 Round 19 game tips off Wednesday 23 December at 20:00 (Athens time) at Zalgirio Arena. Zalgiris: 9th place, 10-8, form LLLWW. Valencia Basket: 4th place, 12-6, form LWLWL. Our model projects 93-92. Favourite: Zalgiris, with a 50% chance to win. Players to watch: Jonas Valanciunas (12.2 points, 18.7 PIR) and Nikola Mirotic (11.6 points, 12.6 PIR). Absences: Zalgiris: Dovydas Giedraitis, Nigel Williams-Goss and Arnas Butkevicius · Valencia Basket: Omari Moore, Nathan Reuvers and Tj Shorts. Matchup Center ZAL Zalgiris 50% 50% Valencia Basket PAM Projected score 93-92 Margin +0.2 Projected total 184.9 Pace 77.9 Model confidence Low Zalgiris 50% win probability | Projected score: 93-92 | Projected total: 185 | Pace: 77.9 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 22 Dec, 13:32 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Carsen Edwards (11.6 PIR) – Tj Shorts (19.2 PIR) Forward: Azuolas Tubelis (16.5 PIR) – Nikola Mirotic (12.6 PIR) Center: Jonas Valanciunas (18.7 PIR) – Neal Sako (11.4 PIR) Top scorer vs defense: Carsen Edwards (15.8 pts) vs a defense with DRtg 114.0 (8) · Tj Shorts (16.6 pts) vs a defense with DRtg 117.3 (16) Rebounding battle: Zalgiris OREB% 36.2% vs DREB% 68.4% Valencia Basket · Valencia Basket OREB% 36.8% vs DREB% 71.2% Zalgiris Pace battle: Zalgiris 76.0 – Valencia Basket 77.1 · projected 77.9 Bench (PIR from reserves per game): Zalgiris 48.2 – Valencia Basket 59.9 Coaches: Mantas Sernius – Xavier Albert Players to watch Zalgiris Valencia Basket Projected PIR Azuolas Tubelis 15.7 PIR Jonas Valanciunas 13.1 PIR Marius Grigonis 10.7 PIR Sterling Brown 9.6 PIR Carsen Edwards 9.3 PIR Kameron Taylor 13.1 PIR Armoni Brooks 11.4 PIR Nikola Mirotic 11.3 PIR Neal Sako 10.",
    "favourite": "Zalgiris",
-   "fav_pct": 51,
+   "fav_pct": 50,
    "home": "ZAL",
    "away": "PAM",
    "fav_code": "ZAL",
@@ -1192,7 +1192,7 @@
    "opp": "MIL",
    "home": 0,
    "day": 1,
-   "pwin": 0.426,
+   "pwin": 0.419,
    "f": [
     [
      "form",
@@ -1336,7 +1336,7 @@
    "vpc": 1.108,
    "small": 0,
    "sig": "hold",
-   "sigScore": 21,
+   "sigScore": 22,
    "sigConf": "high",
    "why": [
     "value+",
@@ -1346,7 +1346,7 @@
    "factors": [
     {
      "k": "value",
-     "v": 27
+     "v": 28
     },
     {
      "k": "schedule",
@@ -1357,12 +1357,12 @@
      "v": 1
     }
    ],
-   "grade": "B+",
-   "posPct": 84,
-   "posRank": 23,
-   "rank": 51,
+   "grade": "A",
+   "posPct": 85,
+   "posRank": 22,
+   "rank": 48,
    "vpc3": 3.325,
-   "fvpc": 1.156,
+   "fvpc": 1.155,
    "fvpc3": 3.483,
    "dn": "Nadir Hifi",
    "gn": "Ναντίρ Ιφί",
@@ -2123,7 +2123,7 @@
    "opp": "VIR",
    "home": 0,
    "day": 0,
-   "pwin": 0.584,
+   "pwin": 0.595,
    "f": [
     [
      "role",
@@ -2271,7 +2271,7 @@
    "vpc": 1.127,
    "small": 0,
    "sig": "buy",
-   "sigScore": 27,
+   "sigScore": 29,
    "sigConf": "high",
    "why": [
     "value+",
@@ -2280,7 +2280,7 @@
    "factors": [
     {
      "k": "value",
-     "v": 28
+     "v": 30
     },
     {
      "k": "price",
@@ -2288,12 +2288,12 @@
     }
    ],
    "grade": "A",
-   "posPct": 85,
-   "posRank": 21,
-   "rank": 47,
+   "posPct": 87,
+   "posRank": 19,
+   "rank": 42,
    "vpc3": 3.314,
-   "fvpc": 1.193,
-   "fvpc3": 3.489,
+   "fvpc": 1.195,
+   "fvpc3": 3.49,
    "dn": "Andres Feliz",
    "gn": "Αντρές Φελίζ",
    "s": "andres-feliz",
@@ -3204,7 +3204,7 @@
    "opp": "BAR",
    "home": 1,
    "day": 0,
-   "pwin": 0.428,
+   "pwin": 0.398,
    "f": [
     [
      "form",
@@ -3350,12 +3350,12 @@
    "vpc": 0.673,
    "small": 0,
    "sig": "hold",
-   "sigScore": 4,
+   "sigScore": 7,
    "sigConf": "high",
    "why": [
     "schedule+",
-    "value-",
-    "minutes-"
+    "minutes-",
+    "value+"
    ],
    "factors": [
     {
@@ -3363,21 +3363,21 @@
      "v": 8
     },
     {
-     "k": "value",
+     "k": "minutes",
      "v": -2
     },
     {
-     "k": "minutes",
-     "v": -2
+     "k": "value",
+     "v": 1
     }
    ],
-   "grade": "C+",
-   "posPct": 47,
-   "posRank": 74,
-   "rank": 167,
+   "grade": "B",
+   "posPct": 51,
+   "posRank": 68,
+   "rank": 155,
    "vpc3": 2.327,
-   "fvpc": 0.702,
-   "fvpc3": 2.438,
+   "fvpc": 0.7,
+   "fvpc3": 2.436,
    "dn": "Marc-Owen Fodzo Dada",
    "gn": "Μαρκ-Όουεν Φοντζό Νταντά",
    "s": "marc-owen-fodzo-dada",
@@ -4225,7 +4225,7 @@
    "opp": "VIR",
    "home": 0,
    "day": 0,
-   "pwin": 0.584,
+   "pwin": 0.595,
    "f": [
     [
      "opponent",
@@ -4373,7 +4373,7 @@
    "vpc": 1.157,
    "small": 0,
    "sig": "hold",
-   "sigScore": 16,
+   "sigScore": 17,
    "sigConf": "high",
    "why": [
     "value+",
@@ -4383,7 +4383,7 @@
    "factors": [
     {
      "k": "value",
-     "v": 23
+     "v": 24
     },
     {
      "k": "price",
@@ -4395,12 +4395,12 @@
     }
    ],
    "grade": "B+",
-   "posPct": 79,
-   "posRank": 30,
-   "rank": 67,
+   "posPct": 80,
+   "posRank": 28,
+   "rank": 63,
    "vpc3": 3.183,
-   "fvpc": 1.224,
-   "fvpc3": 3.352,
+   "fvpc": 1.226,
+   "fvpc3": 3.353,
    "dn": "Theo Maledon",
    "gn": "Τεό Μαλεντόν",
    "s": "theo-maledon",
@@ -5178,7 +5178,7 @@
    "opp": "PAM",
    "home": 1,
    "day": 1,
-   "pwin": 0.52,
+   "pwin": 0.517,
    "f": [
     [
      "home",
@@ -5348,7 +5348,7 @@
    "posRank": 17,
    "rank": 46,
    "vpc3": 3.261,
-   "fvpc": 1.197,
+   "fvpc": 1.196,
    "fvpc3": 3.426,
    "dn": "Azuolas Tubelis",
    "gn": "Αζουόλας Τουμπέλις",
@@ -6238,7 +6238,7 @@
    "opp": "DUB",
    "home": 0,
    "day": 1,
-   "pwin": 0.476,
+   "pwin": 0.486,
    "f": [
     [
      "form",
@@ -6391,9 +6391,9 @@
     }
    ],
    "grade": "C",
-   "posPct": 22,
-   "posRank": 89,
-   "rank": 245,
+   "posPct": 23,
+   "posRank": 88,
+   "rank": 243,
    "vpc3": 0.513,
    "fvpc": 0,
    "fvpc3": 0.538,
@@ -7136,7 +7136,7 @@
    "opp": "DUB",
    "home": 0,
    "day": 1,
-   "pwin": 0.476,
+   "pwin": 0.486,
    "f": [
     [
      "form",
@@ -7294,8 +7294,8 @@
    "posRank": 8,
    "rank": 21,
    "vpc3": 3.587,
-   "fvpc": 1.344,
-   "fvpc3": 3.763,
+   "fvpc": 1.345,
+   "fvpc3": 3.765,
    "dn": "Nikolaos Rogkavopoulos",
    "gn": "Νίκος Ρογκαβόπουλος",
    "s": "nikolaos-rogkavopoulos",
@@ -7815,7 +7815,7 @@
    "opp": "PRS",
    "home": 1,
    "day": 1,
-   "pwin": 0.574,
+   "pwin": 0.581,
    "f": [
     [
      "opponent",
@@ -7987,8 +7987,8 @@
    "posRank": 1,
    "rank": 3,
    "vpc3": 3.844,
-   "fvpc": 1.406,
-   "fvpc3": 4.046,
+   "fvpc": 1.407,
+   "fvpc3": 4.047,
    "dn": "Moses Wright",
    "gn": "Μόουζες Ράιτ",
    "s": "moses-wright",
@@ -8882,7 +8882,7 @@
    "opp": "RED",
    "home": 0,
    "day": 1,
-   "pwin": 0.241,
+   "pwin": 0.239,
    "f": [
     [
      "form",
@@ -9494,7 +9494,7 @@
    "opp": "BAR",
    "home": 1,
    "day": 0,
-   "pwin": 0.428,
+   "pwin": 0.398,
    "f": [
     [
      "home",
@@ -9663,11 +9663,11 @@
    ],
    "grade": "A+",
    "posPct": 96,
-   "posRank": 5,
-   "rank": 15,
+   "posRank": 6,
+   "rank": 16,
    "vpc3": 3.621,
-   "fvpc": 1.35,
-   "fvpc3": 3.793,
+   "fvpc": 1.346,
+   "fvpc3": 3.789,
    "dn": "Both Gach",
    "gn": "Μποθ Γκατς",
    "s": "both-gach",

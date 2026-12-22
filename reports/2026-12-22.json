@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22 09:30 UTC",
+ "generated": "2026-12-22 13:10 UTC",
  "round": 19,
  "budget": {
   "total": 113.8,
@@ -208,6 +208,10 @@
   }
  ],
  "alerts": [
+  {
+   "level": "",
+   "text": "News update 14:10 (Budapest): No news since 10:30. Checked the R19 injury reports, Olympiacos/Bayern availability (Vezenkov, Joseph, Ward), Zvezda (Chris Jones, Dobric, Butler), Barça/Robinson, Maledon, Feliz, Wright and Hifi, plus a rumours sweep. Nothing new beyond the official Monday report, so the variations and cancel_if lines stand. Deadline is 19:00 Athens: re-check the Olympiacos and Barça squads shortly before."
+  },
   {
    "level": "high",
    "text": "Daily run 22 Dec: your 21 Dec screenshot showed 7 of 11 window trades used (Milutinov, Shields, Nkamhoua, Jantunen, Huertas, Chris Jones, Dobric in; bank 0). Yesterday's plan assumed you hadn't traded yet, so today's plan starts from your current squad and uses only the 4 trades you have left. Your squad alone is about 7.5% for 200. Variation A (adds Vezenkov) is about 14%."
