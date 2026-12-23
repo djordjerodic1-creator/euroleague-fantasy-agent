@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-23 01:10 UTC",
+ "generated": "2026-12-23 05:10 UTC",
  "round": 19,
  "budget": {
   "total": 119.7,
@@ -208,7 +208,7 @@
  "alerts": [
   {
    "level": "",
-   "text": "News update 02:10 (Budapest): No news since 22:10. Checked Olympiacos–Bayern (R19 Tuesday) and Wednesday's Milano–Paris, Barça and ASVEL games for late injury/lineup changes, plus a rumours sweep (transfers, coaches); searches returned nothing new or only old items. The trade deadline has passed, so variations are unchanged."
+   "text": "News update 06:10 (Budapest): No news that changes the plan since 02:10. Tuesday's results are in: Olympiacos won 94-71 at Bayern (Vezenkov 18 pts, Joseph 14), Virtus beat Real Madrid 113-105 (Maledon 18 pts, 6 ast; Procida 23), Barcelona won 93-85 at ASVEL (Dainja 18/10, Punter 17; Robinson was quiet until late threes). Wednesday: the official R19 report only repeats Moses Wright's load-management rest in the Italian league on 20 Dec (not a EuroLeague absence), with Guduric and Booker still out for Milan, so Wright vs Paris stands. Zvezda v Baskonia: Butler gone, Djurisic and Miljenovic out, Nwora questionable, Ojeleye may return; Chris Jones is the main guard (about 20 pts in his last three). Panathinaikos (Dubai): Yabusele, Hayes-Davis, Kalaitzakis and Mantzoukas out. No injury was reported in any Tuesday game. Variations unchanged. Re-check lineups before tip-off."
   },
   {
    "level": "high",
@@ -240,6 +240,12 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "report",
+   "team": "Crvena Zvezda",
+   "text": "Zvezda host Baskonia on Wednesday without Butler (gone), Djurisic and Miljenovic; Nwora is questionable and Ojeleye may return. Chris Jones averages about 20 in his last three.",
+   "impact": "Good for Chris Jones's usage and for a Zvezda coach pick; watch Nwora's status before tip-off."
+  },
   {
    "kind": "confirmed",
    "team": "Crvena Zvezda / Hapoel Tel Aviv",
