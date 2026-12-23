@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated": "2026-12-23 17:10 UTC",
+ "generated": "2026-12-23 21:20 UTC",
  "round": 20,
  "budget": {
   "total": 120.5,
@@ -205,7 +205,7 @@
  "alerts": [
   {
    "level": "",
-   "text": "News update 18:10 (Budapest): No news since 14:15. Checked: EuroLeague injury report/club notices, Milan–Paris tonight (nothing beyond Booker and Guduric out), Partizan–Zalgiris, Vezenkov, Maledon, Robinson, Nkamhoua and the buys in A/B/C, plus a rumours sweep (coaching changes, Hapoel/Butler, Olympiacos/ASVEL): nothing new found. Variations unchanged."
+   "text": "News update 22:20 (Budapest): Zalgiris made Darius Songaila head coach officially (through 2028; first game at Partizan on 29 Dec), so Carlik Jones's opponent has a new coach but no new injuries. Tonight's R19 results so far: Zvezda beat Baskonia 82-73 (Moneke 29 PIR, Chris Jones 17 pts/8 ast), Dubai edged Panathinaikos 73-70 (Nunn 22), Valencia won 96-89 at Zalgiris, Maccabi beat Efes 103-94. Milan–Paris had no final score in any source I could read yet, so the Wright armband call above still depends on his night. No new injury news for the squad or the A/B/C buys (Yabusele, Hayes-Davis, Luwawu-Cabarrot, Booker, Guduric and Perrin unchanged). Variations unchanged."
   },
   {
    "level": "high",
@@ -229,6 +229,13 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Zalgiris",
+   "text": "Zalgiris officially named Darius Songaila head coach through 2028; he takes over from interim Mantas Sernius for the 29 Dec game at Partizan. Valencia won there 96-89 tonight.",
+   "impact": "A new-coach reaction is the risk for Carlik Jones's opponent, but the Zalgiris point-guard absence still favours him. No change to the pick.",
+   "source": "https://www.eurohoops.net/en/euroleague/2054358/darius-songaila-takes-over-head-coaching-duties-at-zalgiris/"
+  },
   {
    "kind": "confirmed",
    "team": "Hapoel Tel Aviv",
@@ -265,18 +272,18 @@
    "source": "https://www.eurohoops.net/en/euroleague/2052785/yabusele-avoids-serious-injury-but-will-miss-the-clash-against-dubai/"
   },
   {
-   "kind": "rumour",
-   "team": "Zalgiris",
-   "text": "Zalgiris are close to naming Darius Songaila head coach and are chasing Omer Yurtseven.",
-   "impact": "A new coach for Zalgiris at Partizan on Tuesday adds noise to Carlik Jones's opponent; no change to the pick.",
-   "source": "https://sportando.basketball/en/zalgiris-closing-in-on-darius-songaila-as-new-head-coach/"
-  },
-  {
    "kind": "report",
    "team": "Paris Basketball",
    "text": "Paris are assessing a replacement for TJ Warren but won't sign just to fill the spot.",
    "impact": "Thin forward rotation for Paris v Zvezda: good for Wright tonight and for Hifi's usage.",
    "source": "https://sportando.basketball/en/paris-basketball-consider-tj-warren-replacement-as-lefevre-addresses-market-options/"
+  },
+  {
+   "kind": "rumour",
+   "team": "Hapoel Tel Aviv",
+   "text": "Tomas Satoransky reportedly wants to leave Hapoel over relocation concerns (Eurohoops, 23 Dec).",
+   "impact": "Adds to a crowded Hapoel guard room with Butler arriving; another reason Micic stays medium conviction.",
+   "source": "https://www.eurohoops.net/en/euroleague/"
   }
  ],
  "players": [
