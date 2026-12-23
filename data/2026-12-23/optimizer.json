@@ -1,0 +1,1158 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 140.8,
+  "p90": 184.8,
+  "p10": 96.4,
+  "p_target": 0.047
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Scottie Wilbekin",
+     "in_price": 10.3
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach OLY",
+     "in_price": 10.4
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Evan Fournier",
+     "in_price": 11.9
+    },
+    {
+     "out": "Olivier Nkamhoua",
+     "out_price": 7.4,
+     "in": "Lamar Stevens",
+     "in_price": 8.2
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Scottie Wilbekin",
+    "Sasha Vezenkov",
+    "Lamar Stevens",
+    "Moses Wright"
+   ],
+   "sixth": "Marcelinho Huertas",
+   "bench": [
+    "Evan Fournier",
+    "Ousmane Diop",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 160.2,
+   "p90": 204.1,
+   "p10": 114.8,
+   "p_target": 0.125,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Marcelinho Huertas",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Lamar Stevens",
+      "Ousmane Diop",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Scottie Wilbekin",
+     "in_price": 10.3
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach OLY",
+     "in_price": 10.4
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Vasilije Micic",
+     "in_price": 11.4
+    },
+    {
+     "out": "Olivier Nkamhoua",
+     "out_price": 7.4,
+     "in": "Tyson Ward",
+     "in_price": 8.5
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Vasilije Micic",
+    "Scottie Wilbekin",
+    "Sasha Vezenkov",
+    "Moses Wright"
+   ],
+   "sixth": "Marcelinho Huertas",
+   "bench": [
+    "Tyson Ward",
+    "Ousmane Diop",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric"
+   ],
+   "captain": "Vasilije Micic",
+   "mean": 158.8,
+   "p90": 203.6,
+   "p10": 111.9,
+   "p_target": 0.122,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Marcelinho Huertas",
+      "Tyson Ward",
+      11.9
+     ],
+     [
+      "Theo Maledon",
+      "Ousmane Diop",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach HTA",
+     "in_price": 6.3
+    },
+    {
+     "out": "Olivier Nkamhoua",
+     "out_price": 7.4,
+     "in": "Gabriele Procida",
+     "in_price": 5.9
+    },
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Carlik Jones",
+     "in_price": 16.5
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Evan Fournier",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "HTA",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Gabriele Procida",
+    "Moses Wright"
+   ],
+   "sixth": "Marcelinho Huertas",
+   "bench": [
+    "Evan Fournier",
+    "Ousmane Diop",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 162.3,
+   "p90": 203.1,
+   "p10": 119.9,
+   "p_target": 0.118,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Marcelinho Huertas",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Gabriele Procida",
+      "Ousmane Diop",
+      5.8
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      5.0
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach HTA",
+     "in_price": 6.3
+    },
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Vasilije Micic",
+     "in_price": 11.4
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.7,
+     "in": "Lamar Stevens",
+     "in_price": 8.2
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Evan Fournier",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "HTA",
+   "bank_after": 0.6,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Vasilije Micic",
+    "Sasha Vezenkov",
+    "Lamar Stevens",
+    "Moses Wright"
+   ],
+   "sixth": "Marcelinho Huertas",
+   "bench": [
+    "Evan Fournier",
+    "Olivier Nkamhoua",
+    "Ousmane Diop",
+    "Ognjen Dobric"
+   ],
+   "captain": "Vasilije Micic",
+   "mean": 157.4,
+   "p90": 202.0,
+   "p10": 111.6,
+   "p_target": 0.114,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Marcelinho Huertas",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Lamar Stevens",
+      "Olivier Nkamhoua",
+      7.3
+     ],
+     [
+      "Theo Maledon",
+      "Ousmane Diop",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach HTA",
+     "in_price": 6.3
+    },
+    {
+     "out": "Olivier Nkamhoua",
+     "out_price": 7.4,
+     "in": "Gabriele Procida",
+     "in_price": 5.9
+    },
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Carlik Jones",
+     "in_price": 16.5
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Vasilije Micic",
+     "in_price": 11.4
+    }
+   ],
+   "coach": "HTA",
+   "bank_after": 1.0,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Vasilije Micic",
+    "Sasha Vezenkov",
+    "Gabriele Procida",
+    "Moses Wright"
+   ],
+   "sixth": "Carlik Jones",
+   "bench": [
+    "Ousmane Diop",
+    "Nikolaos Rogkavopoulos",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Vasilije Micic",
+   "mean": 158.6,
+   "p90": 202.4,
+   "p10": 114.2,
+   "p_target": 0.113,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Gabriele Procida",
+      "Ousmane Diop",
+      5.8
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      5.0
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach HTA",
+     "in_price": 6.3
+    },
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Vasilije Micic",
+     "in_price": 11.4
+    },
+    {
+     "out": "Ognjen Dobric",
+     "out_price": 4.5,
+     "in": "Lamar Stevens",
+     "in_price": 8.2
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Evan Fournier",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "HTA",
+   "bank_after": 0.4,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Vasilije Micic",
+    "Sasha Vezenkov",
+    "Lamar Stevens",
+    "Moses Wright"
+   ],
+   "sixth": "Marcelinho Huertas",
+   "bench": [
+    "Evan Fournier",
+    "Olivier Nkamhoua",
+    "Ousmane Diop",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Vasilije Micic",
+   "mean": 157.6,
+   "p90": 202.2,
+   "p10": 111.6,
+   "p_target": 0.112,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Marcelinho Huertas",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Lamar Stevens",
+      "Olivier Nkamhoua",
+      7.3
+     ],
+     [
+      "Theo Maledon",
+      "Ousmane Diop",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach HTA",
+     "in_price": 6.3
+    },
+    {
+     "out": "Olivier Nkamhoua",
+     "out_price": 7.4,
+     "in": "Stefan Joksimovic",
+     "in_price": 5.3
+    },
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Carlik Jones",
+     "in_price": 16.5
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Vasilije Micic",
+     "in_price": 11.4
+    }
+   ],
+   "coach": "HTA",
+   "bank_after": 1.6,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Vasilije Micic",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Moses Wright"
+   ],
+   "sixth": "Marcelinho Huertas",
+   "bench": [
+    "Stefan Joksimovic",
+    "Ousmane Diop",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric"
+   ],
+   "captain": "Vasilije Micic",
+   "mean": 157.3,
+   "p90": 201.7,
+   "p10": 113.0,
+   "p_target": 0.109,
+   "nights": {
+    "count": {
+     "1": 6,
+     "2": 4
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Marcelinho Huertas",
+      "Ousmane Diop",
+      5.8
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      5.0
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Duane Washington",
+     "in_price": 10.8
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach OLY",
+     "in_price": 10.4
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Vasilije Micic",
+     "in_price": 11.4
+    },
+    {
+     "out": "Olivier Nkamhoua",
+     "out_price": 7.4,
+     "in": "Lamar Stevens",
+     "in_price": 8.2
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.3,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Vasilije Micic",
+    "Sasha Vezenkov",
+    "Lamar Stevens",
+    "Moses Wright"
+   ],
+   "sixth": "Marcelinho Huertas",
+   "bench": [
+    "Duane Washington",
+    "Ousmane Diop",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric"
+   ],
+   "captain": "Vasilije Micic",
+   "mean": 158.3,
+   "p90": 201.1,
+   "p10": 112.7,
+   "p_target": 0.108,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Marcelinho Huertas",
+      "Duane Washington",
+      13.2
+     ],
+     [
+      "Lamar Stevens",
+      "Ousmane Diop",
+      5.8
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      5.0
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach HTA",
+     "in_price": 6.3
+    },
+    {
+     "out": "Olivier Nkamhoua",
+     "out_price": 7.4,
+     "in": "Stefan Joksimovic",
+     "in_price": 5.3
+    },
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Carlik Jones",
+     "in_price": 16.5
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Evan Fournier",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "HTA",
+   "bank_after": 1.1,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Evan Fournier",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Moses Wright"
+   ],
+   "sixth": "Marcelinho Huertas",
+   "bench": [
+    "Stefan Joksimovic",
+    "Ousmane Diop",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 159.6,
+   "p90": 200.6,
+   "p10": 117.9,
+   "p_target": 0.104,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Marcelinho Huertas",
+      "Ousmane Diop",
+      5.8
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      5.0
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Scottie Wilbekin",
+     "in_price": 10.3
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach OLY",
+     "in_price": 10.4
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Vasilije Micic",
+     "in_price": 11.4
+    },
+    {
+     "out": "Olivier Nkamhoua",
+     "out_price": 7.4,
+     "in": "Lamar Stevens",
+     "in_price": 8.2
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.8,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Vasilije Micic",
+    "Sasha Vezenkov",
+    "Lamar Stevens",
+    "Moses Wright"
+   ],
+   "sixth": "Scottie Wilbekin",
+   "bench": [
+    "Ousmane Diop",
+    "Nikolaos Rogkavopoulos",
+    "Marcelinho Huertas",
+    "Ognjen Dobric"
+   ],
+   "captain": "Vasilije Micic",
+   "mean": 157.4,
+   "p90": 200.5,
+   "p10": 112.9,
+   "p_target": 0.104,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Lamar Stevens",
+      "Ousmane Diop",
+      5.8
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      5.0
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Antonio Blakeney",
+     "in_price": 9.8
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach OLY",
+     "in_price": 10.4
+    },
+    {
+     "out": "Olivier Nkamhoua",
+     "out_price": 7.4,
+     "in": "Tyson Ward",
+     "in_price": 8.5
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Vasilije Micic",
+     "in_price": 11.4
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 1.0,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Vasilije Micic",
+    "Antonio Blakeney",
+    "Sasha Vezenkov",
+    "Moses Wright"
+   ],
+   "sixth": "Marcelinho Huertas",
+   "bench": [
+    "Tyson Ward",
+    "Ousmane Diop",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric"
+   ],
+   "captain": "Vasilije Micic",
+   "mean": 157.9,
+   "p90": 203.6,
+   "p10": 110.4,
+   "p_target": 0.124,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Marcelinho Huertas",
+      "Tyson Ward",
+      11.9
+     ],
+     [
+      "Antonio Blakeney",
+      "Ousmane Diop",
+      5.8
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      5.0
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Scottie Wilbekin",
+     "in_price": 10.3
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach OLY",
+     "in_price": 10.4
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Vasilije Micic",
+     "in_price": 11.4
+    },
+    {
+     "out": "Olivier Nkamhoua",
+     "out_price": 7.4,
+     "in": "Tyson Ward",
+     "in_price": 8.5
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Vasilije Micic",
+    "Scottie Wilbekin",
+    "Sasha Vezenkov",
+    "Moses Wright"
+   ],
+   "sixth": "Marcelinho Huertas",
+   "bench": [
+    "Tyson Ward",
+    "Ousmane Diop",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric"
+   ],
+   "captain": "Vasilije Micic",
+   "mean": 158.8,
+   "p90": 203.6,
+   "p10": 111.9,
+   "p_target": 0.122,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Marcelinho Huertas",
+      "Tyson Ward",
+      11.9
+     ],
+     [
+      "Theo Maledon",
+      "Ousmane Diop",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach HTA",
+     "in_price": 6.3
+    },
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Vasilije Micic",
+     "in_price": 11.4
+    },
+    {
+     "out": "Marcelinho Huertas",
+     "out_price": 6.1,
+     "in": "Antonio Blakeney",
+     "in_price": 9.8
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Evan Fournier",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "HTA",
+   "bank_after": 0.4,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Evan Fournier",
+    "Vasilije Micic",
+    "Sasha Vezenkov",
+    "Moses Wright"
+   ],
+   "sixth": "Antonio Blakeney",
+   "bench": [
+    "Olivier Nkamhoua",
+    "Ousmane Diop",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric"
+   ],
+   "captain": "Vasilije Micic",
+   "mean": 155.8,
+   "p90": 203.8,
+   "p10": 107.3,
+   "p_target": 0.119,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Antonio Blakeney",
+      "Olivier Nkamhoua",
+      7.3
+     ],
+     [
+      "Theo Maledon",
+      "Ousmane Diop",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach HTA",
+     "in_price": 6.3
+    },
+    {
+     "out": "Olivier Nkamhoua",
+     "out_price": 7.4,
+     "in": "Gabriele Procida",
+     "in_price": 5.9
+    },
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Carlik Jones",
+     "in_price": 16.5
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Evan Fournier",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "HTA",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Gabriele Procida",
+    "Moses Wright"
+   ],
+   "sixth": "Marcelinho Huertas",
+   "bench": [
+    "Evan Fournier",
+    "Ousmane Diop",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 162.3,
+   "p90": 203.1,
+   "p10": 119.9,
+   "p_target": 0.118,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Marcelinho Huertas",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Gabriele Procida",
+      "Ousmane Diop",
+      5.8
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      5.0
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach RED",
+     "out_price": 7.1,
+     "in": "Coach HTA",
+     "in_price": 6.3
+    },
+    {
+     "out": "Chris Jones",
+     "out_price": 13.8,
+     "in": "Vasilije Micic",
+     "in_price": 11.4
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.7,
+     "in": "Lamar Stevens",
+     "in_price": 8.2
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 12.0,
+     "in": "Evan Fournier",
+     "in_price": 11.9
+    }
+   ],
+   "coach": "HTA",
+   "bank_after": 0.6,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Vasilije Micic",
+    "Sasha Vezenkov",
+    "Lamar Stevens",
+    "Moses Wright"
+   ],
+   "sixth": "Marcelinho Huertas",
+   "bench": [
+    "Evan Fournier",
+    "Olivier Nkamhoua",
+    "Ousmane Diop",
+    "Ognjen Dobric"
+   ],
+   "captain": "Vasilije Micic",
+   "mean": 157.4,
+   "p90": 202.0,
+   "p10": 111.6,
+   "p_target": 0.114,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Marcelinho Huertas",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Lamar Stevens",
+      "Olivier Nkamhoua",
+      7.3
+     ],
+     [
+      "Theo Maledon",
+      "Ousmane Diop",
+      5.8
+     ]
+    ]
+   }
+  }
+ ]
+}
