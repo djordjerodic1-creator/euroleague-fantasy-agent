@@ -152,7 +152,7 @@ def parse_schedule(page: str):
     """Full season schedule from /en/schedule/: results for played games, win % and projection for the rest."""
     games = []
     for rd, body in re.findall(r'<details class="schr" id="r(\d+)".*?>(.*?)</details>', page, flags=re.S):
-        for g in re.findall(r'<div class="tdg">(.*?)</div></div>(?=<div class="tdg">|$)', body, flags=re.S):
+        for g in re.findall(r'<div class="tdg"[^>]*>(.*?)</div></div>(?=<div class="tdg"|$)', body, flags=re.S):
             t = re.search(r'<div class="tdt">([\d:]+)<small>([^<]+)</small>', g)
             n = re.search(r'<a href="/en/game/[^"]+">([^<]+?) – ([^<]+?)</a>', g)
             if not (t and n):

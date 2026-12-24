@@ -2871,6 +2871,915 @@
      }
     ]
    }
+  },
+  "18": {
+   "round": 18,
+   "report_date": "2026-12-16",
+   "variations": [
+    {
+     "total": 159.0,
+     "coach_pts": 20,
+     "players": [
+      {
+       "name": "Theo Maledon",
+       "pir": 23,
+       "mult": 2.0,
+       "pts": 50.6
+      },
+      {
+       "name": "Nadir Hifi",
+       "pir": 13,
+       "mult": 1.0,
+       "pts": 13.0
+      },
+      {
+       "name": "Andres Feliz",
+       "pir": 25,
+       "mult": 1.0,
+       "pts": 27.5
+      },
+      {
+       "name": "Marius Grigonis",
+       "pir": 10,
+       "mult": 1.0,
+       "pts": 11.0
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 21,
+       "mult": 1.0,
+       "pts": 23.1
+      },
+      {
+       "name": "Wade Baldwin IV",
+       "pir": null,
+       "mult": 1.0,
+       "pts": 0.0
+      },
+      {
+       "name": "Gabriele Procida",
+       "pir": 5,
+       "mult": 0.5,
+       "pts": 2.8
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 6,
+       "mult": 0.5,
+       "pts": 3.3
+      },
+      {
+       "name": "Dejan Davidovac",
+       "pir": 12,
+       "mult": 0.5,
+       "pts": 6.6
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 2,
+       "mult": 0.5,
+       "pts": 1.1
+      }
+     ],
+     "captain": "Theo Maledon",
+     "captain_pir": 23,
+     "best_captain": "Andres Feliz",
+     "best_captain_pir": 25,
+     "key": "A",
+     "name": "Maledon in, Fenerbahce coach, Kamenjas replaces the injured Perrin",
+     "recommended": true,
+     "pred_mean": 150.3,
+     "pred_p90": 188.3,
+     "pred_p_target": 0.049
+    },
+    {
+     "total": 159.5,
+     "coach_pts": 20,
+     "players": [
+      {
+       "name": "Theo Maledon",
+       "pir": 23,
+       "mult": 2.0,
+       "pts": 50.6
+      },
+      {
+       "name": "Nadir Hifi",
+       "pir": 13,
+       "mult": 1.0,
+       "pts": 13.0
+      },
+      {
+       "name": "Marius Grigonis",
+       "pir": 10,
+       "mult": 1.0,
+       "pts": 11.0
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 21,
+       "mult": 1.0,
+       "pts": 23.1
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 2,
+       "mult": 1.0,
+       "pts": 2.2
+      },
+      {
+       "name": "Andres Feliz",
+       "pir": 25,
+       "mult": 1.0,
+       "pts": 27.5
+      },
+      {
+       "name": "Justin Robinson",
+       "pir": -1,
+       "mult": 0.5,
+       "pts": -0.5
+      },
+      {
+       "name": "Gabriele Procida",
+       "pir": 5,
+       "mult": 0.5,
+       "pts": 2.8
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 6,
+       "mult": 0.5,
+       "pts": 3.3
+      },
+      {
+       "name": "Dejan Davidovac",
+       "pir": 12,
+       "mult": 0.5,
+       "pts": 6.6
+      }
+     ],
+     "captain": "Theo Maledon",
+     "captain_pir": 23,
+     "best_captain": "Theo Maledon",
+     "best_captain_pir": 23,
+     "key": "B",
+     "name": "Maledon and Justin Robinson, Kamenjas starts for the injured Perrin",
+     "recommended": false,
+     "pred_mean": 149.5,
+     "pred_p90": 186.8,
+     "pred_p_target": 0.037
+    },
+    {
+     "total": 168.8,
+     "coach_pts": 20,
+     "players": [
+      {
+       "name": "Theo Maledon",
+       "pir": 23,
+       "mult": 1.0,
+       "pts": 25.3
+      },
+      {
+       "name": "Nadir Hifi",
+       "pir": 13,
+       "mult": 1.0,
+       "pts": 13.0
+      },
+      {
+       "name": "Will Clyburn",
+       "pir": 14,
+       "mult": 1.0,
+       "pts": 15.4
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 21,
+       "mult": 2.0,
+       "pts": 46.2
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 2,
+       "mult": 1.0,
+       "pts": 2.2
+      },
+      {
+       "name": "Andres Feliz",
+       "pir": 25,
+       "mult": 1.0,
+       "pts": 27.5
+      },
+      {
+       "name": "Scottie Wilbekin",
+       "pir": 13,
+       "mult": 0.5,
+       "pts": 6.5
+      },
+      {
+       "name": "Gabriele Procida",
+       "pir": 5,
+       "mult": 0.5,
+       "pts": 2.8
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 6,
+       "mult": 0.5,
+       "pts": 3.3
+      },
+      {
+       "name": "Dejan Davidovac",
+       "pir": 12,
+       "mult": 0.5,
+       "pts": 6.6
+      }
+     ],
+     "captain": "Moses Wright",
+     "captain_pir": 21,
+     "best_captain": "Theo Maledon",
+     "best_captain_pir": 23,
+     "key": "C",
+     "name": "Moonshot: Clyburn + Jasikevicius stack, Wright captain",
+     "recommended": false,
+     "pred_mean": 147.8,
+     "pred_p90": 188.9,
+     "pred_p_target": 0.051
+    }
+   ],
+   "team": {
+    "total": 144.5,
+    "coach_pts": 10,
+    "players": [
+     {
+      "name": "Carlik Jones",
+      "pir": 19,
+      "mult": 2.0,
+      "pts": 38.0
+     },
+     {
+      "name": "Nadir Hifi",
+      "pir": 13,
+      "mult": 1.0,
+      "pts": 13.0
+     },
+     {
+      "name": "Andres Feliz",
+      "pir": 25,
+      "mult": 1.0,
+      "pts": 27.5
+     },
+     {
+      "name": "Gabriele Procida",
+      "pir": 5,
+      "mult": 1.0,
+      "pts": 5.5
+     },
+     {
+      "name": "Moses Wright",
+      "pir": 21,
+      "mult": 1.0,
+      "pts": 23.1
+     },
+     {
+      "name": "Marius Grigonis",
+      "pir": 10,
+      "mult": 1.0,
+      "pts": 11.0
+     },
+     {
+      "name": "Zacharie Perrin",
+      "pir": null,
+      "mult": 0.5,
+      "pts": 0.0
+     },
+     {
+      "name": "Scottie Wilbekin",
+      "pir": 13,
+      "mult": 0.5,
+      "pts": 6.5
+     },
+     {
+      "name": "Nikolaos Rogkavopoulos",
+      "pir": 6,
+      "mult": 0.5,
+      "pts": 3.3
+     },
+     {
+      "name": "Dejan Davidovac",
+      "pir": 12,
+      "mult": 0.5,
+      "pts": 6.6
+     }
+    ],
+    "captain": "Carlik Jones",
+    "captain_pir": 19,
+    "best_captain": "Andres Feliz",
+    "best_captain_pir": 25,
+    "source": "user (screenshot)",
+    "reported": 176.5
+   },
+   "projections": {
+    "n": 216,
+    "bias": 0.95,
+    "mae": 5.37,
+    "inside_p10_p90": 0.838,
+    "below_p10": 15,
+    "above_p90": 20,
+    "by_tier": {
+     "15+": {
+      "n": 15,
+      "bias": -0.69
+     },
+     "8-15": {
+      "n": 95,
+      "bias": 1.45
+     },
+     "<8": {
+      "n": 106,
+      "bias": 0.74
+     }
+    },
+    "site_mae": 5.45,
+    "site_n": 216,
+    "minutes_mae": 4.6,
+    "minutes_bias": 0.2,
+    "by_pos": {
+     "Forward": {
+      "n": 79,
+      "bias": 0.47
+     },
+     "Guard": {
+      "n": 92,
+      "bias": 1.72
+     },
+     "Center": {
+      "n": 45,
+      "bias": 0.21
+     }
+    },
+    "upside_misses": [
+     {
+      "name": "Armoni Brooks",
+      "t": "PAM",
+      "price": 10.5,
+      "owned": null,
+      "proj": 9.5,
+      "pir": 36,
+      "min": 26.7,
+      "kind": "upside"
+     },
+     {
+      "name": "Filip Petrusev",
+      "t": "DUB",
+      "price": 12.1,
+      "owned": null,
+      "proj": 9.9,
+      "pir": 33,
+      "min": 26.1,
+      "kind": "upside"
+     },
+     {
+      "name": "Chris Jones",
+      "t": "RED",
+      "price": 11.8,
+      "owned": null,
+      "proj": 14.5,
+      "pir": 34,
+      "min": 25.0,
+      "kind": "upside"
+     },
+     {
+      "name": "Tadas Sedekerskis",
+      "t": "BAS",
+      "price": 9.8,
+      "owned": null,
+      "proj": 10.3,
+      "pir": 27,
+      "min": 26.1,
+      "kind": "upside"
+     },
+     {
+      "name": "David Kramer",
+      "t": "RED",
+      "price": 4.4,
+      "owned": null,
+      "proj": 3.6,
+      "pir": 18,
+      "min": 23.5,
+      "kind": "upside"
+     },
+     {
+      "name": "Ignas Sargiunas",
+      "t": "ULK",
+      "price": 4.6,
+      "owned": null,
+      "proj": 0.6,
+      "pir": 9,
+      "min": 18.8,
+      "kind": "upside"
+     }
+    ],
+    "downside_misses": [
+     {
+      "name": "Justin Robinson",
+      "t": "BAR",
+      "price": 12.5,
+      "owned": null,
+      "proj": 15.5,
+      "pir": -1,
+      "min": 20.9,
+      "kind": "downside"
+     },
+     {
+      "name": "Dario Brizuela",
+      "t": "BAR",
+      "price": 6.4,
+      "owned": null,
+      "proj": 8.4,
+      "pir": -5,
+      "min": 8.7,
+      "kind": "downside"
+     },
+     {
+      "name": "Bodian Massa",
+      "t": "ASV",
+      "price": 5.9,
+      "owned": null,
+      "proj": 5.4,
+      "pir": -6,
+      "min": 13.2,
+      "kind": "downside"
+     }
+    ]
+   }
+  },
+  "19": {
+   "round": 19,
+   "report_date": "2026-12-21",
+   "variations": [
+    {
+     "total": 167.0,
+     "coach_pts": 10,
+     "players": [
+      {
+       "name": "Andres Feliz",
+       "pir": 11,
+       "mult": 1.0,
+       "pts": 11.0
+      },
+      {
+       "name": "Theo Maledon",
+       "pir": 20,
+       "mult": 1.0,
+       "pts": 20.0
+      },
+      {
+       "name": "Both Gach",
+       "pir": 13,
+       "mult": 1.0,
+       "pts": 13.0
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": 21,
+       "mult": 2.0,
+       "pts": 46.2
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 26,
+       "mult": 1.0,
+       "pts": 28.6
+      },
+      {
+       "name": "Chris Jones",
+       "pir": 26,
+       "mult": 1.0,
+       "pts": 28.6
+      },
+      {
+       "name": "Ousmane Diop",
+       "pir": 8,
+       "mult": 0.5,
+       "pts": 4.4
+      },
+      {
+       "name": "Marcelinho Huertas",
+       "pir": -2,
+       "mult": 0.5,
+       "pts": -1.1
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 6,
+       "mult": 0.5,
+       "pts": 3.0
+      },
+      {
+       "name": "Ognjen Dobric",
+       "pir": 6,
+       "mult": 0.5,
+       "pts": 3.3
+      }
+     ],
+     "captain": "Sasha Vezenkov",
+     "captain_pir": 21,
+     "best_captain": "Moses Wright",
+     "best_captain_pir": 26,
+     "key": "A",
+     "name": "Vezenkov captain, Chris Jones for Hifi, four cheap funding swaps",
+     "recommended": true,
+     "pred_mean": 162.2,
+     "pred_p90": 205.1,
+     "pred_p_target": 0.131
+    },
+    {
+     "total": 184.7,
+     "coach_pts": 10,
+     "players": [
+      {
+       "name": "Andres Feliz",
+       "pir": 11,
+       "mult": 1.0,
+       "pts": 11.0
+      },
+      {
+       "name": "Theo Maledon",
+       "pir": 20,
+       "mult": 1.0,
+       "pts": 20.0
+      },
+      {
+       "name": "Nadir Hifi",
+       "pir": 20,
+       "mult": 1.0,
+       "pts": 20.0
+      },
+      {
+       "name": "Will Clyburn",
+       "pir": 12,
+       "mult": 1.0,
+       "pts": 13.2
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 26,
+       "mult": 2.0,
+       "pts": 57.2
+      },
+      {
+       "name": "Chris Jones",
+       "pir": 26,
+       "mult": 1.0,
+       "pts": 28.6
+      },
+      {
+       "name": "Ousmane Diop",
+       "pir": 8,
+       "mult": 0.5,
+       "pts": 4.4
+      },
+      {
+       "name": "Gabriele Procida",
+       "pir": 28,
+       "mult": 0.5,
+       "pts": 14.0
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 6,
+       "mult": 0.5,
+       "pts": 3.0
+      },
+      {
+       "name": "Ognjen Dobric",
+       "pir": 6,
+       "mult": 0.5,
+       "pts": 3.3
+      }
+     ],
+     "captain": "Moses Wright",
+     "captain_pir": 26,
+     "best_captain": "Moses Wright",
+     "best_captain_pir": 26,
+     "key": "B",
+     "name": "Keep Hifi and Wright as captain: Chris Jones for Wilbekin",
+     "recommended": false,
+     "pred_mean": 153.2,
+     "pred_p90": 194.9,
+     "pred_p_target": 0.077
+    },
+    {
+     "total": 143.9,
+     "coach_pts": 10,
+     "players": [
+      {
+       "name": "Evan Fournier",
+       "pir": 8,
+       "mult": 1.0,
+       "pts": 8.8
+      },
+      {
+       "name": "Theo Maledon",
+       "pir": 20,
+       "mult": 1.0,
+       "pts": 20.0
+      },
+      {
+       "name": "Both Gach",
+       "pir": 13,
+       "mult": 1.0,
+       "pts": 13.0
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": 21,
+       "mult": 2.0,
+       "pts": 46.2
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 26,
+       "mult": 1.0,
+       "pts": 28.6
+      },
+      {
+       "name": "Justin Robinson",
+       "pir": 7,
+       "mult": 1.0,
+       "pts": 7.7
+      },
+      {
+       "name": "Ousmane Diop",
+       "pir": 8,
+       "mult": 0.5,
+       "pts": 4.4
+      },
+      {
+       "name": "Marcelinho Huertas",
+       "pir": -2,
+       "mult": 0.5,
+       "pts": -1.1
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 6,
+       "mult": 0.5,
+       "pts": 3.0
+      },
+      {
+       "name": "Ognjen Dobric",
+       "pir": 6,
+       "mult": 0.5,
+       "pts": 3.3
+      }
+     ],
+     "captain": "Sasha Vezenkov",
+     "captain_pir": 21,
+     "best_captain": "Moses Wright",
+     "best_captain_pir": 26,
+     "key": "C",
+     "name": "Moonshot: Vezenkov plus Robinson and Fournier",
+     "recommended": false,
+     "pred_mean": 164.9,
+     "pred_p90": 206.2,
+     "pred_p_target": 0.138
+    }
+   ],
+   "team": {
+    "total": 138.4,
+    "coach_pts": 10,
+    "players": [
+     {
+      "name": "Nikola Milutinov",
+      "pir": 11,
+      "mult": 1.0,
+      "pts": 12.1
+     },
+     {
+      "name": "Shavon Shields",
+      "pir": 15,
+      "mult": 1.0,
+      "pts": 16.5
+     },
+     {
+      "name": "Olivier Nkamhoua",
+      "pir": null,
+      "mult": 1.0,
+      "pts": 0.0
+     },
+     {
+      "name": "Theo Maledon",
+      "pir": 20,
+      "mult": 2.0,
+      "pts": 40.0
+     },
+     {
+      "name": "Andres Feliz",
+      "pir": 11,
+      "mult": 1.0,
+      "pts": 11.0
+     },
+     {
+      "name": "Mikael Jantunen",
+      "pir": 18,
+      "mult": 1.0,
+      "pts": 18.0
+     },
+     {
+      "name": "Moses Wright",
+      "pir": 26,
+      "mult": 0.5,
+      "pts": 14.3
+     },
+     {
+      "name": "Marcelinho Huertas",
+      "pir": -2,
+      "mult": 0.5,
+      "pts": -1.1
+     },
+     {
+      "name": "Chris Jones",
+      "pir": 26,
+      "mult": 0.5,
+      "pts": 14.3
+     },
+     {
+      "name": "Ognjen Dobric",
+      "pir": 6,
+      "mult": 0.5,
+      "pts": 3.3
+     }
+    ],
+    "captain": "Theo Maledon",
+    "captain_pir": 20,
+    "best_captain": "Theo Maledon",
+    "best_captain_pir": 20,
+    "source": "user screenshot 21 Dec (R19 window, 7/11 trades, 0/113.8)"
+   },
+   "projections": {
+    "n": 218,
+    "bias": 0.95,
+    "mae": 5.47,
+    "inside_p10_p90": 0.766,
+    "below_p10": 25,
+    "above_p90": 26,
+    "by_tier": {
+     "15+": {
+      "n": 12,
+      "bias": 4.71
+     },
+     "8-15": {
+      "n": 91,
+      "bias": -0.06
+     },
+     "<8": {
+      "n": 115,
+      "bias": 1.36
+     }
+    },
+    "site_mae": 5.53,
+    "site_n": 218,
+    "minutes_mae": 4.3,
+    "minutes_bias": -0.0,
+    "by_pos": {
+     "Forward": {
+      "n": 82,
+      "bias": 0.29
+     },
+     "Guard": {
+      "n": 97,
+      "bias": 0.91
+     },
+     "Center": {
+      "n": 39,
+      "bias": 2.45
+     }
+    },
+    "upside_misses": [
+     {
+      "name": "Dain Dainja",
+      "t": "BAR",
+      "price": 6.3,
+      "owned": null,
+      "proj": 5.1,
+      "pir": 36,
+      "min": 29.3,
+      "kind": "upside"
+     },
+     {
+      "name": "Kamar Baldwin",
+      "t": "TEL",
+      "price": 6.6,
+      "owned": null,
+      "proj": 1.5,
+      "pir": 27,
+      "min": 22.7,
+      "kind": "upside"
+     },
+     {
+      "name": "Jae Crowder",
+      "t": "ASV",
+      "price": 8.7,
+      "owned": null,
+      "proj": 1.9,
+      "pir": 25,
+      "min": 28.2,
+      "kind": "upside"
+     },
+     {
+      "name": "Gabriele Procida",
+      "t": "MAD",
+      "price": 5.8,
+      "owned": null,
+      "proj": 6.2,
+      "pir": 28,
+      "min": 23.6,
+      "kind": "upside"
+     },
+     {
+      "name": "Shaquielle Mckissic",
+      "t": "OLY",
+      "price": 5.4,
+      "owned": null,
+      "proj": 4.4,
+      "pir": 21,
+      "min": 20.0,
+      "kind": "upside"
+     },
+     {
+      "name": "Johnny Juzang",
+      "t": "ULK",
+      "price": 7.9,
+      "owned": null,
+      "proj": 6.0,
+      "pir": 21,
+      "min": 18.2,
+      "kind": "upside"
+     },
+     {
+      "name": "Vasilije Micic",
+      "t": "HTA",
+      "price": 11.8,
+      "owned": null,
+      "proj": 0.6,
+      "pir": 15,
+      "min": 23.9,
+      "kind": "upside"
+     },
+     {
+      "name": "Allan Dokossi",
+      "t": "PRS",
+      "price": 10.0,
+      "owned": null,
+      "proj": 9.6,
+      "pir": 24,
+      "min": 22.1,
+      "kind": "upside"
+     }
+    ],
+    "downside_misses": [
+     {
+      "name": "Facundo Campazzo",
+      "t": "MAD",
+      "price": 12.7,
+      "owned": null,
+      "proj": 12.6,
+      "pir": -2,
+      "min": 8.8,
+      "kind": "downside"
+     },
+     {
+      "name": "Nikola Mirotic",
+      "t": "PAM",
+      "price": 11.2,
+      "owned": null,
+      "proj": 11.4,
+      "pir": -3,
+      "min": 12.4,
+      "kind": "downside"
+     },
+     {
+      "name": "Nigel Williams-Goss",
+      "t": "ZAL",
+      "price": 7.8,
+      "owned": null,
+      "proj": 7.7,
+      "pir": -5,
+      "min": 21.8,
+      "kind": "downside"
+     },
+     {
+      "name": "Vladimir Lucic",
+      "t": "MUN",
+      "price": 8.9,
+      "owned": null,
+      "proj": 9.7,
+      "pir": -2,
+      "min": 15.8,
+      "kind": "downside"
+     }
+    ]
+   }
   }
  }
 }
