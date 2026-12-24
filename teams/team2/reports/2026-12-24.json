@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24 09:55 UTC",
+ "generated": "2026-12-24 13:10 UTC",
  "round": 20,
  "budget": {
   "total": 120.5,
@@ -207,6 +207,10 @@
   }
  ],
  "alerts": [
+  {
+   "level": "low",
+   "text": "No news since 10:40 (Budapest). Checked at 14:10: EuroLeague injury reports, Maledon/Wright/Robinson/Vezenkov, Procida, Gach, Saric, Joseph, Carlik Jones, Micic, Zalgiris/Songaila, plus a transfers and coaching sweep. Nothing new; searches mostly returned older items. Variations unchanged."
+  },
   {
    "level": "high",
    "text": "Daily run 24 Dec: R19 is over. If you made 22 Dec Variation A, swapped Saric in for Robinson and moved the armband to Wright, R19 was about 166 (Wright C 26, Vezenkov 21, Maledon 20, Joseph 14, Saric 14). Write your real score or changes in teams/team2/inbox.md."
