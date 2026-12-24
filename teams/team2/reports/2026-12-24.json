@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24 17:10 UTC",
+ "generated": "2026-12-24 21:10 UTC",
  "round": 20,
  "budget": {
   "total": 120.5,
@@ -209,7 +209,7 @@
  "alerts": [
   {
    "level": "low",
-   "text": "No news since 14:10 (Budapest). Checked at 18:10: EuroLeague R20 injury report, Carlik Jones, Micic, Maledon, Wright, Vezenkov, Joseph, Saric, plus a transfers and coaching sweep. Nothing new; searches returned only older items. Variations unchanged."
+   "text": "News update 22:10 (Budapest): No change that breaks a pick. Checked the R19/R20 injury reports, Carlik Jones, Micic, Maledon, Wright, Vezenkov, Procida, and a transfers sweep. New: Bolmaro's tests are negative but he is out 10-15 days (concussion protocol), so out for R20; Olympiacos is reportedly chasing Jordan Loyd before the 29 Dec deadline (unconfirmed, small risk to Joseph). Variations unchanged."
   },
   {
    "level": "high",
@@ -238,6 +238,13 @@
  ],
  "rumours": [
   {
+   "kind": "rumour",
+   "team": "Olympiacos",
+   "text": "Olympiacos reportedly working to bring Jordan Loyd to Athens before the 29 Dec deadline for transfers between EuroLeague clubs. Not confirmed.",
+   "impact": "Another guard would squeeze Joseph and Fournier; Vezenkov unaffected. Watch before Tuesday.",
+   "source": "https://sportando.basketball/en/olympiacos-reportedly-working-to-bring-jordan-loyd-to-athens/"
+  },
+  {
    "kind": "confirmed",
    "team": "Crvena Zvezda",
    "text": "The club says no more players will leave this season; Chris Jones and Koloko are staying. Nwora (foot) was unlikely for Baskonia and missed it; Djurisic and Miljenovic are out.",
@@ -254,7 +261,7 @@
   {
    "kind": "confirmed",
    "team": "Olimpia Milano",
-   "text": "Bolmaro (concussion after a heavy fall v Paris) says he's doing well; no return date. Booker and Guduric still out.",
+   "text": "Bolmaro's hospital tests were negative; he sits out 10-15 days under the concussion protocol (sportando), so he is out for R20 (Tue/Wed). Wright and Cole keep the big Milan roles.",
    "impact": "Wright and Cole keep the big roles. No change.",
    "source": "https://sportando.basketball/en/scary-moment-for-leandro-bolmaro-during-olimpia-milano-paris-basketball/"
   },
