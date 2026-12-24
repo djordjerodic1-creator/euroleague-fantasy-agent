@@ -9,60 +9,7 @@ Target round: **R20** · decision horizon: R20, R21, R22, R23 · rounds in progr
 - R23: 2027-01-14 → 2027-01-26 · DOUBLE WEEK · 4 trades
 
 ## My team
-Cost 113.8 · bank 0.8 · coach RED · captain Sasha Vezenkov · clubs {'MAD': 1, 'BAR': 2, 'OLY': 1, 'MIL': 2, 'RED': 2, 'PAN': 1, 'DUB': 1}
-
-### Theo Maledon — Real Madrid · Guard · 15.4 cr · owned None%
-- Status: **playing** · site signal hold (value+, price-, minutes-) · grade B+ · data fresh today: True
-- Form PIR L3/L5/L10: 27.3/23.8/22.4 · minutes L3 22.4 vs L10 22.8 · PIR/min 0.981 · starts 60%
-- Season: 16 games, 22.1 PIR per game, 22.9 min
-- Domestic last game (auto, ACB): 2026-12-20 @ Casademont Zaragoza: 21.7' 13 pts 2 reb 6 ast, league PIR 17 (bench) · https://live.acb.com/partidos/casademont-zaragoza-vs-real-madrid-105491/estadisticas
-- Last 5 games: R14 vs ZAL W 108-93: 17 PIR, 19.5 min, 15p 2r 2a (start) · R16 @ PRS L 75-80: 20 PIR, 22.5 min, 23p 4r 1a (start) · R17 vs MUN L 99-100: 39 PIR, 22.6 min, 29p 4r 6a (start) · R18 vs PAM W 107-101: 23 PIR, 22.2 min, 17p 3r 4a (bench) · R19 @ VIR L 105-113: 20 PIR, 22.3 min, 18p 2r 6a (start)
-- Price Δ last 3/5/10 rounds: 1.4/1.5/2.3 · since start 5.6 · projected change after round 0.1 · PIR≥price 9/10
-- Schedule: R20 vsDUB 17.7 (diff 4/5) | R21 vsOLY 16.8 (diff 2/5) | R22 @RED 16.2 (diff 3/5) | R23 vsIST 16.4 (diff 1/5, B2B)
-- Window score (site proj, weighted): 43.02 · P10–P90 this round 7.5–30.0 · win prob 0.655
-- When Gabriel Deck, Olivier Sarr, Nick Smith Jr, Timothe Luwawu-Cabarrot out (2 games): minutes +0.8, PIR +0.6 (avg min then 22.3)
-- Domestic league: Liga ACB (Spain)
-
-### Justin Robinson — Barcelona · Guard · 11.7 cr · owned None%
-- Status: **playing** · site signal buy (value+, dip+, schedule+) · grade B+ · data fresh today: True
-- Form PIR L3/L5/L10: 7/8.4/11.3 · minutes L3 22.2 vs L10 24.5 · PIR/min 0.462 · starts 100%
-- Season: 19 games, 12.2 PIR per game, 22.6 min
-- Domestic last game: not auto-covered (research it)
-- Last 5 games: R15 @ MAD L 77-89: 4 PIR, 24.8 min, 10p 2r 2a (start) · R16 @ PAR L 76-83: 17 PIR, 22.9 min, 16p 3r 2a (start) · R17 @ BAS L 72-78: 15 PIR, 24.9 min, 9p 5r 6a (start) · R18 vs VIR L 97-106: -1 PIR, 20.9 min, 3p 2r 4a (start) · R19 @ ASV W 93-85: 7 PIR, 20.7 min, 9p 2r 2a (start)
-- Price Δ last 3/5/10 rounds: -0.7/-1.0/-0.9 · since start -0.5 · projected change after round 0.0 · PIR≥price 6/10
-- Schedule: R20 @IST 12.2 (diff 1/5) | R21 vsBES 14.5 (diff 2/5) | R22 vsMIL 13.3 (diff 4/5) | R23 @VIR 12.6 (diff 4/5)
-- Window score (site proj, weighted): 33.19 · P10–P90 this round 2.2–23.7 · win prob 0.41
-- Domestic league: Liga ACB (Spain)
-
-### Sasha Vezenkov — Olympiacos · Forward · 19.8 cr · owned None%
-- Status: **playing** · site signal hold (value+, dip+, minutes-) · grade B+ · data fresh today: True
-- Form PIR L3/L5/L10: 18.3/18.6/22.9 · minutes L3 25.2 vs L10 28.2 · PIR/min 0.811 · starts 60%
-- Season: 17 games, 22.9 PIR per game, 27.4 min
-- Domestic last game (auto, GBL): 2026-12-20 : 28.5' 19 pts 4 reb 3 ast, league PIR 17 · https://www.esake.gr/el/action/EsakegameView?idgame=910DB48C&mode=3
-- Last 5 games: R13 vs MAD W 92-76: 15 PIR, 25.7 min, 14p 7r 1a (start) · R14 vs HTA W 104-79: 23 PIR, 31.0 min, 21p 6r 3a (start) · R15 vs ASV W 97-81: 15 PIR, 20.7 min, 14p 5r 0a (start) · R18 vs PAR W 80-71: 19 PIR, 31.0 min, 18p 5r 3a (start) · R19 @ MUN W 94-71: 21 PIR, 23.8 min, 18p 5r 1a (start)
-- Price Δ last 3/5/10 rounds: 0.0/-0.3/1.2 · since start 2.8 · projected change after round 0.1 · PIR≥price 6/10
-- Schedule: R20 @ASV 22.3 (diff 3/5) | R21 @MAD 18.1 (diff 4/5) | R22 vsBAS 20.8 (diff 4/5) | R23 vsPRS 20.8 (diff 1/5)
-- Window score (site proj, weighted): 52.3 · P10–P90 this round 12.9–35.7 · win prob 0.798
-- When Tyler Dorsey, Jean Montero out (6 games): minutes +2.2, PIR +1.8 (avg min then 28.6)
-- Domestic league: GBL (Greece)
-  - news [projection_change] 2026-12-19:  
-  - news [press] 2026-12-18: EuroLeague official injury report confirms Kevin Punter, Sasha Vezenkov updates 
-  - news [return] 2026-12-16:  
-  - news [press] 2026-12-14: Olympiacos, Dorsey ancora fuori: Vezenkov torna per la trasferta di Parigi 
-  - news [press] 2026-12-14: Sasha Vezenkov returns from injury as Olympiacos faces Paris 
-
-### Olivier Nkamhoua — Barcelona · Forward · 7.2 cr · owned None%
-- Status: **doubtful** · site signal avoid (injury-, value-, schedule-) · grade C+ · data fresh today: True
-- Form PIR L3/L5/L10: 12/10.4/8.8 · minutes L3 18.1 vs L10 17.4 · PIR/min 0.505 · starts 0%
-- Season: 18 games, 7.0 PIR per game, 15.2 min
-- Domestic last game (auto, ACB): 2026-12-20 @ Surne Bilbao: 14.5' 4 pts 4 reb 0 ast, league PIR 4 (bench) · https://live.acb.com/partidos/surne-bilbao-vs-barca-105489/estadisticas
-- Last 5 games: R14 vs ULK L 77-83: 3 PIR, 23.9 min, 3p 4r 0a (start) · R15 @ MAD L 77-89: 13 PIR, 24.4 min, 9p 5r 0a (bench) · R16 @ PAR L 76-83: 13 PIR, 15.3 min, 13p 4r 0a (bench) · R17 @ BAS L 72-78: 11 PIR, 23.2 min, 6p 8r 1a (bench) · R18 vs VIR L 97-106: 12 PIR, 15.8 min, 9p 5r 1a (bench)
-- Price Δ last 3/5/10 rounds: 0.2/0.6/0.3 · since start -0.6 · projected change after round -0.2 · PIR≥price 7/10
-- Schedule: R20 @IST 2.7 (diff 5/5) | R21 vsBES 7.0 (diff 2/5) | R22 vsMIL 6.6 (diff 4/5) | R23 @VIR 6.3 (diff 2/5)
-- Window score (site proj, weighted): 6.5 · P10–P90 this round -0.1–6.7 · win prob 0.41
-- When Justin Minaya, Josh Nebo out (2 games): minutes +5.6, PIR +1 (avg min then 19.5)
-- Domestic league: Liga ACB (Spain)
-  - news [doubtful] 2026-12-24:  
+Cost 114.9 · bank 0.0 · coach ULK · captain Moses Wright · clubs {'MIL': 1, 'ULK': 2, 'PAN': 1, 'MAD': 1, 'RED': 2, 'OLY': 1, 'BAR': 1, 'BES': 1}
 
 ### Moses Wright — Olimpia Milano · Center · 17.7 cr · owned None%
 - Status: **playing** · site signal buy (value+, dip-, minutes+) · grade A+ · data fresh today: True
@@ -76,6 +23,43 @@ Cost 113.8 · bank 0.8 · coach RED · captain Sasha Vezenkov · clubs {'MAD': 1
 - When Devin Booker, Marko Guduric out (3 games): minutes +3.5, PIR +2.7 (avg min then 31.4)
 - Domestic league: LBA (Italy)
   - news [projection_change] 2026-12-16:  
+
+### Shavon Shields — Fenerbahce · Forward · 13.8 cr · owned None%
+- Status: **playing** · site signal hold (value+, dip-, schedule-) · grade B+ · data fresh today: True
+- Form PIR L3/L5/L10: 17.7/17.6/14.3 · minutes L3 26.7 vs L10 25 · PIR/min 0.572 · starts 100%
+- Season: 19 games, 14.4 PIR per game, 24.7 min
+- Domestic last game: not auto-covered (research it)
+- Last 5 games: R15 vs RED W 95-85: 19 PIR, 31.3 min, 10p 5r 2a (start) · R16 vs IST W 86-79: 16 PIR, 24.8 min, 14p 2r 1a (start) · R17 vs HTA W 75-65: 13 PIR, 27.6 min, 14p 3r 1a (start) · R18 vs TEL W 98-85: 25 PIR, 30.6 min, 22p 4r 0a (start) · R19 @ BES W 90-71: 15 PIR, 21.8 min, 10p 3r 5a (start)
+- Price Δ last 3/5/10 rounds: 0.6/1.0/0.5 · since start 1.4 · projected change after round 0.0 · PIR≥price 5/10
+- Schedule: R20 vsPAN 12.8 (diff 1/5) | R21 @IST 12.6 (diff 5/5) | R22 @DUB 12.4 (diff 5/5) | R23 @PAR 13.2 (diff 1/5)
+- Window score (site proj, weighted): 32.22 · P10–P90 this round 3.3–23.5 · win prob 0.554
+- When Nicolo Melli, Braxton Key out (8 games): minutes +0.8, PIR +0.4 (avg min then 25.5)
+- Domestic league: BSL (Turkey)
+  - news [minutes_up] 2026-12-15:  {"m3": 30.2, "m10": 25.2}
+
+### Nikolaos Rogkavopoulos — Panathinaikos · Forward · 4.6 cr · owned None%
+- Status: **playing** · site signal buy (value+, dip+, minutes+) · grade A+ · data fresh today: True
+- Form PIR L3/L5/L10: 5/4.2/6.6 · minutes L3 17.5 vs L10 12.9 · PIR/min 0.512 · starts 20%
+- Season: 10 games, 6.6 PIR per game, 12.9 min
+- Domestic last game: not auto-covered (research it)
+- Last 5 games: R15 @ BES W 84-72: 4 PIR, 7.8 min, 3p 2r 0a (bench) · R16 vs OLY W 83-76: 2 PIR, 6.8 min, 3p 0r 0a (bench) · R17 vs RED L 91-103: 3 PIR, 11.6 min, 7p 1r 0a (bench) · R18 @ MUN W 85-70: 6 PIR, 14.0 min, 7p 2r 0a (bench) · R19 @ DUB L 70-73: 6 PIR, 27.0 min, 4p 3r 4a (start)
+- Price Δ last 3/5/10 rounds: 0.0/-0.1/-0.1 · since start 0.1 · projected change after round 0.1 · PIR≥price 5/10
+- Schedule: R20 @ULK 6.5 (diff 2/5) | R21 @TEL 6.4 (diff 3/5) | R22 vsPAM 6.4 (diff 1/5) | R23 vsMUN 6.6 (diff 5/5, B2B)
+- Window score (site proj, weighted): 16.38 · P10–P90 this round 0.5–14.9 · win prob 0.446
+- When Eleftherios Mantzoukas, Guerschon Yabusele, Nigel Hayes-Davis out (1 games): minutes +4.3, PIR +1.6 (avg min then 27)
+- Domestic league: GBL (Greece)
+
+### Theo Maledon — Real Madrid · Guard · 15.4 cr · owned None%
+- Status: **playing** · site signal hold (value+, price-, minutes-) · grade B+ · data fresh today: True
+- Form PIR L3/L5/L10: 27.3/23.8/22.4 · minutes L3 22.4 vs L10 22.8 · PIR/min 0.981 · starts 60%
+- Season: 16 games, 22.1 PIR per game, 22.9 min
+- Domestic last game (auto, ACB): 2026-12-20 @ Casademont Zaragoza: 21.7' 13 pts 2 reb 6 ast, league PIR 17 (bench) · https://live.acb.com/partidos/casademont-zaragoza-vs-real-madrid-105491/estadisticas
+- Last 5 games: R14 vs ZAL W 108-93: 17 PIR, 19.5 min, 15p 2r 2a (start) · R16 @ PRS L 75-80: 20 PIR, 22.5 min, 23p 4r 1a (start) · R17 vs MUN L 99-100: 39 PIR, 22.6 min, 29p 4r 6a (start) · R18 vs PAM W 107-101: 23 PIR, 22.2 min, 17p 3r 4a (bench) · R19 @ VIR L 105-113: 20 PIR, 22.3 min, 18p 2r 6a (start)
+- Price Δ last 3/5/10 rounds: 1.4/1.5/2.3 · since start 5.6 · projected change after round 0.1 · PIR≥price 9/10
+- Schedule: R20 vsDUB 17.7 (diff 4/5) | R21 vsOLY 16.8 (diff 2/5) | R22 @RED 16.2 (diff 3/5) | R23 vsIST 16.4 (diff 1/5, B2B)
+- Window score (site proj, weighted): 43.02 · P10–P90 this round 7.5–30.0 · win prob 0.655
+- When Gabriel Deck, Olivier Sarr, Nick Smith Jr, Timothe Luwawu-Cabarrot out (2 games): minutes +0.8, PIR +0.6 (avg min then 22.3)
+- Domestic league: Liga ACB (Spain)
 
 ### Chris Jones — Crvena Zvezda · Guard · 14.2 cr · owned None%
 - Status: **playing** · site signal buy (value+, price-, minutes+) · grade B+ · data fresh today: True
@@ -91,42 +75,53 @@ Cost 113.8 · bank 0.8 · coach RED · captain Sasha Vezenkov · clubs {'MAD': 1
   - news [return] 2026-12-16:  
   - news [doubtful] 2026-12-15:  
 
-### Ousmane Diop — Olimpia Milano · Center · 5.7 cr · owned None%
-- Status: **playing** · site signal buy (value+, schedule-, minutes-) · grade A+ · data fresh today: True
-- Form PIR L3/L5/L10: 3.3/7.8/9.2 · minutes L3 8.6 vs L10 11.9 · PIR/min 0.775 · starts 0%
-- Season: 13 games, 7.8 PIR per game, 11.3 min
-- Domestic last game: not auto-covered (research it)
-- Last 5 games: R15 @ HTA W 83-74: 6 PIR, 14.9 min, 4p 3r 0a (bench) · R16 vs MUN W 81-66: 23 PIR, 14.9 min, 12p 7r 0a (bench) · R17 @ BES W 84-77: 1 PIR, 9.8 min, 2p 3r 0a (bench) · R18 @ IST W 77-72: 1 PIR, 7.3 min, 2p 3r 0a (bench) · R19 vs PRS W 103-94: 8 PIR, 8.7 min, 7p 3r 0a (bench)
-- Price Δ last 3/5/10 rounds: -0.3/0.5/1.7 · since start 1.7 · projected change after round 0.0 · PIR≥price 7/10
-- Schedule: R20 @VIR 5.7 (diff 5/5) | R21 vsHTA 7.1 (diff 2/5) | R22 @BAR 6.6 (diff 5/5) | R23 vsASV 7.8 (diff 3/5, B2B)
-- Window score (site proj, weighted): 16.58 · P10–P90 this round -1.4–16.0 · win prob 0.442
-- When Devin Booker, Marko Guduric out (3 games): minutes -0.9, PIR -0.6 (avg min then 8.6)
-- Domestic league: LBA (Italy)
-
-### Nikolaos Rogkavopoulos — Panathinaikos · Forward · 4.6 cr · owned None%
-- Status: **playing** · site signal buy (value+, dip+, minutes+) · grade A+ · data fresh today: True
-- Form PIR L3/L5/L10: 5/4.2/6.6 · minutes L3 17.5 vs L10 12.9 · PIR/min 0.512 · starts 20%
-- Season: 10 games, 6.6 PIR per game, 12.9 min
-- Domestic last game: not auto-covered (research it)
-- Last 5 games: R15 @ BES W 84-72: 4 PIR, 7.8 min, 3p 2r 0a (bench) · R16 vs OLY W 83-76: 2 PIR, 6.8 min, 3p 0r 0a (bench) · R17 vs RED L 91-103: 3 PIR, 11.6 min, 7p 1r 0a (bench) · R18 @ MUN W 85-70: 6 PIR, 14.0 min, 7p 2r 0a (bench) · R19 @ DUB L 70-73: 6 PIR, 27.0 min, 4p 3r 4a (start)
-- Price Δ last 3/5/10 rounds: 0.0/-0.1/-0.1 · since start 0.1 · projected change after round 0.1 · PIR≥price 5/10
-- Schedule: R20 @ULK 6.5 (diff 2/5) | R21 @TEL 6.4 (diff 3/5) | R22 vsPAM 6.4 (diff 1/5) | R23 vsMUN 6.6 (diff 5/5, B2B)
-- Window score (site proj, weighted): 16.38 · P10–P90 this round 0.5–14.9 · win prob 0.446
-- When Eleftherios Mantzoukas, Guerschon Yabusele, Nigel Hayes-Davis out (1 games): minutes +4.3, PIR +1.6 (avg min then 27)
+### Cory Joseph — Olympiacos · Guard · 7.2 cr · owned None%
+- Status: **playing** · site signal buy (value+, dip+, schedule-) · grade A+ · data fresh today: True
+- Form PIR L3/L5/L10: 8/7.2/10.7 · minutes L3 25 vs L10 25.2 · PIR/min 0.425 · starts 100%
+- Season: 18 games, 6.8 PIR per game, 21.0 min
+- Domestic last game (auto, GBL): 2026-12-20 : 26.5' 15 pts 4 reb 7 ast, league PIR 20 · https://www.esake.gr/el/action/EsakegameView?idgame=910DB48C&mode=3
+- Last 5 games: R15 vs ASV W 97-81: 12 PIR, 23.5 min, 9p 1r 4a (start) · R16 @ PAN L 76-83: 0 PIR, 25.6 min, 5p 1r 4a (start) · R17 @ PRS W 71-64: 1 PIR, 26.5 min, 7p 2r 2a (start) · R18 vs PAR W 80-71: 9 PIR, 28.4 min, 11p 2r 2a (start) · R19 @ MUN W 94-71: 14 PIR, 20.0 min, 14p 1r 4a (start)
+- Price Δ last 3/5/10 rounds: 0.1/0.0/1.8 · since start 0.2 · projected change after round 0.2 · PIR≥price 7/10
+- Schedule: R20 @ASV 10.0 (diff 4/5) | R21 @MAD 8.9 (diff 2/5) | R22 vsBAS 9.2 (diff 5/5) | R23 vsPRS 10.0 (diff 1/5)
+- Window score (site proj, weighted): 24.17 · P10–P90 this round 1.3–20.2 · win prob 0.798
+- When Tyler Dorsey, Jean Montero out (8 games): minutes +2.3, PIR +1 (avg min then 25.9)
 - Domestic league: GBL (Greece)
 
-### Marcelinho Huertas — Dubai Basketball · Guard · 5.7 cr · owned None%
-- Status: **playing** · site signal hold (value+, dip-, minutes+) · grade A · data fresh today: True
-- Form PIR L3/L5/L10: 10/8/6.5 · minutes L3 15.2 vs L10 11.5 · PIR/min 0.564 · starts 80%
-- Season: 8 games, 6.5 PIR per game, 11.5 min
-- Domestic last game: ABA League, see the domestic alerts section
-- Last 5 games: R15 @ ZAL W 109-90: 11 PIR, 19.7 min, 7p 4r 6a (start) · R16 vs BES W 103-82: -1 PIR, 4.7 min, 0p 0r 0a (start) · R17 @ PAM L 77-94: 18 PIR, 16.3 min, 9p 3r 8a (bench) · R18 @ ASV W 101-85: 14 PIR, 21.9 min, 4p 1r 12a (start) · R19 vs PAN W 73-70: -2 PIR, 7.2 min, 0p 0r 1a (start)
-- Price Δ last 3/5/10 rounds: None/None/None · since start 0.4 · projected change after round 0.0 · PIR≥price 4/8
-- Schedule: R20 @MAD 6.3 (diff 2/5) | R21 vsMUN 7.1 (diff 2/5) | R22 vsULK 6.3 (diff 3/5) | R23 vsTEL 7.0 (diff 5/5)
-- Window score (site proj, weighted): 16.76 · P10–P90 this round -1.0–15.6 · win prob 0.345
-- When Davion Mintz, Mckinley Wright IV out (3 games): minutes +3.3, PIR +1.6 (avg min then 15.2)
-- Domestic league: ABA League
-  - news [projection_change] 2026-12-15:  
+### Olek Balcerowski — Barcelona · Center · 7.9 cr · owned None%
+- Status: **playing** · site signal hold (value+, minutes-, schedule-) · grade B · data fresh today: True
+- Form PIR L3/L5/L10: 6.3/8.2/9.3 · minutes L3 11.4 vs L10 15.4 · PIR/min 0.603 · starts 100%
+- Season: 19 games, 8.5 PIR per game, 16.0 min
+- Domestic last game (auto, ACB): 2026-12-20 @ Surne Bilbao: 25.8' 11 pts 4 reb 0 ast, league PIR 11 · https://live.acb.com/partidos/surne-bilbao-vs-barca-105489/estadisticas
+- Last 5 games: R15 @ MAD L 77-89: 15 PIR, 18.1 min, 10p 5r 0a (start) · R16 @ PAR L 76-83: 7 PIR, 24.7 min, 6p 2r 1a (start) · R17 @ BAS L 72-78: 0 PIR, 9.9 min, 6p 0r 0a (start) · R18 vs VIR L 97-106: 22 PIR, 15.8 min, 20p 3r 0a (start) · R19 @ ASV W 93-85: -3 PIR, 8.5 min, 2p 4r 0a (start)
+- Price Δ last 3/5/10 rounds: -0.3/-0.2/0.1 · since start -0.1 · projected change after round 0.0 · PIR≥price 5/10
+- Schedule: R20 @IST 7.1 (diff 3/5) | R21 vsBES 8.7 (diff 5/5) | R22 vsMIL 7.9 (diff 2/5) | R23 @VIR 8.4 (diff 5/5)
+- Window score (site proj, weighted): 19.94 · P10–P90 this round -2.0–19.2 · win prob 0.41
+- When Justin Minaya, Josh Nebo out (3 games): minutes -1.5, PIR -0.9 (avg min then 11.4)
+- Domestic league: Liga ACB (Spain)
+
+### Reginald Perry — Besiktas · Forward · 7.5 cr · owned None%
+- Status: **playing** · site signal buy (value+, schedule+) · grade None · data fresh today: True
+- Form PIR L3/L5/L10: 8/8/8 · minutes L3 17.8 vs L10 17.8 · PIR/min 0.449 · starts 0%
+- Season: 1 games, 8.0 PIR per game, 17.8 min
+- Domestic last game: not auto-covered (research it)
+- Last 5 games: R19 vs ULK L 71-90: 8 PIR, 17.8 min, 7p 6r 2a (bench)
+- Price Δ last 3/5/10 rounds: None/None/None · since start 0.0 · projected change after round 0.1 · PIR≥price 1/1
+- Schedule: R20 @MUN 8.7 (diff 2/5) | R21 @BAR 8.4 (diff 5/5) | R22 vsPAR 8.9 (diff 1/5) | R23 vsBAS 9.2 (diff 2/5, B2B)
+- Window score (site proj, weighted): 22.1 · P10–P90 this round -0.1–19.0 · win prob 0.356
+- When Berk Ugurlu, Metecan Birsen, Wenyen Gabriel, Lonnie Walker IV out (1 games): minutes +0.8, PIR +0.4 (avg min then 17.8)
+- Domestic league: BSL (Turkey)
+
+### Talen Horton Tucker — Fenerbahce · Guard · 13.0 cr · owned None%
+- Status: **playing** · site signal hold (value+, price+, minutes-) · grade B · data fresh today: True
+- Form PIR L3/L5/L10: 9.7/11.6/15.4 · minutes L3 20.5 vs L10 21.8 · PIR/min 0.705 · starts 40%
+- Season: 19 games, 13.4 PIR per game, 20.5 min
+- Domestic last game: not auto-covered (research it)
+- Last 5 games: R15 vs RED W 95-85: 12 PIR, 21.6 min, 14p 1r 4a (start) · R16 vs IST W 86-79: 17 PIR, 22.6 min, 11p 7r 5a (bench) · R17 vs HTA W 75-65: -4 PIR, 18.6 min, 6p 4r 0a (bench) · R18 vs TEL W 98-85: 27 PIR, 27.8 min, 28p 5r 5a (start) · R19 @ BES W 90-71: 6 PIR, 15.1 min, 12p 1r 0a (bench)
+- Price Δ last 3/5/10 rounds: -0.4/-0.2/1.2 · since start 0.3 · projected change after round 0.0 · PIR≥price 6/10
+- Schedule: R20 vsPAN 12.7 (diff 4/5) | R21 @IST 12.1 (diff 1/5) | R22 @DUB 12.0 (diff 4/5) | R23 @PAR 12.4 (diff 3/5)
+- Window score (site proj, weighted): 31.3 · P10–P90 this round 3.3–24.3 · win prob 0.554
+- When Nicolo Melli, Braxton Key out (8 games): minutes +0.6, PIR +0.4 (avg min then 20.7)
+- Domestic league: BSL (Turkey)
 
 ### Ognjen Dobric — Crvena Zvezda · Forward · 4.6 cr · owned None%
 - Status: **playing** · site signal buy (value+, price-, minutes+) · grade A · data fresh today: True
@@ -140,16 +135,16 @@ Cost 113.8 · bank 0.8 · coach RED · captain Sasha Vezenkov · clubs {'MAD': 1
 - Domestic league: ABA League
 
 ## Mechanical swap baseline (same position, budget & 6-per-club feasible — NOT advice)
-- OUT Theo Maledon (score 43.02): Sylvain Francisco (PAN, 14.0cr, score 37.22, gain -5.8, own None%); Evan Fournier (OLY, 11.6cr, score 35.4, gain -7.6, own None%); Kendrick Nunn (PAN, 13.6cr, score 34.03, gain -9.0, own None%); Wade Baldwin IV (ULK, 13.3cr, score 32.4, gain -10.6, own None%)
-- OUT Justin Robinson (score 33.19): Evan Fournier (OLY, 11.6cr, score 35.4, gain +2.2, own None%); Vasilije Micic (HTA, 12.0cr, score 32.33, gain -0.9, own None%); Jordan Loyd (IST, 10.7cr, score 31.12, gain -2.1, own None%); Elie Okobo (DUB, 12.3cr, score 30.69, gain -2.5, own None%)
-- OUT Sasha Vezenkov (score 52.3): Chima Moneke (RED, 15.1cr, score 40.77, gain -11.5, own None%); Dario Saric (IST, 14.7cr, score 39.84, gain -12.5, own None%); Azuolas Tubelis (ZAL, 13.9cr, score 36.91, gain -15.4, own None%); Kameron Taylor (PAM, 12.7cr, score 33.47, gain -18.8, own None%)
-- OUT Olivier Nkamhoua (score 6.5): Lamar Stevens (PAR, 7.9cr, score 23.89, gain +17.4, own None%); Reginald Perry (BES, 7.5cr, score 22.1, gain +15.6, own None%); Gabriele Procida (MAD, 6.7cr, score 21.7, gain +15.2, own None%); Oscar Da Silva (MUN, 7.3cr, score 20.42, gain +13.9, own None%)
 - OUT Moses Wright (score 52.11): Aliou Diarra (VIR, 14.3cr, score 41.68, gain -10.4, own None%); Jonas Valanciunas (ZAL, 17.0cr, score 40.73, gain -11.4, own None%); Dan Oturu (HTA, 14.4cr, score 39.18, gain -12.9, own None%); Mfiondu Kabengele (DUB, 15.8cr, score 38.94, gain -13.2, own None%)
-- OUT Chris Jones (score 36.98): Sylvain Francisco (PAN, 14.0cr, score 37.22, gain +0.2, own None%); Evan Fournier (OLY, 11.6cr, score 35.4, gain -1.6, own None%); Kendrick Nunn (PAN, 13.6cr, score 34.03, gain -2.9, own None%); Wade Baldwin IV (ULK, 13.3cr, score 32.4, gain -4.6, own None%)
-- OUT Ousmane Diop (score 16.58): Marek Blazevic (ZAL, 6.3cr, score 12.4, gain -4.2, own None%); Johannes Voigtmann (MUN, 6.5cr, score 11.27, gain -5.3, own None%); Georgios Papagiannis (IST, 5.2cr, score 11.07, gain -5.5, own None%); Shane Hunter (TEL, 4.2cr, score 11.04, gain -5.5, own None%)
-- OUT Nikolaos Rogkavopoulos (score 16.38): Stefan Joksimovic (BAS, 4.9cr, score 14.59, gain -1.8, own None%); Dejan Davidovac (RED, 5.2cr, score 12.57, gain -3.8, own None%); Awudu Abass (VIR, 5.0cr, score 12.51, gain -3.9, own None%); Daulton Hommes (PRS, 4.8cr, score 11.52, gain -4.9, own None%)
-- OUT Marcelinho Huertas (score 16.76): Dario Brizuela (BAR, 5.9cr, score 17.96, gain +1.2, own None%); Thomas Walkup (DUB, 6.2cr, score 15.47, gain -1.3, own None%); Sebastian Herrera (PRS, 5.7cr, score 15.31, gain -1.5, own None%); Agustin Ubal (BAR, 5.5cr, score 15.26, gain -1.5, own None%)
-- OUT Ognjen Dobric (score 12.8): Stefan Joksimovic (BAS, 4.9cr, score 14.59, gain +1.8, own None%); Dejan Davidovac (RED, 5.2cr, score 12.57, gain -0.2, own None%); Awudu Abass (VIR, 5.0cr, score 12.51, gain -0.3, own None%); Daulton Hommes (PRS, 4.8cr, score 11.52, gain -1.3, own None%)
+- OUT Shavon Shields (score 32.22): Kameron Taylor (PAM, 12.7cr, score 33.47, gain +1.2, own None%); Zach Leday (HTA, 13.1cr, score 32.75, gain +0.5, own None%); Will Clyburn (ULK, 12.0cr, score 32.46, gain +0.2, own None%); Jaylen Hoard (TEL, 12.3cr, score 32.07, gain -0.1, own None%)
+- OUT Nikolaos Rogkavopoulos (score 16.38): Giampaolo Ricci (MIL, 4.4cr, score 11.24, gain -5.1, own None%); Leopold Cavaliere (PRS, 4.2cr, score 10.67, gain -5.7, own None%); Niels Giffey (MUN, 4.4cr, score 10.14, gain -6.2, own None%); Eli Ndiaye (MAD, 4.4cr, score 9.91, gain -6.5, own None%)
+- OUT Theo Maledon (score 43.02): Sylvain Francisco (PAN, 14.0cr, score 37.22, gain -5.8, own None%); Evan Fournier (OLY, 11.6cr, score 35.4, gain -7.6, own None%); Kendrick Nunn (PAN, 13.6cr, score 34.03, gain -9.0, own None%); Justin Robinson (BAR, 11.7cr, score 33.19, gain -9.8, own None%)
+- OUT Chris Jones (score 36.98): Sylvain Francisco (PAN, 14.0cr, score 37.22, gain +0.2, own None%); Evan Fournier (OLY, 11.6cr, score 35.4, gain -1.6, own None%); Kendrick Nunn (PAN, 13.6cr, score 34.03, gain -2.9, own None%); Justin Robinson (BAR, 11.7cr, score 33.19, gain -3.8, own None%)
+- OUT Cory Joseph (score 24.17): Justinian Jessup (MUN, 6.8cr, score 19.31, gain -4.9, own None%); Dario Brizuela (BAR, 5.9cr, score 17.96, gain -6.2, own None%); Marcelinho Huertas (DUB, 5.7cr, score 16.76, gain -7.4, own None%); Shaquielle Mckissic (OLY, 6.4cr, score 15.63, gain -8.5, own None%)
+- OUT Olek Balcerowski (score 19.94): Kenan Kamenjas (BAS, 7.3cr, score 23.82, gain +3.9, own None%); Jasiel Rivero (PAM, 7.7cr, score 21.23, gain +1.3, own None%); Ebuka Izundu (RED, 7.0cr, score 18.31, gain -1.6, own None%); Ousmane Diop (MIL, 5.7cr, score 16.58, gain -3.4, own None%)
+- OUT Reginald Perry (score 22.1): Gabriele Procida (MAD, 6.7cr, score 21.7, gain -0.4, own None%); Oscar Da Silva (MUN, 7.3cr, score 20.42, gain -1.7, own None%); Semi Ojeleye (RED, 7.4cr, score 18.69, gain -3.4, own None%); Dustin Sleva (ZAL, 6.8cr, score 17.71, gain -4.4, own None%)
+- OUT Talen Horton Tucker (score 31.3): Evan Fournier (OLY, 11.6cr, score 35.4, gain +4.1, own None%); Justin Robinson (BAR, 11.7cr, score 33.19, gain +1.9, own None%); Vasilije Micic (HTA, 12.0cr, score 32.33, gain +1.0, own None%); Jordan Loyd (IST, 10.7cr, score 31.12, gain -0.2, own None%)
+- OUT Ognjen Dobric (score 12.8): Giampaolo Ricci (MIL, 4.4cr, score 11.24, gain -1.6, own None%); Leopold Cavaliere (PRS, 4.2cr, score 10.67, gain -2.1, own None%); Niels Giffey (MUN, 4.4cr, score 10.14, gain -2.7, own None%); Eli Ndiaye (MAD, 4.4cr, score 9.91, gain -2.9, own None%)
 
 ## Guards — market
 **Top window score:**
@@ -228,52 +223,52 @@ Cost 113.8 · bank 0.8 · coach RED · captain Sasha Vezenkov · clubs {'MAD': 1
 
 ## Round 20 game previews (site model)
 ### anadolu-efes-barcelona-20
-Preview Anadolu Efes vs Barcelona: the EuroLeague 2026-27 Round 20 game tips off Wednesday 30 December at 19:30 (Athens time) at Turkcell Basketball Development Center. Anadolu Efes: 15th place, 7-12, form LLWLL. Barcelona: 13th place, 9-10, form LLLLW. Our model projects 89-85. Favourite: Anadolu Efes, with a 58% chance to win. Players to watch: Dario Saric (12.1 points, 15.3 PIR) and Dain Dainja (9.0 points, 18.5 PIR). Absences: Anadolu Efes: Ercan Osmani, Mike James and Collin Malcolm · Barcelona: Justin Minaya, Josh Nebo and Olivier Nkamhoua. Their previous meeting this season (Round 1): Barcelona 89-82 Anadolu Efes. Matchup Center IST Anadolu Efes 58% 42% Barcelona BAR Projected score 89-85 Margin +3.6 Projected total 173.3 Pace 75.0 Model confidence Low Anadolu Efes 58% win probability | Projected score: 89-85 | Projected total: 173 | Pace: 75.0 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 24 Dec, 13:49 · how accurate it is 
+Preview Anadolu Efes vs Barcelona: the EuroLeague 2026-27 Round 20 game tips off Wednesday 30 December at 19:30 (Athens time) at Turkcell Basketball Development Center. Anadolu Efes: 15th place, 7-12, form LLWLL. Barcelona: 13th place, 9-10, form LLLLW. Our model projects 89-85. Favourite: Anadolu Efes, with a 58% chance to win. Players to watch: Dario Saric (12.1 points, 15.3 PIR) and Dain Dainja (9.0 points, 18.5 PIR). Absences: Anadolu Efes: Ercan Osmani, Mike James and Collin Malcolm · Barcelona: Justin Minaya, Josh Nebo and Olivier Nkamhoua. Their previous meeting this season (Round 1): Barcelona 89-82 Anadolu Efes. Matchup Center IST Anadolu Efes 58% 42% Barcelona BAR Projected score 89-85 Margin +3.6 Projected total 173.3 Pace 75.0 Model confidence Low Anadolu Efes 58% win probability | Projected score: 89-85 | Projected total: 173 | Pace: 75.0 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 24 Dec, 15:33 · how accurate it is 
 Key matchups Guard: Mike James (14.0 PIR) – Kevin Punter (13.8 PIR) Forward: Dario Saric (15.3 PIR) – Joel Parra (9.7 PIR) Center: Bruno Fernando (12.4 PIR) – Dain Dainja (18.5 PIR) Top scorer vs defense: Mike James (15.0 pts) vs a defense with DRtg 115.4 (12) · Kevin Punter (15.1 pts) vs a defense with DRtg 113.6 (6) Rebounding battle: Anadolu Efes OREB% 28.4% vs DREB% 67.7% Barcelona · Barcelona OREB% 33.1% vs DREB% 69.7% Anadolu Efes Pace battle: Anadolu Efes 75.5 – Barcelona 75.5 · projected 75.0 Bench (PIR from reserves per game): Anadolu Efes 36.6 – Barcelona 70.0 Coaches: Pablo Laso – Aleksander Sekulic Players to watch Anadolu Efes Barcelona Projected PIR Dario Saric 17.5 PIR Jordan Loyd 15.2 PIR Bruno Fernando 14.7 PIR Matthew Strazel 12.6 PIR Cameron Payne 10.5 PIR Dain Dainja 12.6 PIR Justin Robinson 12.3 PIR Kevin Punter 10.8 PIR Umoja Gibson 9.4 PIR Joel Parra 9.2 PIR Scorer
 https://basketballstats.eu/en/game/anadolu-efes-barcelona-20/
 
 ### asvel-olympiacos-20
-Preview ASVEL vs Olympiacos: the EuroLeague 2026-27 Round 20 game tips off Wednesday 30 December at 21:00 (Athens time) at Ldlc Arena. ASVEL: 20th place, 4-15, form LLLLL. Olympiacos: 1st place, 15-4, form WLWWW. Our model projects 81-94. Favourite: Olympiacos, with a 85% chance to win. Players to watch: Patty Mills (15.1 points, 13.0 PIR) and Sasha Vezenkov (19.6 points, 22.9 PIR). Absences: ASVEL: Edwin Jackson, Yves Pons and Mathis Dossou-Yovo · Olympiacos: Bryant Dunston, Kostas Papanikolaou, Tyler Dorsey and Jean Montero. Their previous meeting this season (Round 15): Olympiacos 97-81 ASVEL. Matchup Center ASV ASVEL 15% 85% Olympiacos OLY Projected score 81-94 Margin -13.2 Projected total 175.1 Pace 74.6 Model confidence High Olympiacos 85% win probability | Projected score: 81-94 | Projected total: 175 | Pace: 74.6 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 24 Dec, 13:49 · how accurate it is 
+Preview ASVEL vs Olympiacos: the EuroLeague 2026-27 Round 20 game tips off Wednesday 30 December at 21:00 (Athens time) at Ldlc Arena. ASVEL: 20th place, 4-15, form LLLLL. Olympiacos: 1st place, 15-4, form WLWWW. Our model projects 81-94. Favourite: Olympiacos, with a 85% chance to win. Players to watch: Patty Mills (15.1 points, 13.0 PIR) and Sasha Vezenkov (19.6 points, 22.9 PIR). Absences: ASVEL: Edwin Jackson, Yves Pons and Mathis Dossou-Yovo · Olympiacos: Bryant Dunston, Kostas Papanikolaou, Tyler Dorsey and Jean Montero. Their previous meeting this season (Round 15): Olympiacos 97-81 ASVEL. Matchup Center ASV ASVEL 15% 85% Olympiacos OLY Projected score 81-94 Margin -13.2 Projected total 175.1 Pace 74.6 Model confidence High Olympiacos 85% win probability | Projected score: 81-94 | Projected total: 175 | Pace: 74.6 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 24 Dec, 15:33 · how accurate it is 
 Key matchups Guard: Patty Mills (13.0 PIR) – Jean Montero (20.3 PIR) Forward: Jae Crowder (10.8 PIR) – Sasha Vezenkov (22.9 PIR) Center: Joel Bolomboy (9.1 PIR) – Nikola Milutinov (9.7 PIR) Top scorer vs defense: Patty Mills (15.1 pts) vs a defense with DRtg 106.2 (3) · Sasha Vezenkov (19.6 pts) vs a defense with DRtg 125.9 (20) Rebounding battle: ASVEL OREB% 28.5% vs DREB% 68.5% Olympiacos · Olympiacos OREB% 33.3% vs DREB% 62.4% ASVEL Pace battle: ASVEL 76.9 – Olympiacos 73.3 · projected 74.6 Bench (PIR from reserves per game): ASVEL 62.7 – Olympiacos 65.8 Coaches: Tony Parker – Georgios Bartzokas Players to watch ASVEL Olympiacos Projected PIR Both Gach 12.4 PIR Joel Bolomboy 12.3 PIR Tyty Washington Jr 11.7 PIR Patty Mills 11.1 PIR Jae Crowder 9.9 PIR Sasha Vezenkov 22.1 PIR Evan Fournier 14.5 PIR Nikola Milutinov 11.6 PIR Tyson Ward 11.0 PIR Cory Joseph 10.8 PIR Scorers Patty Mills 1
 https://basketballstats.eu/en/game/asvel-olympiacos-20/
 
 ### baskonia-valencia-20
-Preview Baskonia vs Valencia Basket: the EuroLeague 2026-27 Round 20 game tips off Tuesday 29 December at 21:30 (Athens time) at Buesa Arena. Baskonia: 16th place, 6-13, form WWWWL. Valencia Basket: 4th place, 13-6, form WLWLW. Our model projects 88-92. Favourite: Valencia Basket, with a 67% chance to win. Players to watch: Kenan Kamenjas (8.0 points, 13.1 PIR) and Tj Shorts (16.5 points, 19.0 PIR). Absences: Baskonia: Damion Baugh, Marcio Santos and Zacharie Perrin · Valencia Basket: Omari Moore and Nathan Reuvers. Their previous meeting this season (Round 2): Valencia Basket 111-88 Baskonia. Matchup Center BAS Baskonia 33% 67% Valencia Basket PAM Projected score 88-92 Margin -4.8 Projected total 180.0 Pace 77.8 Model confidence Medium Valencia Basket 67% win probability | Projected score: 88-92 | Projected total: 180 | Pace: 77.8 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 24 Dec, 13:49 · how accurate it is 
+Preview Baskonia vs Valencia Basket: the EuroLeague 2026-27 Round 20 game tips off Tuesday 29 December at 21:30 (Athens time) at Buesa Arena. Baskonia: 16th place, 6-13, form WWWWL. Valencia Basket: 4th place, 13-6, form WLWLW. Our model projects 88-92. Favourite: Valencia Basket, with a 67% chance to win. Players to watch: Kenan Kamenjas (8.0 points, 13.1 PIR) and Tj Shorts (16.5 points, 19.0 PIR). Absences: Baskonia: Damion Baugh, Marcio Santos and Zacharie Perrin · Valencia Basket: Omari Moore and Nathan Reuvers. Their previous meeting this season (Round 2): Valencia Basket 111-88 Baskonia. Matchup Center BAS Baskonia 33% 67% Valencia Basket PAM Projected score 88-92 Margin -4.8 Projected total 180.0 Pace 77.8 Model confidence Medium Valencia Basket 67% win probability | Projected score: 88-92 | Projected total: 180 | Pace: 77.8 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 24 Dec, 15:33 · how accurate it is 
 Key matchups Guard: Kobi Simmons (8.5 PIR) – Tj Shorts (19.0 PIR) Forward: Tadas Sedekerskis (12.4 PIR) – Kameron Taylor (12.8 PIR) Center: Zacharie Perrin (20.5 PIR) – Neal Sako (11.1 PIR) Top scorer vs defense: Zacharie Perrin (13.0 pts) vs a defense with DRtg 113.8 (7) · Tj Shorts (16.5 pts) vs a defense with DRtg 116.3 (13) Rebounding battle: Baskonia OREB% 32.6% vs DREB% 68.2% Valencia Basket · Valencia Basket OREB% 36.4% vs DREB% 69.6% Baskonia Pace battle: Baskonia 75.6 – Valencia Basket 77.3 · projected 77.8 Bench (PIR from reserves per game): Baskonia 48.5 – Valencia Basket 59.5 Coaches: Velimir Perasovic – Xavier Albert Players to watch Baskonia Valencia Basket Projected PIR Kobi Simmons 12.0 PIR Chris Duarte 11.3 PIR Dj Stewart 10.8 PIR Tadas Sedekerskis 10.7 PIR Kenan Kamenjas 8.1 PIR Kameron Taylor 14.5 PIR Tj Shorts 14.1 PIR Armoni Brooks 11.0 PIR Neal Sako 10.5 PIR Nikola 
 https://basketballstats.eu/en/game/baskonia-valencia-20/
 
 ### bayern-munich-besiktas-20
-Preview Bayern Munich vs Besiktas: the EuroLeague 2026-27 Round 20 game tips off Wednesday 30 December at 21:00 (Athens time) at Sap Garden. Bayern Munich: 19th place, 5-14, form LLWLL. Besiktas: 17th place, 6-13, form LLLLL. Our model projects 90-89. Favourite: Bayern Munich, with a 63% chance to win. Players to watch: Johannes Thiemann (10.0 points, 12.2 PIR) and Scottie Wilbekin (13.3 points, 12.3 PIR). Absences: Bayern Munich: Justus Hollatz and Marjon Beauchamp · Besiktas: Berk Ugurlu, Metecan Birsen, Wenyen Gabriel and Lonnie Walker IV. Their previous meeting this season (Round 6): Besiktas 95-87 Bayern Munich. Matchup Center MUN Bayern Munich 63% 37% Besiktas BES Projected score 90-89 Margin +1.7 Projected total 179.1 Pace 76.9 Model confidence Low Bayern Munich 63% win probability | Projected score: 90-89 | Projected total: 179 | Pace: 76.9 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 24 Dec, 13:49 · how accurate it is 
+Preview Bayern Munich vs Besiktas: the EuroLeague 2026-27 Round 20 game tips off Wednesday 30 December at 21:00 (Athens time) at Sap Garden. Bayern Munich: 19th place, 5-14, form LLWLL. Besiktas: 17th place, 6-13, form LLLLL. Our model projects 90-89. Favourite: Bayern Munich, with a 63% chance to win. Players to watch: Johannes Thiemann (10.0 points, 12.2 PIR) and Scottie Wilbekin (13.3 points, 12.3 PIR). Absences: Bayern Munich: Justus Hollatz and Marjon Beauchamp · Besiktas: Berk Ugurlu, Metecan Birsen, Wenyen Gabriel and Lonnie Walker IV. Their previous meeting this season (Round 6): Besiktas 95-87 Bayern Munich. Matchup Center MUN Bayern Munich 63% 37% Besiktas BES Projected score 90-89 Margin +1.7 Projected total 179.1 Pace 76.9 Model confidence Low Bayern Munich 63% win probability | Projected score: 90-89 | Projected total: 179 | Pace: 76.9 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 24 Dec, 15:33 · how accurate it is 
 Key matchups Guard: Duane Washington (11.8 PIR) – Lonnie Walker IV (12.9 PIR) Forward: Vladimir Lucic (8.7 PIR) – Anthony Brown (6.4 PIR) Center: Johannes Thiemann (12.2 PIR) – Ante Zizic (10.2 PIR) Top scorer vs defense: Duane Washington (15.9 pts) vs a defense with DRtg 119.5 (17) · Lonnie Walker IV (14.1 pts) vs a defense with DRtg 122.8 (18) Rebounding battle: Bayern Munich OREB% 31.1% vs DREB% 68.7% Besiktas · Besiktas OREB% 29.1% vs DREB% 67.6% Bayern Munich Pace battle: Bayern Munich 75.7 – Besiktas 75.8 · projected 76.9 Bench (PIR from reserves per game): Bayern Munich 46.2 – Besiktas 60.3 Coaches: Anton Gavel – Dusan Alimpijevic Players to watch Bayern Munich Besiktas Projected PIR Duane Washington 12.9 PIR Austin Wiley 12.4 PIR Johannes Thiemann 11.9 PIR Andreas Obst 11.2 PIR Justinian Jessup 8.3 PIR Scottie Wilbekin 11.7 PIR David Dejulius 11.6 PIR Eugene Omoruyi 9.9 PIR Jayle
 https://basketballstats.eu/en/game/bayern-munich-besiktas-20/
 
 ### fenerbahce-panathinaikos-20
-Preview Fenerbahce vs Panathinaikos: the EuroLeague 2026-27 Round 20 game tips off Tuesday 29 December at 19:45 (Athens time) at Ulker Sports And Event Hall. Fenerbahce: 2nd place, 14-5, form WWWWW. Panathinaikos: 3rd place, 13-6, form WWLWL. Our model projects 82-79. Favourite: Fenerbahce, with a 55% chance to win. Players to watch: Shavon Shields (12.2 points, 14.4 PIR) and Mathias Lessort (11.0 points, 16.8 PIR). Absences: Fenerbahce: Sertac Sanli, Nicolo Melli, Braxton Key and Shane Larkin · Panathinaikos: Panagiotis Kalaitzakis, Eleftherios Mantzoukas, Guerschon Yabusele and Nigel Hayes-Davis. Their previous meeting this season (Round 4): Panathinaikos 92-74 Fenerbahce. Matchup Center ULK Fenerbahce 55% 45% Panathinaikos PAN Projected score 82-79 Margin +3.7 Projected total 161.2 Pace 72.4 Model confidence Medium Fenerbahce 55% win probability | Projected score: 82-79 | Projected total: 161 | Pace: 72.4 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 24 Dec, 13:49 · how accurate it is 
+Preview Fenerbahce vs Panathinaikos: the EuroLeague 2026-27 Round 20 game tips off Tuesday 29 December at 19:45 (Athens time) at Ulker Sports And Event Hall. Fenerbahce: 2nd place, 14-5, form WWWWW. Panathinaikos: 3rd place, 13-6, form WWLWL. Our model projects 82-79. Favourite: Fenerbahce, with a 55% chance to win. Players to watch: Shavon Shields (12.2 points, 14.4 PIR) and Mathias Lessort (11.0 points, 16.8 PIR). Absences: Fenerbahce: Sertac Sanli, Nicolo Melli, Braxton Key and Shane Larkin · Panathinaikos: Panagiotis Kalaitzakis, Eleftherios Mantzoukas, Guerschon Yabusele and Nigel Hayes-Davis. Their previous meeting this season (Round 4): Panathinaikos 92-74 Fenerbahce. Matchup Center ULK Fenerbahce 55% 45% Panathinaikos PAN Projected score 82-79 Margin +3.7 Projected total 161.2 Pace 72.4 Model confidence Medium Fenerbahce 55% win probability | Projected score: 82-79 | Projected total: 161 | Pace: 72.4 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 24 Dec, 15:33 · how accurate it is 
 Key matchups Guard: Talen Horton Tucker (13.4 PIR) – Kendrick Nunn (14.3 PIR) Forward: Shavon Shields (14.4 PIR) – Nigel Hayes-Davis (11.3 PIR) Center: Dwight Powell (8.6 PIR) – Mathias Lessort (16.8 PIR) Top scorer vs defense: Talen Horton Tucker (13.5 pts) vs a defense with DRtg 105.9 (2) · Kendrick Nunn (17.2 pts) vs a defense with DRtg 105.0 (1) Rebounding battle: Fenerbahce OREB% 33.6% vs DREB% 69.3% Panathinaikos · Panathinaikos OREB% 32.2% vs DREB% 69.0% Fenerbahce Pace battle: Fenerbahce 74.0 – Panathinaikos 73.9 · projected 72.4 Bench (PIR from reserves per game): Fenerbahce 52.5 – Panathinaikos 77.1 Coaches: Saras Jasikevicius – Zeljko Obradovic Players to watch Fenerbahce Panathinaikos Projected PIR Talen Horton Tucker 13.3 PIR Shavon Shields 13.1 PIR Wade Baldwin IV 12.9 PIR Will Clyburn 12.6 PIR Dwight Powell 9.2 PIR Sylvain Francisco 15.3 PIR Kendrick Nunn 15.2 PIR Mathias 
 https://basketballstats.eu/en/game/fenerbahce-panathinaikos-20/
 
 ### hapoel-tel-aviv-maccabi-tel-aviv-20
-Preview Hapoel Tel Aviv vs Maccabi Tel Aviv: the EuroLeague 2026-27 Round 20 game tips off Tuesday 29 December at 21:00 (Athens time) at Arena 8888 Sofia. Hapoel Tel Aviv: 12th place, 9-10, form LWLLW. Maccabi Tel Aviv: 18th place, 5-14, form LLLLW. Our model projects 95-86. Favourite: Hapoel Tel Aviv, with a 71% chance to win. Players to watch: Elijah Bryant (14.6 points, 19.9 PIR) and O'Shae J Brissett (7.7 points, 10.7 PIR). Absences: Hapoel Tel Aviv: Bruno Caboclo · Maccabi Tel Aviv: Iffe Lundberg, Daniel Theis, Roman Sorkin and Yam Madar. Their previous meeting this season (Round 11): Maccabi Tel Aviv 80-73 Hapoel Tel Aviv. Matchup Center HTA Hapoel Tel Aviv 71% 29% Maccabi Tel Aviv TEL Projected score 95-86 Margin +9.1 Projected total 180.4 Pace 76.9 Model confidence High Hapoel Tel Aviv 71% win probability | Projected score: 95-86 | Projected total: 180 | Pace: 76.9 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 24 Dec, 13:49 · how accurate it is 
+Preview Hapoel Tel Aviv vs Maccabi Tel Aviv: the EuroLeague 2026-27 Round 20 game tips off Tuesday 29 December at 21:00 (Athens time) at Arena 8888 Sofia. Hapoel Tel Aviv: 12th place, 9-10, form LWLLW. Maccabi Tel Aviv: 18th place, 5-14, form LLLLW. Our model projects 95-86. Favourite: Hapoel Tel Aviv, with a 71% chance to win. Players to watch: Elijah Bryant (14.6 points, 19.9 PIR) and O'Shae J Brissett (7.7 points, 10.7 PIR). Absences: Hapoel Tel Aviv: Bruno Caboclo · Maccabi Tel Aviv: Iffe Lundberg, Daniel Theis, Roman Sorkin and Yam Madar. Their previous meeting this season (Round 11): Maccabi Tel Aviv 80-73 Hapoel Tel Aviv. Matchup Center HTA Hapoel Tel Aviv 71% 29% Maccabi Tel Aviv TEL Projected score 95-86 Margin +9.1 Projected total 180.4 Pace 76.9 Model confidence High Hapoel Tel Aviv 71% win probability | Projected score: 95-86 | Projected total: 180 | Pace: 76.9 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 24 Dec, 15:33 · how accurate it is 
 Key matchups Guard: Elijah Bryant (19.9 PIR) – Yam Madar (13.9 PIR) Forward: Zach Leday (13.2 PIR) – O'Shae J Brissett (10.7 PIR) Center: Dan Oturu (15.1 PIR) – Daniel Theis (8.9 PIR) Top scorer vs defense: Elijah Bryant (14.6 pts) vs a defense with DRtg 123.2 (19) · Jimmy Clark III (13.2 pts) vs a defense with DRtg 116.7 (14) Rebounding battle: Hapoel Tel Aviv OREB% 26.5% vs DREB% 66.3% Maccabi Tel Aviv · Maccabi Tel Aviv OREB% 32.4% vs DREB% 67.2% Hapoel Tel Aviv Pace battle: Hapoel Tel Aviv 75.8 – Maccabi Tel Aviv 74.0 · projected 76.9 Bench (PIR from reserves per game): Hapoel Tel Aviv 36.3 – Maccabi Tel Aviv 44.3 Coaches: Sergio Scariolo – Oded Kattash Players to watch Hapoel Tel Aviv Maccabi Tel Aviv Projected PIR Elijah Bryant 18.6 PIR Dan Oturu 15.2 PIR Vasilije Micic 13.2 PIR Zach Leday 12.3 PIR Antonio Blakeney 9.5 PIR Jaylen Hoard 12.6 PIR Jimmy Clark III 9.6 PIR O'Shae J Bris
 https://basketballstats.eu/en/game/hapoel-tel-aviv-maccabi-tel-aviv-20/
 
 ### paris-crvena-zvezda-20
-Preview Paris Basketball vs Crvena Zvezda: the EuroLeague 2026-27 Round 20 game tips off Wednesday 30 December at 21:45 (Athens time) at Accor Arena. Paris Basketball: 11th place, 10-9, form WWLLL. Crvena Zvezda: 6th place, 12-7, form LWWWW. Our model projects 91-90. Favourite: Paris Basketball, with a 51% chance to win. Players to watch: Nadir Hifi (19.8 points, 19.1 PIR) and Chris Jones (10.6 points, 15.6 PIR). Absences: Paris Basketball: Maozinha Pereira, Tyson Etienne and Jared Rhoden · Crvena Zvezda: Stefan Miljenovic, Nikola Djurisic, Jared Butler and Jordan Nwora. Their previous meeting this season (Round 6): Crvena Zvezda 90-81 Paris Basketball. Matchup Center PRS Paris Basketball 51% 49% Crvena Zvezda RED Projected score 91-90 Margin +0.2 Projected total 181.0 Pace 78.2 Model confidence Low Paris Basketball 51% win probability | Projected score: 91-90 | Projected total: 181 | Pace: 78.2 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 24 Dec, 13:49 · how accurate it is 
+Preview Paris Basketball vs Crvena Zvezda: the EuroLeague 2026-27 Round 20 game tips off Wednesday 30 December at 21:45 (Athens time) at Accor Arena. Paris Basketball: 11th place, 10-9, form WWLLL. Crvena Zvezda: 6th place, 12-7, form LWWWW. Our model projects 91-90. Favourite: Paris Basketball, with a 51% chance to win. Players to watch: Nadir Hifi (19.8 points, 19.1 PIR) and Chris Jones (10.6 points, 15.6 PIR). Absences: Paris Basketball: Maozinha Pereira, Tyson Etienne and Jared Rhoden · Crvena Zvezda: Stefan Miljenovic, Nikola Djurisic, Jared Butler and Jordan Nwora. Their previous meeting this season (Round 6): Crvena Zvezda 90-81 Paris Basketball. Matchup Center PRS Paris Basketball 51% 49% Crvena Zvezda RED Projected score 91-90 Margin +0.2 Projected total 181.0 Pace 78.2 Model confidence Low Paris Basketball 51% win probability | Projected score: 91-90 | Projected total: 181 | Pace: 78.2 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 24 Dec, 15:33 · how accurate it is 
 Key matchups Guard: Nadir Hifi (19.1 PIR) – Chris Jones (15.6 PIR) Forward: Tj Warren (8.8 PIR) – Jordan Nwora (14.9 PIR) Center: Allan Dokossi (12.2 PIR) – Christian Koloko (9.4 PIR) Top scorer vs defense: Nadir Hifi (19.8 pts) vs a defense with DRtg 110.4 (5) · Jordan Nwora (14.2 pts) vs a defense with DRtg 115.2 (10) Rebounding battle: Paris Basketball OREB% 33.6% vs DREB% 64.9% Crvena Zvezda · Crvena Zvezda OREB% 32.2% vs DREB% 63.7% Paris Basketball Pace battle: Paris Basketball 78.0 – Crvena Zvezda 74.8 · projected 78.2 Bench (PIR from reserves per game): Paris Basketball 72.7 – Crvena Zvezda 45.2 Coaches: Maxime Lefevre – Ibon Navarro Players to watch Paris Basketball Crvena Zvezda Projected PIR Nadir Hifi 19.1 PIR Allan Dokossi 11.1 PIR Mouhamed Faye 8.3 PIR Alize Johnson 7.0 PIR Sebastian Herrera 6.4 PIR Chima Moneke 15.4 PIR Chris Jones 14.7 PIR Tyson Carter 10.8 PIR Christian 
 https://basketballstats.eu/en/game/paris-crvena-zvezda-20/
 
 ### partizan-zalgiris-20
-Preview Partizan vs Zalgiris: the EuroLeague 2026-27 Round 20 game tips off Tuesday 29 December at 21:45 (Athens time) at Belgrade Arena. Partizan: 9th place, 10-9, form WWLLL. Zalgiris: 10th place, 10-9, form LLWWL. Our model projects 86-83. Favourite: Partizan, with a 57% chance to win. Players to watch: Carlik Jones (16.3 points, 19.3 PIR) and Jonas Valanciunas (12.3 points, 18.9 PIR). Absences: Partizan: Joffrey Lauvergne, Vanja Marinkovic and Luca Vildoza · Zalgiris: Dovydas Giedraitis and Arnas Butkevicius. Their previous meeting this season (Round 9): Zalgiris 87-80 Partizan. Matchup Center PAR Partizan 57% 43% Zalgiris ZAL Projected score 86-83 Margin +2.7 Projected total 168.6 Pace 73.8 Model confidence Medium Partizan 57% win probability | Projected score: 86-83 | Projected total: 169 | Pace: 73.8 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 24 Dec, 13:49 · how accurate it is 
+Preview Partizan vs Zalgiris: the EuroLeague 2026-27 Round 20 game tips off Tuesday 29 December at 21:45 (Athens time) at Belgrade Arena. Partizan: 9th place, 10-9, form WWLLL. Zalgiris: 10th place, 10-9, form LLWWL. Our model projects 86-83. Favourite: Partizan, with a 57% chance to win. Players to watch: Carlik Jones (16.3 points, 19.3 PIR) and Jonas Valanciunas (12.3 points, 18.9 PIR). Absences: Partizan: Joffrey Lauvergne, Vanja Marinkovic and Luca Vildoza · Zalgiris: Dovydas Giedraitis and Arnas Butkevicius. Their previous meeting this season (Round 9): Zalgiris 87-80 Partizan. Matchup Center PAR Partizan 57% 43% Zalgiris ZAL Projected score 86-83 Margin +2.7 Projected total 168.6 Pace 73.8 Model confidence Medium Partizan 57% win probability | Projected score: 86-83 | Projected total: 169 | Pace: 73.8 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 24 Dec, 15:33 · how accurate it is 
 Key matchups Guard: Carlik Jones (19.3 PIR) – Carsen Edwards (11.7 PIR) Forward: Lamar Stevens (9.6 PIR) – Azuolas Tubelis (16.5 PIR) Center: Kevarrius Hayes (12.4 PIR) – Jonas Valanciunas (18.9 PIR) Top scorer vs defense: Carlik Jones (16.3 pts) vs a defense with DRtg 117.4 (16) · Carsen Edwards (16.1 pts) vs a defense with DRtg 109.2 (4) Rebounding battle: Partizan OREB% 27.9% vs DREB% 71.2% Zalgiris · Zalgiris OREB% 36.2% vs DREB% 68.9% Partizan Pace battle: Partizan 72.2 – Zalgiris 76.3 · projected 73.8 Bench (PIR from reserves per game): Partizan 51.2 – Zalgiris 48.8 Coaches: Joan Penarroya – Mantas Sernius Players to watch Partizan Zalgiris Projected PIR Carlik Jones 22.1 PIR Kyle Allman 13.1 PIR Kevarrius Hayes 11.3 PIR Lamar Stevens 11.1 PIR Alessandro Pajola 9.5 PIR Jonas Valanciunas 15.0 PIR Azuolas Tubelis 13.4 PIR Marius Grigonis 10.1 PIR Carsen Edwards 9.4 PIR Sterling Brown
 https://basketballstats.eu/en/game/partizan-zalgiris-20/
 
 ### real-madrid-dubai-20
-Preview Real Madrid vs Dubai Basketball: the EuroLeague 2026-27 Round 20 game tips off Tuesday 29 December at 22:00 (Athens time) at Movistar Arena. Real Madrid: 7th place, 10-9, form WLLWL. Dubai Basketball: 5th place, 13-6, form WWLWW. Our model projects 94-88. Favourite: Real Madrid, with a 66% chance to win. Players to watch: Theo Maledon (18.0 points, 22.1 PIR) and Mfiondu Kabengele (12.9 points, 17.2 PIR). Absences: Real Madrid: Gabriel Deck, Olivier Sarr, Nick Smith Jr and Timothe Luwawu-Cabarrot · Dubai Basketball: Davion Mintz, Mamadi Diakite and Mckinley Wright IV. Their previous meeting this season (Round 1): Dubai Basketball 78-77 Real Madrid. Matchup Center MAD Real Madrid 66% 34% Dubai Basketball DUB Projected score 94-88 Margin +5.9 Projected total 181.6 Pace 77.2 Model confidence Medium Real Madrid 66% win probability | Projected score: 94-88 | Projected total: 182 | Pace: 77.2 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 24 Dec, 13:49 · how accurate it is 
+Preview Real Madrid vs Dubai Basketball: the EuroLeague 2026-27 Round 20 game tips off Tuesday 29 December at 22:00 (Athens time) at Movistar Arena. Real Madrid: 7th place, 10-9, form WLLWL. Dubai Basketball: 5th place, 13-6, form WWLWW. Our model projects 94-88. Favourite: Real Madrid, with a 66% chance to win. Players to watch: Theo Maledon (18.0 points, 22.1 PIR) and Mfiondu Kabengele (12.9 points, 17.2 PIR). Absences: Real Madrid: Gabriel Deck, Olivier Sarr, Nick Smith Jr and Timothe Luwawu-Cabarrot · Dubai Basketball: Davion Mintz, Mamadi Diakite and Mckinley Wright IV. Their previous meeting this season (Round 1): Dubai Basketball 78-77 Real Madrid. Matchup Center MAD Real Madrid 66% 34% Dubai Basketball DUB Projected score 94-88 Margin +5.9 Projected total 181.6 Pace 77.2 Model confidence Medium Real Madrid 66% win probability | Projected score: 94-88 | Projected total: 182 | Pace: 77.2 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 24 Dec, 15:33 · how accurate it is 
 Key matchups Guard: Theo Maledon (22.1 PIR) – Elie Okobo (12.3 PIR) Forward: Mikael Jantunen (9.0 PIR) – Dwayne Bacon (14.6 PIR) Center: Walter Tavares (14.4 PIR) – Mfiondu Kabengele (17.2 PIR) Top scorer vs defense: Theo Maledon (18.0 pts) vs a defense with DRtg 114.8 (9) · Dwayne Bacon (14.5 pts) vs a defense with DRtg 115.4 (11) Rebounding battle: Real Madrid OREB% 34.0% vs DREB% 68.9% Dubai Basketball · Dubai Basketball OREB% 34.6% vs DREB% 69.7% Real Madrid Pace battle: Real Madrid 78.4 – Dubai Basketball 73.2 · projected 77.2 Bench (PIR from reserves per game): Real Madrid 67.5 – Dubai Basketball 48.1 Coaches: Pedro Martinez – Xavi Pascual Players to watch Real Madrid Dubai Basketball Projected PIR Theo Maledon 17.7 PIR Andres Feliz 12.5 PIR Walter Tavares 12.4 PIR Gabriele Procida 10.2 PIR Facundo Campazzo 8.5 PIR Mfiondu Kabengele 13.8 PIR Dzanan Musa 12.0 PIR Filip Petrusev 11.5
 https://basketballstats.eu/en/game/real-madrid-dubai-20/
 
 ### virtus-bologna-olimpia-milano-20
-Preview Virtus Bologna vs Olimpia Milano: the EuroLeague 2026-27 Round 20 game tips off Wednesday 30 December at 21:30 (Athens time) at Unipol Hall. Virtus Bologna: 8th place, 10-9, form LWWWW. Olimpia Milano: 14th place, 9-10, form WWWWW. Our model projects 90-86. Favourite: Virtus Bologna, with a 55% chance to win. Players to watch: Aliou Diarra (12.7 points, 20.3 PIR) and Moses Wright (14.8 points, 19.6 PIR). Absences: Virtus Bologna: Davide Casarin and Derrick Alston Jr. · Olimpia Milano: Devin Booker and Marko Guduric. Their previous meeting this season (Round 2): Olimpia Milano 87-85 Virtus Bologna. Matchup Center VIR Virtus Bologna 55% 45% Olimpia Milano MIL Projected score 90-86 Margin +4.4 Projected total 176.3 Pace 76.0 Model confidence Medium Virtus Bologna 55% win probability | Projected score: 90-86 | Projected total: 176 | Pace: 76.0 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 24 Dec, 13:49 · how accurate it is 
+Preview Virtus Bologna vs Olimpia Milano: the EuroLeague 2026-27 Round 20 game tips off Wednesday 30 December at 21:30 (Athens time) at Unipol Hall. Virtus Bologna: 8th place, 10-9, form LWWWW. Olimpia Milano: 14th place, 9-10, form WWWWW. Our model projects 90-86. Favourite: Virtus Bologna, with a 55% chance to win. Players to watch: Aliou Diarra (12.7 points, 20.3 PIR) and Moses Wright (14.8 points, 19.6 PIR). Absences: Virtus Bologna: Davide Casarin and Derrick Alston Jr. · Olimpia Milano: Devin Booker and Marko Guduric. Their previous meeting this season (Round 2): Olimpia Milano 87-85 Virtus Bologna. Matchup Center VIR Virtus Bologna 55% 45% Olimpia Milano MIL Projected score 90-86 Margin +4.4 Projected total 176.3 Pace 76.0 Model confidence Medium Virtus Bologna 55% win probability | Projected score: 90-86 | Projected total: 176 | Pace: 76.0 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 24 Dec, 15:33 · how accurate it is 
 Key matchups Guard: Wendell Moore (11.6 PIR) – Devon Hall (10.6 PIR) Forward: Derrick Alston Jr. (8.4 PIR) – Alec Peters (7.4 PIR) Center: Aliou Diarra (20.3 PIR) – Moses Wright (19.6 PIR) Top scorer vs defense: Aliou Diarra (12.7 pts) vs a defense with DRtg 114.3 (8) · Moses Wright (14.8 pts) vs a defense with DRtg 116.9 (15) Rebounding battle: Virtus Bologna OREB% 36.8% vs DREB% 67.4% Olimpia Milano · Olimpia Milano OREB% 31.5% vs DREB% 65.5% Virtus Bologna Pace battle: Virtus Bologna 77.1 – Olimpia Milano 73.8 · projected 76.0 Bench (PIR from reserves per game): Virtus Bologna 51.9 – Olimpia Milano 47.8 Coaches: Alex Mumbru – Luca Banchi Players to watch Virtus Bologna Olimpia Milano Projected PIR Aliou Diarra 16.9 PIR Wendell Moore 11.2 PIR Marcus Carr 10.8 PIR Mouhamet Diouf 9.5 PIR Trent Frazier 8.8 PIR Moses Wright 23.0 PIR Leandro Bolmaro 12.7 PIR Darius Thompson 10.4 PIR Rj Cole
 https://basketballstats.eu/en/game/virtus-bologna-olimpia-milano-20/
 
@@ -282,23 +277,23 @@ https://basketballstats.eu/en/game/virtus-bologna-olimpia-milano-20/
 - Georgios Bartzokas (OLY) 10.8cr exp 12.39 · win 0.798 · vs ASV away
 - Sergio Scariolo (HTA) 6.6cr exp 9.19 · win 0.702 · vs TEL home
 - Pedro Martinez (MAD) 8.2cr exp 7.7 · win 0.655 · vs DUB home
-- Anton Gavel (MUN) 4.0cr exp 7.4 · win 0.644 · vs BES home
+- Anton Gavel (MUN) 4cr exp 7.4 · win 0.644 · vs BES home
 - Xavier Albert (PAM) 7.9cr exp 7.2 · win 0.638 · vs BAS away
 - Pablo Laso (IST) 5.4cr exp 5.78 · win 0.59 · vs BAR home
 - Joan Penarroya (PAR) 5.7cr exp 5.27 · win 0.573 · vs ZAL home
 - Alex Mumbru (VIR) 5.3cr exp 4.86 · win 0.558 · vs MIL home
-- Saras Jasikevicius (ULK) 9.0cr exp 4.75 · win 0.554 · vs PAN home
+- Saras Jasikevicius (ULK) 9cr exp 4.75 · win 0.554 · vs PAN home
 - Maxime Lefevre (PRS) 4.5cr exp 3.73 · win 0.516 · vs RED home
 - Ibon Navarro (RED) 7.2cr exp 2.71 · win 0.484 · vs PRS away
 - Zeljko Obradovic (PAN) 9.8cr exp 1.7 · win 0.446 · vs ULK away
 - Luca Banchi (MIL) 5.5cr exp 1.59 · win 0.442 · vs VIR away
 - Mantas Sernius (ZAL) 6.1cr exp 1.19 · win 0.427 · vs PAR away
-- Aleksander Sekulic (BAR) 6.0cr exp 0.69 · win 0.41 · vs IST away
+- Aleksander Sekulic (BAR) 6cr exp 0.69 · win 0.41 · vs IST away
 - Velimir Perasovic (BAS) 5.3cr exp -0.69 · win 0.362 · vs PAM home
-- Dusan Alimpijevic (BES) 4.0cr exp -0.89 · win 0.356 · vs MUN away
+- Dusan Alimpijevic (BES) 4cr exp -0.89 · win 0.356 · vs MUN away
 - Xavi Pascual (DUB) 8.2cr exp -1.18 · win 0.345 · vs MAD away
 - Oded Kattash (TEL) 4.2cr exp -2.61 · win 0.298 · vs HTA away
-- Tony Parker (ASV) 4.0cr exp -5.67 · win 0.202 · vs OLY home
+- Tony Parker (ASV) 4cr exp -5.67 · win 0.202 · vs OLY home
 
 ## Domestic-league alerts (ABA only from site; other leagues → research)
 - MINTZ, DAVION (DUB) dom_absent {"league": "ABA", "date": "2026-12-20", "home": "BC Vienna", "away": "Dubai Basketball", "link": "https://www.aba-liga.com/match/117/26/1/Boxscore/"}
@@ -488,9 +483,9 @@ Team defence x the position factor. Centres and forwards are fairly stable acros
 - EVBUOMWAN, TOSAN (BAR) projection_change: 0.9 → 6.3
 - SISSOKO, MADY (BES) projection_change: 1.7 → 6.2
 - NUNEZ, JUAN (BAR) projection_change: 4.4 → 1.4
-- DIARRA, ALIOU (VIR) return: 5.8 → 14.5
 
 ## Press items
+- 2026-12-24 CAMPAZZO, FACUNDO [injury] Facundo Campazzo sidelined with fractured left tenth rib — https://www.eurohoops.net/en/euroleague/2054988/facundo-campazzo-sidelined-with-fractured-left-tenth-rib/
 - 2026-12-24 BOLMARO, LEANDRO [return] Leandro Bolmaro cleared for hospital discharge after negative concussion tests — https://www.eurohoops.net/en/euroleague/2054921/leandro-bolmaro-injury-update-milan-italy/
 - 2026-12-23 BOLMARO, LEANDRO [injury] Leandro Bolmaro suffered a concussion in the game vs Paris — https://www.eurohoops.net/en/euroleague/2054636/leandro-bolmaro-suffered-a-concussion-in-the-game-vs-paris/
 - 2026-12-22 DAINJA, DAIN [injury] Euroleague Round 19: Debutto stellare di Dainja, il Barcellona torna a sorridere sul campo dell’ASVEL — https://sportando.basketball/euroleague-round-19-debutto-stellare-di-dainja-il-barcellona-torna-a-sorridere-sul-campo-dellasvel/
