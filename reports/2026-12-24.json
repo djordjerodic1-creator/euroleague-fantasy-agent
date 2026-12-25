@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24 21:10 UTC",
+ "generated": "2026-12-25 01:10 UTC",
  "round": 20,
  "budget": {
   "total": 114.8,
@@ -211,7 +211,7 @@
  "alerts": [
   {
    "level": "low",
-   "text": "News update 22:10 (Budapest): No change that breaks a pick. Checked the R19/R20 injury reports, Carlik Jones, Micic, Maledon, Wright, Vezenkov, Procida, and a transfers sweep. New: Bolmaro's tests are negative but he is out 10-15 days (concussion protocol), so out for R20; Olympiacos is reportedly chasing Jordan Loyd before the 29 Dec deadline (unconfirmed, small risk to Joseph). Variations unchanged."
+   "text": "News update 02:10 (Budapest): No change that breaks a pick. Checked Wright, Maledon, Vezenkov, Carlik Jones, Micic, Procida, Chris Jones, Joseph and the R20 injury lists. New: Olympiacos is now in advanced talks with Efes for Jordan Loyd (Eurohoops; not official, deadline 28/29 Dec), a bigger risk to Joseph's minutes and a small one to Vezenkov's role; Real Madrid's Campazzo has a fractured rib (4-6 weeks, doubtful vs Dubai), which opens minutes for Madrid's Procida. Variations unchanged."
   },
   {
    "level": "high",
@@ -242,9 +242,16 @@
   {
    "kind": "rumour",
    "team": "Olympiacos",
-   "text": "Olympiacos reportedly working to bring Jordan Loyd to Athens before the 29 Dec deadline for transfers between EuroLeague clubs. Not confirmed.",
-   "impact": "Another guard would squeeze Joseph and Fournier; Vezenkov unaffected. Watch before Tuesday.",
-   "source": "https://sportando.basketball/en/olympiacos-reportedly-working-to-bring-jordan-loyd-to-athens/"
+   "text": "Olympiacos are in advanced talks with Anadolu Efes for Jordan Loyd; Efes reportedly agreed an extension with him too, so the sources conflict. Nothing official; the inter-club transfer deadline is 28/29 Dec.",
+   "impact": "Another guard for Olympiacos: Joseph and Fournier lose minutes. Vezenkov unaffected. Watch before Tuesday.",
+   "source": "https://www.eurohoops.net/en/euroleague/2055074/olympiacos-in-advanced-talks-with-efes-for-jordan-loyd/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Real Madrid",
+   "text": "Campazzo has a fractured left tenth rib, out about 4-6 weeks; doubtful for the Dubai game. Luwawu-Cabarrot, Deck, Sarr and Garuba are also out.",
+   "impact": "Procida and Madrid's other guards and wings get more minutes: supports Procida in all three variations.",
+   "source": "https://www.eurohoops.net/en/euroleague/2054988/facundo-campazzo-sidelined-with-fractured-left-tenth-rib/"
   },
   {
    "kind": "confirmed",
