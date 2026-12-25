@@ -1,14 +1,6 @@
 {
  "_how": "Manual fixes for news the data sources haven't caught up with. Each entry applies up to and including until_round, then is ignored. Fields: club (our code), pos, price, status (ok/doubtful/injured/out), pir (expected PIR per game, replaces the projection), why. The analyst adds entries from the user's news and removes expired ones.",
  "players": {
-  "Marko Guduric": {
-   "club": "MIL",
-   "pos": "Guard",
-   "status": "out",
-   "pir": 0,
-   "until_round": 19,
-   "why": "11 Dec: sprained his left ankle in the 1st quarter v Bayern (4.5 min), helped off; exams pending, no timeline (sportando 11 Dec citing Gazzetta/Corriere). Doubtful for R17 (Wed @Besiktas). 12 Dec: Milan said he'll be reassessed in three weeks, press say about a month (sportando, backdoorpodcast); out R17-R19."
-  },
   "Collin Malcolm": {
    "club": "IST",
    "pos": "Forward",

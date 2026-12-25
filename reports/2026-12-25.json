@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated": "2026-12-25 17:10 UTC",
+ "generated": "2026-12-25 21:10 UTC",
  "round": 20,
  "budget": {
   "total": 114.9,
@@ -209,7 +209,7 @@
  "alerts": [
   {
    "level": "",
-   "text": "News update 18:10 (Budapest): no change to your squad, captains or coach picks. Checked: official R20 injury list (none of Wright, Shields, Rogkavopoulos, Maledon, Chris Jones, Carlik Jones, Perry, Joseph, Balcerowski, Horton-Tucker, Dobric listed; Perrin still out), Fenerbahce (Larkin, Key, Melli uncertain; Fenerbahce is your coach), Campazzo (out), Hapoel/Satoransky, Loyd to Olympiacos, Zalgiris. Variations unchanged."
+   "text": "News update 22:10 (Budapest): no change to your squad, captains or coach picks. Checked again since 18:10: official R20 injury list and Fenerbahce (Melli and Key still out, Larkin only on an unverified tracker; Fenerbahce is your coach), Loyd to Olympiacos (Skweek says agreed; still no official announcement, deadline 28-29 Dec), Zalgiris/Partizan (no lineup news for Carlik Jones), Madrid/Campazzo (out). Variations unchanged."
   },
   {
    "level": "high",
@@ -285,6 +285,13 @@
    "text": "Reggie Perry signed from Bosna (EuroCup 17.3 pts); debuted with 8 PIR in 18' v Fenerbahce. Walker IV, Gabriel, Ugurlu, Birsen out.",
    "impact": "Perry has a real frontcourt role at Bayern; a Wednesday bench swap-in.",
    "source": "https://www.eurohoops.net/en/euroleague/2052677/besiktas-lands-center-reggie-perry/"
+  },
+  {
+   "kind": "rumour",
+   "team": "Zalgiris",
+   "text": "Zalgiris exploring frontcourt reinforcements, with Omer Yurtseven on the radar (basketnews, 23 Dec). Songaila coaches his first EuroLeague game at Partizan on Tuesday.",
+   "impact": "Nothing confirmed; no effect on current picks.",
+   "source": "https://basketnews.com/news-248207-euroleague-transfer-market-2026-rosters-signings-rumors.html"
   }
  ],
  "players": [
