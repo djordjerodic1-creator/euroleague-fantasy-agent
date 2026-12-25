@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-25 01:10 UTC",
+ "generated": "2026-12-25 05:15 UTC",
  "round": 20,
  "budget": {
   "total": 120.5,
@@ -209,7 +209,7 @@
  "alerts": [
   {
    "level": "low",
-   "text": "News update 02:10 (Budapest): No change that breaks a pick. Checked Wright, Maledon, Vezenkov, Carlik Jones, Micic, Procida, Chris Jones, Joseph and the R20 injury lists. New: Olympiacos is now in advanced talks with Efes for Jordan Loyd (Eurohoops; not official, deadline 28/29 Dec), a bigger risk to Joseph's minutes and a small one to Vezenkov's role; Real Madrid's Campazzo has a fractured rib (4-6 weeks, doubtful vs Dubai), which opens minutes for Madrid's Procida. Variations unchanged."
+   "text": "News update 06:15 (Budapest): No news that breaks a pick. Checked the squad players, every Variation A/B/C buy (Carlik Jones, Micic, Procida, Cardenas, Baldwin, Kamenjas), captains, coach games and the R20 injury lists. New: Skweek (24 Dec) says Olympiacos have reached an agreement with Efes for Jordan Loyd, still not official (deadline 28/29 Dec); a small risk to Joseph's and Fournier's minutes. Kamar Baldwin (Variation C only) was listed doubtful/uncertain with a foot problem in the last previews, so treat that moonshot buy as shaky. Variations unchanged."
   },
   {
    "level": "high",
@@ -240,9 +240,9 @@
   {
    "kind": "rumour",
    "team": "Olympiacos",
-   "text": "Olympiacos are in advanced talks with Anadolu Efes for Jordan Loyd; Efes reportedly agreed an extension with him too, so the sources conflict. Nothing official; the inter-club transfer deadline is 28/29 Dec.",
+   "text": "Skweek (24 Dec) reports Olympiacos have reached an agreement with Anadolu Efes for Jordan Loyd; not official from either club. Eurohoops had it as advanced talks; Efes had extended Loyd in June. Inter-club transfer deadline is 28/29 Dec.",
    "impact": "Another guard for Olympiacos: Joseph and Fournier lose minutes. Vezenkov unaffected. Watch before Tuesday.",
-   "source": "https://www.eurohoops.net/en/euroleague/2055074/olympiacos-in-advanced-talks-with-efes-for-jordan-loyd/"
+   "source": "https://www.skweek.com/euroleague/olympiacos-reach-agreement-to-sign-jordan-loyd/"
   },
   {
    "kind": "confirmed",
@@ -306,6 +306,13 @@
    "text": "Kattash: 'the problems can't disappear overnight'. Maccabi beat Efes 103-94 (Kamar Baldwin 24 pts) with Lundberg and Madar out.",
    "impact": "Good for Scariolo (HTA) on Tuesday, but Maccabi aren't dead. Kamar Baldwin is a cheap guard with a real role.",
    "source": "https://sportando.basketball/en/maccabi-efes-kattash-says-problems-cannot-disappear-overnight-laso-demands-best-performance/"
+  },
+  {
+   "kind": "rumour",
+   "team": "Real Madrid",
+   "text": "Nick Smith Jr. is drawing interest from several EuroLeague clubs ahead of the transfer deadline; Zalgiris are also looking at frontcourt help (Omer Yurtseven).",
+   "impact": "Smith leaving would open Madrid guard minutes (Procida/Madrid guards). Nothing official.",
+   "source": "https://basketnews.com/leagues/25-euroleague/news.html"
   }
  ],
  "players": [
