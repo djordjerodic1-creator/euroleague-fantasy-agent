@@ -1,4 +1,4 @@
-# Evidence digest — 2026-12-24
+# Evidence digest — 2026-12-25
 Target round: **R20** · decision horizon: R20, R21, R22, R23 · rounds in progress today: none · projections file is for R20
 
 ## Calendar
