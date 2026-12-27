@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27 09:45 UTC",
+ "generated": "2026-12-27 13:15 UTC",
  "round": 20,
  "budget": {
   "total": 120.5,
@@ -202,6 +202,10 @@
   }
  ],
  "alerts": [
+  {
+   "level": "",
+   "text": "No news since 10:45 (Budapest) - news update 14:10. Checked: official injury reports (latest is still the Round 19 one, Round 20 report not out yet), Round 20 previews, the Madrid-Barcelona Clasico result and Maledon's status (no report found yet), coach/transfer rumours, and the squad, captains and bought players. Nothing new, so variations, captains and overrides are unchanged. Recheck Maledon after the Clasico and the official Round 20 injury report on Monday/Tuesday."
+  },
   {
    "level": "",
    "text": "Daily run 27 Dec (10:45 Budapest). What changed since 06:15: Loyd officially joined Olympiacos (he fills Montero's and Dorsey's guard minutes; Joseph is the one who loses time, and B keeps Fournier, see its cancel_if). Carlik Jones was fine at Cluj on 26 Dec (20', 17 pts, index 22). The optimiser again puts B (Maledon out, Bartzokas in) top at 20.8%. I keep A because Campazzo's rib makes Maledon Madrid's only point guard. No flip-flop."
