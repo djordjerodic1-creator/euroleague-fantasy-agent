@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated": "2026-12-27 01:10 UTC",
+ "generated": "2026-12-27 05:15 UTC",
  "round": 20,
  "budget": {
   "total": 120.5,
@@ -204,6 +204,10 @@
  "alerts": [
   {
    "level": "",
+   "text": "No news since 02:10 (Budapest), checked 06:10: collector refreshed (R20 official prices, statuses and overrides unchanged). 9 searches: the official Round 20 injury report page is indexed but could not be read (rate-limited; search snippets mix seasons, nothing verifiable on our players), Carlik Jones/Partizan v Zalgiris (no injury news), Loyd to Olympiacos (still 'advanced talks', no official signing; deadline 28 Dec), Vezenkov, Micic, Wright, Maledon (no new news), coaching changes and transfers (nothing new). Only new item: Baskonia's Marcio Santos has a left calf tear (Eurohoops 26 Dec); Perrin is already out, no squad player affected. Variations unchanged; re-check the official injury report Monday."
+  },
+  {
+   "level": "",
    "text": "No news since 22:10 (Budapest), checked 02:10: collector refreshed (prices, statuses and overrides unchanged), 7 searches on the Round 20 injury report (not published yet), Loyd to Olympiacos (still only 'advanced talks', no official signing; deadline 28 Dec), Madrid/Campazzo (fractured rib confirmed, out for the Clásico, Dubai doubtful or out; nothing on Maledon), Partizan/Carlik Jones, Olympiacos/Hapoel/Fenerbahce injuries and a coaching-change sweep; nothing new. Variations unchanged."
   },
   {
@@ -232,6 +236,13 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Baskonia",
+   "text": "Marcio Santos has a left calf tear (eurohoops, 26 Dec), adding to Perrin and other Baskonia absences.",
+   "impact": "No effect on our picks; Perrin stays out in the override.",
+   "source": "https://www.eurohoops.net/en/euroleague/2055628/marcio-santos-injury-update-baskonia-euroleague/"
+  },
   {
    "kind": "confirmed",
    "team": "Real Madrid",

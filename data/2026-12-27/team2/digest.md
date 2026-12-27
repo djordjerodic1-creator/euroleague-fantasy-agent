@@ -38,7 +38,7 @@ Cost 119.8 · bank 0.7 · coach RED · captain Sasha Vezenkov · clubs {'BAR': 1
 - Status: **playing** · site signal hold (value+, dip+, minutes-) · grade B+ · data fresh today: True
 - Form PIR L3/L5/L10: 18.3/18.6/22.9 · minutes L3 25.2 vs L10 28.2 · PIR/min 0.811 · starts 60%
 - Season: 17 games, 22.9 PIR per game, 27.4 min
-- Domestic last game (auto, GBL): 2026-12-20 : 28.5' 19 pts 4 reb 3 ast, league PIR 17 · https://www.esake.gr/el/action/EsakegameView?idgame=910DB48C&mode=3
+- Domestic last game: not auto-covered (research it)
 - Last 5 games: R13 vs MAD W 92-76: 15 PIR, 25.7 min, 14p 7r 1a (start) · R14 vs HTA W 104-79: 23 PIR, 31.0 min, 21p 6r 3a (start) · R15 vs ASV W 97-81: 15 PIR, 20.7 min, 14p 5r 0a (start) · R18 vs PAR W 80-71: 19 PIR, 31.0 min, 18p 5r 3a (start) · R19 @ MUN W 94-71: 21 PIR, 23.8 min, 18p 5r 1a (start)
 - Price Δ last 3/5/10 rounds: 0.0/-0.3/1.2 · since start 2.8 · projected change after round 0.1 · PIR≥price 6/10
 - Schedule: R20 @ASV 22.3 (diff 3/5) | R21 @MAD 18.1 (diff 4/5) | R22 vsBAS 20.8 (diff 4/5) | R23 vsPRS 20.8 (diff 1/5)
@@ -80,7 +80,7 @@ Cost 119.8 · bank 0.7 · coach RED · captain Sasha Vezenkov · clubs {'BAR': 1
 - Status: **playing** · site signal buy (value+, dip+, schedule-) · grade A+ · data fresh today: True
 - Form PIR L3/L5/L10: 8/7.2/10.7 · minutes L3 25 vs L10 25.2 · PIR/min 0.425 · starts 100%
 - Season: 18 games, 6.8 PIR per game, 21.0 min
-- Domestic last game (auto, GBL): 2026-12-20 : 26.5' 15 pts 4 reb 7 ast, league PIR 20 · https://www.esake.gr/el/action/EsakegameView?idgame=910DB48C&mode=3
+- Domestic last game: not auto-covered (research it)
 - Last 5 games: R15 vs ASV W 97-81: 12 PIR, 23.5 min, 9p 1r 4a (start) · R16 @ PAN L 76-83: 0 PIR, 25.6 min, 5p 1r 4a (start) · R17 @ PRS W 71-64: 1 PIR, 26.5 min, 7p 2r 2a (start) · R18 vs PAR W 80-71: 9 PIR, 28.4 min, 11p 2r 2a (start) · R19 @ MUN W 94-71: 14 PIR, 20.0 min, 14p 1r 4a (start)
 - Price Δ last 3/5/10 rounds: 0.1/0.0/1.8 · since start 0.2 · projected change after round 0.2 · PIR≥price 7/10
 - Schedule: R20 @ASV 10.0 (diff 4/5) | R21 @MAD 8.9 (diff 2/5) | R22 vsBAS 9.2 (diff 5/5) | R23 vsPRS 10.0 (diff 1/5)

@@ -79,7 +79,7 @@ Cost 114.9 · bank 0.0 · coach ULK · captain Moses Wright · clubs {'MIL': 1, 
 - Status: **playing** · site signal buy (value+, dip+, schedule-) · grade A+ · data fresh today: True
 - Form PIR L3/L5/L10: 8/7.2/10.7 · minutes L3 25 vs L10 25.2 · PIR/min 0.425 · starts 100%
 - Season: 18 games, 6.8 PIR per game, 21.0 min
-- Domestic last game (auto, GBL): 2026-12-20 : 26.5' 15 pts 4 reb 7 ast, league PIR 20 · https://www.esake.gr/el/action/EsakegameView?idgame=910DB48C&mode=3
+- Domestic last game: not auto-covered (research it)
 - Last 5 games: R15 vs ASV W 97-81: 12 PIR, 23.5 min, 9p 1r 4a (start) · R16 @ PAN L 76-83: 0 PIR, 25.6 min, 5p 1r 4a (start) · R17 @ PRS W 71-64: 1 PIR, 26.5 min, 7p 2r 2a (start) · R18 vs PAR W 80-71: 9 PIR, 28.4 min, 11p 2r 2a (start) · R19 @ MUN W 94-71: 14 PIR, 20.0 min, 14p 1r 4a (start)
 - Price Δ last 3/5/10 rounds: 0.1/0.0/1.8 · since start 0.2 · projected change after round 0.2 · PIR≥price 7/10
 - Schedule: R20 @ASV 10.0 (diff 4/5) | R21 @MAD 8.9 (diff 2/5) | R22 vsBAS 9.2 (diff 5/5) | R23 vsPRS 10.0 (diff 1/5)
