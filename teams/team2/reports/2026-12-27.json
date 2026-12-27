@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27 17:10 UTC",
+ "generated": "2026-12-27 21:10 UTC",
  "round": 20,
  "budget": {
   "total": 120.5,
@@ -204,7 +204,7 @@
  "alerts": [
   {
    "level": "",
-   "text": "News update 18:10 (Budapest): No news since 14:10. Checked: official injury reports (Round 20 report still not out), the Clasico (Barca-Madrid tips off 21:00 CET tonight, so Maledon's night is unknown yet), Loyd/Olympiacos, Vezenkov, Campazzo and the squad, captain and bought players, and a rumours sweep (nothing new after the Loyd signing). Variations, captains and overrides unchanged. Next check: the Clasico box score and the Round 20 injury report."
+   "text": "News update 22:10 (Budapest): No news since 18:10. New item: Maccabi's Kamar Baldwin is out 6-8 weeks (eurohoops 27 Dec), another guard gone for Tuesday's Hapoel game, which helps Micic and Scariolo (HTA) a little; nobody we own is affected. The Clasico (Barca-Madrid, 21:00 CET) is still in progress, so Maledon's night is unknown; Round 20 official injury report still not out. Checked squad, captains and bought players, and a rumours sweep (nothing new beyond Loyd; Hezonja to the EuroLeague still only talk). Variations, captains and overrides unchanged. Next check: Clasico box score and the Round 20 injury report."
   },
   {
    "level": "",
@@ -232,6 +232,13 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Maccabi Tel Aviv",
+   "text": "Kamar Baldwin is sidelined for 6-8 weeks (eurohoops, 27 Dec). Lundberg, Theis and Madar are also out for the Round 20 game at Hapoel.",
+   "impact": "Maccabi are thin at guard on Tuesday: slightly better for Micic and Scariolo (HTA). No change to our picks.",
+   "source": "https://www.eurohoops.net/en/euroleague/2055892/kamar-baldwin-sidelined-for-6-8-weeks/"
+  },
   {
    "kind": "confirmed",
    "team": "Olympiacos",
