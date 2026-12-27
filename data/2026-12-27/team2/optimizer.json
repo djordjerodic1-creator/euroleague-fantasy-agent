@@ -1,0 +1,1118 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 150.7,
+  "p90": 190.7,
+  "p10": 110.4,
+  "p_target": 0.06
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Clement Frisch",
+     "in_price": 4.9
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach OLY",
+     "in_price": 10.8
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.4,
+     "in": "Carlik Jones",
+     "in_price": 17.0
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Evan Fournier",
+     "in_price": 11.6
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.3,
+   "formation": "1-2-2",
+   "starters": [
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Saric",
+   "bench": [
+    "Evan Fournier",
+    "Cory Joseph",
+    "Marc-Owen Fodzo Dada",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 171.1,
+   "p90": 216.6,
+   "p10": 123.8,
+   "p_target": 0.208,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Cory Joseph",
+      10.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Gabriele Procida",
+     "in_price": 6.7
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach OLY",
+     "in_price": 10.8
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Evan Fournier",
+     "in_price": 11.6
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 4.6,
+     "in": "Alvaro Cardenas",
+     "in_price": 4.7
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": -0.0,
+   "formation": "1-2-2",
+   "starters": [
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Gabriele Procida",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Saric",
+   "bench": [
+    "Evan Fournier",
+    "Cory Joseph",
+    "Alvaro Cardenas",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 169.6,
+   "p90": 216.1,
+   "p10": 121.9,
+   "p_target": 0.205,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Gabriele Procida",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Cory Joseph",
+      10.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Clement Frisch",
+     "in_price": 4.9
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach OLY",
+     "in_price": 10.8
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Evan Fournier",
+     "in_price": 11.6
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 4.6,
+     "in": "Dario Brizuela",
+     "in_price": 5.9
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.6,
+   "formation": "1-2-2",
+   "starters": [
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Saric",
+   "bench": [
+    "Evan Fournier",
+    "Cory Joseph",
+    "Dario Brizuela",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 169.0,
+   "p90": 215.2,
+   "p10": 121.3,
+   "p_target": 0.196,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Cory Joseph",
+      10.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Clement Frisch",
+     "in_price": 4.9
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach OLY",
+     "in_price": 10.8
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Evan Fournier",
+     "in_price": 11.6
+    },
+    {
+     "out": "Marc-Owen Fodzo Dada",
+     "out_price": 4.6,
+     "in": "Sebastian Herrera",
+     "in_price": 5.7
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.8,
+   "formation": "1-2-2",
+   "starters": [
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Saric",
+   "bench": [
+    "Evan Fournier",
+    "Cory Joseph",
+    "Sebastian Herrera",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 169.0,
+   "p90": 215.9,
+   "p10": 121.2,
+   "p_target": 0.195,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Cory Joseph",
+      10.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Clement Frisch",
+     "in_price": 4.9
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach OLY",
+     "in_price": 10.8
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Evan Fournier",
+     "in_price": 11.6
+    },
+    {
+     "out": "Cory Joseph",
+     "out_price": 7.2,
+     "in": "Andreas Obst",
+     "in_price": 9.0
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.1,
+   "formation": "1-2-2",
+   "starters": [
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Saric",
+   "bench": [
+    "Evan Fournier",
+    "Andreas Obst",
+    "Marc-Owen Fodzo Dada",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 168.6,
+   "p90": 212.9,
+   "p10": 123.4,
+   "p_target": 0.181,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Andreas Obst",
+      11.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Mikael Jantunen",
+     "in_price": 6.7
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach OLY",
+     "in_price": 10.8
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Scottie Wilbekin",
+     "in_price": 10.0
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.4,
+     "in": "Carlik Jones",
+     "in_price": 17.0
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.1,
+   "formation": "2-2-1",
+   "starters": [
+    "Scottie Wilbekin",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Mikael Jantunen",
+    "Moses Wright"
+   ],
+   "sixth": "Kenan Kamenjas",
+   "bench": [
+    "Cory Joseph",
+    "Marc-Owen Fodzo Dada",
+    "Dario Saric",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 169.2,
+   "p90": 211.4,
+   "p10": 126.3,
+   "p_target": 0.177,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Mikael Jantunen",
+      "Dario Saric",
+      17.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Cory Joseph",
+      10.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Gabriele Procida",
+     "in_price": 6.7
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach OLY",
+     "in_price": 10.8
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Scottie Wilbekin",
+     "in_price": 10.0
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.4,
+     "in": "Carlik Jones",
+     "in_price": 17.0
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.1,
+   "formation": "2-2-1",
+   "starters": [
+    "Scottie Wilbekin",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Dario Saric",
+    "Moses Wright"
+   ],
+   "sixth": "Kenan Kamenjas",
+   "bench": [
+    "Gabriele Procida",
+    "Cory Joseph",
+    "Marc-Owen Fodzo Dada",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 169.1,
+   "p90": 211.6,
+   "p10": 125.2,
+   "p_target": 0.177,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 1,
+     "2": 4
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Cory Joseph",
+      10.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Clement Frisch",
+     "in_price": 4.9
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach OLY",
+     "in_price": 10.8
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.4,
+     "in": "Carlik Jones",
+     "in_price": 17.0
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Scottie Wilbekin",
+     "in_price": 10.0
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 1.9,
+   "formation": "2-2-1",
+   "starters": [
+    "Scottie Wilbekin",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Moses Wright"
+   ],
+   "sixth": "Kenan Kamenjas",
+   "bench": [
+    "Cory Joseph",
+    "Marc-Owen Fodzo Dada",
+    "Dario Saric",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 168.5,
+   "p90": 210.7,
+   "p10": 124.9,
+   "p_target": 0.171,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Dario Saric",
+      17.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Cory Joseph",
+      10.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach HTA",
+     "in_price": 6.6
+    },
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Lamar Stevens",
+     "in_price": 7.9
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.4,
+     "in": "Carlik Jones",
+     "in_price": 17.0
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Evan Fournier",
+     "in_price": 11.6
+    }
+   ],
+   "coach": "HTA",
+   "bank_after": 1.5,
+   "formation": "1-2-2",
+   "starters": [
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Lamar Stevens",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Saric",
+   "bench": [
+    "Evan Fournier",
+    "Cory Joseph",
+    "Marc-Owen Fodzo Dada",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 169.3,
+   "p90": 211.0,
+   "p10": 126.6,
+   "p_target": 0.169,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Lamar Stevens",
+      "Cory Joseph",
+      10.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach HTA",
+     "in_price": 6.6
+    },
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Lamar Stevens",
+     "in_price": 7.9
+    },
+    {
+     "out": "Cory Joseph",
+     "out_price": 7.2,
+     "in": "Scottie Wilbekin",
+     "in_price": 10.0
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Evan Fournier",
+     "in_price": 11.6
+    }
+   ],
+   "coach": "HTA",
+   "bank_after": 0.3,
+   "formation": "1-2-2",
+   "starters": [
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Lamar Stevens",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Saric",
+   "bench": [
+    "Evan Fournier",
+    "Scottie Wilbekin",
+    "Marc-Owen Fodzo Dada",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Theo Maledon",
+   "mean": 168.0,
+   "p90": 209.6,
+   "p10": 125.8,
+   "p_target": 0.159,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Lamar Stevens",
+      "Scottie Wilbekin",
+      13.1
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Clement Frisch",
+     "in_price": 4.9
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach OLY",
+     "in_price": 10.8
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.4,
+     "in": "Carlik Jones",
+     "in_price": 17.0
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Evan Fournier",
+     "in_price": 11.6
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.3,
+   "formation": "1-2-2",
+   "starters": [
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Saric",
+   "bench": [
+    "Evan Fournier",
+    "Cory Joseph",
+    "Marc-Owen Fodzo Dada",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 171.1,
+   "p90": 216.6,
+   "p10": 123.8,
+   "p_target": 0.208,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Evan Fournier",
+      15.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Cory Joseph",
+      10.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Mikael Jantunen",
+     "in_price": 6.7
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach OLY",
+     "in_price": 10.8
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Scottie Wilbekin",
+     "in_price": 10.0
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.4,
+     "in": "Carlik Jones",
+     "in_price": 17.0
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.1,
+   "formation": "2-2-1",
+   "starters": [
+    "Scottie Wilbekin",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Mikael Jantunen",
+    "Moses Wright"
+   ],
+   "sixth": "Kenan Kamenjas",
+   "bench": [
+    "Cory Joseph",
+    "Marc-Owen Fodzo Dada",
+    "Dario Saric",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 169.2,
+   "p90": 211.4,
+   "p10": 126.3,
+   "p_target": 0.177,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 2,
+     "2": 3
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Mikael Jantunen",
+      "Dario Saric",
+      17.7
+     ],
+     [
+      "Kenan Kamenjas",
+      "Cory Joseph",
+      10.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Gabriele Procida",
+     "in_price": 6.7
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach OLY",
+     "in_price": 10.8
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Scottie Wilbekin",
+     "in_price": 10.0
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.4,
+     "in": "Carlik Jones",
+     "in_price": 17.0
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 0.1,
+   "formation": "2-2-1",
+   "starters": [
+    "Scottie Wilbekin",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Dario Saric",
+    "Moses Wright"
+   ],
+   "sixth": "Kenan Kamenjas",
+   "bench": [
+    "Gabriele Procida",
+    "Cory Joseph",
+    "Marc-Owen Fodzo Dada",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 169.1,
+   "p90": 211.6,
+   "p10": 125.2,
+   "p_target": 0.177,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 1,
+     "2": 4
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Cory Joseph",
+      10.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach HTA",
+     "in_price": 6.6
+    },
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Lamar Stevens",
+     "in_price": 7.9
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.4,
+     "in": "Carlik Jones",
+     "in_price": 17.0
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Vasilije Micic",
+     "in_price": 12.0
+    }
+   ],
+   "coach": "HTA",
+   "bank_after": 1.1,
+   "formation": "2-2-1",
+   "starters": [
+    "Vasilije Micic",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Lamar Stevens",
+    "Moses Wright"
+   ],
+   "sixth": "Kenan Kamenjas",
+   "bench": [
+    "Cory Joseph",
+    "Marc-Owen Fodzo Dada",
+    "Dario Saric",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 169.0,
+   "p90": 211.7,
+   "p10": 126.3,
+   "p_target": 0.175,
+   "nights": {
+    "count": {
+     "1": 5,
+     "2": 5
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Kenan Kamenjas",
+      "Dario Saric",
+      17.7
+     ],
+     [
+      "Lamar Stevens",
+      "Cory Joseph",
+      10.8
+     ],
+     [
+      "Vasilije Micic",
+      "Marc-Owen Fodzo Dada",
+      5.3
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Both Gach",
+     "out_price": 9.6,
+     "in": "Clement Frisch",
+     "in_price": 4.9
+    },
+    {
+     "out": "Coach RED",
+     "out_price": 7.2,
+     "in": "Coach OLY",
+     "in_price": 10.8
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.4,
+     "in": "Carlik Jones",
+     "in_price": 17.0
+    },
+    {
+     "out": "Justin Robinson",
+     "out_price": 11.7,
+     "in": "Duane Washington",
+     "in_price": 10.6
+    }
+   ],
+   "coach": "OLY",
+   "bank_after": 1.3,
+   "formation": "1-2-2",
+   "starters": [
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Clement Frisch",
+    "Moses Wright",
+    "Kenan Kamenjas"
+   ],
+   "sixth": "Dario Saric",
+   "bench": [
+    "Duane Washington",
+    "Cory Joseph",
+    "Marc-Owen Fodzo Dada",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Carlik Jones",
+   "mean": 168.4,
+   "p90": 211.4,
+   "p10": 123.6,
+   "p_target": 0.174,
+   "nights": {
+    "count": {
+     "1": 4,
+     "2": 6
+    },
+    "starters": {
+     "1": 3,
+     "2": 2
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Clement Frisch",
+      "Duane Washington",
+      13.3
+     ],
+     [
+      "Kenan Kamenjas",
+      "Cory Joseph",
+      10.8
+     ]
+    ]
+   }
+  }
+ ]
+}
