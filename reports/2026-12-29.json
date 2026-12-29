@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29 17:12 UTC",
+ "generated": "2026-12-29 21:10 UTC",
  "round": 20,
  "budget": {
   "total": 114.9,
@@ -209,7 +209,7 @@
  "alerts": [
   {
    "level": "",
-   "text": "News update 18:12 (Budapest): Fenerbahce v Panathinaikos (18:45 CET) — Larkin is NOT in Fenerbahce's 12 (gazzetta.gr, sdna.gr); Key and Sanli are cleared to play; Melli out. Francisco is in Panathinaikos' 12. Larkin out means Horton-Tucker keeps his guard minutes, so the Tuesday 6th-man call in A stands (the 'if Larkin plays' swap is no longer needed). Satoransky's exit from Hapoel is official (eurohoops), which only helps the Micic/Scariolo ideas. Partizan: no new lineup news. All variations kept."
+   "text": "News update 22:10 (Budapest): Checked Partizan–Zalgiris, Olympiacos–ASVEL, Real Madrid–Dubai, Baskonia–Valencia and the rumours. New: Lamar Stevens (PAR) will miss Zalgiris (new father, plus a knee issue; b92, basketballsphere), so Partizan's offence runs even more through Carlik Jones, which supports the captaincy. Olympiacos: Papanikolaou did not travel for ASVEL (illness; basketnews), which was already assumed, so Ward's minutes stand. Maccabi's Madar is a derby doubt (not our player). Nothing else new on Maledon, Gach, Kamenjas, Vezenkov or Fournier. Trades are locked and no variation changes."
   },
   {
    "level": "",
@@ -237,6 +237,13 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Partizan",
+   "text": "Lamar Stevens misses Zalgiris (new father, knee also an issue); Partizan announced it Monday (b92.net, basketballsphere 29 Dec).",
+   "impact": "More usage for Carlik Jones and Allman on Tuesday; supports Jones's captaincy.",
+   "source": "https://www.b92.net/sport/kosarka/euroleague/297743/partizan-oslabljen-protiv-zalgirisa-stivens-propusta-mec-evrolige/vest"
+  },
   {
    "kind": "confirmed",
    "team": "Fenerbahce",
