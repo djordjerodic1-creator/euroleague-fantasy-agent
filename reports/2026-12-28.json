@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-29 01:10 UTC",
+ "generated": "2026-12-29 05:10 UTC",
  "round": 20,
  "budget": {
   "total": 114.9,
@@ -209,7 +209,7 @@
  "alerts": [
   {
    "level": "",
-   "text": "News update 02:10 (Budapest): No news since 23:10. Checked: official R20 injury report (not readable yet; the page returned nothing current), Partizan/Zalgiris (Carlik Jones, no new reports), Real Madrid (Campazzo rib, Maledon no new knock), Olympiacos for ASVEL (Vezenkov, Ward, Fournier, no new reports; Loyd stays out), Panathinaikos/Fenerbahce (Yabusele and Hayes-Davis out, nothing new), Hapoel (Satoransky exit rumour of 23 Dec, no replacement signed yet). Variations unchanged."
+   "text": "News update 06:10 (Budapest): Official R20 injury report is out. Real Madrid: Campazzo OUT (rib fracture), so Maledon keeps the lead-guard minutes at home to Dubai (Luwawu-Cabarrot also absent). Partizan: Lamar Stevens game-time decision (knee, missed the ABA weekend), Vildoza and Marinkovic out; Carlik Jones is untouched. Zalgiris: Lo, Butkevicius, Giedraitis and Akobundu-Ehiogu out. Fenerbahce: Larkin, Sanli and Key game-time decisions, Melli out. Panathinaikos: Yabusele, Hayes-Davis, Kalaitzakis, Mantzoukas out; Francisco doubtful (club says he returns). Olympiacos (no report sent): Montero out, Dorsey suspended, Loyd not travelling; nothing on Vezenkov, Ward, Fournier, Joseph. Hapoel: Satoransky's exit is now official (Micic/Butler take the guard minutes). No variation broken, so none changed."
   },
   {
    "level": "",
@@ -233,6 +233,34 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Real Madrid",
+   "text": "Official R20 report: Campazzo out (rib fracture) for Tuesday's home game v Dubai; Maledon is in the probable starting five (Infobae preview 28 Dec, Eurohoops 29 Dec).",
+   "impact": "Maledon's minutes and usage rise; supports keeping him on Tuesday.",
+   "source": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Hapoel Tel Aviv",
+   "text": "Hapoel officially announced Tomas Satoransky's departure (family reasons, would not relocate to Israel). Scariolo wants to see the roster before adding; Butler has just joined, Caboclo and Blatt are due back.",
+   "impact": "Micic (and Butler) inherit the guard minutes; a replacement signing is still possible.",
+   "source": "https://basketnews.com/news-262022-hapoel-tel-aviv-officially-announce-the-departure-of-tomas-satoransky.html"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Partizan",
+   "text": "Lamar Stevens is a game-time decision v Zalgiris (knee); Vildoza (hand) and Marinkovic (knee) out. Zalgiris are without Lo, Butkevicius, Giedraitis and Akobundu-Ehiogu in Songaila's first EuroLeague game.",
+   "impact": "Carlik Jones stays the focal point; Stevens (a Moonshot piece in team 2) is a risk until tip-off.",
+   "source": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Fenerbahce",
+   "text": "Larkin, Sanli and Key are game-time decisions v Panathinaikos; Melli out. Panathinaikos miss Yabusele, Hayes-Davis, Kalaitzakis and Mantzoukas; Francisco doubtful.",
+   "impact": "If Larkin sits, Fenerbahce's other guards and Shields/HTA/Clyburn pick up usage.",
+   "source": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/"
+  },
   {
    "kind": "confirmed",
    "team": "Olympiacos",
@@ -274,27 +302,6 @@
    "text": "Marcio Santos re-tore his calf (solobasket); Perrin (hamstring) is also out for Valencia. Kamenjas played only 11' off the bench in Sunday's 102-84 ACB win, with Smits and Joksimovic getting the frontcourt minutes.",
    "impact": "Kamenjas is still the only fit true centre for Tuesday; the swap rule (under ~11 -> Joseph) covers a short night.",
    "source": "https://www.solobasket.com/euroliga/marcio-santos-recae-rotura-gemelo-baskonia"
-  },
-  {
-   "kind": "confirmed",
-   "team": "Maccabi Tel Aviv",
-   "text": "Kamar Baldwin is sidelined for 6-8 weeks (eurohoops, 27 Dec). Lundberg, Theis and Madar are also out for Tuesday's game against Hapoel.",
-   "impact": "Maccabi are thin at guard: better for Micic and Scariolo (HTA).",
-   "source": "https://www.eurohoops.net/en/euroleague/2055892/kamar-baldwin-sidelined-for-6-8-weeks/"
-  },
-  {
-   "kind": "confirmed",
-   "team": "Real Madrid",
-   "text": "Campazzo (fractured rib) and Luwawu-Cabarrot are out; Madrid's Clásico minutes: Maledon 19.7', Feliz 20.9', Llull 20.1', Procida 20' (0 PIR).",
-   "impact": "Maledon's role holds; Procida's ceiling looks smaller than the upside list suggests.",
-   "source": "https://www.eurohoops.net/en/euroleague/2054988/facundo-campazzo-sidelined-with-fractured-left-tenth-rib/"
-  },
-  {
-   "kind": "confirmed",
-   "team": "Zalgiris",
-   "text": "Songaila coaches his first game at Partizan on Tuesday. Butkevicius (foot) and Giedraitis (knee) are out; Tubelis is playing through a knee problem (Lithuanian previews).",
-   "impact": "Weak Zalgiris guard and wing depth: good for Carlik Jones. New-coach bounce is the risk.",
-   "source": "https://www.talkbasket.net/236156-darius-songaila-outlines-his-vision-for-zalgiris"
   }
  ],
  "players": [
