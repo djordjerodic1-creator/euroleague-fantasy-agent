@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c0d19"><title>Live PIR tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@600;700;800&family=Fira+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c0d19;--card:#171830;--card2:#1f2042;--ink:#eeedf7;--muted:#a9a7c4;--line:rgba(255,255,255,.1);
+--orange:#ff7a1a;--lime:#d4ff3a;--green:#3ddc84;--red:#ff7a87}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.45 'Fira Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:640px;margin:0 auto;padding:16px 14px 48px}
+h1,h2,.num{font-family:'Fira Sans Extra Condensed','Fira Sans',sans-serif;line-height:1.1}
+h1{font-size:28px;margin:0}h2{font-size:20px;margin:24px 0 8px}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.rd{display:flex;align-items:center;gap:4px}.rd b{min-width:44px;text-align:center}
+button,select,input{font:inherit;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-height:42px}
+button{cursor:pointer}button:hover{border-color:var(--orange)}
+:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.total{display:flex;align-items:baseline;gap:12px;margin:14px 0 2px}
+.total .num{font-size:76px;font-weight:800;color:var(--lime);font-variant-numeric:tabular-nums}
+.muted{color:var(--muted);font-size:14px}
+#msg{color:var(--red);font-size:14px;min-height:0}
+.row{display:grid;grid-template-columns:1fr auto 64px;gap:4px 12px;align-items:center;background:var(--card);border:1px solid var(--line);
+border-radius:12px;padding:10px 14px;margin-bottom:8px}
+.row.wait{background:none}
+.nm{font-weight:600}.tag{font-size:12px;font-weight:600;border-radius:6px;padding:1px 6px;margin-left:6px;background:var(--lime);color:#14160a}
+.tag.on{background:var(--green);color:#04140a}
+.st{color:var(--muted);font-size:13px;grid-column:1/-1}
+.pir{text-align:right;font-variant-numeric:tabular-nums}.pir .num{font-size:28px;font-weight:700}
+.pts{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.pir small,.pts small{display:block;color:var(--muted);font-size:12px;font-weight:400}
+.up .num{color:var(--green)}.down .num{color:var(--red)}
+.live{color:var(--green)}
+.ed{display:grid;grid-template-columns:1fr 122px;gap:8px;margin-bottom:8px}.ed input,.ed select{width:100%;min-width:0}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.go{background:var(--orange);color:#140b02;border:0;font-weight:600}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:14px 0 10px}.tabs button{padding:8px 4px;color:var(--muted);background:none}
+.tabs button[aria-pressed=true]{background:var(--card2);color:var(--ink);border-color:var(--orange);font-weight:600}
+.filt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.filt>*{width:100%;min-width:0}
+.star{justify-self:end;width:46px;padding:0;font-size:22px;line-height:1;color:var(--muted);background:none}.star[aria-pressed=true]{color:var(--lime);border-color:var(--lime)}
+[hidden]{display:none!important}
+</style></head><body><div class="wrap">
+<header><h1>Live PIR</h1><div class="rd"><button id="prev" aria-label="Previous round">‹</button><b id="rd"></b><button id="next" aria-label="Next round">›</button></div></header>
+<nav class="tabs" aria-label="Views"><button data-v="all">All players</button><button data-v="picks">My picks</button><button data-v="squad">My squad</button></nav>
+<div class="total" id="totbox"><span class="num" id="tot">–</span><span class="muted" id="sub"></span></div>
+<div class="muted" id="upd">Loading…</div><div id="msg" role="status"></div>
+<div class="filt" id="filt"><select id="gf" aria-label="Which games"></select><input id="q" type="search" placeholder="Search a player" aria-label="Search a player"></div>
+<main id="list"></main>
+<div class="bar"><button id="edit">Edit squad</button><button id="clear">Remove all picks</button><button id="ref">Refresh now</button></div>
+<section id="ed" hidden><h2>Your squad</h2><p class="muted">Pick 10 players: 5 starters (one is captain), a 6th man and 4 on the bench. After Tuesday's games, change the roles here to match your subs.</p>
+<div id="rows"></div><datalist id="dl"></datalist>
+<div class="ed"><select id="coach" aria-label="Coach's team"></select><span class="muted" style="align-self:center">Coach's team</span></div>
+<div id="err" style="color:var(--red)" role="alert"></div>
+<div class="bar"><button class="go" id="save">Save squad</button><button id="cancel">Cancel</button></div></section>
+<p class="muted" id="note">Points = PIR, +10% if the player's team wins, captain ×2, bench ×0.5, plus the coach. During a game the win bonus and coach points assume the current score holds. Unofficial: the app's final numbers can differ after stat corrections.</p>
+</div><script>
+"use strict";
+const API="https://api-live.euroleague.net/v2/competitions/E/seasons/E2026",LIVE="https://live.euroleague.net/api",KEY="elf-live-v1",$=i=>document.getElementById(i);
+const DEF={round:20,coach:"ULK",cap:"013369",players:[["013369","Carlik Jones","PAR","start"],["007027","Theo Maledon","MAD","start"],["012613","Mikael Jantunen","MAD","start"],
+["011085","Nikolaos Rogkavopoulos","PAN","start"],["012788","Dan Oturu","HTA","start"],["014108","Aliou Diarra","VIR","bench"],["010568","Chris Jones","RED","bench"],
+["014316","Cory Joseph","OLY","six"],["015181","Reginald Perry","BES","bench"],["004007","Ognjen Dobric","RED","bench"]].map(([id,name,club,slot])=>({id,name,club,slot}))};
+let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch{}
+if(!S||!S.players||S.players.length!==10)S=structuredClone(DEF);
+const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+let games=[],box={},dir={},people=null,timer,run=0,view="all",picks;
+try{view=localStorage.getItem(KEY+"-view")||"all";picks=JSON.parse(localStorage.getItem(KEY+"-picks"))}catch{}
+if(!Array.isArray(picks))picks=S.players.map(({id,name,club})=>({id,name,club}));
+const keep=()=>{try{localStorage.setItem(KEY+"-view",view);localStorage.setItem(KEY+"-picks",JSON.stringify(picks))}catch{}};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const get=async u=>{const r=await fetch(u,{cache:"no-store"});if(!r.ok)throw Error("HTTP "+r.status);const t=await r.text();return t?JSON.parse(t):null};
+const coachPts=m=>m>20?25:m>10?20:m>0?10:m<-20?-20:m<-10?-10:m<0?-5:0;
+const nice=n=>{const[a,b]=n.split(",");const c=s=>s.trim().toLowerCase().replace(/(^|[\s'-])\p{L}/gu,x=>x.toUpperCase());return b?c(b)+" "+c(a):c(a)};
+const gameOf=c=>games.find(g=>g.h===c||g.a===c);
+
+async function loadRound(){const r=await get(`${API}/games?roundNumber=${S.round}&limit=40`);
+ games=(r.data||[]).filter(g=>g.round===S.round).map(g=>({code:g.gameCode,t:new Date(g.utcDate),h:g.local.club.code,a:g.road.club.code,hn:g.local.club.tvCode,an:g.road.club.tvCode,played:g.played}))}
+
+async function tick(){clearTimeout(timer);const me=++run;let fail=0;
+ try{if(!games.length)await loadRound()}catch{fail=1}
+ // only games that have begun and aren't already final
+ await Promise.all(games.filter(g=>Date.now()>g.t-9e5&&!box[g.code]?.final).map(async g=>{try{
+  const[b,h]=await Promise.all([get(`${LIVE}/Boxscore?gamecode=${g.code}&seasoncode=E2026`),get(`${LIVE}/Header?gamecode=${g.code}&seasoncode=E2026`)]);
+  if(!b||!b.Stats||b.Stats.length<2)return;
+  const pl={};b.Stats.forEach(t=>t.PlayersStats.forEach(p=>pl[p.Player_ID.trim().replace(/^P/,"")]=p));
+  const was=box[g.code]?.pl;for(const id in pl)dir[id]=was?.[id]?Math.sign(pl[id].Valuation-was[id].Valuation):0;
+  const sh=+(h?.ScoreA??b.Stats[0].totr.Points),sa=+(h?.ScoreB??b.Stats[1].totr.Points);
+  const begun=sh+sa>0||Object.values(pl).some(p=>/[1-9]/.test(p.Minutes));
+  box[g.code]={pl,sh,sa,live:b.Live,final:!b.Live&&begun,begun,clock:h?.GameTime||""}}catch{fail=1}}));
+ if(me!==run)return;
+ draw();$("msg").textContent=fail?"Couldn't reach the EuroLeague feed. Showing the last numbers and trying again.":"";
+ if(!fail)$("upd").textContent="Updated "+new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit",second:"2-digit"});
+ const active=games.some(g=>!box[g.code]?.final&&Date.now()>g.t-9e5);
+ if(!document.hidden)timer=setTimeout(tick,fail||active?30000:300000)}
+
+function info(club){const g=gameOf(club);if(!g)return{txt:"No game this round"};const b=box[g.code],home=g.h===club,vs=(home?"vs ":"at ")+(home?g.an:g.hn);
+ if(!b||!b.begun)return{g,wait:1,txt:vs+" · "+g.t.toLocaleString([],{weekday:"short",hour:"2-digit",minute:"2-digit"})};
+ const m=home?b.sh-b.sa:b.sa-b.sh;return{g,b,m,txt:`${vs} · ${home?b.sh:b.sa}–${home?b.sa:b.sh} · ${b.final?"Final":"Live "+b.clock}`}}
+const fmt=x=>(Math.round(x*10)/10).toFixed(1);
+
+const row=(name,tags,i,big,lab,pts,mult,extra,cls)=>{const r=el("div","row"+(i.wait||!i.g?" wait":"")+(cls?" "+cls:""));const n=el("div","nm",name);tags.forEach(([t,c])=>n.append(el("span","tag "+(c||""),t)));
+  const p=el("div","pir");p.append(el("span","num",big));if(lab)p.append(el("small","",lab));const q=el("div","pts",pts);if(mult)q.append(el("small","",mult));
+  r.append(n,p,q,el("div","st"+(i.b&&!i.b.final?" live":""),i.txt+(extra?" · "+extra:"")));return r};
+const cls=id=>dir[id]>0?"up":dir[id]<0?"down":"";
+const line=s=>s&&/\d/.test(s.Minutes)?`${s.Minutes} min, ${s.Points} pts, ${s.TotalRebounds} reb, ${s.Assistances} ast`:s?"Hasn't played":"Not in the squad";
+function draw(){$("rd").textContent="R"+S.round;document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===view));
+ const sq=view==="squad";$("totbox").hidden=$("edit").hidden=$("note").hidden=!sq;if(!sq)$("ed").hidden=true;$("filt").hidden=view!=="all";$("clear").hidden=view!=="picks"||!picks.length;
+ sq?drawSquad():view==="picks"?drawPicks():drawAll()}
+// one player with a star to add them to, or drop them from, My picks
+function prow(p){const i=info(p.club),s=i.b?.pl[p.id],tags=s?.IsPlaying&&!i.b.final?[["On court","on"]]:[],r=row(p.name,tags,i,i.b?String(s?s.Valuation:0):"–",i.b?"PIR":"","","",i.b?line(s):"",cls(p.id));
+ const b=el("button","star"),set=()=>{const on=picks.some(x=>x.id===p.id);b.textContent=on?"★":"☆";b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",(on?"Remove ":"Add ")+p.name+(on?" from":" to")+" my picks")};set();
+ b.onclick=()=>{const n=picks.findIndex(x=>x.id===p.id);n<0?picks.push({id:p.id,name:p.name,club:p.club}):picks.splice(n,1);keep();view==="picks"?draw():set()};
+ r.children[2].replaceWith(b);return r}
+const val=p=>{const b=info(p.club).b,s=b?.pl[p.id];return b?(s&&/\d/.test(s.Minutes)?s.Valuation:-900):-999};
+const byPir=(a,b)=>val(b)-val(a)||a.name.localeCompare(b.name);
+function drawPicks(){const L=$("list");L.replaceChildren();if(!picks.length){L.append(el("p","muted","No picks yet. Open All players and tap the star next to anyone you want to follow."));return}
+ const g={Live:[],Finished:[],"Still to play":[]};picks.forEach(p=>{const i=info(p.club);(i.b?i.b.final?g.Finished:g.Live:g["Still to play"]).push(p)});
+ for(const t in g)if(g[t].length)L.append(el("h2","",`${t} (${g[t].length})`),...g[t].sort(byPir).map(prow))}
+function drawAll(){const L=$("list"),f=$("gf"),begun=games.filter(g=>box[g.code]?.begun),live=begun.filter(g=>!box[g.code].final);
+ if(document.activeElement!==f){const v=f.value||"live";f.replaceChildren(new Option(`Live games (${live.length})`,"live"),new Option("Whole round","all"),...begun.map(g=>new Option(`${g.hn} ${box[g.code].sh}–${box[g.code].sa} ${g.an}`,g.code)));f.value=v;if(f.selectedIndex<0)f.value="live"}
+ const norm=x=>x.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[-']/g," "),q=norm($("q").value.trim());let use=f.value==="live"?live:f.value==="all"?begun:begun.filter(g=>g.code==f.value),out=[];
+ L.replaceChildren();if(q)use=begun;else if(f.value==="live"&&!live.length){const n=games.filter(g=>g.t>Date.now()).sort((a,b)=>a.t-b.t)[0];
+  L.append(el("p","muted","No games are live right now."+(n?` Next: ${n.hn}–${n.an}, ${n.t.toLocaleString([],{weekday:"short",hour:"2-digit",minute:"2-digit"})}.`:"")+(begun.length?" Showing this round's finished games.":" Search for a player to pick them before their game.")));use=begun}
+ for(const g of use)for(const[id,p]of Object.entries(box[g.code].pl))out.push({id,name:nice(p.Player),club:p.Team.trim()});
+ if(q){const have=new Set(out.map(p=>p.id));people?.forEach(p=>have.has(p.id)||out.push(p));out=out.filter(p=>norm(p.name).includes(q));if(!out.length)L.append(el("p","muted",people?"No player matches that name.":"Loading the player list…"))}
+ L.append(...out.sort(byPir).slice(0,q?40:400).map(prow))}
+async function loadPeople(){if(people)return;const r=await get(`${API}/people?personType=J&limit=1000`);people=new Map((r.data||[]).filter(x=>x.active).map(x=>{const p={id:x.person.code,name:nice(x.person.name),club:x.club.code};return[`${p.name} (${p.club})`,p]}))}
+function drawSquad(){const L=$("list");L.replaceChildren();let tot=0,left=0,live=0;
+ for(const[slot,title]of[["start","Starters"],["six","6th man"],["bench","Bench (half points)"]]){L.append(el("h2","",title));
+  for(const p of S.players.filter(p=>p.slot===slot)){const i=info(p.club),cap=p.id===S.cap,mult=cap?2:slot==="bench"?.5:1,s=i.b?.pl[p.id],tags=cap?[["C"]]:[];
+   if(i.wait)left++;if(i.b&&!i.b.final)live++;
+   if(!i.b){L.append(row(p.name,tags,i,"–","","",cap?"×2":slot==="bench"?"×0.5":""));continue}
+   const pir=s?s.Valuation:0,win=i.m>0,pts=pir*(win?1.1:1)*mult;tot+=pts;
+   if(s?.IsPlaying&&!i.b.final)tags.push(["On court","on"]);
+   const st=line(s);
+   L.append(row(p.name,tags,i,String(pir),"PIR",fmt(pts),(cap?"×2 ":slot==="bench"?"×0.5 ":"")+(win?"+10%":""),st,cls(p.id)))}}
+ L.append(el("h2","","Coach"));const i=info(S.coach),g=i.g,nm=g?(g.h===S.coach?g.hn:g.an):S.coach;
+ if(i.b){const c=coachPts(i.m);tot+=c;L.append(row(nm+" coach",[],i,(i.m>0?"+":"")+i.m,"margin",fmt(c),"points"))}else L.append(row(nm+" coach",[],i,"–","","",""));
+ $("tot").textContent=fmt(tot);$("sub").textContent=[live&&live+" live",left&&left+" still to play",!live&&!left&&"all games done"].filter(Boolean).join(", ")}
+
+async function openEd(){$("ed").hidden=false;$("err").textContent="";
+ const lab=p=>`${p.name} (${p.club})`;
+ $("rows").replaceChildren(...S.players.map((p,n)=>{const d=el("div","ed"),i=el("input"),s=el("select");i.setAttribute("list","dl");i.value=lab(p);i.setAttribute("aria-label","Player "+(n+1));s.setAttribute("aria-label","Role of player "+(n+1));
+  for(const[v,t]of[["cap","Captain"],["start","Starter"],["six","6th man"],["bench","Bench"]])s.append(new Option(t,v));s.value=p.id===S.cap?"cap":p.slot;d.append(i,s);return d}));
+ const clubs=[...new Map(games.flatMap(g=>[[g.h,g.hn],[g.a,g.an]]))].sort((a,b)=>a[1].localeCompare(b[1]));if(!clubs.some(c=>c[0]===S.coach))clubs.push([S.coach,S.coach]);
+ $("coach").replaceChildren(...clubs.map(([v,t])=>new Option(t,v)));$("coach").value=S.coach;$("ed").scrollIntoView({behavior:"smooth"});
+ try{await loadPeople();
+  $("dl").replaceChildren(...[...people.keys()].sort().map(k=>new Option(k)))}catch{$("err").textContent="Couldn't load the player list. You can still change roles."}}
+$("save").onclick=()=>{const cur=new Map(S.players.map(p=>[`${p.name} (${p.club})`,p])),out=[],bad=m=>{$("err").textContent=m};let cap=null;
+ for(const d of $("rows").children){const v=d.children[0].value.trim(),r=d.children[1].value,p=cur.get(v)||people?.get(v);if(!p)return bad(`"${v}" isn't in the list. Pick a name from the suggestions.`);
+  if(out.some(q=>q.id===p.id))return bad(p.name+" is in there twice.");if(r==="cap"){if(cap)return bad("Pick only one captain.");cap=p.id}out.push({id:p.id,name:p.name,club:p.club,slot:r==="cap"?"start":r})}
+ const n=s=>out.filter(p=>p.slot===s).length;if(!cap)return bad("Pick a captain.");
+ if(n("start")!==5||n("six")!==1||n("bench")!==4)return bad(`You need 5 starters including the captain, one 6th man and 4 on the bench. You have ${n("start")}, ${n("six")} and ${n("bench")}.`);
+ S.players=out;S.cap=cap;S.coach=$("coach").value;store();$("ed").hidden=true;tick();scrollTo({top:0,behavior:"smooth"})};
+$("edit").onclick=openEd;$("cancel").onclick=()=>$("ed").hidden=true;$("ref").onclick=tick;
+const go=d=>{const r=S.round+d;if(r<1||r>38)return;S.round=r;store();games=[];box={};dir={};$("ed").hidden=true;draw();tick()};
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{view=b.dataset.v;keep();draw()});
+$("gf").onchange=()=>{$("gf").blur();draw()};$("q").oninput=()=>{draw();if($("q").value&&!people)loadPeople().then(draw).catch(()=>{$("msg").textContent="Couldn't load the player list."})};
+$("clear").onclick=()=>{if(confirm("Remove all your picks?")){picks=[];keep();draw()}};
+$("prev").onclick=()=>go(-1);$("next").onclick=()=>go(1);
+document.addEventListener("visibilitychange",()=>{if(document.hidden)clearTimeout(timer);else tick()});
+draw();tick();
+</script></body></html>
