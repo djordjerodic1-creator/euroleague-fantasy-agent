@@ -37,12 +37,14 @@ border-radius:12px;padding:10px 14px;margin-bottom:8px}
 .tabs button[aria-pressed=true]{background:var(--card2);color:var(--ink);border-color:var(--orange);font-weight:600}
 .filt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.filt>*{width:100%;min-width:0}
 .star{justify-self:end;width:46px;padding:0;font-size:22px;line-height:1;color:var(--muted);background:none}.star[aria-pressed=true]{color:var(--lime);border-color:var(--lime)}
+#dot{display:none;width:9px;height:9px;border-radius:50%;background:var(--green);margin-right:7px}#dot.on{display:inline-block;animation:p 1.6s infinite}
+@keyframes p{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){#dot.on{animation:none}}
 [hidden]{display:none!important}
 </style></head><body><div class="wrap">
 <header><h1>Live PIR</h1><div class="rd"><button id="prev" aria-label="Previous round">‹</button><b id="rd"></b><button id="next" aria-label="Next round">›</button></div></header>
 <nav class="tabs" aria-label="Views"><button data-v="all">All players</button><button data-v="picks">My picks</button><button data-v="squad">My squad</button></nav>
 <div class="total" id="totbox"><span class="num" id="tot">–</span><span class="muted" id="sub"></span></div>
-<div class="muted" id="upd">Loading…</div><div id="msg" role="status"></div>
+<div class="muted"><i id="dot"></i><span id="upd">Loading…</span></div><div id="msg" role="status"></div>
 <div class="filt" id="filt"><select id="gf" aria-label="Which games"></select><input id="q" type="search" placeholder="Search a player" aria-label="Search a player"></div>
 <main id="list"></main>
 <div class="bar"><button id="edit">Edit squad</button><button id="clear">Remove all picks</button><button id="ref">Refresh now</button></div>
@@ -61,12 +63,12 @@ const DEF={round:20,coach:"ULK",cap:"013369",players:[["013369","Carlik Jones","
 let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch{}
 if(!S||!S.players||S.players.length!==10)S=structuredClone(DEF);
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
-let games=[],box={},dir={},people=null,timer,run=0,view="all",picks;
+let games=[],box={},dir={},people=null,timer,nextAt=0,last="",run=0,view="all",picks;
 try{view=localStorage.getItem(KEY+"-view")||"all";picks=JSON.parse(localStorage.getItem(KEY+"-picks"))}catch{}
 if(!Array.isArray(picks))picks=S.players.map(({id,name,club})=>({id,name,club}));
 const keep=()=>{try{localStorage.setItem(KEY+"-view",view);localStorage.setItem(KEY+"-picks",JSON.stringify(picks))}catch{}};
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
-const get=async u=>{const r=await fetch(u,{cache:"no-store"});if(!r.ok)throw Error("HTTP "+r.status);const t=await r.text();return t?JSON.parse(t):null};
+const get=async u=>{const r=await fetch(u,{cache:"no-store",signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error("HTTP "+r.status);const t=await r.text();return t?JSON.parse(t):null};
 const coachPts=m=>m>20?25:m>10?20:m>0?10:m<-20?-20:m<-10?-10:m<0?-5:0;
 const nice=n=>{const[a,b]=n.split(",");const c=s=>s.trim().toLowerCase().replace(/(^|[\s'-])\p{L}/gu,x=>x.toUpperCase());return b?c(b)+" "+c(a):c(a)};
 const gameOf=c=>games.find(g=>g.h===c||g.a===c);
@@ -74,7 +76,7 @@ const gameOf=c=>games.find(g=>g.h===c||g.a===c);
 async function loadRound(){const r=await get(`${API}/games?roundNumber=${S.round}&limit=40`);
  games=(r.data||[]).filter(g=>g.round===S.round).map(g=>({code:g.gameCode,t:new Date(g.utcDate),h:g.local.club.code,a:g.road.club.code,hn:g.local.club.tvCode,an:g.road.club.tvCode,played:g.played}))}
 
-async function tick(){clearTimeout(timer);const me=++run;let fail=0;
+async function tick(){clearTimeout(timer);const me=++run;let fail=0;nextAt=Date.now();
  try{if(!games.length)await loadRound()}catch{fail=1}
  // only games that have begun and aren't already final
  await Promise.all(games.filter(g=>Date.now()>g.t-9e5&&!box[g.code]?.final).map(async g=>{try{
@@ -87,9 +89,13 @@ async function tick(){clearTimeout(timer);const me=++run;let fail=0;
   box[g.code]={pl,sh,sa,live:b.Live,final:!b.Live&&begun,begun,clock:h?.GameTime||""}}catch{fail=1}}));
  if(me!==run)return;
  draw();$("msg").textContent=fail?"Couldn't reach the EuroLeague feed. Showing the last numbers and trying again.":"";
- if(!fail)$("upd").textContent="Updated "+new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit",second:"2-digit"});
+ if(!fail)last=new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit",second:"2-digit"});
  const active=games.some(g=>!box[g.code]?.final&&Date.now()>g.t-9e5);
- if(!document.hidden)timer=setTimeout(tick,fail||active?30000:300000)}
+ const ms=fail||active?15000:120000;nextAt=Date.now()+ms;if(!document.hidden)timer=setTimeout(tick,ms);clock()}
+function clock(){const n=Math.max(0,Math.ceil((nextAt-Date.now())/1000)),any=games.some(g=>box[g.code]?.begun&&!box[g.code].final);
+ $("dot").className=any?"on":"";$("upd").textContent=!last?"Loading…":(n?`Updates by itself in ${n>90?Math.ceil(n/60)+" min":n+"s"}`:"Updating…")+` · last ${last}`;
+ if(!document.hidden&&nextAt&&Date.now()-nextAt>15000)tick()}
+setInterval(clock,1000);addEventListener("online",()=>tick());addEventListener("pageshow",e=>{if(e.persisted)tick()});
 
 function info(club){const g=gameOf(club);if(!g)return{txt:"No game this round"};const b=box[g.code],home=g.h===club,vs=(home?"vs ":"at ")+(home?g.an:g.hn);
  if(!b||!b.begun)return{g,wait:1,txt:vs+" · "+g.t.toLocaleString([],{weekday:"short",hour:"2-digit",minute:"2-digit"})};
@@ -150,7 +156,7 @@ $("save").onclick=()=>{const cur=new Map(S.players.map(p=>[`${p.name} (${p.club}
  const n=s=>out.filter(p=>p.slot===s).length;if(!cap)return bad("Pick a captain.");
  if(n("start")!==5||n("six")!==1||n("bench")!==4)return bad(`You need 5 starters including the captain, one 6th man and 4 on the bench. You have ${n("start")}, ${n("six")} and ${n("bench")}.`);
  S.players=out;S.cap=cap;S.coach=$("coach").value;store();$("ed").hidden=true;tick();scrollTo({top:0,behavior:"smooth"})};
-$("edit").onclick=openEd;$("cancel").onclick=()=>$("ed").hidden=true;$("ref").onclick=tick;
+$("edit").onclick=openEd;$("cancel").onclick=()=>$("ed").hidden=true;$("ref").onclick=()=>tick();
 const go=d=>{const r=S.round+d;if(r<1||r>38)return;S.round=r;store();games=[];box={};dir={};$("ed").hidden=true;draw();tick()};
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{view=b.dataset.v;keep();draw()});
 $("gf").onchange=()=>{$("gf").blur();draw()};$("q").oninput=()=>{draw();if($("q").value&&!people)loadPeople().then(draw).catch(()=>{$("msg").textContent="Couldn't load the player list."})};
