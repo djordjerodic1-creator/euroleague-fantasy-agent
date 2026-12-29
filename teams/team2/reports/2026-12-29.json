@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29 13:10 UTC",
+ "generated": "2026-12-29 17:12 UTC",
  "round": 20,
  "budget": {
   "total": 120.5,
@@ -206,7 +206,7 @@
  "alerts": [
   {
    "level": "",
-   "text": "No news since 10:40 (Budapest), checked 14:10: the web searches (EuroLeague R20 injury report, Partizan–Zalgiris, ASVEL–Olympiacos, Real Madrid, Milan–Virtus, Baskonia, rumours) turned up nothing newer than this morning's report. Collector data shows no new status changes; the overrides (Malcolm, Perrin, Loyd) are unchanged. Fenerbahce game-time decisions (Larkin, Sanli, Key) can only be confirmed near tip-off. All variations kept."
+   "text": "News update 18:12 (Budapest): Fenerbahce v Panathinaikos (18:45 CET) — Larkin is NOT in Fenerbahce's 12 (gazzetta.gr, sdna.gr); Key and Sanli are cleared to play; Melli out. Francisco is in Panathinaikos' 12. Larkin is not one of our players. Satoransky's exit from Hapoel is official (eurohoops), which only helps the Micic/Scariolo ideas. Partizan: no new lineup news. All variations kept."
   },
   {
    "level": "",
@@ -230,6 +230,13 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Fenerbahce",
+   "text": "Larkin is out v Panathinaikos; Key and Sanli are available, Melli out (gazzetta.gr, sdna.gr 29 Dec).",
+   "impact": "Horton-Tucker keeps his minutes; Panathinaikos' Francisco is in their 12.",
+   "source": "https://www.gazzetta.gr/basketball/euroleague/2598919/fenermpahtse-panathinaikos-ektos-o-larkin"
+  },
   {
    "kind": "report",
    "team": "Crvena Zvezda / ASVEL",
