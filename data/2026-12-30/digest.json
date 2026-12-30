@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:11",
+ "generated": "2026-12-30T21:11",
  "today": "2026-12-30",
  "source_round": 21,
  "rounds_in_progress": [
@@ -88,30 +88,22 @@
  "swaps": [
   {
    "out": "Dan Oturu",
-   "out_score": 31.05,
+   "out_score": 31.17,
    "options": [
-    {
-     "name": "Dain Dainja",
-     "team": "BAR",
-     "price": 9.5,
-     "score": 29.55,
-     "gain": -1.5,
-     "owned": null
-    },
     {
      "name": "Walter Tavares",
      "team": "MAD",
      "price": 14.3,
-     "score": 26.0,
-     "gain": -5.1,
+     "score": 25.93,
+     "gain": -5.2,
      "owned": null
     },
     {
      "name": "Nikola Milutinov",
      "team": "OLY",
      "price": 12.4,
-     "score": 25.86,
-     "gain": -5.2,
+     "score": 25.91,
+     "gain": -5.3,
      "owned": null
     },
     {
@@ -119,61 +111,69 @@
      "team": "MUN",
      "price": 11.2,
      "score": 24.63,
-     "gain": -6.4,
+     "gain": -6.5,
      "owned": null
     },
     {
-     "name": "Allan Dokossi",
-     "team": "PRS",
-     "price": 10.5,
-     "score": 23.31,
+     "name": "Tyrique Jones",
+     "team": "OLY",
+     "price": 10.9,
+     "score": 23.52,
      "gain": -7.7,
+     "owned": null
+    },
+    {
+     "name": "Dain Dainja",
+     "team": "BAR",
+     "price": 9.5,
+     "score": 23.18,
+     "gain": -8.0,
      "owned": null
     }
    ]
   },
   {
    "out": "Mikael Jantunen",
-   "out_score": 15.03,
+   "out_score": 14.83,
    "options": [
     {
      "name": "Clement Frisch",
      "team": "BAS",
      "price": 5.0,
-     "score": 17.3,
-     "gain": 2.3,
+     "score": 17.2,
+     "gain": 2.4,
      "owned": null
     },
     {
      "name": "Robert Franks",
      "team": "PAR",
      "price": 6.7,
-     "score": 15.71,
-     "gain": 0.7,
+     "score": 15.66,
+     "gain": 0.8,
      "owned": null
     },
     {
      "name": "Daquan Jeffries",
      "team": "BES",
      "price": 6.6,
-     "score": 15.18,
-     "gain": 0.2,
+     "score": 15.23,
+     "gain": 0.4,
      "owned": null
     },
     {
      "name": "Nathan Sestina",
      "team": "ASV",
      "price": 6.6,
-     "score": 13.88,
-     "gain": -1.1,
+     "score": 14.42,
+     "gain": -0.4,
      "owned": null
     },
     {
      "name": "Ish Wainright",
      "team": "HTA",
      "price": 6.7,
-     "score": 13.12,
-     "gain": -1.9,
+     "score": 13.02,
+     "gain": -1.8,
      "owned": null
     }
    ]
@@ -186,7 +186,7 @@
      "name": "Giampaolo Ricci",
      "team": "MIL",
      "price": 4.4,
-     "score": 9.9,
+     "score": 9.95,
      "gain": -4.4,
      "owned": null
     },
@@ -194,15 +194,15 @@
      "name": "Leopold Cavaliere",
      "team": "PRS",
      "price": 4.2,
-     "score": 9.06,
-     "gain": -5.3,
+     "score": 8.86,
+     "gain": -5.5,
      "owned": null
     },
     {
      "name": "Gur Lavi",
      "team": "TEL",
      "price": 4.0,
-     "score": 8.47,
+     "score": 8.45,
      "gain": -5.9,
      "owned": null
     },
@@ -210,175 +210,167 @@
      "name": "Niels Giffey",
      "team": "MUN",
      "price": 4.4,
-     "score": 8.08,
-     "gain": -6.3,
+     "score": 8.2,
+     "gain": -6.1,
      "owned": null
     },
     {
      "name": "Eli Ndiaye",
      "team": "MAD",
      "price": 4.4,
-     "score": 7.64,
-     "gain": -6.7,
+     "score": 7.54,
+     "gain": -6.8,
      "owned": null
     }
    ]
   },
   {
    "out": "Theo Maledon",
-   "out_score": 37.85,
+   "out_score": 37.69,
    "options": [
     {
      "name": "Evan Fournier",
      "team": "OLY",
      "price": 11.7,
-     "score": 30.28,
-     "gain": -7.6,
-     "owned": null
-    },
-    {
-     "name": "Justin Robinson",
-     "team": "BAR",
-     "price": 11.7,
-     "score": 30.03,
-     "gain": -7.8,
+     "score": 30.93,
+     "gain": -6.8,
      "owned": null
     },
     {
      "name": "Kendrick Nunn",
      "team": "PAN",
      "price": 13.7,
-     "score": 28.94,
+     "score": 28.81,
      "gain": -8.9,
+     "owned": null
+    },
+    {
+     "name": "Justin Robinson",
+     "team": "BAR",
+     "price": 11.7,
+     "score": 28.6,
+     "gain": -9.1,
      "owned": null
     },
     {
      "name": "Sylvain Francisco",
      "team": "PAN",
      "price": 13.7,
-     "score": 28.29,
-     "gain": -9.6,
+     "score": 28.47,
+     "gain": -9.2,
      "owned": null
     },
     {
      "name": "Vasilije Micic",
      "team": "HTA",
      "price": 12.1,
-     "score": 27.77,
-     "gain": -10.1,
+     "score": 27.89,
+     "gain": -9.8,
      "owned": null
     }
    ]
   },
   {
    "out": "Carlik Jones",
-   "out_score": 42.44,
+   "out_score": 42.41,
    "options": [
     {
      "name": "Nadir Hifi",
      "team": "PRS",
      "price": 16.8,
-     "score": 38.01,
-     "gain": -4.4,
+     "score": 37.68,
+     "gain": -4.7,
      "owned": null
     },
     {
      "name": "Tj Shorts",
      "team": "PAM",
      "price": 16.9,
-     "score": 31.45,
-     "gain": -11.0,
+     "score": 31.26,
+     "gain": -11.1,
      "owned": null
     },
     {
      "name": "Evan Fournier",
      "team": "OLY",
      "price": 11.7,
-     "score": 30.28,
-     "gain": -12.2,
-     "owned": null
-    },
-    {
-     "name": "Justin Robinson",
-     "team": "BAR",
-     "price": 11.7,
-     "score": 30.03,
-     "gain": -12.4,
+     "score": 30.93,
+     "gain": -11.5,
      "owned": null
     },
     {
      "name": "Kendrick Nunn",
      "team": "PAN",
      "price": 13.7,
-     "score": 28.94,
-     "gain": -13.5,
+     "score": 28.81,
+     "gain": -13.6,
+     "owned": null
+    },
+    {
+     "name": "Justin Robinson",
+     "team": "BAR",
+     "price": 11.7,
+     "score": 28.6,
+     "gain": -13.8,
      "owned": null
     }
    ]
   },
   {
    "out": "Cory Joseph",
-   "out_score": 20.48,
+   "out_score": 21.61,
    "options": [
     {
      "name": "Nigel Williams-Goss",
      "team": "ZAL",
      "price": 7.3,
-     "score": 18.7,
-     "gain": -1.8,
+     "score": 18.5,
+     "gain": -3.1,
      "owned": null
     },
     {
      "name": "Rokas Jokubaitis",
      "team": "MUN",
      "price": 7.4,
-     "score": 17.02,
-     "gain": -3.5,
+     "score": 17.07,
+     "gain": -4.5,
      "owned": null
     },
     {
      "name": "Nick Weiler-Babb",
      "team": "RED",
      "price": 7.4,
-     "score": 15.94,
-     "gain": -4.5,
-     "owned": null
-    },
-    {
-     "name": "Dario Brizuela",
-     "team": "BAR",
-     "price": 5.9,
-     "score": 15.85,
-     "gain": -4.6,
+     "score": 16.04,
+     "gain": -5.6,
      "owned": null
     },
     {
      "name": "Justinian Jessup",
      "team": "MUN",
      "price": 6.9,
-     "score": 15.68,
-     "gain": -4.8,
+     "score": 15.83,
+     "gain": -5.8,
+     "owned": null
+    },
+    {
+     "name": "Dario Brizuela",
+     "team": "BAR",
+     "price": 5.9,
+     "score": 15.42,
+     "gain": -6.2,
      "owned": null
     }
    ]
   },
   {
    "out": "Aliou Diarra",
-   "out_score": 34.66,
+   "out_score": 34.61,
    "options": [
-    {
-     "name": "Dain Dainja",
-     "team": "BAR",
-     "price": 9.5,
-     "score": 29.55,
-     "gain": -5.1,
-     "owned": null
-    },
     {
      "name": "Walter Tavares",
      "team": "MAD",
      "price": 14.3,
-     "score": 26.0,
+     "score": 25.93,
      "gain": -8.7,
      "owned": null
     },
@@ -386,8 +378,8 @@
      "name": "Nikola Milutinov",
      "team": "OLY",
      "price": 12.4,
-     "score": 25.86,
-     "gain": -8.8,
+     "score": 25.91,
+     "gain": -8.7,
      "owned": null
     },
     {
@@ -399,94 +391,102 @@
      "owned": null
     },
     {
-     "name": "Allan Dokossi",
-     "team": "PRS",
-     "price": 10.5,
-     "score": 23.31,
-     "gain": -11.3,
+     "name": "Tyrique Jones",
+     "team": "OLY",
+     "price": 10.9,
+     "score": 23.52,
+     "gain": -11.1,
+     "owned": null
+    },
+    {
+     "name": "Dain Dainja",
+     "team": "BAR",
+     "price": 9.5,
+     "score": 23.18,
+     "gain": -11.4,
      "owned": null
     }
    ]
   },
   {
    "out": "Reginald Perry",
-   "out_score": 19.28,
+   "out_score": 19.06,
    "options": [
     {
      "name": "Gabriele Procida",
      "team": "MAD",
      "price": 6.8,
-     "score": 18.27,
-     "gain": -1.0,
+     "score": 18.15,
+     "gain": -0.9,
+     "owned": null
+    },
+    {
+     "name": "Santi Yusta",
+     "team": "IST",
+     "price": 7.3,
+     "score": 17.47,
+     "gain": -1.6,
      "owned": null
     },
     {
      "name": "Clement Frisch",
      "team": "BAS",
      "price": 5.0,
-     "score": 17.3,
-     "gain": -2.0,
+     "score": 17.2,
+     "gain": -1.9,
      "owned": null
     },
     {
      "name": "Dustin Sleva",
      "team": "ZAL",
      "price": 6.8,
-     "score": 16.96,
-     "gain": -2.3,
-     "owned": null
-    },
-    {
-     "name": "Olivier Nkamhoua",
-     "team": "BAR",
-     "price": 7.2,
-     "score": 16.5,
-     "gain": -2.8,
+     "score": 16.89,
+     "gain": -2.2,
      "owned": null
     },
     {
      "name": "Semi Ojeleye",
      "team": "RED",
      "price": 7.4,
-     "score": 16.39,
-     "gain": -2.9,
+     "score": 16.55,
+     "gain": -2.5,
      "owned": null
     }
    ]
   },
   {
    "out": "Chris Jones",
-   "out_score": 33.43,
+   "out_score": 33.52,
    "options": [
     {
      "name": "Evan Fournier",
      "team": "OLY",
      "price": 11.7,
-     "score": 30.28,
-     "gain": -3.1,
-     "owned": null
-    },
-    {
-     "name": "Justin Robinson",
-     "team": "BAR",
-     "price": 11.7,
-     "score": 30.03,
-     "gain": -3.4,
+     "score": 30.93,
+     "gain": -2.6,
      "owned": null
     },
     {
      "name": "Kendrick Nunn",
      "team": "PAN",
      "price": 13.7,
-     "score": 28.94,
-     "gain": -4.5,
+     "score": 28.81,
+     "gain": -4.7,
+     "owned": null
+    },
+    {
+     "name": "Justin Robinson",
+     "team": "BAR",
+     "price": 11.7,
+     "score": 28.6,
+     "gain": -4.9,
      "owned": null
     },
     {
      "name": "Sylvain Francisco",
      "team": "PAN",
      "price": 13.7,
-     "score": 28.29,
+     "score": 28.47,
      "gain": -5.1,
      "owned": null
     },
@@ -494,54 +494,54 @@
      "name": "Vasilije Micic",
      "team": "HTA",
      "price": 12.1,
-     "score": 27.77,
-     "gain": -5.7,
+     "score": 27.89,
+     "gain": -5.6,
      "owned": null
     }
    ]
   },
   {
    "out": "Ognjen Dobric",
-   "out_score": 11.35,
+   "out_score": 11.43,
    "options": [
     {
      "name": "Giampaolo Ricci",
      "team": "MIL",
      "price": 4.4,
-     "score": 9.9,
-     "gain": -1.4,
+     "score": 9.95,
+     "gain": -1.5,
      "owned": null
     },
     {
      "name": "Leopold Cavaliere",
      "team": "PRS",
      "price": 4.2,
-     "score": 9.06,
-     "gain": -2.3,
+     "score": 8.86,
+     "gain": -2.6,
      "owned": null
     },
     {
      "name": "Gur Lavi",
      "team": "TEL",
      "price": 4.0,
-     "score": 8.47,
-     "gain": -2.9,
+     "score": 8.45,
+     "gain": -3.0,
      "owned": null
     },
     {
      "name": "Niels Giffey",
      "team": "MUN",
      "price": 4.4,
-     "score": 8.08,
-     "gain": -3.3,
+     "score": 8.2,
+     "gain": -3.2,
      "owned": null
     },
     {
      "name": "Eli Ndiaye",
      "team": "MAD",
      "price": 4.4,
-     "score": 7.64,
-     "gain": -3.7,
+     "score": 7.54,
+     "gain": -3.9,
      "owned": null
     }
    ]
@@ -549,30 +549,30 @@
  ],
  "previews": {
   "anadolu-efes-fenerbahce-21": {
-   "summary": "Preview Anadolu Efes vs Fenerbahce: the EuroLeague 2026-27 Round 21 game tips off Thursday 7 January at 19:30 (Athens time) at Turkcell Basketball Development Center. Anadolu Efes: 15th place, 7-12, form LLWLL. Fenerbahce: 2nd place, 15-5, form WWWWW. Our model projects 82-82. Favourite: Fenerbahce, with a 62% chance to win. Players to watch: Dario Saric (12.1 points, 15.3 PIR) and Shavon Shields (12.1 points, 14.3 PIR). Absences: Anadolu Efes: Ercan Osmani, Mike James, Bruno Fernando, Jordan Loyd and Collin Malcolm · Fenerbahce: Sertac Sanli, Nicolo Melli, Braxton Key, Shane Larkin and Wade Baldwin IV. Their previous meeting this season (Round 16): Fenerbahce 86-79 Anadolu Efes. Matchup Center IST Anadolu Efes 38% 62% Fenerbahce ULK Projected score 82-82 Margin -0.5 Projected total 163.6 Pace 72.9 Model confidence Medium Fenerbahce 62% win probability | Projected score: 82-82 | Projected total: 164 | Pace: 72.9 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 30 Dec, 18:36 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Mike James (14.0 PIR) – Wade Baldwin IV (13.2 PIR) Forward: Dario Saric (15.3 PIR) – Shavon Shields (14.3 PIR) Center: Bruno Fernando (12.4 PIR) – Dwight Powell (8.8 PIR) Top scorer vs defense: Mike James (15.0 pts) vs a defense with DRtg 105.2 (1) · Talen Horton Tucker (13.1 pts) vs a defense with DRtg 113.6 (6) Rebounding battle: Anadolu Efes OREB% 28.4% vs DREB% 68.9% Fenerbahce · Fenerbahce OREB% 33.9% vs DREB% 69.7% Anadolu Efes Pace battle: Anadolu Efes 75.5 – Fenerbahce 73.6 · projected 72.9 Bench (PIR from reserves per game): Anadolu Efes 36.6 – Fenerbahce 53.7 Coaches: Pablo Laso – Saras Jasikevicius Players to watch Anadolu Efes Fenerbahce Projected PIR Dario Saric 14.2 PIR Matthew Strazel 12.4 PIR Cameron Payne 10.4 PIR Santi Yusta 6.3 PIR Pj Dozier 5.6 PIR Shavon Shields 13.4 PIR Will Clyburn 12.5 PIR Talen Horton Tucker 12.4 PIR Dwight Powell 8.9 PIR Tren",
+   "summary": "Preview Anadolu Efes vs Fenerbahce: the EuroLeague 2026-27 Round 21 game tips off Thursday 7 January at 19:30 (Athens time) at Turkcell Basketball Development Center. Anadolu Efes: 15th place, 8-12, form LWLLW. Fenerbahce: 2nd place, 15-5, form WWWWW. Our model projects 83-82. Favourite: Fenerbahce, with a 59% chance to win. Players to watch: Dario Saric (11.9 points, 15.3 PIR) and Shavon Shields (12.1 points, 14.3 PIR). Absences: Anadolu Efes: Ercan Osmani, Mike James, Bruno Fernando, Jordan Loyd and Collin Malcolm · Fenerbahce: Sertac Sanli, Nicolo Melli, Braxton Key, Shane Larkin and Wade Baldwin IV. Their previous meeting this season (Round 16): Fenerbahce 86-79 Anadolu Efes. Matchup Center IST Anadolu Efes 41% 59% Fenerbahce ULK Projected score 83-82 Margin +0.5 Projected total 165.4 Pace 72.8 Model confidence Medium Fenerbahce 59% win probability | Projected score: 83-82 | Projected total: 165 | Pace: 72.8 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 30 Dec, 23:03 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Matthew Strazel (14.4 PIR) – Wade Baldwin IV (13.2 PIR) Forward: Dario Saric (15.3 PIR) – Shavon Shields (14.3 PIR) Center: Bruno Fernando (12.4 PIR) – Dwight Powell (8.8 PIR) Top scorer vs defense: Mike James (15.0 pts) vs a defense with DRtg 105.2 (1) · Talen Horton Tucker (13.1 pts) vs a defense with DRtg 112.8 (6) Rebounding battle: Anadolu Efes OREB% 27.9% vs DREB% 68.9% Fenerbahce · Fenerbahce OREB% 33.9% vs DREB% 70.0% Anadolu Efes Pace battle: Anadolu Efes 75.6 – Fenerbahce 73.6 · projected 72.8 Bench (PIR from reserves per game): Anadolu Efes 35.7 – Fenerbahce 53.7 Coaches: Pablo Laso – Saras Jasikevicius Players to watch Anadolu Efes Fenerbahce Projected PIR Matthew Strazel 13.9 PIR Dario Saric 13.5 PIR Cameron Payne 10.3 PIR Santi Yusta 9.7 PIR Kai Jones 9.1 PIR Will Clyburn 12.9 PIR Shavon Shields 12.9 PIR Talen Horton Tucker 12.0 PIR Dwight Powell 8.6 PIR",
    "favourite": "Fenerbahce",
-   "fav_pct": 62,
+   "fav_pct": 59,
    "home": "IST",
    "away": "ULK",
    "fav_code": "ULK",
    "date": "7 Jan",
    "time": "19:30",
    "score": [
-    82,
+    83,
     82
    ],
    "player_proj": {
-    "Dario Saric": 14.2,
-    "Matthew Strazel": 12.4,
-    "Cameron Payne": 10.4,
-    "Santi Yusta": 6.3,
-    "Pj Dozier": 5.6,
-    "Shavon Shields": 13.4,
-    "Will Clyburn": 12.5,
-    "Talen Horton Tucker": 12.4,
-    "Dwight Powell": 8.9,
-    "Trent Forrest": 8.3
+    "Matthew Strazel": 13.9,
+    "Dario Saric": 13.5,
+    "Cameron Payne": 10.3,
+    "Santi Yusta": 9.7,
+    "Kai Jones": 9.1,
+    "Will Clyburn": 12.9,
+    "Shavon Shields": 12.9,
+    "Talen Horton Tucker": 12.0,
+    "Dwight Powell": 8.6,
+    "Trent Forrest": 7.9
    },
    "coaches": [
     "Pablo Laso",
@@ -581,10 +581,10 @@
    "url": "https://basketballstats.eu/en/game/anadolu-efes-fenerbahce-21/"
   },
   "barcelona-besiktas-21": {
-   "summary": "Preview Barcelona vs Besiktas: the EuroLeague 2026-27 Round 21 game tips off Wednesday 6 January at 21:30 (Athens time) at Palau Blaugrana. Barcelona: 13th place, 9-10, form LLLLW. Besiktas: 16th place, 6-13, form LLLLL. Our model projects 93-84. Favourite: Barcelona, with a 75% chance to win. Players to watch: Dain Dainja (9.0 points, 18.5 PIR) and Lonnie Walker IV (14.1 points, 12.9 PIR). Absences: Barcelona: Justin Minaya and Josh Nebo · Besiktas: Metecan Birsen and Wenyen Gabriel. Their previous meeting this season (Round 3): Besiktas 82-95 Barcelona. Matchup Center BAR Barcelona 75% 25% Besiktas BES Projected score 93-84 Margin +8.8 Projected total 176.4 Pace 76.8 Model confidence High Barcelona 75% win probability | Projected score: 93-84 | Projected total: 176 | Pace: 76.8 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 30 Dec, 18:36 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Kevin Punter (13.8 PIR) – Lonnie Walker IV (12.9 PIR) Forward: Joel Parra (9.7 PIR) – Anthony Brown (6.4 PIR) Center: Dain Dainja (18.5 PIR) – Ante Zizic (10.2 PIR) Top scorer vs defense: Kevin Punter (15.1 pts) vs a defense with DRtg 119.5 (17) · Lonnie Walker IV (14.1 pts) vs a defense with DRtg 115.4 (11) Rebounding battle: Barcelona OREB% 33.1% vs DREB% 68.7% Besiktas · Besiktas OREB% 29.1% vs DREB% 67.7% Barcelona Pace battle: Barcelona 75.5 – Besiktas 75.8 · projected 76.8 Bench (PIR from reserves per game): Barcelona 70.0 – Besiktas 60.3 Coaches: Aleksander Sekulic – Dusan Alimpijevic Players to watch Barcelona Besiktas Projected PIR Dain Dainja 14.0 PIR Justin Robinson 13.2 PIR Joel Parra 11.0 PIR Kevin Punter 10.7 PIR Umoja Gibson 9.6 PIR Scottie Wilbekin 11.7 PIR David Dejulius 11.0 PIR Eugene Omoruyi 8.9 PIR Jaylen Nowell 8.1 PIR Daquan Jeffries 6.9 PIR Sco",
+   "summary": "Preview Barcelona vs Besiktas: the EuroLeague 2026-27 Round 21 game tips off Wednesday 6 January at 21:30 (Athens time) at Palau Blaugrana. Barcelona: 14th place, 9-11, form LLLWL. Besiktas: 16th place, 6-13, form LLLLL. Our model projects 93-86. Favourite: Barcelona, with a 73% chance to win. Players to watch: Kevin Punter (14.6 points, 13.5 PIR) and Lonnie Walker IV (14.1 points, 12.9 PIR). Absences: Barcelona: Justin Minaya and Josh Nebo · Besiktas: Metecan Birsen and Wenyen Gabriel. Their previous meeting this season (Round 3): Besiktas 82-95 Barcelona. Matchup Center BAR Barcelona 73% 27% Besiktas BES Projected score 93-86 Margin +6.8 Projected total 178.4 Pace 76.7 Model confidence High Barcelona 73% win probability | Projected score: 93-86 | Projected total: 178 | Pace: 76.7 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 30 Dec, 23:03 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Kevin Punter (13.5 PIR) – Lonnie Walker IV (12.9 PIR) Forward: Joel Parra (10.2 PIR) – Anthony Brown (6.4 PIR) Center: Dain Dainja (12.7 PIR) – Ante Zizic (10.2 PIR) Top scorer vs defense: Kevin Punter (14.6 pts) vs a defense with DRtg 119.5 (17) · Lonnie Walker IV (14.1 pts) vs a defense with DRtg 116.2 (12) Rebounding battle: Barcelona OREB% 32.7% vs DREB% 68.7% Besiktas · Besiktas OREB% 29.1% vs DREB% 68.4% Barcelona Pace battle: Barcelona 75.6 – Besiktas 75.8 · projected 76.7 Bench (PIR from reserves per game): Barcelona 62.4 – Besiktas 60.3 Coaches: Aleksander Sekulic – Dusan Alimpijevic Players to watch Barcelona Besiktas Projected PIR Joel Parra 12.5 PIR Justin Robinson 12.3 PIR Dain Dainja 11.2 PIR Kevin Punter 10.3 PIR Umoja Gibson 9.9 PIR Scottie Wilbekin 11.7 PIR David Dejulius 10.9 PIR Eugene Omoruyi 8.9 PIR Jaylen Nowell 8.0 PIR Daquan Jeffries 7.1 PIR Sc",
    "favourite": "Barcelona",
-   "fav_pct": 75,
+   "fav_pct": 73,
    "home": "BAR",
    "away": "BES",
    "fav_code": "BAR",
@@ -592,19 +592,19 @@
    "time": "21:30",
    "score": [
     93,
-    84
+    86
    ],
    "player_proj": {
-    "Dain Dainja": 14.0,
-    "Justin Robinson": 13.2,
-    "Joel Parra": 11.0,
-    "Kevin Punter": 10.7,
-    "Umoja Gibson": 9.6,
+    "Joel Parra": 12.5,
+    "Justin Robinson": 12.3,
+    "Dain Dainja": 11.2,
+    "Kevin Punter": 10.3,
+    "Umoja Gibson": 9.9,
     "Scottie Wilbekin": 11.7,
-    "David Dejulius": 11.0,
+    "David Dejulius": 10.9,
     "Eugene Omoruyi": 8.9,
-    "Jaylen Nowell": 8.1,
-    "Daquan Jeffries": 6.9
+    "Jaylen Nowell": 8.0,
+    "Daquan Jeffries": 7.1
    },
    "coaches": [
     "Aleksander Sekulic",
@@ -613,8 +613,8 @@
    "url": "https://basketballstats.eu/en/game/barcelona-besiktas-21/"
   },
   "baskonia-virtus-bologna-21": {
-   "summary": "Preview Baskonia vs Virtus Bologna: the EuroLeague 2026-27 Round 21 game tips off Friday 8 January at 21:30 (Athens time) at Buesa Arena. Baskonia: 17th place, 6-14, form WWWLL. Virtus Bologna: 8th place, 10-9, form LWWWW. Our model projects 91-91. Favourite: Virtus Bologna, with a 51% chance to win. Players to watch: Kenan Kamenjas (8.0 points, 12.7 PIR) and Aliou Diarra (12.7 points, 20.3 PIR). Absences: Baskonia: Damion Baugh, Marcio Santos and Zacharie Perrin · Virtus Bologna: Davide Casarin. Their previous meeting this season (Round 6): Virtus Bologna 86-78 Baskonia. Matchup Center BAS Baskonia 49% 51% Virtus Bologna VIR Projected score 91-91 Margin -0.3 Projected total 181.5 Pace 77.9 Model confidence Low Virtus Bologna 51% win probability | Projected score: 91-91 | Projected total: 182 | Pace: 77.9 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 30 Dec, 18:36 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Kobi Simmons (8.2 PIR) – Wendell Moore (11.6 PIR) Forward: Chris Duarte (11.9 PIR) – Derrick Alston Jr. (8.4 PIR) Center: Zacharie Perrin (20.5 PIR) – Aliou Diarra (20.3 PIR) Top scorer vs defense: Zacharie Perrin (13.0 pts) vs a defense with DRtg 116.9 (14) · Aliou Diarra (12.7 pts) vs a defense with DRtg 117.0 (15) Rebounding battle: Baskonia OREB% 32.4% vs DREB% 65.5% Virtus Bologna · Virtus Bologna OREB% 36.8% vs DREB% 69.6% Baskonia Pace battle: Baskonia 75.9 – Virtus Bologna 77.1 · projected 77.9 Bench (PIR from reserves per game): Baskonia 51.2 – Virtus Bologna 51.9 Coaches: Velimir Perasovic – Alex Mumbru Players to watch Baskonia Virtus Bologna Projected PIR Kobi Simmons 11.8 PIR Chris Duarte 11.3 PIR Kenan Kamenjas 11.2 PIR Dj Stewart 10.3 PIR A.J. Lawson 9.8 PIR Aliou Diarra 15.1 PIR Wendell Moore 10.4 PIR Mouhamet Diouf 9.5 PIR Marcus Carr 9.4 PIR Trent Fr",
+   "summary": "Preview Baskonia vs Virtus Bologna: the EuroLeague 2026-27 Round 21 game tips off Friday 8 January at 21:30 (Athens time) at Buesa Arena. Baskonia: 17th place, 6-14, form WWWLL. Virtus Bologna: 8th place, 10-9, form LWWWW. Our model projects 90-91. Favourite: Virtus Bologna, with a 51% chance to win. Players to watch: Kenan Kamenjas (8.0 points, 12.7 PIR) and Aliou Diarra (12.7 points, 20.3 PIR). Absences: Baskonia: Damion Baugh, Marcio Santos and Zacharie Perrin · Virtus Bologna: Davide Casarin. Their previous meeting this season (Round 6): Virtus Bologna 86-78 Baskonia. Matchup Center BAS Baskonia 49% 51% Virtus Bologna VIR Projected score 90-91 Margin -0.5 Projected total 180.6 Pace 78.0 Model confidence Low Virtus Bologna 51% win probability | Projected score: 90-91 | Projected total: 181 | Pace: 78.0 | Model confidence: Low Model mp-1.4 (lightgbm) · last updated 30 Dec, 23:03 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Kobi Simmons (8.2 PIR) – Wendell Moore (11.6 PIR) Forward: Chris Duarte (11.9 PIR) – Derrick Alston Jr. (8.4 PIR) Center: Zacharie Perrin (20.5 PIR) – Aliou Diarra (20.3 PIR) Top scorer vs defense: Zacharie Perrin (13.0 pts) vs a defense with DRtg 116.9 (14) · Aliou Diarra (12.7 pts) vs a defense with DRtg 117.0 (15) Rebounding battle: Baskonia OREB% 32.4% vs DREB% 65.5% Virtus Bologna · Virtus Bologna OREB% 36.8% vs DREB% 69.6% Baskonia Pace battle: Baskonia 75.9 – Virtus Bologna 77.1 · projected 78.0 Bench (PIR from reserves per game): Baskonia 51.2 – Virtus Bologna 51.9 Coaches: Velimir Perasovic – Alex Mumbru Players to watch Baskonia Virtus Bologna Projected PIR Kobi Simmons 11.8 PIR Chris Duarte 11.3 PIR Kenan Kamenjas 11.1 PIR Dj Stewart 10.1 PIR A.J. Lawson 9.8 PIR Aliou Diarra 14.9 PIR Wendell Moore 10.2 PIR Marcus Carr 9.5 PIR Mouhamet Diouf 9.2 PIR Trent Fr",
    "favourite": "Virtus Bologna",
    "fav_pct": 51,
    "home": "BAS",
@@ -623,20 +623,20 @@
    "date": "8 Jan",
    "time": "21:30",
    "score": [
-    91,
+    90,
     91
    ],
    "player_proj": {
     "Kobi Simmons": 11.8,
     "Chris Duarte": 11.3,
-    "Kenan Kamenjas": 11.2,
-    "Dj Stewart": 10.3,
+    "Kenan Kamenjas": 11.1,
+    "Dj Stewart": 10.1,
     "A.J. Lawson": 9.8,
-    "Aliou Diarra": 15.1,
-    "Wendell Moore": 10.4,
-    "Mouhamet Diouf": 9.5,
-    "Marcus Carr": 9.4,
-    "Trent Frazier": 8.8
+    "Aliou Diarra": 14.9,
+    "Wendell Moore": 10.2,
+    "Marcus Carr": 9.5,
+    "Mouhamet Diouf": 9.2,
+    "Trent Frazier": 8.6
    },
    "coaches": [
     "Velimir Perasovic",
@@ -645,8 +645,8 @@
    "url": "https://basketballstats.eu/en/game/baskonia-virtus-bologna-21/"
   },
   "crvena-zvezda-asvel-21": {
-   "summary": "Preview Crvena Zvezda vs ASVEL: the EuroLeague 2026-27 Round 21 game tips off Friday 8 January at 21:00 (Athens time) at Belgrade Arena. Crvena Zvezda: 6th place, 12-7, form LWWWW. ASVEL: 20th place, 4-15, form LLLLL. Our model projects 97-82. Favourite: Crvena Zvezda, with a 90% chance to win. Players to watch: Chris Jones (10.6 points, 15.6 PIR) and Patty Mills (15.1 points, 13.0 PIR). Absences: Crvena Zvezda: Stefan Miljenovic, Nikola Djurisic and Jordan Nwora · ASVEL: Edwin Jackson, Yves Pons, Mathis Dossou-Yovo and Bodian Massa. Their previous meeting this season (Round 5): ASVEL 82-84 Crvena Zvezda. Matchup Center RED Crvena Zvezda 90% 10% ASVEL ASV Projected score 97-82 Margin +14.7 Projected total 178.2 Pace 77.0 Model confidence High Crvena Zvezda 90% win probability | Projected score: 97-82 | Projected total: 178 | Pace: 77.0 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 30 Dec, 18:36 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Chris Jones (15.6 PIR) – Patty Mills (13.0 PIR) Forward: Jordan Nwora (14.9 PIR) – Jae Crowder (10.8 PIR) Center: Christian Koloko (9.4 PIR) – Joel Bolomboy (9.1 PIR) Top scorer vs defense: Jordan Nwora (14.2 pts) vs a defense with DRtg 125.9 (20) · Patty Mills (15.1 pts) vs a defense with DRtg 110.4 (5) Rebounding battle: Crvena Zvezda OREB% 32.2% vs DREB% 62.4% ASVEL · ASVEL OREB% 28.5% vs DREB% 64.9% Crvena Zvezda Pace battle: Crvena Zvezda 74.8 – ASVEL 76.9 · projected 77.0 Bench (PIR from reserves per game): Crvena Zvezda 37.7 – ASVEL 62.7 Coaches: Ibon Navarro – Tony Parker Players to watch Crvena Zvezda ASVEL Projected PIR Chris Jones 17.4 PIR Chima Moneke 16.5 PIR Tyson Carter 11.2 PIR Christian Koloko 9.3 PIR Ebuka Izundu 7.8 PIR Both Gach 12.6 PIR Joel Bolomboy 11.6 PIR Tyty Washington Jr 11.4 PIR Patty Mills 11.0 PIR Jae Crowder 10.2 PIR Scorers Tyson Carte",
+   "summary": "Preview Crvena Zvezda vs ASVEL: the EuroLeague 2026-27 Round 21 game tips off Friday 8 January at 21:00 (Athens time) at Belgrade Arena. Crvena Zvezda: 6th place, 12-7, form LWWWW. ASVEL: 20th place, 4-16, form LLLLL. Our model projects 97-82. Favourite: Crvena Zvezda, with a 90% chance to win. Players to watch: Chris Jones (10.6 points, 15.6 PIR) and Patty Mills (14.4 points, 13.1 PIR). Absences: Crvena Zvezda: Stefan Miljenovic, Nikola Djurisic and Jordan Nwora · ASVEL: Yves Pons, Mathis Dossou-Yovo and Bodian Massa. Their previous meeting this season (Round 5): ASVEL 82-84 Crvena Zvezda. Matchup Center RED Crvena Zvezda 90% 10% ASVEL ASV Projected score 97-82 Margin +14.4 Projected total 179.2 Pace 77.0 Model confidence High Crvena Zvezda 90% win probability | Projected score: 97-82 | Projected total: 179 | Pace: 77.0 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 30 Dec, 23:03 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Chris Jones (15.6 PIR) – Patty Mills (13.1 PIR) Forward: Jordan Nwora (14.9 PIR) – Jae Crowder (11.0 PIR) Center: Christian Koloko (9.4 PIR) – Joel Bolomboy (9.1 PIR) Top scorer vs defense: Jordan Nwora (14.2 pts) vs a defense with DRtg 126.7 (20) · Patty Mills (14.4 pts) vs a defense with DRtg 110.4 (5) Rebounding battle: Crvena Zvezda OREB% 32.2% vs DREB% 62.2% ASVEL · ASVEL OREB% 28.3% vs DREB% 64.9% Crvena Zvezda Pace battle: Crvena Zvezda 74.8 – ASVEL 76.8 · projected 77.0 Bench (PIR from reserves per game): Crvena Zvezda 37.7 – ASVEL 48.4 Coaches: Ibon Navarro – Tony Parker Players to watch Crvena Zvezda ASVEL Projected PIR Chris Jones 17.3 PIR Chima Moneke 16.6 PIR Tyson Carter 11.9 PIR Christian Koloko 9.2 PIR Ebuka Izundu 7.7 PIR Both Gach 12.1 PIR Tyty Washington Jr 11.5 PIR Joel Bolomboy 10.8 PIR Patty Mills 10.8 PIR Jae Crowder 10.1 PIR Scorers Tyson Carte",
    "favourite": "Crvena Zvezda",
    "fav_pct": 90,
    "home": "RED",
@@ -659,16 +659,16 @@
     82
    ],
    "player_proj": {
-    "Chris Jones": 17.4,
-    "Chima Moneke": 16.5,
-    "Tyson Carter": 11.2,
-    "Christian Koloko": 9.3,
-    "Ebuka Izundu": 7.8,
-    "Both Gach": 12.6,
-    "Joel Bolomboy": 11.6,
-    "Tyty Washington Jr": 11.4,
-    "Patty Mills": 11.0,
-    "Jae Crowder": 10.2
+    "Chris Jones": 17.3,
+    "Chima Moneke": 16.6,
+    "Tyson Carter": 11.9,
+    "Christian Koloko": 9.2,
+    "Ebuka Izundu": 7.7,
+    "Both Gach": 12.1,
+    "Tyty Washington Jr": 11.5,
+    "Joel Bolomboy": 10.8,
+    "Patty Mills": 10.8,
+    "Jae Crowder": 10.1
    },
    "coaches": [
     "Ibon Navarro",
@@ -677,8 +677,8 @@
    "url": "https://basketballstats.eu/en/game/crvena-zvezda-asvel-21/"
   },
   "dubai-bayern-munich-21": {
-   "summary": "Preview Dubai Basketball vs Bayern Munich: the EuroLeague 2026-27 Round 21 game tips off Friday 8 January at 18:00 (Athens time) at Coca-Cola Arena. Dubai Basketball: 4th place, 14-6, form WLWWW. Bayern Munich: 18th place, 5-14, form LLWLL. Our model projects 96-84. Favourite: Dubai Basketball, with a 86% chance to win. Players to watch: Mfiondu Kabengele (12.8 points, 17.1 PIR) and Johannes Thiemann (10.0 points, 12.2 PIR). Absences: Dubai Basketball: Davion Mintz · Bayern Munich: Marjon Beauchamp. Their previous meeting this season (Round 7): Bayern Munich 91-107 Dubai Basketball. Matchup Center DUB Dubai Basketball 86% 14% Bayern Munich MUN Projected score 96-84 Margin +12.5 Projected total 179.5 Pace 76.1 Model confidence High Dubai Basketball 86% win probability | Projected score: 96-84 | Projected total: 180 | Pace: 76.1 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 30 Dec, 18:36 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Elie Okobo (11.9 PIR) – Duane Washington (11.8 PIR) Forward: Dwayne Bacon (14.7 PIR) – Vladimir Lucic (8.7 PIR) Center: Mfiondu Kabengele (17.1 PIR) – Johannes Thiemann (12.2 PIR) Top scorer vs defense: Dwayne Bacon (14.5 pts) vs a defense with DRtg 122.8 (18) · Duane Washington (15.9 pts) vs a defense with DRtg 114.5 (9) Rebounding battle: Dubai Basketball OREB% 35.3% vs DREB% 67.6% Bayern Munich · Bayern Munich OREB% 31.1% vs DREB% 68.6% Dubai Basketball Pace battle: Dubai Basketball 73.5 – Bayern Munich 75.7 · projected 76.1 Bench (PIR from reserves per game): Dubai Basketball 58.4 – Bayern Munich 46.2 Coaches: Xavi Pascual – Anton Gavel Players to watch Dubai Basketball Bayern Munich Projected PIR Mfiondu Kabengele 15.0 PIR Filip Petrusev 12.4 PIR Dzanan Musa 12.3 PIR Tornike Shengelia 12.2 PIR Elie Okobo 11.9 PIR Duane Washington 11.3 PIR Austin Wiley 11.2 PIR Jo",
+   "summary": "Preview Dubai Basketball vs Bayern Munich: the EuroLeague 2026-27 Round 21 game tips off Friday 8 January at 18:00 (Athens time) at Coca-Cola Arena. Dubai Basketball: 4th place, 14-6, form WLWWW. Bayern Munich: 18th place, 5-14, form LLWLL. Our model projects 96-83. Favourite: Dubai Basketball, with a 86% chance to win. Players to watch: Mfiondu Kabengele (12.8 points, 17.1 PIR) and Johannes Thiemann (10.0 points, 12.2 PIR). Absences: Dubai Basketball: Davion Mintz · Bayern Munich: Marjon Beauchamp. Their previous meeting this season (Round 7): Bayern Munich 91-107 Dubai Basketball. Matchup Center DUB Dubai Basketball 86% 14% Bayern Munich MUN Projected score 96-83 Margin +12.7 Projected total 178.9 Pace 75.9 Model confidence High Dubai Basketball 86% win probability | Projected score: 96-83 | Projected total: 179 | Pace: 75.9 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 30 Dec, 23:03 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Elie Okobo (11.9 PIR) – Duane Washington (11.8 PIR) Forward: Dwayne Bacon (14.7 PIR) – Vladimir Lucic (8.7 PIR) Center: Mfiondu Kabengele (17.1 PIR) – Johannes Thiemann (12.2 PIR) Top scorer vs defense: Dwayne Bacon (14.5 pts) vs a defense with DRtg 122.8 (18) · Duane Washington (15.9 pts) vs a defense with DRtg 114.5 (9) Rebounding battle: Dubai Basketball OREB% 35.3% vs DREB% 67.6% Bayern Munich · Bayern Munich OREB% 31.1% vs DREB% 68.6% Dubai Basketball Pace battle: Dubai Basketball 73.5 – Bayern Munich 75.7 · projected 75.9 Bench (PIR from reserves per game): Dubai Basketball 58.4 – Bayern Munich 46.2 Coaches: Xavi Pascual – Anton Gavel Players to watch Dubai Basketball Bayern Munich Projected PIR Mfiondu Kabengele 15.2 PIR Filip Petrusev 12.5 PIR Tornike Shengelia 12.4 PIR Dzanan Musa 12.1 PIR Elie Okobo 11.9 PIR Duane Washington 11.4 PIR Austin Wiley 11.1 PIR Jo",
    "favourite": "Dubai Basketball",
    "fav_pct": 86,
    "home": "DUB",
@@ -688,19 +688,19 @@
    "time": "18:00",
    "score": [
     96,
-    84
+    83
    ],
    "player_proj": {
-    "Mfiondu Kabengele": 15.0,
-    "Filip Petrusev": 12.4,
-    "Dzanan Musa": 12.3,
-    "Tornike Shengelia": 12.2,
+    "Mfiondu Kabengele": 15.2,
+    "Filip Petrusev": 12.5,
+    "Tornike Shengelia": 12.4,
+    "Dzanan Musa": 12.1,
     "Elie Okobo": 11.9,
-    "Duane Washington": 11.3,
-    "Austin Wiley": 11.2,
+    "Duane Washington": 11.4,
+    "Austin Wiley": 11.1,
     "Johannes Thiemann": 10.9,
-    "Andreas Obst": 9.4,
-    "Vladimir Lucic": 7.0
+    "Andreas Obst": 9.7,
+    "Justinian Jessup": 7.1
    },
    "coaches": [
     "Xavi Pascual",
@@ -709,8 +709,8 @@
    "url": "https://basketballstats.eu/en/game/dubai-bayern-munich-21/"
   },
   "maccabi-tel-aviv-panathinaikos-21": {
-   "summary": "Preview Maccabi Tel Aviv vs Panathinaikos: the EuroLeague 2026-27 Round 21 game tips off Thursday 7 January at 19:20 (Athens time) at Spyros Kyprianou Athletic Center. Maccabi Tel Aviv: 19th place, 5-15, form LLLWL. Panathinaikos: 5th place, 13-7, form WLWLL. Our model projects 83-88. Favourite: Panathinaikos, with a 73% chance to win. Players to watch: Yam Madar (11.4 points, 13.6 PIR) and Mathias Lessort (10.8 points, 16.7 PIR). Absences: Maccabi Tel Aviv: Iffe Lundberg, Kamar Baldwin and Daniel Theis · Panathinaikos: Panagiotis Kalaitzakis, Eleftherios Mantzoukas, Guerschon Yabusele and Nigel Hayes-Davis. Their previous meeting this season (Round 3): Panathinaikos 90-67 Maccabi Tel Aviv. Matchup Center TEL Maccabi Tel Aviv 27% 73% Panathinaikos PAN Projected score 83-88 Margin -5.9 Projected total 170.9 Pace 73.7 Model confidence High Panathinaikos 73% win probability | Projected score: 83-88 | Projected total: 171 | Pace: 73.7 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 30 Dec, 18:36 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Yam Madar (13.6 PIR) – Kendrick Nunn (13.4 PIR) Forward: O'Shae J Brissett (10.7 PIR) – Nigel Hayes-Davis (11.3 PIR) Center: Daniel Theis (8.9 PIR) – Mathias Lessort (16.7 PIR) Top scorer vs defense: Jimmy Clark III (13.8 pts) vs a defense with DRtg 106.3 (3) · Kendrick Nunn (16.6 pts) vs a defense with DRtg 123.2 (19) Rebounding battle: Maccabi Tel Aviv OREB% 32.2% vs DREB% 68.8% Panathinaikos · Panathinaikos OREB% 32.3% vs DREB% 66.4% Maccabi Tel Aviv Pace battle: Maccabi Tel Aviv 74.0 – Panathinaikos 73.5 · projected 73.7 Bench (PIR from reserves per game): Maccabi Tel Aviv 45.7 – Panathinaikos 76.1 Coaches: Oded Kattash – Zeljko Obradovic Players to watch Maccabi Tel Aviv Panathinaikos Projected PIR Jimmy Clark III 11.9 PIR Roman Sorkin 10.8 PIR Jaylen Hoard 10.0 PIR Bonzie Colson 9.8 PIR Yam Madar 9.6 PIR Mathias Lessort 15.2 PIR Kendrick Nunn 14.0 PIR Isaac Bong",
+   "summary": "Preview Maccabi Tel Aviv vs Panathinaikos: the EuroLeague 2026-27 Round 21 game tips off Thursday 7 January at 19:20 (Athens time) at Spyros Kyprianou Athletic Center. Maccabi Tel Aviv: 19th place, 5-15, form LLLWL. Panathinaikos: 5th place, 13-7, form WLWLL. Our model projects 82-88. Favourite: Panathinaikos, with a 73% chance to win. Players to watch: Yam Madar (11.4 points, 13.6 PIR) and Mathias Lessort (10.8 points, 16.7 PIR). Absences: Maccabi Tel Aviv: Iffe Lundberg, Kamar Baldwin and Daniel Theis · Panathinaikos: Panagiotis Kalaitzakis, Eleftherios Mantzoukas, Guerschon Yabusele and Nigel Hayes-Davis. Their previous meeting this season (Round 3): Panathinaikos 90-67 Maccabi Tel Aviv. Matchup Center TEL Maccabi Tel Aviv 27% 73% Panathinaikos PAN Projected score 82-88 Margin -5.9 Projected total 170.6 Pace 73.7 Model confidence High Panathinaikos 73% win probability | Projected score: 82-88 | Projected total: 171 | Pace: 73.7 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 30 Dec, 23:03 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Yam Madar (13.6 PIR) – Kendrick Nunn (13.4 PIR) Forward: O'Shae J Brissett (10.7 PIR) – Nigel Hayes-Davis (11.3 PIR) Center: Daniel Theis (8.9 PIR) – Mathias Lessort (16.7 PIR) Top scorer vs defense: Jimmy Clark III (13.8 pts) vs a defense with DRtg 106.3 (2) · Kendrick Nunn (16.6 pts) vs a defense with DRtg 123.2 (19) Rebounding battle: Maccabi Tel Aviv OREB% 32.2% vs DREB% 68.8% Panathinaikos · Panathinaikos OREB% 32.3% vs DREB% 66.4% Maccabi Tel Aviv Pace battle: Maccabi Tel Aviv 74.0 – Panathinaikos 73.5 · projected 73.7 Bench (PIR from reserves per game): Maccabi Tel Aviv 45.7 – Panathinaikos 76.1 Coaches: Oded Kattash – Zeljko Obradovic Players to watch Maccabi Tel Aviv Panathinaikos Projected PIR Jimmy Clark III 12.1 PIR Roman Sorkin 10.8 PIR Bonzie Colson 9.8 PIR Jaylen Hoard 9.8 PIR Yam Madar 9.5 PIR Mathias Lessort 15.3 PIR Kendrick Nunn 13.5 PIR Isaac Bonga",
    "favourite": "Panathinaikos",
    "fav_pct": 73,
    "home": "TEL",
@@ -719,20 +719,20 @@
    "date": "7 Jan",
    "time": "19:20",
    "score": [
-    83,
+    82,
     88
    ],
    "player_proj": {
-    "Jimmy Clark III": 11.9,
+    "Jimmy Clark III": 12.1,
     "Roman Sorkin": 10.8,
-    "Jaylen Hoard": 10.0,
     "Bonzie Colson": 9.8,
-    "Yam Madar": 9.6,
-    "Mathias Lessort": 15.2,
-    "Kendrick Nunn": 14.0,
-    "Isaac Bonga": 12.1,
-    "Sylvain Francisco": 9.6,
-    "Kostas Sloukas": 9.3
+    "Jaylen Hoard": 9.8,
+    "Yam Madar": 9.5,
+    "Mathias Lessort": 15.3,
+    "Kendrick Nunn": 13.5,
+    "Isaac Bonga": 11.7,
+    "Kostas Sloukas": 9.3,
+    "Sylvain Francisco": 9.3
    },
    "coaches": [
     "Oded Kattash",
@@ -741,8 +741,8 @@
    "url": "https://basketballstats.eu/en/game/maccabi-tel-aviv-panathinaikos-21/"
   },
   "olimpia-milano-hapoel-tel-aviv-21": {
-   "summary": "Preview Olimpia Milano vs Hapoel Tel Aviv: the EuroLeague 2026-27 Round 21 game tips off Thursday 7 January at 21:30 (Athens time) at Unipol Forum. Olimpia Milano: 14th place, 9-10, form WWWWW. Hapoel Tel Aviv: 11th place, 10-10, form WLLWW. Our model projects 88-85. Favourite: Olimpia Milano, with a 60% chance to win. Players to watch: Moses Wright (14.8 points, 19.6 PIR) and Elijah Bryant (15.2 points, 20.3 PIR). Absences: Olimpia Milano: Devin Booker, Marko Guduric and Leandro Bolmaro · Hapoel Tel Aviv: Bruno Caboclo. Their previous meeting this season (Round 15): Hapoel Tel Aviv 74-83 Olimpia Milano. Matchup Center MIL Olimpia Milano 60% 40% Hapoel Tel Aviv HTA Projected score 88-85 Margin +3.0 Projected total 173.1 Pace 74.6 Model confidence Medium Olimpia Milano 60% win probability | Projected score: 88-85 | Projected total: 173 | Pace: 74.6 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 30 Dec, 18:36 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Devon Hall (10.6 PIR) – Elijah Bryant (20.3 PIR) Forward: Alec Peters (7.4 PIR) – Zach Leday (14.1 PIR) Center: Moses Wright (19.6 PIR) – Dan Oturu (14.3 PIR) Top scorer vs defense: Moses Wright (14.8 pts) vs a defense with DRtg 116.9 (13) · Elijah Bryant (15.2 pts) vs a defense with DRtg 114.3 (8) Rebounding battle: Olimpia Milano OREB% 31.5% vs DREB% 67.4% Hapoel Tel Aviv · Hapoel Tel Aviv OREB% 26.8% vs DREB% 67.4% Olimpia Milano Pace battle: Olimpia Milano 73.8 – Hapoel Tel Aviv 75.7 · projected 74.6 Bench (PIR from reserves per game): Olimpia Milano 47.8 – Hapoel Tel Aviv 43.3 Coaches: Luca Banchi – Sergio Scariolo Players to watch Olimpia Milano Hapoel Tel Aviv Projected PIR Moses Wright 21.1 PIR Darius Thompson 10.7 PIR Devon Hall 10.1 PIR Rj Cole 8.8 PIR Ousmane Diop 7.3 PIR Elijah Bryant 16.9 PIR Dan Oturu 13.0 PIR Zach Leday 12.7 PIR Vasilije Micic 12.6 PIR ",
+   "summary": "Preview Olimpia Milano vs Hapoel Tel Aviv: the EuroLeague 2026-27 Round 21 game tips off Thursday 7 January at 21:30 (Athens time) at Unipol Forum. Olimpia Milano: 13th place, 9-10, form WWWWW. Hapoel Tel Aviv: 11th place, 10-10, form WLLWW. Our model projects 88-85. Favourite: Olimpia Milano, with a 60% chance to win. Players to watch: Moses Wright (14.8 points, 19.6 PIR) and Elijah Bryant (15.2 points, 20.3 PIR). Absences: Olimpia Milano: Devin Booker, Marko Guduric and Leandro Bolmaro · Hapoel Tel Aviv: Bruno Caboclo. Their previous meeting this season (Round 15): Hapoel Tel Aviv 74-83 Olimpia Milano. Matchup Center MIL Olimpia Milano 60% 40% Hapoel Tel Aviv HTA Projected score 88-85 Margin +3.5 Projected total 172.8 Pace 74.6 Model confidence Medium Olimpia Milano 60% win probability | Projected score: 88-85 | Projected total: 173 | Pace: 74.6 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 30 Dec, 23:03 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Devon Hall (10.6 PIR) – Elijah Bryant (20.3 PIR) Forward: Alec Peters (7.4 PIR) – Zach Leday (14.1 PIR) Center: Moses Wright (19.6 PIR) – Dan Oturu (14.3 PIR) Top scorer vs defense: Moses Wright (14.8 pts) vs a defense with DRtg 116.9 (13) · Elijah Bryant (15.2 pts) vs a defense with DRtg 114.3 (8) Rebounding battle: Olimpia Milano OREB% 31.5% vs DREB% 67.4% Hapoel Tel Aviv · Hapoel Tel Aviv OREB% 26.8% vs DREB% 67.4% Olimpia Milano Pace battle: Olimpia Milano 73.8 – Hapoel Tel Aviv 75.7 · projected 74.6 Bench (PIR from reserves per game): Olimpia Milano 47.8 – Hapoel Tel Aviv 43.3 Coaches: Luca Banchi – Sergio Scariolo Players to watch Olimpia Milano Hapoel Tel Aviv Projected PIR Moses Wright 20.5 PIR Darius Thompson 10.5 PIR Devon Hall 9.7 PIR Rj Cole 8.8 PIR Ousmane Diop 7.2 PIR Elijah Bryant 17.0 PIR Dan Oturu 13.0 PIR Zach Leday 12.8 PIR Vasilije Micic 12.7 PIR A",
    "favourite": "Olimpia Milano",
    "fav_pct": 60,
    "home": "MIL",
@@ -755,16 +755,16 @@
     85
    ],
    "player_proj": {
-    "Moses Wright": 21.1,
-    "Darius Thompson": 10.7,
-    "Devon Hall": 10.1,
+    "Moses Wright": 20.5,
+    "Darius Thompson": 10.5,
+    "Devon Hall": 9.7,
     "Rj Cole": 8.8,
-    "Ousmane Diop": 7.3,
-    "Elijah Bryant": 16.9,
+    "Ousmane Diop": 7.2,
+    "Elijah Bryant": 17.0,
     "Dan Oturu": 13.0,
-    "Zach Leday": 12.7,
-    "Vasilije Micic": 12.6,
-    "Antonio Blakeney": 9.2
+    "Zach Leday": 12.8,
+    "Vasilije Micic": 12.7,
+    "Antonio Blakeney": 9.5
    },
    "coaches": [
     "Luca Banchi",
@@ -773,10 +773,10 @@
    "url": "https://basketballstats.eu/en/game/olimpia-milano-hapoel-tel-aviv-21/"
   },
   "real-madrid-olympiacos-21": {
-   "summary": "Preview Real Madrid vs Olympiacos: the EuroLeague 2026-27 Round 21 game tips off Thursday 7 January at 21:45 (Athens time) at Movistar Arena. Real Madrid: 10th place, 10-10, form LLWLL. Olympiacos: 1st place, 15-4, form WLWWW. Our model projects 90-92. Favourite: Olympiacos, with a 61% chance to win. Players to watch: Theo Maledon (17.8 points, 22.0 PIR) and Sasha Vezenkov (19.6 points, 22.9 PIR). Absences: Real Madrid: Gabriel Deck, Timothe Luwawu-Cabarrot, Chuma Okeke and Facundo Campazzo · Olympiacos: Bryant Dunston, Kostas Papanikolaou, Tyler Dorsey and Jean Montero. Their previous meeting this season (Round 13): Olympiacos 92-76 Real Madrid. Matchup Center MAD Real Madrid 39% 61% Olympiacos OLY Projected score 90-92 Margin -1.2 Projected total 181.9 Pace 76.4 Model confidence Medium Olympiacos 61% win probability | Projected score: 90-92 | Projected total: 182 | Pace: 76.4 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 30 Dec, 18:36 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Theo Maledon (22.0 PIR) – Jean Montero (20.3 PIR) Forward: Mikael Jantunen (8.6 PIR) – Sasha Vezenkov (22.9 PIR) Center: Walter Tavares (14.1 PIR) – Nikola Milutinov (9.7 PIR) Top scorer vs defense: Theo Maledon (17.8 pts) vs a defense with DRtg 106.2 (2) · Sasha Vezenkov (19.6 pts) vs a defense with DRtg 115.9 (12) Rebounding battle: Real Madrid OREB% 34.1% vs DREB% 68.5% Olympiacos · Olympiacos OREB% 33.3% vs DREB% 68.9% Real Madrid Pace battle: Real Madrid 78.5 – Olympiacos 73.3 · projected 76.4 Bench (PIR from reserves per game): Real Madrid 65.8 – Olympiacos 65.8 Coaches: Pedro Martinez – Georgios Bartzokas Players to watch Real Madrid Olympiacos Projected PIR Theo Maledon 17.7 PIR Andres Feliz 11.6 PIR Walter Tavares 10.6 PIR Gabriele Procida 9.5 PIR Mikael Jantunen 8.4 PIR Sasha Vezenkov 21.3 PIR Evan Fournier 14.0 PIR Nikola Milutinov 10.7 PIR Tyson Ward 10.3 ",
+   "summary": "Preview Real Madrid vs Olympiacos: the EuroLeague 2026-27 Round 21 game tips off Thursday 7 January at 21:45 (Athens time) at Movistar Arena. Real Madrid: 10th place, 10-10, form LLWLL. Olympiacos: 1st place, 16-4, form LWWWW. Our model projects 90-92. Favourite: Olympiacos, with a 63% chance to win. Players to watch: Theo Maledon (17.8 points, 22.0 PIR) and Sasha Vezenkov (19.5 points, 23.4 PIR). Absences: Real Madrid: Gabriel Deck, Timothe Luwawu-Cabarrot, Chuma Okeke and Facundo Campazzo · Olympiacos: Bryant Dunston, Kostas Papanikolaou, Tyler Dorsey and Jean Montero. Their previous meeting this season (Round 13): Olympiacos 92-76 Real Madrid. Matchup Center MAD Real Madrid 37% 63% Olympiacos OLY Projected score 90-92 Margin -1.6 Projected total 181.7 Pace 76.5 Model confidence Medium Olympiacos 63% win probability | Projected score: 90-92 | Projected total: 182 | Pace: 76.5 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 30 Dec, 23:03 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Theo Maledon (22.0 PIR) – Jean Montero (20.3 PIR) Forward: Mikael Jantunen (8.6 PIR) – Sasha Vezenkov (23.4 PIR) Center: Walter Tavares (14.1 PIR) – Nikola Milutinov (9.9 PIR) Top scorer vs defense: Theo Maledon (17.8 pts) vs a defense with DRtg 106.3 (3) · Sasha Vezenkov (19.5 pts) vs a defense with DRtg 115.9 (11) Rebounding battle: Real Madrid OREB% 34.1% vs DREB% 68.8% Olympiacos · Olympiacos OREB% 33.7% vs DREB% 68.9% Real Madrid Pace battle: Real Madrid 78.5 – Olympiacos 73.4 · projected 76.5 Bench (PIR from reserves per game): Real Madrid 65.8 – Olympiacos 66.3 Coaches: Pedro Martinez – Georgios Bartzokas Players to watch Real Madrid Olympiacos Projected PIR Theo Maledon 18.2 PIR Andres Feliz 11.6 PIR Walter Tavares 10.4 PIR Gabriele Procida 9.4 PIR Mikael Jantunen 7.9 PIR Sasha Vezenkov 20.3 PIR Evan Fournier 14.7 PIR Tyson Ward 11.3 PIR Cory Joseph 11.1 PIR N",
    "favourite": "Olympiacos",
-   "fav_pct": 61,
+   "fav_pct": 63,
    "home": "MAD",
    "away": "OLY",
    "fav_code": "OLY",
@@ -787,16 +787,16 @@
     92
    ],
    "player_proj": {
-    "Theo Maledon": 17.7,
+    "Theo Maledon": 18.2,
     "Andres Feliz": 11.6,
-    "Walter Tavares": 10.6,
-    "Gabriele Procida": 9.5,
-    "Mikael Jantunen": 8.4,
-    "Sasha Vezenkov": 21.3,
-    "Evan Fournier": 14.0,
-    "Nikola Milutinov": 10.7,
-    "Tyson Ward": 10.3,
-    "Cory Joseph": 10.2
+    "Walter Tavares": 10.4,
+    "Gabriele Procida": 9.4,
+    "Mikael Jantunen": 7.9,
+    "Sasha Vezenkov": 20.3,
+    "Evan Fournier": 14.7,
+    "Tyson Ward": 11.3,
+    "Cory Joseph": 11.1,
+    "Nikola Milutinov": 10.9
    },
    "coaches": [
     "Pedro Martinez",
@@ -805,8 +805,8 @@
    "url": "https://basketballstats.eu/en/game/real-madrid-olympiacos-21/"
   },
   "valencia-partizan-21": {
-   "summary": "Preview Valencia Basket vs Partizan: the EuroLeague 2026-27 Round 21 game tips off Thursday 7 January at 21:30 (Athens time) at Roig Arena. Valencia Basket: 3rd place, 14-6, form LWLWW. Partizan: 7th place, 11-9, form WLLLW. Our model projects 90-84. Favourite: Valencia Basket, with a 72% chance to win. Players to watch: Tj Shorts (16.1 points, 18.9 PIR) and Carlik Jones (16.4 points, 19.6 PIR). Absences: Valencia Basket: Nathan Reuvers · Partizan: Joffrey Lauvergne, Chris Silva, Vanja Marinkovic, Luca Vildoza and Lamar Stevens. Their previous meeting this season (Round 12): Partizan 64-76 Valencia Basket. Matchup Center PAM Valencia Basket 72% 28% Partizan PAR Projected score 90-84 Margin +6.0 Projected total 174.7 Pace 75.6 Model confidence High Valencia Basket 72% win probability | Projected score: 90-84 | Projected total: 175 | Pace: 75.6 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 30 Dec, 18:36 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Tj Shorts (18.9 PIR) – Carlik Jones (19.6 PIR) Forward: Kameron Taylor (13.3 PIR) – Lamar Stevens (9.6 PIR) Center: Neal Sako (11.2 PIR) – Kevarrius Hayes (12.8 PIR) Top scorer vs defense: Tj Shorts (16.1 pts) vs a defense with DRtg 108.4 (4) · Carlik Jones (16.4 pts) vs a defense with DRtg 113.9 (7) Rebounding battle: Valencia Basket OREB% 36.2% vs DREB% 68.5% Partizan · Partizan OREB% 27.7% vs DREB% 68.3% Valencia Basket Pace battle: Valencia Basket 77.5 – Partizan 72.6 · projected 75.6 Bench (PIR from reserves per game): Valencia Basket 59.8 – Partizan 50.9 Coaches: Xavier Albert – Joan Penarroya Players to watch Valencia Basket Partizan Projected PIR Kameron Taylor 14.4 PIR Tj Shorts 14.1 PIR Neal Sako 11.2 PIR Armoni Brooks 10.8 PIR Nikola Mirotic 9.8 PIR Carlik Jones 21.0 PIR Kyle Allman 12.0 PIR Kevarrius Hayes 10.5 PIR Tonye Jekiri 8.9 PIR Alessandro Pajola 8.",
+   "summary": "Preview Valencia Basket vs Partizan: the EuroLeague 2026-27 Round 21 game tips off Thursday 7 January at 21:30 (Athens time) at Roig Arena. Valencia Basket: 3rd place, 14-6, form LWLWW. Partizan: 7th place, 11-9, form WLLLW. Our model projects 91-84. Favourite: Valencia Basket, with a 72% chance to win. Players to watch: Tj Shorts (16.1 points, 18.9 PIR) and Carlik Jones (16.4 points, 19.6 PIR). Absences: Valencia Basket: Nathan Reuvers · Partizan: Joffrey Lauvergne, Chris Silva, Vanja Marinkovic, Luca Vildoza and Lamar Stevens. Their previous meeting this season (Round 12): Partizan 64-76 Valencia Basket. Matchup Center PAM Valencia Basket 72% 28% Partizan PAR Projected score 91-84 Margin +6.7 Projected total 174.7 Pace 75.7 Model confidence High Valencia Basket 72% win probability | Projected score: 91-84 | Projected total: 175 | Pace: 75.7 | Model confidence: High Model mp-1.4 (lightgbm) · last updated 30 Dec, 23:03 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Tj Shorts (18.9 PIR) – Carlik Jones (19.6 PIR) Forward: Kameron Taylor (13.3 PIR) – Lamar Stevens (9.6 PIR) Center: Neal Sako (11.2 PIR) – Kevarrius Hayes (12.8 PIR) Top scorer vs defense: Tj Shorts (16.1 pts) vs a defense with DRtg 108.4 (4) · Carlik Jones (16.4 pts) vs a defense with DRtg 113.9 (7) Rebounding battle: Valencia Basket OREB% 36.2% vs DREB% 68.5% Partizan · Partizan OREB% 27.7% vs DREB% 68.3% Valencia Basket Pace battle: Valencia Basket 77.5 – Partizan 72.6 · projected 75.7 Bench (PIR from reserves per game): Valencia Basket 59.8 – Partizan 50.9 Coaches: Xavier Albert – Joan Penarroya Players to watch Valencia Basket Partizan Projected PIR Kameron Taylor 14.3 PIR Tj Shorts 14.2 PIR Neal Sako 11.4 PIR Armoni Brooks 10.9 PIR Nikola Mirotic 9.6 PIR Carlik Jones 21.0 PIR Kyle Allman 12.2 PIR Kevarrius Hayes 10.3 PIR Tonye Jekiri 9.1 PIR Alessandro Pajola 8.",
    "favourite": "Valencia Basket",
    "fav_pct": 72,
    "home": "PAM",
@@ -815,20 +815,20 @@
    "date": "7 Jan",
    "time": "21:30",
    "score": [
-    90,
+    91,
     84
    ],
    "player_proj": {
-    "Kameron Taylor": 14.4,
-    "Tj Shorts": 14.1,
-    "Neal Sako": 11.2,
-    "Armoni Brooks": 10.8,
-    "Nikola Mirotic": 9.8,
+    "Kameron Taylor": 14.3,
+    "Tj Shorts": 14.2,
+    "Neal Sako": 11.4,
+    "Armoni Brooks": 10.9,
+    "Nikola Mirotic": 9.6,
     "Carlik Jones": 21.0,
-    "Kyle Allman": 12.0,
-    "Kevarrius Hayes": 10.5,
-    "Tonye Jekiri": 8.9,
-    "Alessandro Pajola": 8.5
+    "Kyle Allman": 12.2,
+    "Kevarrius Hayes": 10.3,
+    "Tonye Jekiri": 9.1,
+    "Alessandro Pajola": 8.7
    },
    "coaches": [
     "Xavier Albert",
@@ -837,8 +837,8 @@
    "url": "https://basketballstats.eu/en/game/valencia-partizan-21/"
   },
   "zalgiris-paris-21": {
-   "summary": "Preview Zalgiris vs Paris Basketball: the EuroLeague 2026-27 Round 21 game tips off Thursday 7 January at 20:00 (Athens time) at Zalgirio Arena. Zalgiris: 12th place, 10-10, form LWWLL. Paris Basketball: 9th place, 10-9, form WWLLL. Our model projects 96-91. Favourite: Zalgiris, with a 59% chance to win. Players to watch: Jonas Valanciunas (12.0 points, 18.4 PIR) and Nadir Hifi (19.8 points, 19.1 PIR). Absences: Zalgiris: Dovydas Giedraitis, Kaodirichi Akobundu-Ehiogu, Maodo Lo and Arnas Butkevicius · Paris Basketball: Tyson Etienne. Their previous meeting this season (Round 3): Paris Basketball 82-78 Zalgiris. Matchup Center ZAL Zalgiris 59% 41% Paris Basketball PRS Projected score 96-91 Margin +5.1 Projected total 186.3 Pace 79.2 Model confidence Medium Zalgiris 59% win probability | Projected score: 96-91 | Projected total: 186 | Pace: 79.2 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 30 Dec, 18:36 · how accurate it is ",
-   "key_matchups": "Key matchups Guard: Carsen Edwards (11.9 PIR) – Nadir Hifi (19.1 PIR) Forward: Azuolas Tubelis (16.0 PIR) – Tj Warren (8.8 PIR) Center: Jonas Valanciunas (18.4 PIR) – Allan Dokossi (12.2 PIR) Top scorer vs defense: Carsen Edwards (16.4 pts) vs a defense with DRtg 115.2 (10) · Nadir Hifi (19.8 pts) vs a defense with DRtg 117.0 (16) Rebounding battle: Zalgiris OREB% 36.2% vs DREB% 63.7% Paris Basketball · Paris Basketball OREB% 33.6% vs DREB% 71.3% Zalgiris Pace battle: Zalgiris 76.5 – Paris Basketball 78.0 · projected 79.2 Bench (PIR from reserves per game): Zalgiris 54.0 – Paris Basketball 72.7 Coaches: Darius Songaila – Maxime Lefevre Players to watch Zalgiris Paris Basketball Projected PIR Azuolas Tubelis 14.8 PIR Jonas Valanciunas 13.4 PIR Carsen Edwards 10.7 PIR Marius Grigonis 10.0 PIR Nigel Williams-Goss 8.5 PIR Nadir Hifi 19.1 PIR Allan Dokossi 11.1 PIR Mouhamed Faye 8.0 PIR Jared",
+   "summary": "Preview Zalgiris vs Paris Basketball: the EuroLeague 2026-27 Round 21 game tips off Thursday 7 January at 20:00 (Athens time) at Zalgirio Arena. Zalgiris: 12th place, 10-10, form LWWLL. Paris Basketball: 9th place, 10-9, form WWLLL. Our model projects 95-91. Favourite: Zalgiris, with a 59% chance to win. Players to watch: Jonas Valanciunas (12.0 points, 18.4 PIR) and Nadir Hifi (19.8 points, 19.1 PIR). Absences: Zalgiris: Dovydas Giedraitis, Kaodirichi Akobundu-Ehiogu, Maodo Lo and Arnas Butkevicius · Paris Basketball: Tyson Etienne. Their previous meeting this season (Round 3): Paris Basketball 82-78 Zalgiris. Matchup Center ZAL Zalgiris 59% 41% Paris Basketball PRS Projected score 95-91 Margin +4.6 Projected total 185.5 Pace 79.4 Model confidence Medium Zalgiris 59% win probability | Projected score: 95-91 | Projected total: 186 | Pace: 79.4 | Model confidence: Medium Model mp-1.4 (lightgbm) · last updated 30 Dec, 23:03 · how accurate it is ",
+   "key_matchups": "Key matchups Guard: Carsen Edwards (11.9 PIR) – Nadir Hifi (19.1 PIR) Forward: Azuolas Tubelis (16.0 PIR) – Tj Warren (8.8 PIR) Center: Jonas Valanciunas (18.4 PIR) – Allan Dokossi (12.2 PIR) Top scorer vs defense: Carsen Edwards (16.4 pts) vs a defense with DRtg 115.2 (10) · Nadir Hifi (19.8 pts) vs a defense with DRtg 117.0 (16) Rebounding battle: Zalgiris OREB% 36.2% vs DREB% 63.7% Paris Basketball · Paris Basketball OREB% 33.6% vs DREB% 71.3% Zalgiris Pace battle: Zalgiris 76.5 – Paris Basketball 78.0 · projected 79.4 Bench (PIR from reserves per game): Zalgiris 54.0 – Paris Basketball 72.7 Coaches: Darius Songaila – Maxime Lefevre Players to watch Zalgiris Paris Basketball Projected PIR Azuolas Tubelis 14.8 PIR Jonas Valanciunas 13.4 PIR Carsen Edwards 10.8 PIR Marius Grigonis 10.0 PIR Sterling Brown 8.5 PIR Nadir Hifi 18.7 PIR Allan Dokossi 10.7 PIR Mouhamed Faye 7.8 PIR Jared Rhod",
    "favourite": "Zalgiris",
    "fav_pct": 59,
    "home": "ZAL",
@@ -847,20 +847,20 @@
    "date": "7 Jan",
    "time": "20:00",
    "score": [
-    96,
+    95,
     91
    ],
    "player_proj": {
     "Azuolas Tubelis": 14.8,
     "Jonas Valanciunas": 13.4,
-    "Carsen Edwards": 10.7,
+    "Carsen Edwards": 10.8,
     "Marius Grigonis": 10.0,
-    "Nigel Williams-Goss": 8.5,
-    "Nadir Hifi": 19.1,
-    "Allan Dokossi": 11.1,
-    "Mouhamed Faye": 8.0,
+    "Sterling Brown": 8.5,
+    "Nadir Hifi": 18.7,
+    "Allan Dokossi": 10.7,
+    "Mouhamed Faye": 7.8,
     "Jared Rhoden": 7.5,
-    "Alize Johnson": 7.0
+    "Alize Johnson": 6.7
    },
    "coaches": [
     "Darius Songaila",
@@ -916,6 +916,21 @@
    ]
   },
   {
+   "name": "Joel Parra",
+   "t": "BAR",
+   "pos": "Forward",
+   "price": 8.6,
+   "owned": null,
+   "min_last2": 26.5,
+   "min_before": 25.2,
+   "pir_last2": 18.5,
+   "pir_per_min": 0.42,
+   "est_pir_if_role_holds": 11.1,
+   "reasons": [
+    "Justin Minaya (injured) was playing 21 min at forward"
+   ]
+  },
+  {
    "name": "Vladimir Lucic",
    "t": "MUN",
    "pos": "Forward",
@@ -928,21 +943,6 @@
    "est_pir_if_role_holds": 10.5,
    "reasons": [
     "Marjon Beauchamp (injured) was playing 22 min at forward"
-   ]
-  },
-  {
-   "name": "Joel Parra",
-   "t": "BAR",
-   "pos": "Forward",
-   "price": 8.6,
-   "owned": null,
-   "min_last2": 24.8,
-   "min_before": 25.4,
-   "pir_last2": 10.5,
-   "pir_per_min": 0.4,
-   "est_pir_if_role_holds": 10.1,
-   "reasons": [
-    "Justin Minaya (injured) was playing 21 min at forward"
    ]
   },
   {
@@ -983,13 +983,29 @@
    "pos": "Center",
    "price": 7.9,
    "owned": null,
-   "min_last2": 12.2,
-   "min_before": 18.7,
-   "pir_last2": 9.5,
-   "pir_per_min": 0.53,
-   "est_pir_if_role_holds": 10.0,
+   "min_last2": 14.6,
+   "min_before": 17.7,
+   "pir_last2": 7.5,
+   "pir_per_min": 0.55,
+   "est_pir_if_role_holds": 9.8,
    "reasons": [
     "Josh Nebo (injured) was playing 24 min at center"
+   ]
+  },
+  {
+   "name": "Santi Yusta",
+   "t": "IST",
+   "pos": "Forward",
+   "price": 7.3,
+   "owned": null,
+   "min_last2": 22.6,
+   "min_before": 15.8,
+   "pir_last2": 14.0,
+   "pir_per_min": 0.43,
+   "est_pir_if_role_holds": 9.6,
+   "reasons": [
+    "minutes 16 → 23 over the last 2 games",
+    "Collin Malcolm (out) was playing 24 min at forward"
    ]
   },
   {
@@ -1023,21 +1039,6 @@
    ]
   },
   {
-   "name": "Nathan Sestina",
-   "t": "ASV",
-   "pos": "Forward",
-   "price": 6.6,
-   "owned": null,
-   "min_last2": 27.6,
-   "min_before": 17.3,
-   "pir_last2": 11.0,
-   "pir_per_min": 0.34,
-   "est_pir_if_role_holds": 9.4,
-   "reasons": [
-    "minutes 17 → 28 over the last 2 games"
-   ]
-  },
-  {
    "name": "Juancho Hernangomez",
    "t": "PAN",
    "pos": "Forward",
@@ -1057,43 +1058,43 @@
  ],
  "def_pos": {
   "ASV": {
-   "G": 1.119,
-   "F": 1.128,
-   "C": 1.122
+   "G": 1.124,
+   "F": 1.138,
+   "C": 1.125
   },
   "BAR": {
-   "G": 0.963,
-   "F": 0.987,
-   "C": 0.987
+   "G": 0.982,
+   "F": 0.996,
+   "C": 1.006
   },
   "BAS": {
    "G": 1.029,
-   "F": 1.018,
-   "C": 1.058
+   "F": 1.016,
+   "C": 1.056
   },
   "BES": {
-   "G": 1.119,
-   "F": 1.097,
-   "C": 1.081
+   "G": 1.12,
+   "F": 1.095,
+   "C": 1.079
   },
   "DUB": {
-   "G": 1.005,
-   "F": 0.935,
-   "C": 1.012
+   "G": 1.004,
+   "F": 0.933,
+   "C": 1.01
   },
   "HTA": {
    "G": 1.023,
-   "F": 0.944,
-   "C": 1.022
+   "F": 0.942,
+   "C": 1.02
   },
   "IST": {
-   "G": 0.977,
+   "G": 0.965,
    "F": 0.949,
-   "C": 0.917
+   "C": 0.913
   },
   "MAD": {
-   "G": 1.013,
-   "F": 0.964,
+   "G": 1.012,
+   "F": 0.963,
    "C": 0.964
   },
   "MCO": {
@@ -1102,64 +1103,64 @@
    "C": 1.009
   },
   "MIL": {
-   "G": 1.023,
-   "F": 0.992,
-   "C": 0.993
+   "G": 1.022,
+   "F": 0.99,
+   "C": 0.991
   },
   "MUN": {
-   "G": 1.059,
-   "F": 1.045,
-   "C": 1.088
+   "G": 1.058,
+   "F": 1.044,
+   "C": 1.087
   },
   "OLY": {
-   "G": 0.912,
-   "F": 0.884,
-   "C": 0.876
+   "G": 0.907,
+   "F": 0.889,
+   "C": 0.875
   },
   "PAM": {
    "G": 0.984,
-   "F": 0.995,
-   "C": 0.952
+   "F": 0.994,
+   "C": 0.95
   },
   "PAN": {
    "G": 0.936,
-   "F": 0.941,
-   "C": 0.957
+   "F": 0.939,
+   "C": 0.956
   },
   "PAR": {
-   "G": 0.916,
-   "F": 0.998,
-   "C": 1.007
+   "G": 0.915,
+   "F": 0.996,
+   "C": 1.005
   },
   "PRS": {
    "G": 1.09,
-   "F": 1.083,
-   "C": 1.107
+   "F": 1.081,
+   "C": 1.106
   },
   "RED": {
-   "G": 0.974,
-   "F": 1.021,
-   "C": 0.96
+   "G": 0.973,
+   "F": 1.02,
+   "C": 0.959
   },
   "TEL": {
    "G": 1.073,
-   "F": 1.115,
-   "C": 1.037
+   "F": 1.113,
+   "C": 1.036
   },
   "ULK": {
-   "G": 0.893,
-   "F": 0.888,
-   "C": 0.933
+   "G": 0.892,
+   "F": 0.886,
+   "C": 0.931
   },
   "VIR": {
    "G": 0.988,
-   "F": 1.041,
-   "C": 0.988
+   "F": 1.04,
+   "C": 0.99
   },
   "ZAL": {
    "G": 0.965,
-   "F": 1.019,
-   "C": 0.977
+   "F": 1.017,
+   "C": 0.976
   }
  },
  "roster": [
@@ -1182,15 +1183,15 @@
    "l5": 15.8,
    "l10": 14.3,
    "pirpm": 0.645,
-   "pm": 20.8,
+   "pm": 20.6,
    "pp0": 13,
-   "pm0": 20.8,
-   "ppm": 0.626,
+   "pm0": 20.6,
+   "ppm": 0.628,
    "pp": 13,
-   "p10": 3.7,
+   "p10": 3.1,
    "p50": 13.3,
-   "p90": 25.0,
-   "conf": 73,
+   "p90": 25.9,
+   "conf": 72,
    "opp": "MIL",
    "home": 0,
    "day": 1,
@@ -1244,7 +1245,7 @@
      22,
      "PRS",
      1,
-     15.2,
+     15.3,
      1,
      0
     ],
@@ -1252,13 +1253,13 @@
      23,
      "PAM",
      1,
-     13.9,
-     3,
+     14.0,
+     4,
      1
     ]
    ],
-   "p3": 40.5,
-   "p5": 68.6,
+   "p3": 40.8,
+   "p5": 68.8,
    "start": 1,
    "odrtg": 112.5,
    "gpace": 76.1,
@@ -1325,7 +1326,7 @@
    "vpc": 0.935,
    "small": 0,
    "sig": "buy",
-   "sigScore": 28,
+   "sigScore": 26,
    "sigConf": "high",
    "why": [
     "value+",
@@ -1343,16 +1344,16 @@
     },
     {
      "k": "schedule",
-     "v": 6
+     "v": 4
     }
    ],
    "grade": "B+",
    "posPct": 73,
    "posRank": 18,
    "rank": 87,
-   "vpc3": 2.914,
+   "vpc3": 2.935,
    "fvpc": 0.976,
-   "fvpc3": 3.054,
+   "fvpc3": 3.076,
    "dn": "Dan Oturu",
    "gn": "Νταν Οτούρου",
    "s": "dan-oturu",
@@ -1361,7 +1362,7 @@
    "price_d5": 1.1,
    "price_d10": 0.7,
    "price_official": 14.4,
-   "score": 31.05,
+   "score": 31.17,
    "fresh": true,
    "g5": [
     [
@@ -1891,7 +1892,7 @@
      22,
      "PRS",
      1,
-     13.9,
+     14,
      1,
      0
     ],
@@ -1899,8 +1900,8 @@
      23,
      "PAM",
      1,
-     13.6,
-     3,
+     13.8,
+     4,
      1
     ]
    ],
@@ -1911,7 +1912,7 @@
     "rate": 0.657,
     "min": 21.9,
     "base": 14.3,
-    "def": 1.003,
+    "def": 1.002,
     "def_pos": 0.989,
     "h2h": 1.004,
     "h2h_n": 5,
@@ -1937,7 +1938,7 @@
      25,
      "ASV",
      0,
-     14.3,
+     14.2,
      3,
      0
     ]
@@ -2305,23 +2306,23 @@
    "l5": 9.4,
    "l10": 8.7,
    "pirpm": 0.471,
-   "pm": 21.2,
-   "pp0": 7.9,
-   "pm0": 19.9,
-   "ppm": 0.396,
-   "pp": 8.4,
-   "p10": 0.6,
-   "p50": 7.9,
-   "p90": 14.4,
-   "conf": 73,
+   "pm": 20.5,
+   "pp0": 7.2,
+   "pm0": 18.6,
+   "ppm": 0.387,
+   "pp": 7.9,
+   "p10": -0.4,
+   "p50": 7.5,
+   "p90": 14.6,
+   "conf": 72,
    "opp": "OLY",
    "home": 1,
    "day": 1,
-   "pwin": 0.504,
+   "pwin": 0.488,
    "f": [
     [
      "home",
-     1
+     0.8
     ],
     [
      "form",
@@ -2329,11 +2330,11 @@
     ],
     [
      "opponent",
-     -0.3
+     -0.4
     ],
     [
-     "role",
-     0.1
+     "rest",
+     0
     ]
    ],
    "vx": {
@@ -2345,8 +2346,8 @@
      "012080",
      "005928"
     ],
-    "dm": 1.3,
-    "dp": 0.5,
+    "dm": 1.9,
+    "dp": 0.7,
     "absent_names": [
      "Gabriel Deck",
      "Timothe Luwawu-Cabarrot",
@@ -2366,7 +2367,7 @@
      25,
      "ULK",
      0,
-     6.3,
+     6.4,
      3,
      0
     ]
@@ -2376,8 +2377,8 @@
      21,
      "OLY",
      1,
-     6.7,
-     3,
+     6.5,
+     2,
      0
     ],
     [
@@ -2397,10 +2398,10 @@
      1
     ]
    ],
-   "p3": 23.7,
-   "p5": 38.5,
+   "p3": 23.3,
+   "p5": 38.4,
    "start": 0.2,
-   "odrtg": 104.8,
+   "odrtg": 105,
    "gpace": 78.2,
    "mcv": 0.248,
    "hcap": 17.4,
@@ -2462,10 +2463,10 @@
    "m3": 21.5,
    "m10": 18.5,
    "gp": 13,
-   "vpc": 1.273,
+   "vpc": 1.197,
    "small": 0,
    "sig": "hold",
-   "sigScore": 16,
+   "sigScore": 15,
    "sigConf": "high",
    "why": [
     "value+",
@@ -2475,7 +2476,7 @@
    "factors": [
     {
      "k": "value",
-     "v": 35
+     "v": 32
     },
     {
      "k": "dip",
@@ -2487,12 +2488,12 @@
     }
    ],
    "grade": "A",
-   "posPct": 94,
-   "posRank": 8,
-   "rank": 21,
-   "vpc3": 3.591,
-   "fvpc": 1.337,
-   "fvpc3": 3.771,
+   "posPct": 90,
+   "posRank": 13,
+   "rank": 33,
+   "vpc3": 3.53,
+   "fvpc": 1.255,
+   "fvpc3": 3.705,
    "dn": "Mikael Jantunen",
    "gn": "Μίκαελ Γιάντουνεν",
    "s": "mikael-jantunen",
@@ -2501,7 +2502,7 @@
    "price_d5": 0.9,
    "price_d10": 0.4,
    "price_official": 6.7,
-   "score": 15.03,
+   "score": 14.83,
    "fresh": true,
    "g5": [
     [
@@ -2855,15 +2856,15 @@
      21,
      "OLY",
      1,
-     8.4,
-     3,
+     7.9,
+     2,
      0
     ],
     [
      22,
      "RED",
      0,
-     7.4,
+     7.5,
      1,
      0
     ],
@@ -2882,15 +2883,15 @@
     "tm": [],
     "rate": 0.37,
     "min": 19.0,
-    "base": 7.3,
-    "def": 0.909,
-    "def_pos": 0.972,
+    "base": 7.2,
+    "def": 0.908,
+    "def_pos": 0.978,
     "h2h": 0.878,
     "h2h_n": 4,
     "h2h_avg": -0.2,
     "home": 1.042,
     "rest": 1.0,
-    "pure": 6.1,
+    "pure": 6.0,
     "mates": [
      [
       "Chuma Okeke",
@@ -2904,15 +2905,15 @@
      ]
     ],
     "opp": "OLY",
-    "site": 8.4,
-    "ours": 6.7
+    "site": 7.9,
+    "ours": 6.5
    },
    "nxe_site": [
     [
      24,
      "TEL",
      1,
-     8.1,
+     8.3,
      3,
      0
     ],
@@ -2920,7 +2921,7 @@
      25,
      "ULK",
      0,
-     6.7,
+     6.8,
      3,
      0
     ]
@@ -3182,31 +3183,31 @@
    "l5": 3.8,
    "l10": 5,
    "pirpm": 0.398,
-   "pm": 18.4,
-   "pp0": 5.6,
-   "pm0": 14.6,
-   "ppm": 0.386,
-   "pp": 7.1,
-   "p10": 0.4,
-   "p50": 6.8,
-   "p90": 15.9,
-   "conf": 73,
+   "pm": 18.6,
+   "pp0": 5.8,
+   "pm0": 14.9,
+   "ppm": 0.389,
+   "pp": 7.2,
+   "p10": 0.1,
+   "p50": 6.9,
+   "p90": 16.1,
+   "conf": 72,
    "opp": "TEL",
    "home": 0,
    "day": 1,
-   "pwin": 0.626,
+   "pwin": 0.698,
    "f": [
     [
      "form",
+     0.4
+    ],
+    [
+     "role",
      0.3
     ],
     [
      "opponent",
-     0.2
-    ],
-    [
-     "role",
-     0.2
+     0.1
     ],
     [
      "home",
@@ -3222,8 +3223,8 @@
      "010357",
      "008962"
     ],
-    "dm": 3.8,
-    "dp": 1.5,
+    "dm": 3.7,
+    "dp": 1.4,
     "absent_names": [
      "Eleftherios Mantzoukas",
      "Guerschon Yabusele",
@@ -3243,7 +3244,7 @@
      25,
      "IST",
      1,
-     6.5,
+     6.4,
      5,
      0
     ]
@@ -3274,8 +3275,8 @@
      1
     ]
    ],
-   "p3": 19.9,
-   "p5": 31.8,
+   "p3": 19.8,
+   "p5": 31.6,
    "start": 0.2,
    "odrtg": 120.8,
    "gpace": 75.4,
@@ -3335,7 +3336,7 @@
    "m3": 19.1,
    "m10": 12.6,
    "gp": 11,
-   "vpc": 1.578,
+   "vpc": 1.6,
    "small": 0,
    "sig": "buy",
    "sigScore": 52,
@@ -3363,9 +3364,9 @@
    "posPct": 100,
    "posRank": 1,
    "rank": 1,
-   "vpc3": 4.422,
-   "fvpc": 1.677,
-   "fvpc3": 4.663,
+   "vpc3": 4.4,
+   "fvpc": 1.712,
+   "fvpc3": 4.652,
    "dn": "Nikolaos Rogkavopoulos",
    "gn": "Νίκος Ρογκαβόπουλος",
    "s": "nikolaos-rogkavopoulos",
@@ -3680,7 +3681,7 @@
      21,
      "TEL",
      0,
-     7.1,
+     7.2,
      3,
      0
     ],
@@ -3688,7 +3689,7 @@
      22,
      "PAM",
      1,
-     6.4,
+     6.3,
      1,
      0
     ],
@@ -3696,7 +3697,7 @@
      23,
      "MUN",
      1,
-     6.4,
+     6.3,
      5,
      1
     ]
@@ -3708,8 +3709,8 @@
     "rate": 0.446,
     "min": 13.7,
     "base": 6.3,
-    "def": 1.064,
-    "def_pos": 1.048,
+    "def": 1.063,
+    "def_pos": 1.047,
     "h2h": 1.022,
     "h2h_n": 6,
     "h2h_avg": 8.0,
@@ -3729,7 +3730,7 @@
      ]
     ],
     "opp": "TEL",
-    "site": 7.1,
+    "site": 7.2,
     "ours": 6.7
    },
    "nxe_site": [
@@ -3745,7 +3746,7 @@
      25,
      "IST",
      1,
-     6.2,
+     6.1,
      5,
      0
     ]
@@ -3961,27 +3962,27 @@
    "l5": 24.6,
    "l10": 24.1,
    "pirpm": 1.07,
-   "pm": 20.3,
-   "pp0": 17.7,
-   "pm0": 20.3,
-   "ppm": 0.872,
-   "pp": 17.7,
-   "p10": 8.0,
-   "p50": 18.3,
-   "p90": 28.6,
-   "conf": 76,
+   "pm": 20.7,
+   "pp0": 18.2,
+   "pm0": 20.7,
+   "ppm": 0.878,
+   "pp": 18.2,
+   "p10": 7.4,
+   "p50": 18.7,
+   "p90": 29.2,
+   "conf": 74,
    "opp": "OLY",
    "home": 1,
    "day": 1,
-   "pwin": 0.504,
+   "pwin": 0.488,
    "f": [
     [
      "home",
-     0.6
+     0.7
     ],
     [
      "opponent",
-     -0.3
+     -0.2
     ],
     [
      "rest",
@@ -3997,7 +3998,7 @@
      24,
      "TEL",
      1,
-     17.7,
+     17.6,
      5,
      0
     ],
@@ -4005,7 +4006,7 @@
      25,
      "ULK",
      0,
-     16.1,
+     15.9,
      3,
      0
     ]
@@ -4015,7 +4016,7 @@
      21,
      "OLY",
      1,
-     17.4,
+     17.5,
      2,
      0
     ],
@@ -4023,23 +4024,23 @@
      22,
      "RED",
      0,
-     17.1,
-     4,
+     16.8,
+     3,
      0
     ],
     [
      23,
      "IST",
      1,
-     17.3,
+     17.2,
      1,
      1
     ]
    ],
-   "p3": 54.3,
-   "p5": 90.7,
+   "p3": 54,
+   "p5": 89.7,
    "start": 0.8,
-   "odrtg": 104.8,
+   "odrtg": 105,
    "gpace": 78.2,
    "mcv": 0.064,
    "hcap": 48.2,
@@ -4101,10 +4102,10 @@
    "m3": 21.8,
    "m10": 22.5,
    "gp": 17,
-   "vpc": 1.135,
+   "vpc": 1.167,
    "small": 0,
    "sig": "buy",
-   "sigScore": 34,
+   "sigScore": 35,
    "sigConf": "high",
    "why": [
     "value+",
@@ -4114,11 +4115,11 @@
    "factors": [
     {
      "k": "value",
-     "v": 34
+     "v": 33
     },
     {
      "k": "schedule",
-     "v": 4
+     "v": 6
     },
     {
      "k": "price",
@@ -4126,12 +4127,12 @@
     }
    ],
    "grade": "A",
-   "posPct": 92,
-   "posRank": 12,
-   "rank": 27,
-   "vpc3": 3.481,
-   "fvpc": 1.192,
-   "fvpc3": 3.655,
+   "posPct": 91,
+   "posRank": 13,
+   "rank": 30,
+   "vpc3": 3.462,
+   "fvpc": 1.224,
+   "fvpc3": 3.633,
    "dn": "Theo Maledon",
    "gn": "Τεό Μαλεντόν",
    "s": "theo-maledon",
@@ -4140,7 +4141,7 @@
    "price_d5": 1.5,
    "price_d10": 2.3,
    "price_official": 15.4,
-   "score": 37.85,
+   "score": 37.69,
    "fresh": true,
    "g5": [
     [
@@ -4590,7 +4591,7 @@
      21,
      "OLY",
      1,
-     17.7,
+     18.2,
      2,
      0
     ],
@@ -4598,15 +4599,15 @@
      22,
      "RED",
      0,
-     17.9,
-     4,
+     17.2,
+     3,
      0
     ],
     [
      23,
      "IST",
      1,
-     18.7,
+     18.6,
      1,
      1
     ]
@@ -4617,15 +4618,15 @@
     "tm": [],
     "rate": 0.777,
     "min": 22.1,
-    "base": 17.4,
-    "def": 0.909,
-    "def_pos": 1.003,
+    "base": 17.5,
+    "def": 0.908,
+    "def_pos": 0.998,
     "h2h": 1.047,
     "h2h_n": 5,
     "h2h_avg": 20.4,
     "home": 1.042,
     "rest": 1.0,
-    "pure": 17.2,
+    "pure": 17.3,
     "mates": [
      [
       "Facundo Campazzo",
@@ -4634,15 +4635,15 @@
      ]
     ],
     "opp": "OLY",
-    "site": 17.7,
-    "ours": 17.4
+    "site": 18.2,
+    "ours": 17.5
    },
    "nxe_site": [
     [
      24,
      "TEL",
      1,
-     18.7,
+     18.6,
      5,
      0
     ],
@@ -4650,7 +4651,7 @@
      25,
      "ULK",
      0,
-     17.7,
+     17.1,
      3,
      0
     ]
@@ -4979,15 +4980,15 @@
    "l5": 24.2,
    "l10": 24.2,
    "pirpm": 0.793,
-   "pm": 31.2,
-   "pp0": 19.4,
-   "pm0": 28.8,
-   "ppm": 0.674,
+   "pm": 30.9,
+   "pp0": 19.1,
+   "pm0": 28.2,
+   "ppm": 0.679,
    "pp": 21,
-   "p10": 9.8,
-   "p50": 21.4,
-   "p90": 29.8,
-   "conf": 76,
+   "p10": 8.9,
+   "p50": 21.3,
+   "p90": 30.5,
+   "conf": 74,
    "opp": "PAM",
    "home": 0,
    "day": 1,
@@ -4995,7 +4996,7 @@
    "f": [
     [
      "opponent",
-     -0.4
+     -0.3
     ],
     [
      "home",
@@ -5018,8 +5019,8 @@
      "004761",
      "007947"
     ],
-    "dm": 2.4,
-    "dp": 1.6,
+    "dm": 2.7,
+    "dp": 1.9,
     "absent_names": [
      "Vanja Marinkovic",
      "Luca Vildoza"
@@ -5030,15 +5031,15 @@
      24,
      "OLY",
      1,
-     19.1,
-     1,
+     19.2,
+     2,
      0
     ],
     [
      25,
      "MIL",
      0,
-     19.0,
+     19.1,
      3,
      0
     ]
@@ -5049,14 +5050,14 @@
      "PAM",
      0,
      19.3,
-     2,
+     3,
      0
     ],
     [
      22,
      "BES",
      0,
-     20.1,
+     20.0,
      1,
      0
     ],
@@ -5064,13 +5065,13 @@
      23,
      "ULK",
      1,
-     18.5,
+     18.6,
      3,
      1
     ]
    ],
    "p3": 62.1,
-   "p5": 101.3,
+   "p5": 102,
    "start": 1,
    "odrtg": 111.3,
    "gpace": 77.2,
@@ -5137,12 +5138,12 @@
    "vpc": 1.207,
    "small": 0,
    "sig": "buy",
-   "sigScore": 39,
+   "sigScore": 37,
    "sigConf": "high",
    "why": [
     "value+",
-    "schedule+",
-    "price-"
+    "price-",
+    "schedule+"
    ],
    "factors": [
     {
@@ -5150,18 +5151,18 @@
      "v": 34
     },
     {
-     "k": "schedule",
-     "v": 6
-    },
-    {
      "k": "price",
      "v": -4
+    },
+    {
+     "k": "schedule",
+     "v": 4
     }
    ],
    "grade": "A",
    "posPct": 93,
-   "posRank": 10,
-   "rank": 24,
+   "posRank": 11,
+   "rank": 25,
    "vpc3": 3.569,
    "fvpc": 1.245,
    "fvpc3": 3.725,
@@ -5173,7 +5174,7 @@
    "price_d5": 1.7,
    "price_d10": 2.9,
    "price_official": 17.0,
-   "score": 42.44,
+   "score": 42.41,
    "fresh": true,
    "g5": [
     [
@@ -5696,14 +5697,14 @@
      "PAM",
      0,
      21,
-     2,
+     3,
      0
     ],
     [
      22,
      "BES",
      0,
-     21,
+     20.8,
      1,
      0
     ],
@@ -5711,7 +5712,7 @@
      23,
      "ULK",
      1,
-     20.1,
+     20.3,
      3,
      1
     ]
@@ -5723,8 +5724,8 @@
     "rate": 0.636,
     "min": 29.7,
     "base": 19.5,
-    "def": 0.982,
-    "def_pos": 1.002,
+    "def": 0.981,
+    "def_pos": 1.003,
     "h2h": 1.022,
     "h2h_n": 2,
     "h2h_avg": 25.0,
@@ -5757,15 +5758,15 @@
      24,
      "OLY",
      1,
-     20.1,
-     1,
+     20.4,
+     2,
      0
     ],
     [
      25,
      "MIL",
      0,
-     19.1,
+     19.5,
      3,
      0
     ]
@@ -6130,30 +6131,30 @@
    "price_src": "est",
    "status": "playing",
    "status_src": "none",
-   "l5": 7.2,
-   "l10": 10.7,
-   "pirpm": 0.425,
-   "pm": 24.4,
-   "pp0": 9,
-   "pm0": 21.5,
-   "ppm": 0.42,
-   "pp": 10.2,
-   "p10": 1.1,
-   "p50": 10,
-   "p90": 18.0,
-   "conf": 72,
+   "l5": 8.8,
+   "l10": 11.8,
+   "pirpm": 0.46,
+   "pm": 24.2,
+   "pp0": 10.3,
+   "pm0": 22.4,
+   "ppm": 0.461,
+   "pp": 11.1,
+   "p10": 1.3,
+   "p50": 10.9,
+   "p90": 19.0,
+   "conf": 71,
    "opp": "MAD",
    "home": 0,
    "day": 1,
-   "pwin": 0.496,
+   "pwin": 0.512,
    "f": [
     [
      "role",
-     0.3
+     0.6
     ],
     [
      "opponent",
-     0
+     0.3
     ],
     [
      "home",
@@ -6167,13 +6168,13 @@
    "vx": {
     "k": "ww",
     "n": 8,
-    "m": 25.9,
+    "m": 25.2,
     "a": [
      "009849",
      "010042"
     ],
-    "dm": 2.9,
-    "dp": 1.2,
+    "dm": 1.8,
+    "dp": 0.8,
     "absent_names": [
      "Tyler Dorsey",
      "Jean Montero"
@@ -6184,7 +6185,7 @@
      24,
      "PAR",
      0,
-     8.5,
+     9.2,
      4,
      1
     ],
@@ -6192,7 +6193,7 @@
      25,
      "TEL",
      1,
-     10.2,
+     10.7,
      4,
      0
     ]
@@ -6202,15 +6203,15 @@
      21,
      "MAD",
      0,
-     9.0,
-     3,
+     9.6,
+     2,
      0
     ],
     [
      22,
      "BAS",
      1,
-     9.4,
+     9.8,
      5,
      0
     ],
@@ -6218,21 +6219,21 @@
      23,
      "PRS",
      1,
-     10.0,
+     10.5,
      1,
      0
     ]
    ],
-   "p3": 31,
-   "p5": 50.1,
+   "p3": 32.7,
+   "p5": 53.5,
    "start": 1,
    "odrtg": 113.7,
    "gpace": 78.2,
-   "mcv": 0.237,
-   "hcap": 21.4,
-   "hhit": 0.1,
+   "mcv": 0.223,
+   "hcap": 23.6,
+   "hhit": 0.2,
    "hneg": 0.3,
-   "rest": 16,
+   "rest": 8,
    "b2b": 0,
    "ph": [
     [
@@ -6281,21 +6282,21 @@
     ],
     [
      21,
-     7.2
+     7.7
     ]
    ],
-   "l3": 8,
-   "m3": 25,
-   "m10": 25.2,
-   "gp": 18,
-   "vpc": 1.417,
+   "l3": 14.3,
+   "m3": 24.3,
+   "m10": 25.6,
+   "gp": 19,
+   "vpc": 1.442,
    "small": 0,
    "sig": "buy",
-   "sigScore": 48,
+   "sigScore": 28,
    "sigConf": "high",
    "why": [
     "value+",
-    "dip+",
+    "dip-",
     "price-"
    ],
    "factors": [
@@ -6305,20 +6306,20 @@
     },
     {
      "k": "dip",
-     "v": 10
+     "v": -8
     },
     {
      "k": "price",
-     "v": -2
+     "v": -4
     }
    ],
    "grade": "A+",
    "posPct": 100,
    "posRank": 1,
-   "rank": 3,
-   "vpc3": 4.306,
-   "fvpc": 1.487,
-   "fvpc3": 4.52,
+   "rank": 2,
+   "vpc3": 4.247,
+   "fvpc": 1.515,
+   "fvpc3": 4.461,
    "dn": "Cory Joseph",
    "gn": "Κόρι Τζόζεφ",
    "s": "cory-joseph",
@@ -6327,14 +6328,9 @@
    "price_d5": 0.0,
    "price_d10": 1.8,
    "price_official": 7.2,
-   "score": 20.48,
+   "score": 21.61,
    "fresh": true,
    "g5": [
-    [
-     15,
-     12,
-     23.5
-    ],
     [
      16,
      0,
@@ -6354,6 +6350,11 @@
      19,
      14,
      20.0
+    ],
+    [
+     20,
+     20,
+     24.4
     ]
    ],
    "gl": [
@@ -6788,6 +6789,30 @@
      6,
      0,
      0
+    ],
+    [
+     20,
+     "2026-12-30",
+     "ASV",
+     0,
+     109,
+     83,
+     1,
+     24.4,
+     16,
+     2,
+     2,
+     1,
+     1,
+     0,
+     21,
+     20,
+     1,
+     2,
+     4,
+     6,
+     2,
+     2
     ]
    ],
    "bio": {
@@ -6801,15 +6826,15 @@
      21,
      "MAD",
      0,
-     10.2,
-     3,
+     11.1,
+     2,
      0
     ],
     [
      22,
      "BAS",
      1,
-     10.6,
+     10.9,
      5,
      0
     ],
@@ -6817,53 +6842,53 @@
      23,
      "PRS",
      1,
-     10.2,
+     10.7,
      1,
      0
     ]
    ],
    "model": {
-    "min_base": 23.0,
+    "min_base": 23.2,
     "min_adj": 0.0,
     "tm": [],
-    "rate": 0.382,
-    "min": 23.0,
-    "base": 9.2,
-    "def": 0.986,
+    "rate": 0.401,
+    "min": 23.2,
+    "base": 9.8,
+    "def": 0.985,
     "def_pos": 1.028,
-    "h2h": 0.986,
+    "h2h": 0.983,
     "h2h_n": 3,
     "h2h_avg": 6.0,
     "home": 0.958,
     "rest": 1.0,
-    "pure": 8.5,
+    "pure": 9.1,
     "mates": [
      [
       "Jean Montero",
-      8.8,
-      13.0
-     ],
-     [
-      "Tyler Dorsey",
-      8.2,
+      9.0,
       14.0
      ],
      [
+      "Tyler Dorsey",
+      8.3,
+      15.0
+     ],
+     [
       "Evan Fournier",
-      1.3,
+      1.2,
       3.5
      ]
     ],
     "opp": "MAD",
-    "site": 10.2,
-    "ours": 9.0
+    "site": 11.1,
+    "ours": 9.6
    },
    "nxe_site": [
     [
      24,
      "PAR",
      0,
-     8.8,
+     9.9,
      4,
      1
     ],
@@ -6871,7 +6896,7 @@
      25,
      "TEL",
      1,
-     10.3,
+     10.9,
      4,
      0
     ]
@@ -7182,9 +7207,26 @@
      "blk": 0,
      "pm": 18,
      "pir": 14
+    },
+    {
+     "rd": 20,
+     "date": "2026-12-30",
+     "opp": "ASV",
+     "home": false,
+     "res": "W 109-83",
+     "start": true,
+     "min": 24.4,
+     "pts": 16,
+     "reb": 2,
+     "ast": 2,
+     "stl": 1,
+     "to": 1,
+     "blk": 0,
+     "pm": 21,
+     "pir": 20
     }
    ],
-   "season_summary": "18 games, 6.8 PIR per game, 21.0 min"
+   "season_summary": "19 games, 7.5 PIR per game, 21.2 min"
   },
   {
    "slug": "aliou-diarra",
@@ -7205,15 +7247,15 @@
    "l5": 23.2,
    "l10": 22.2,
    "pirpm": 1.11,
-   "pm": 17.2,
-   "pp0": 15.1,
-   "pm0": 17.2,
-   "ppm": 0.879,
-   "pp": 15.1,
-   "p10": 5.9,
+   "pm": 17.3,
+   "pp0": 14.9,
+   "pm0": 17.3,
+   "ppm": 0.859,
+   "pp": 14.9,
+   "p10": 4.8,
    "p50": 15.1,
-   "p90": 26.1,
-   "conf": 76,
+   "p90": 26.9,
+   "conf": 74,
    "opp": "BAS",
    "home": 0,
    "day": 2,
@@ -7224,15 +7266,15 @@
      0.4
     ],
     [
+     "role",
+     0.1
+    ],
+    [
      "home",
      0
     ],
     [
      "rest",
-     0
-    ],
-    [
-     "form",
      0
     ]
    ],
@@ -7241,7 +7283,7 @@
      24,
      "ZAL",
      0,
-     15.7,
+     15.6,
      5,
      0
     ],
@@ -7259,7 +7301,7 @@
      21,
      "BAS",
      0,
-     15.1,
+     15.0,
      4,
      0
     ],
@@ -7268,20 +7310,20 @@
      "IST",
      1,
      15.9,
-     4,
+     3,
      0
     ],
     [
      23,
      "BAR",
      1,
-     17.2,
+     17.3,
      5,
      0
     ]
    ],
-   "p3": 49.1,
-   "p5": 82.7,
+   "p3": 48.8,
+   "p5": 82,
    "start": 0,
    "odrtg": 115.2,
    "gpace": 77.8,
@@ -7345,10 +7387,10 @@
    "m3": 19.9,
    "m10": 20,
    "gp": 19,
-   "vpc": 1.056,
+   "vpc": 1.042,
    "small": 0,
-   "sig": "hold",
-   "sigScore": 21,
+   "sig": "buy",
+   "sigScore": 26,
    "sigConf": "high",
    "why": [
     "value+",
@@ -7358,11 +7400,11 @@
    "factors": [
     {
      "k": "value",
-     "v": 32
+     "v": 35
     },
     {
      "k": "schedule",
-     "v": -8
+     "v": -6
     },
     {
      "k": "price",
@@ -7370,12 +7412,12 @@
     }
    ],
    "grade": "A",
-   "posPct": 90,
-   "posRank": 7,
-   "rank": 34,
-   "vpc3": 3.434,
-   "fvpc": 1.109,
-   "fvpc3": 3.605,
+   "posPct": 94,
+   "posRank": 5,
+   "rank": 22,
+   "vpc3": 3.413,
+   "fvpc": 1.094,
+   "fvpc3": 3.583,
    "dn": "Aliou Diarra",
    "gn": "Αλιού Ντιαρά",
    "s": "aliou-diarra",
@@ -7384,7 +7426,7 @@
    "price_d5": 2.2,
    "price_d10": 4.3,
    "price_official": 14.3,
-   "score": 34.66,
+   "score": 34.61,
    "fresh": true,
    "g5": [
     [
@@ -7882,7 +7924,7 @@
      21,
      "BAS",
      0,
-     15.1,
+     14.9,
      4,
      0
     ],
@@ -7890,15 +7932,15 @@
      22,
      "IST",
      1,
-     16.8,
-     4,
+     16.9,
+     3,
      0
     ],
     [
      23,
      "BAR",
      1,
-     17.2,
+     17,
      5,
      0
     ]
@@ -7909,26 +7951,26 @@
     "tm": [],
     "rate": 0.841,
     "min": 19.3,
-    "base": 16.1,
-    "def": 1.029,
+    "base": 16.0,
+    "def": 1.028,
     "def_pos": 1.028,
     "h2h": 0.954,
     "h2h_n": 3,
     "h2h_avg": 6.0,
     "home": 0.958,
     "rest": 1.0,
-    "pure": 15.1,
+    "pure": 15.0,
     "mates": [],
     "opp": "BAS",
-    "site": 15.1,
-    "ours": 15.1
+    "site": 14.9,
+    "ours": 15.0
    },
    "nxe_site": [
     [
      24,
      "ZAL",
      0,
-     16.6,
+     16.2,
      5,
      0
     ],
@@ -8287,23 +8329,23 @@
    "l5": 8,
    "l10": 8,
    "pirpm": 0.449,
-   "pm": 16.1,
-   "pp0": 7.9,
-   "pm0": 14.9,
-   "ppm": 0.525,
-   "pp": 8.5,
-   "p10": 0.0,
-   "p50": 7.9,
-   "p90": 17.9,
-   "conf": 29,
+   "pm": 16.3,
+   "pp0": 7.8,
+   "pm0": 15.3,
+   "ppm": 0.51,
+   "pp": 8.3,
+   "p10": -0.7,
+   "p50": 7.7,
+   "p90": 18.7,
+   "conf": 27,
    "opp": "BAR",
    "home": 0,
    "day": 0,
-   "pwin": 0.246,
+   "pwin": 0.268,
    "f": [
     [
      "opponent",
-     0.1
+     0
     ],
     [
      "home",
@@ -8326,8 +8368,8 @@
      "003091",
      "013383"
     ],
-    "dm": 1.2,
-    "dp": 0.6,
+    "dm": 1,
+    "dp": 0.5,
     "absent_names": [
      "Metecan Birsen",
      "Wenyen Gabriel"
@@ -8347,7 +8389,7 @@
      "RED",
      1,
      9.0,
-     3,
+     2,
      0
     ]
    ],
@@ -8356,7 +8398,7 @@
      21,
      "BAR",
      0,
-     8.4,
+     8.2,
      5,
      0
     ],
@@ -8364,7 +8406,7 @@
      22,
      "PAR",
      1,
-     8.9,
+     9.0,
      1,
      0
     ],
@@ -8372,15 +8414,15 @@
      23,
      "BAS",
      1,
-     9.5,
+     9.3,
      4,
      1
     ]
    ],
-   "p3": 27.1,
-   "p5": 44.6,
+   "p3": 26.8,
+   "p5": 44.3,
    "start": 0,
-   "odrtg": 114.1,
+   "odrtg": 115.1,
    "gpace": 77.3,
    "mcv": null,
    "hcap": 16,
@@ -8402,10 +8444,10 @@
    "m3": 17.8,
    "m10": 17.8,
    "gp": 1,
-   "vpc": 1.133,
+   "vpc": 1.107,
    "small": 1,
    "sig": "buy",
-   "sigScore": 32,
+   "sigScore": 31,
    "sigConf": "low",
    "why": [
     "value+",
@@ -8414,7 +8456,7 @@
    "factors": [
     {
      "k": "value",
-     "v": 34
+     "v": 33
     },
     {
      "k": "schedule",
@@ -8422,12 +8464,12 @@
     }
    ],
    "grade": null,
-   "posPct": 93,
-   "posRank": 9,
-   "rank": 23,
-   "vpc3": 3.613,
-   "fvpc": 1.161,
-   "fvpc3": 3.765,
+   "posPct": 91,
+   "posRank": 11,
+   "rank": 29,
+   "vpc3": 3.573,
+   "fvpc": 1.136,
+   "fvpc3": 3.726,
    "dn": "Reginald Perry",
    "s": "reginald-perry",
    "_seen": "2026-12-30",
@@ -8435,7 +8477,7 @@
    "price_d5": null,
    "price_d10": null,
    "price_official": 7.5,
-   "score": 19.28,
+   "score": 19.06,
    "fresh": true,
    "g5": [
     [
@@ -8481,7 +8523,7 @@
      21,
      "BAR",
      0,
-     8.5,
+     8.3,
      5,
      0
     ],
@@ -8489,7 +8531,7 @@
      22,
      "PAR",
      1,
-     9,
+     9.1,
      1,
      0
     ],
@@ -8497,7 +8539,7 @@
      23,
      "BAS",
      1,
-     9.6,
+     9.4,
      4,
      1
     ]
@@ -8508,19 +8550,19 @@
     "tm": [],
     "rate": 0.468,
     "min": 17.8,
-    "base": 8.9,
-    "def": 0.981,
-    "def_pos": 1.005,
+    "base": 8.6,
+    "def": 0.995,
+    "def_pos": 1.001,
     "h2h": 1.0,
     "h2h_n": 0,
     "h2h_avg": null,
     "home": 0.958,
     "rest": 1.0,
-    "pure": 8.4,
+    "pure": 8.2,
     "mates": [],
     "opp": "BAR",
-    "site": 8.5,
-    "ours": 8.4
+    "site": 8.3,
+    "ours": 8.2
    },
    "nxe_site": [
     [
@@ -8536,7 +8578,7 @@
      "RED",
      1,
      9.1,
-     3,
+     2,
      0
     ]
    ],
@@ -8580,26 +8622,26 @@
    "l5": 24.2,
    "l10": 16.5,
    "pirpm": 0.753,
-   "pm": 24.6,
-   "pp0": 15.4,
-   "pm0": 21.8,
-   "ppm": 0.706,
-   "pp": 17.4,
-   "p10": 7.3,
-   "p50": 17.9,
-   "p90": 28.0,
-   "conf": 73,
+   "pm": 24.3,
+   "pp0": 15,
+   "pm0": 21.1,
+   "ppm": 0.71,
+   "pp": 17.3,
+   "p10": 6.6,
+   "p50": 17.7,
+   "p90": 28.3,
+   "conf": 72,
    "opp": "ASV",
    "home": 1,
    "day": 2,
-   "pwin": 0.831,
+   "pwin": 0.84,
    "f": [
     [
-     "opponent",
-     0.8
+     "home",
+     0.7
     ],
     [
-     "home",
+     "opponent",
      0.5
     ],
     [
@@ -8607,8 +8649,8 @@
      0.4
     ],
     [
-     "rest",
-     0
+     "role",
+     0.1
     ]
    ],
    "vx": {
@@ -8619,8 +8661,8 @@
      "010262",
      "013363"
     ],
-    "dm": 2.8,
-    "dp": 2,
+    "dm": 3.2,
+    "dp": 2.3,
     "absent_names": [
      "Nikola Djurisic",
      "Jordan Nwora"
@@ -8631,7 +8673,7 @@
      24,
      "BAR",
      1,
-     14.1,
+     14.2,
      3,
      0
     ],
@@ -8650,30 +8692,30 @@
      "ASV",
      1,
      16.3,
-     4,
+     5,
      0
     ],
     [
      22,
      "MAD",
      1,
-     14.6,
-     3,
+     14.8,
+     2,
      0
     ],
     [
      23,
      "ZAL",
      0,
-     14.1,
+     14.0,
      4,
      1
     ]
    ],
-   "p3": 47.2,
-   "p5": 77.9,
+   "p3": 47.5,
+   "p5": 78.1,
    "start": 0.8,
-   "odrtg": 123.9,
+   "odrtg": 124.8,
    "gpace": 77.7,
    "mcv": 0.191,
    "hcap": 33,
@@ -8735,10 +8777,10 @@
    "m3": 26.4,
    "m10": 21.9,
    "gp": 18,
-   "vpc": 1.225,
+   "vpc": 1.218,
    "small": 0,
    "sig": "hold",
-   "sigScore": 9,
+   "sigScore": 7,
    "sigConf": "high",
    "why": [
     "value+",
@@ -8748,7 +8790,7 @@
    "factors": [
     {
      "k": "value",
-     "v": 32
+     "v": 30
     },
     {
      "k": "dip",
@@ -8760,12 +8802,12 @@
     }
    ],
    "grade": "A",
-   "posPct": 90,
-   "posRank": 15,
-   "rank": 35,
-   "vpc3": 3.324,
-   "fvpc": 1.327,
-   "fvpc3": 3.531,
+   "posPct": 88,
+   "posRank": 18,
+   "rank": 41,
+   "vpc3": 3.345,
+   "fvpc": 1.321,
+   "fvpc3": 3.554,
    "dn": "Chris Jones",
    "gn": "Κρις Τζόουνς",
    "s": "chris-jones",
@@ -8774,7 +8816,7 @@
    "price_d5": 2.6,
    "price_d10": 1.7,
    "price_official": 14.2,
-   "score": 33.43,
+   "score": 33.52,
    "fresh": true,
    "g5": [
     [
@@ -9248,23 +9290,23 @@
      21,
      "ASV",
      1,
-     17.4,
-     4,
+     17.3,
+     5,
      0
     ],
     [
      22,
      "MAD",
      1,
-     14.9,
-     3,
+     15.4,
+     2,
      0
     ],
     [
      23,
      "ZAL",
      0,
-     14.9,
+     14.8,
      4,
      1
     ]
@@ -9276,8 +9318,8 @@
     "rate": 0.637,
     "min": 22.0,
     "base": 14.2,
-    "def": 1.104,
-    "def_pos": 1.014,
+    "def": 1.109,
+    "def_pos": 1.013,
     "h2h": 0.976,
     "h2h_n": 5,
     "h2h_avg": 12.0,
@@ -9286,7 +9328,7 @@
     "pure": 16.0,
     "mates": [],
     "opp": "ASV",
-    "site": 17.4,
+    "site": 17.3,
     "ours": 16.3
    },
    "nxe_site": [
@@ -9302,7 +9344,7 @@
      25,
      "BES",
      0,
-     15.2,
+     15.1,
      1,
      0
     ]
@@ -9636,27 +9678,27 @@
    "l5": 4.4,
    "l10": 4.1,
    "pirpm": 0.293,
-   "pm": 15.1,
-   "pp0": 5.1,
-   "pm0": 13.4,
-   "ppm": 0.376,
-   "pp": 5.7,
-   "p10": -1.0,
-   "p50": 5.5,
-   "p90": 13.7,
-   "conf": 75,
+   "pm": 15.2,
+   "pp0": 5.4,
+   "pm0": 13.6,
+   "ppm": 0.394,
+   "pp": 6,
+   "p10": -0.8,
+   "p50": 5.8,
+   "p90": 13.9,
+   "conf": 74,
    "opp": "ASV",
    "home": 1,
    "day": 2,
-   "pwin": 0.831,
+   "pwin": 0.84,
    "f": [
     [
      "home",
-     0.4
+     0.7
     ],
     [
      "opponent",
-     0.2
+     0.5
     ],
     [
      "form",
@@ -9675,7 +9717,7 @@
      "010262",
      "013363"
     ],
-    "dm": 1.7,
+    "dm": 1.6,
     "dp": 0.6,
     "absent_names": [
      "Nikola Djurisic",
@@ -9688,7 +9730,7 @@
      "BAR",
      1,
      4.7,
-     2,
+     4,
      0
     ],
     [
@@ -9705,7 +9747,7 @@
      21,
      "ASV",
      1,
-     5.5,
+     5.7,
      3,
      0
     ],
@@ -9713,23 +9755,23 @@
      22,
      "MAD",
      1,
-     5.0,
-     2,
+     4.9,
+     3,
      0
     ],
     [
      23,
      "ZAL",
      0,
-     4.8,
+     4.7,
      2,
      1
     ]
    ],
-   "p3": 16.2,
-   "p5": 26.9,
+   "p3": 16.3,
+   "p5": 26.8,
    "start": 0,
-   "odrtg": 123.9,
+   "odrtg": 124.8,
    "gpace": 77.7,
    "mcv": 0.339,
    "hcap": 8.2,
@@ -9791,37 +9833,37 @@
    "m3": 15.5,
    "m10": 14,
    "gp": 18,
-   "vpc": 1.239,
+   "vpc": 1.304,
    "small": 0,
    "sig": "buy",
    "sigScore": 36,
    "sigConf": "high",
    "why": [
     "value+",
-    "schedule+",
-    "price-"
+    "price-",
+    "minutes+"
    ],
    "factors": [
     {
      "k": "value",
-     "v": 32
-    },
-    {
-     "k": "schedule",
-     "v": 4
+     "v": 34
     },
     {
      "k": "price",
      "v": -2
+    },
+    {
+     "k": "minutes",
+     "v": 2
     }
    ],
    "grade": "A",
-   "posPct": 90,
-   "posRank": 12,
-   "rank": 32,
-   "vpc3": 3.522,
-   "fvpc": 1.342,
-   "fvpc3": 3.739,
+   "posPct": 93,
+   "posRank": 9,
+   "rank": 24,
+   "vpc3": 3.543,
+   "fvpc": 1.414,
+   "fvpc3": 3.765,
    "dn": "Ognjen Dobric",
    "gn": "Όγκνιεν Ντόμπριτς",
    "s": "ognjen-dobric",
@@ -9830,7 +9872,7 @@
    "price_d5": 0.1,
    "price_d10": -0.1,
    "price_official": 4.6,
-   "score": 11.35,
+   "score": 11.43,
    "fresh": true,
    "g5": [
     [
@@ -10304,7 +10346,7 @@
      21,
      "ASV",
      1,
-     5.7,
+     6,
      3,
      0
     ],
@@ -10312,15 +10354,15 @@
      22,
      "MAD",
      1,
-     5.4,
-     2,
+     5.3,
+     3,
      0
     ],
     [
      23,
      "ZAL",
      0,
-     5.1,
+     5,
      2,
      1
     ]
@@ -10331,10 +10373,10 @@
     "tm": [],
     "rate": 0.352,
     "min": 13.3,
-    "base": 4.7,
-    "def": 1.104,
-    "def_pos": 1.022,
-    "h2h": 1.007,
+    "base": 4.8,
+    "def": 1.109,
+    "def_pos": 1.026,
+    "h2h": 1.006,
     "h2h_n": 5,
     "h2h_avg": 4.8,
     "home": 1.042,
@@ -10353,23 +10395,23 @@
      ]
     ],
     "opp": "ASV",
-    "site": 5.7,
-    "ours": 5.5
+    "site": 6,
+    "ours": 5.7
    },
    "nxe_site": [
     [
      24,
      "BAR",
      1,
-     5.5,
-     2,
+     5.4,
+     4,
      0
     ],
     [
      25,
      "BES",
      0,
-     5.2,
+     5.1,
      2,
      0
     ]
