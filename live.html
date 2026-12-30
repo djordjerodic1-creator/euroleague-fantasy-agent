@@ -26,6 +26,8 @@ border-radius:12px;padding:10px 14px;margin-bottom:8px}
 .nm{font-weight:600}.tag{font-size:12px;font-weight:600;border-radius:6px;padding:1px 6px;margin-left:6px;background:var(--lime);color:#14160a}
 .tag.on{background:var(--green);color:#04140a}
 .st{color:var(--muted);font-size:13px;grid-column:1/-1}
+.bx{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,1fr);gap:6px 4px;margin:4px 0 0;padding-top:8px;border-top:1px solid var(--line);text-align:center;font-variant-numeric:tabular-nums}
+.bx div{display:flex;flex-direction:column-reverse}.bx dt{color:var(--muted);font-size:12px;line-height:1.25;white-space:nowrap}.bx dd{margin:0;font-weight:600;font-size:15px;line-height:1.25;color:var(--green)}.bx .neg dd{color:var(--red)}.bx .z dd{color:var(--muted);font-weight:400}
 .pir{text-align:right;font-variant-numeric:tabular-nums}.pir .num{font-size:28px;font-weight:700}
 .pts{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
 .pir small,.pts small{display:block;color:var(--muted);font-size:12px;font-weight:400}
@@ -108,7 +110,11 @@ const row=(name,tags,i,big,lab,pts,mult,extra,cls)=>{const r=el("div","row"+(i.w
   const p=el("div","pir");p.append(el("span","num",big));if(lab)p.append(el("small","",lab));const q=el("div","pts",pts);if(mult)q.append(el("small","",mult));
   r.append(n,p,q,el("div","st"+(i.b&&!i.b.final?" live":""),i.txt+(extra?" · "+extra:"")));return r};
 const cls=id=>dir[id]>0?"up":dir[id]<0?"down":"";
-const line=s=>s&&/\d/.test(s.Minutes)?`${s.Minutes} min, ${s.Points} pts, ${s.TotalRebounds} reb, ${s.Assistances} ast`:s?"Hasn't played":"Not in the squad";
+const line=s=>s&&/\d/.test(s.Minutes)?`${s.Minutes} min · 2P\u00a0${s.FieldGoalsMade2}/${s.FieldGoalsAttempted2} · 3P\u00a0${s.FieldGoalsMade3}/${s.FieldGoalsAttempted3} · FT\u00a0${s.FreeThrowsMade}/${s.FreeThrowsAttempted}`:s?"Hasn't played":"Not in the squad";
+// everything PIR is made of: first row adds, second row takes away. The twelve numbers sum to PIR.
+const parts=s=>[["Pts",s.Points],["Reb",s.TotalRebounds],["Ast",s.Assistances],["Steals",s.Steals],["Blocks",s.BlocksFavour],["Fouled",s.FoulsReceived],
+ ["Miss 2",s.FieldGoalsMade2-s.FieldGoalsAttempted2],["Miss 3",s.FieldGoalsMade3-s.FieldGoalsAttempted3],["Miss FT",s.FreeThrowsMade-s.FreeThrowsAttempted],["Turnov.",-s.Turnovers],["Blocked",-s.BlocksAgainst],["Fouls",-s.FoulsCommited]];
+const addStats=(r,s)=>{if(s&&/\d/.test(s.Minutes)){const d=el("dl","bx");parts(s).forEach(([t,v],i)=>{const c=el("div",v?i>5?"neg":"":"z");c.append(el("dt","",t),el("dd","",v?(v>0?"+":"−")+Math.abs(v):"0"));d.append(c)});r.append(d)}return r};
 function draw(){$("rd").textContent="R"+S.round;document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===view));
  const sq=view==="squad";$("totbox").hidden=$("edit").hidden=$("note").hidden=!sq;if(!sq)$("ed").hidden=true;$("filt").hidden=view!=="all";$("clear").hidden=view!=="picks"||!picks.length;
  sq?drawSquad():view==="picks"?drawPicks():drawAll()}
@@ -116,7 +122,7 @@ function draw(){$("rd").textContent="R"+S.round;document.querySelectorAll(".tabs
 function prow(p){const i=info(p.club),s=i.b?.pl[p.id],tags=s?.IsPlaying&&!i.b.final?[["On court","on"]]:[],r=row(p.name,tags,i,i.b?String(s?s.Valuation:0):"–",i.b?"PIR":"","","",i.b?line(s):"",cls(p.id));
  const b=el("button","star"),set=()=>{const on=picks.some(x=>x.id===p.id);b.textContent=on?"★":"☆";b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",(on?"Remove ":"Add ")+p.name+(on?" from":" to")+" my picks")};set();
  b.onclick=()=>{const n=picks.findIndex(x=>x.id===p.id);n<0?picks.push({id:p.id,name:p.name,club:p.club}):picks.splice(n,1);keep();view==="picks"?draw():set()};
- r.children[2].replaceWith(b);return r}
+ r.children[2].replaceWith(b);return addStats(r,s)}
 const val=p=>{const b=info(p.club).b,s=b?.pl[p.id];return b?(s&&/\d/.test(s.Minutes)?s.Valuation:-900):-999};
 const byPir=(a,b)=>val(b)-val(a)||a.name.localeCompare(b.name);
 function drawPicks(){const L=$("list");L.replaceChildren();if(!picks.length){L.append(el("p","muted","No picks yet. Open All players and tap the star next to anyone you want to follow."));return}
@@ -139,7 +145,7 @@ function drawSquad(){const L=$("list");L.replaceChildren();let tot=0,left=0,live
    const pir=s?s.Valuation:0,win=i.m>0,pts=pir*(win?1.1:1)*mult;tot+=pts;
    if(s?.IsPlaying&&!i.b.final)tags.push(["On court","on"]);
    const st=line(s);
-   L.append(row(p.name,tags,i,String(pir),"PIR",fmt(pts),(cap?"×2 ":slot==="bench"?"×0.5 ":"")+(win?"+10%":""),st,cls(p.id)))}}
+   L.append(addStats(row(p.name,tags,i,String(pir),"PIR",fmt(pts),(cap?"×2 ":slot==="bench"?"×0.5 ":"")+(win?"+10%":""),st,cls(p.id)),s))}}
  L.append(el("h2","","Coach"));const i=info(S.coach),g=i.g,nm=g?(g.h===S.coach?g.hn:g.an):S.coach;
  if(i.b){const c=coachPts(i.m);tot+=c;L.append(row(nm+" coach",[],i,(i.m>0?"+":"")+i.m,"margin",fmt(c),"points"))}else L.append(row(nm+" coach",[],i,"–","","",""));
  $("tot").textContent=fmt(tot);$("sub").textContent=[live&&live+" live",left&&left+" still to play",!live&&!left&&"all games done"].filter(Boolean).join(", ")}
