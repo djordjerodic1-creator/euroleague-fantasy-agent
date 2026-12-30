@@ -57,11 +57,13 @@ border-radius:12px;padding:10px 14px;margin-bottom:8px}
 </div><script>
 "use strict";
 const API="https://api-live.euroleague.net/v2/competitions/E/seasons/E2026",LIVE="https://live.euroleague.net/api",KEY="elf-live-v1",$=i=>document.getElementById(i);
-const DEF={round:20,coach:"ULK",cap:"013369",players:[["013369","Carlik Jones","PAR","start"],["007027","Theo Maledon","MAD","start"],["012613","Mikael Jantunen","MAD","start"],
-["011085","Nikolaos Rogkavopoulos","PAN","start"],["012788","Dan Oturu","HTA","start"],["014108","Aliou Diarra","VIR","bench"],["010568","Chris Jones","RED","bench"],
-["014316","Cory Joseph","OLY","six"],["015181","Reginald Perry","BES","bench"],["004007","Ognjen Dobric","RED","bench"]].map(([id,name,club,slot])=>({id,name,club,slot}))};
+const DEF={rev:"r20-t2",round:20,coach:"ULK",cap:"013369",players:[["013369","Carlik Jones","PAR","start"],["007027","Theo Maledon","MAD","start"],["012613","Mikael Jantunen","MAD","bench"],
+["011085","Nikolaos Rogkavopoulos","PAN","bench"],["012788","Dan Oturu","HTA","bench"],["014108","Aliou Diarra","VIR","start"],["010568","Chris Jones","RED","start"],
+["014316","Cory Joseph","OLY","six"],["015181","Reginald Perry","BES","start"],["004007","Ognjen Dobric","RED","bench"]].map(([id,name,club,slot])=>({id,name,club,slot}))};
 let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch{}
 if(!S||!S.players||S.players.length!==10)S=structuredClone(DEF);
+// Same ten players saved before the latest published lineup: take the new roles. Other people's squads are left alone.
+else if(S.rev!==DEF.rev&&S.players.every(p=>DEF.players.some(d=>d.id===p.id)))S=structuredClone(DEF);
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 let games=[],box={},dir={},people=null,timer,nextAt=0,last="",run=0,view="all",picks;
 try{view=localStorage.getItem(KEY+"-view")||"all";picks=JSON.parse(localStorage.getItem(KEY+"-picks"))}catch{}
@@ -155,7 +157,7 @@ $("save").onclick=()=>{const cur=new Map(S.players.map(p=>[`${p.name} (${p.club}
   if(out.some(q=>q.id===p.id))return bad(p.name+" is in there twice.");if(r==="cap"){if(cap)return bad("Pick only one captain.");cap=p.id}out.push({id:p.id,name:p.name,club:p.club,slot:r==="cap"?"start":r})}
  const n=s=>out.filter(p=>p.slot===s).length;if(!cap)return bad("Pick a captain.");
  if(n("start")!==5||n("six")!==1||n("bench")!==4)return bad(`You need 5 starters including the captain, one 6th man and 4 on the bench. You have ${n("start")}, ${n("six")} and ${n("bench")}.`);
- S.players=out;S.cap=cap;S.coach=$("coach").value;store();$("ed").hidden=true;tick();scrollTo({top:0,behavior:"smooth"})};
+ S.players=out;S.cap=cap;S.coach=$("coach").value;S.rev=DEF.rev;store();$("ed").hidden=true;tick();scrollTo({top:0,behavior:"smooth"})};
 $("edit").onclick=openEd;$("cancel").onclick=()=>$("ed").hidden=true;$("ref").onclick=()=>tick();
 const go=d=>{const r=S.round+d;if(r<1||r>38)return;S.round=r;store();games=[];box={};dir={};$("ed").hidden=true;draw();tick()};
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{view=b.dataset.v;keep();draw()});
