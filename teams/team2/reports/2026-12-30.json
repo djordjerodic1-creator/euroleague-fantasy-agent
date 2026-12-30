@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30 10:30 UTC",
+ "generated": "2026-12-30 13:10 UTC",
  "round": 21,
  "budget": {
   "total": 121.7,
@@ -203,6 +203,10 @@
  ],
  "alerts": [
   {
+   "level": "",
+   "text": "News update 14:10 (Budapest): nothing new on any squad player or buy since 11:30 (searched injury reports for Carlik Jones, Maledon, Chris Jones, Diarra, Perry, Joseph, Loyd, Dainja, Parra, Vezenkov, Wright; the R20 report lists Collin Malcolm as a game-time decision for tonight, but his override stays out for R21 until a return is confirmed). No R21 injury report published yet. Variations unchanged."
+  },
+  {
    "level": "high",
    "text": "R20 is still live tonight. Your Tuesday: Carlik Jones (C) 25, Frisch 28, Maledon 21, Kamenjas 9 (6th), Cardenas 10 (bench). Before 18:30 CET move Saric (Efes v Barcelona) into the 6th slot for Kamenjas. Vezenkov (at ASVEL) and Wright (at Virtus) are starting."
   },
@@ -220,6 +224,13 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "rumour",
+   "team": "Barcelona",
+   "text": "Cadena SER names Itoudis (ex-Hapoel) and Paolo Galbiati as possible replacements for Sekulic; no decision reported.",
+   "impact": "Same as the Sekulic item: a change would reshuffle Dainja's and Parra's minutes; keep Sekulic (BAR) off the coach slot.",
+   "source": "https://www.skweek.com/euroleague/euroleague-notebook-dimitris-itoudis-hapoel-scariolo-crvena-zvezda-sekulic-real-madrid-valencia/"
+  },
   {
    "kind": "report",
    "team": "Barcelona",
