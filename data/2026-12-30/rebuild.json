@@ -1,0 +1,362 @@
+{
+ "budget": 115.5,
+ "rounds": [
+  24,
+  25,
+  26
+ ],
+ "current": [
+  {
+   "rd": 24,
+   "mean": 144.5,
+   "p90": 181.0,
+   "p10": 109.9,
+   "p_target": 0.025
+  },
+  {
+   "rd": 25,
+   "mean": 141.4,
+   "p90": 177.8,
+   "p10": 105.3,
+   "p_target": 0.021
+  },
+  {
+   "rd": 26,
+   "mean": 7.9,
+   "p90": 22.7,
+   "p10": -7.6,
+   "p_target": 0.0
+  }
+ ],
+ "plans": [
+  {
+   "players": [
+    "Aliou Diarra",
+    "Carlik Jones",
+    "Chris Duarte",
+    "Clement Frisch",
+    "Giampaolo Ricci",
+    "Mario Saint-Supery",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Nikolaos Rogkavopoulos",
+    "Will Clyburn"
+   ],
+   "coach": "PAM",
+   "cost": 115.5,
+   "bank_after": 0.0,
+   "sell": [
+    "Dan Oturu",
+    "Mikael Jantunen",
+    "Theo Maledon",
+    "Cory Joseph",
+    "Reginald Perry",
+    "Chris Jones",
+    "Ognjen Dobric"
+   ],
+   "buy": [
+    "Chris Duarte",
+    "Clement Frisch",
+    "Giampaolo Ricci",
+    "Mario Saint-Supery",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Will Clyburn"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.058,
+   "avg_mean": 109.0,
+   "rounds": [
+    {
+     "rd": 24,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Will Clyburn",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Chris Duarte",
+     "bench": [
+      "Clement Frisch",
+      "Mario Saint-Supery",
+      "Nikolaos Rogkavopoulos",
+      "Giampaolo Ricci"
+     ],
+     "captain": "Moses Wright",
+     "mean": 162.1,
+     "p90": 200.9,
+     "p10": 123.5,
+     "p_target": 0.105
+    },
+    {
+     "rd": 25,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Will Clyburn",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Chris Duarte",
+     "bench": [
+      "Clement Frisch",
+      "Mario Saint-Supery",
+      "Nikolaos Rogkavopoulos",
+      "Giampaolo Ricci"
+     ],
+     "captain": "Moses Wright",
+     "mean": 154.8,
+     "p90": 193.4,
+     "p10": 116.2,
+     "p_target": 0.068
+    },
+    {
+     "rd": 26,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Chris Duarte",
+      "Clement Frisch",
+      "Giampaolo Ricci",
+      "Aliou Diarra"
+     ],
+     "sixth": "Mario Saint-Supery",
+     "bench": [
+      "Moses Wright",
+      "Nadir Hifi",
+      "Nikolaos Rogkavopoulos",
+      "Will Clyburn"
+     ],
+     "captain": "Carlik Jones",
+     "mean": 10.1,
+     "p90": 24.0,
+     "p10": -6.6,
+     "p_target": 0.0
+    }
+   ]
+  },
+  {
+   "players": [
+    "Aliou Diarra",
+    "Alvaro Cardenas",
+    "Carlik Jones",
+    "Clement Frisch",
+    "Mario Saint-Supery",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Nikola Mirotic",
+    "Nikolaos Rogkavopoulos",
+    "Will Clyburn"
+   ],
+   "coach": "RED",
+   "cost": 115.2,
+   "bank_after": 0.3,
+   "sell": [
+    "Dan Oturu",
+    "Mikael Jantunen",
+    "Theo Maledon",
+    "Cory Joseph",
+    "Reginald Perry",
+    "Chris Jones",
+    "Ognjen Dobric"
+   ],
+   "buy": [
+    "Alvaro Cardenas",
+    "Clement Frisch",
+    "Mario Saint-Supery",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Nikola Mirotic",
+    "Will Clyburn"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.052,
+   "avg_mean": 107.0,
+   "rounds": [
+    {
+     "rd": 24,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Will Clyburn",
+      "Nikola Mirotic",
+      "Moses Wright"
+     ],
+     "sixth": "Aliou Diarra",
+     "bench": [
+      "Clement Frisch",
+      "Mario Saint-Supery",
+      "Alvaro Cardenas",
+      "Nikolaos Rogkavopoulos"
+     ],
+     "captain": "Moses Wright",
+     "mean": 159.0,
+     "p90": 199.4,
+     "p10": 118.9,
+     "p_target": 0.098
+    },
+    {
+     "rd": 25,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Will Clyburn",
+      "Nikola Mirotic",
+      "Moses Wright"
+     ],
+     "sixth": "Aliou Diarra",
+     "bench": [
+      "Clement Frisch",
+      "Mario Saint-Supery",
+      "Nikolaos Rogkavopoulos",
+      "Alvaro Cardenas"
+     ],
+     "captain": "Moses Wright",
+     "mean": 154.1,
+     "p90": 191.8,
+     "p10": 115.9,
+     "p_target": 0.058
+    },
+    {
+     "rd": 26,
+     "formation": "2-2-1",
+     "starters": [
+      "Alvaro Cardenas",
+      "Carlik Jones",
+      "Clement Frisch",
+      "Nikola Mirotic",
+      "Aliou Diarra"
+     ],
+     "sixth": "Mario Saint-Supery",
+     "bench": [
+      "Moses Wright",
+      "Nadir Hifi",
+      "Nikolaos Rogkavopoulos",
+      "Will Clyburn"
+     ],
+     "captain": "Alvaro Cardenas",
+     "mean": 7.8,
+     "p90": 22.9,
+     "p10": -8.1,
+     "p_target": 0.0
+    }
+   ]
+  },
+  {
+   "players": [
+    "Aliou Diarra",
+    "Alvaro Cardenas",
+    "Carlik Jones",
+    "Mario Saint-Supery",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Nikolaos Rogkavopoulos",
+    "Stefan Joksimovic",
+    "Tyson Ward",
+    "Will Clyburn"
+   ],
+   "coach": "ULK",
+   "cost": 115.5,
+   "bank_after": 0.0,
+   "sell": [
+    "Dan Oturu",
+    "Mikael Jantunen",
+    "Theo Maledon",
+    "Cory Joseph",
+    "Reginald Perry",
+    "Chris Jones",
+    "Ognjen Dobric"
+   ],
+   "buy": [
+    "Alvaro Cardenas",
+    "Mario Saint-Supery",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Stefan Joksimovic",
+    "Tyson Ward",
+    "Will Clyburn"
+   ],
+   "coach_change": false,
+   "avg_p_target": 0.051,
+   "avg_mean": 107.2,
+   "rounds": [
+    {
+     "rd": 24,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Will Clyburn",
+      "Tyson Ward",
+      "Moses Wright"
+     ],
+     "sixth": "Aliou Diarra",
+     "bench": [
+      "Mario Saint-Supery",
+      "Alvaro Cardenas",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos"
+     ],
+     "captain": "Moses Wright",
+     "mean": 158.2,
+     "p90": 197.3,
+     "p10": 118.6,
+     "p_target": 0.084
+    },
+    {
+     "rd": 25,
+     "formation": "1-2-2",
+     "starters": [
+      "Carlik Jones",
+      "Will Clyburn",
+      "Tyson Ward",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Nadir Hifi",
+     "bench": [
+      "Mario Saint-Supery",
+      "Nikolaos Rogkavopoulos",
+      "Alvaro Cardenas",
+      "Stefan Joksimovic"
+     ],
+     "captain": "Moses Wright",
+     "mean": 155.2,
+     "p90": 193.8,
+     "p10": 114.9,
+     "p_target": 0.068
+    },
+    {
+     "rd": 26,
+     "formation": "2-2-1",
+     "starters": [
+      "Alvaro Cardenas",
+      "Carlik Jones",
+      "Nikolaos Rogkavopoulos",
+      "Stefan Joksimovic",
+      "Aliou Diarra"
+     ],
+     "sixth": "Mario Saint-Supery",
+     "bench": [
+      "Moses Wright",
+      "Nadir Hifi",
+      "Tyson Ward",
+      "Will Clyburn"
+     ],
+     "captain": "Alvaro Cardenas",
+     "mean": 8.1,
+     "p90": 22.5,
+     "p10": -7.3,
+     "p_target": 0.0
+    }
+   ]
+  }
+ ],
+ "window_before": 24,
+ "window": "16 Jan – 21 Jan"
+}

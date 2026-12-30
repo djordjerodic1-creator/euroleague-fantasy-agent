@@ -1,0 +1,348 @@
+{
+ "budget": 121.4,
+ "rounds": [
+  24,
+  25,
+  26
+ ],
+ "current": [
+  {
+   "rd": 24,
+   "mean": 150.6,
+   "p90": 188.7,
+   "p10": 112.8,
+   "p_target": 0.047
+  },
+  {
+   "rd": 25,
+   "mean": 158.9,
+   "p90": 198.4,
+   "p10": 119.0,
+   "p_target": 0.093
+  },
+  {
+   "rd": 26,
+   "mean": 2.3,
+   "p90": 19.7,
+   "p10": -10.2,
+   "p_target": 0.0
+  }
+ ],
+ "plans": [
+  {
+   "players": [
+    "Alvaro Cardenas",
+    "Carlik Jones",
+    "Clement Frisch",
+    "Dain Dainja",
+    "Mario Saint-Supery",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Nikolaos Rogkavopoulos",
+    "Sasha Vezenkov",
+    "Will Clyburn"
+   ],
+   "coach": "ULK",
+   "cost": 121.4,
+   "bank_after": 0.0,
+   "sell": [
+    "Theo Maledon",
+    "Kenan Kamenjas",
+    "Cory Joseph",
+    "Dario Saric"
+   ],
+   "buy": [
+    "Dain Dainja",
+    "Mario Saint-Supery",
+    "Nadir Hifi",
+    "Will Clyburn"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.08,
+   "avg_mean": 110.5,
+   "rounds": [
+    {
+     "rd": 24,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Sasha Vezenkov",
+      "Will Clyburn",
+      "Moses Wright"
+     ],
+     "sixth": "Dain Dainja",
+     "bench": [
+      "Clement Frisch",
+      "Mario Saint-Supery",
+      "Alvaro Cardenas",
+      "Nikolaos Rogkavopoulos"
+     ],
+     "captain": "Moses Wright",
+     "mean": 162.7,
+     "p90": 203.1,
+     "p10": 122.4,
+     "p_target": 0.118
+    },
+    {
+     "rd": 25,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Sasha Vezenkov",
+      "Will Clyburn",
+      "Moses Wright"
+     ],
+     "sixth": "Dain Dainja",
+     "bench": [
+      "Clement Frisch",
+      "Mario Saint-Supery",
+      "Nikolaos Rogkavopoulos",
+      "Alvaro Cardenas"
+     ],
+     "captain": "Sasha Vezenkov",
+     "mean": 160.8,
+     "p90": 202.9,
+     "p10": 116.9,
+     "p_target": 0.123
+    },
+    {
+     "rd": 26,
+     "formation": "2-2-1",
+     "starters": [
+      "Alvaro Cardenas",
+      "Carlik Jones",
+      "Clement Frisch",
+      "Nikolaos Rogkavopoulos",
+      "Dain Dainja"
+     ],
+     "sixth": "Mario Saint-Supery",
+     "bench": [
+      "Moses Wright",
+      "Nadir Hifi",
+      "Sasha Vezenkov",
+      "Will Clyburn"
+     ],
+     "captain": "Alvaro Cardenas",
+     "mean": 7.9,
+     "p90": 22.6,
+     "p10": -7.5,
+     "p_target": 0.0
+    }
+   ]
+  },
+  {
+   "players": [
+    "Aliou Diarra",
+    "Carlik Jones",
+    "Clement Frisch",
+    "Mario Saint-Supery",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Nikolaos Rogkavopoulos",
+    "Stefan Joksimovic",
+    "Theo Maledon",
+    "Will Clyburn"
+   ],
+   "coach": "PAM",
+   "cost": 121.0,
+   "bank_after": 0.4,
+   "sell": [
+    "Sasha Vezenkov",
+    "Kenan Kamenjas",
+    "Cory Joseph",
+    "Dario Saric",
+    "Alvaro Cardenas"
+   ],
+   "buy": [
+    "Aliou Diarra",
+    "Mario Saint-Supery",
+    "Nadir Hifi",
+    "Stefan Joksimovic",
+    "Will Clyburn"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.077,
+   "avg_mean": 113.1,
+   "rounds": [
+    {
+     "rd": 24,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Will Clyburn",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Theo Maledon",
+     "bench": [
+      "Clement Frisch",
+      "Mario Saint-Supery",
+      "Stefan Joksimovic",
+      "Nikolaos Rogkavopoulos"
+     ],
+     "captain": "Moses Wright",
+     "mean": 169.5,
+     "p90": 208.6,
+     "p10": 131.6,
+     "p_target": 0.154
+    },
+    {
+     "rd": 25,
+     "formation": "3-1-1",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Theo Maledon",
+      "Will Clyburn",
+      "Moses Wright"
+     ],
+     "sixth": "Aliou Diarra",
+     "bench": [
+      "Clement Frisch",
+      "Mario Saint-Supery",
+      "Nikolaos Rogkavopoulos",
+      "Stefan Joksimovic"
+     ],
+     "captain": "Moses Wright",
+     "mean": 159.4,
+     "p90": 196.5,
+     "p10": 121.6,
+     "p_target": 0.077
+    },
+    {
+     "rd": 26,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Mario Saint-Supery",
+      "Clement Frisch",
+      "Nikolaos Rogkavopoulos",
+      "Aliou Diarra"
+     ],
+     "sixth": "Moses Wright",
+     "bench": [
+      "Nadir Hifi",
+      "Stefan Joksimovic",
+      "Theo Maledon",
+      "Will Clyburn"
+     ],
+     "captain": "Carlik Jones",
+     "mean": 10.4,
+     "p90": 24.5,
+     "p10": -6.5,
+     "p_target": 0.0
+    }
+   ]
+  },
+  {
+   "players": [
+    "Carlik Jones",
+    "Clement Frisch",
+    "Dain Dainja",
+    "Mario Saint-Supery",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Nikolaos Rogkavopoulos",
+    "Sasha Vezenkov",
+    "Sebastian Herrera",
+    "Will Clyburn"
+   ],
+   "coach": "PAM",
+   "cost": 121.3,
+   "bank_after": 0.1,
+   "sell": [
+    "Theo Maledon",
+    "Kenan Kamenjas",
+    "Cory Joseph",
+    "Dario Saric",
+    "Alvaro Cardenas"
+   ],
+   "buy": [
+    "Dain Dainja",
+    "Mario Saint-Supery",
+    "Nadir Hifi",
+    "Sebastian Herrera",
+    "Will Clyburn"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.077,
+   "avg_mean": 111.5,
+   "rounds": [
+    {
+     "rd": 24,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Sasha Vezenkov",
+      "Will Clyburn",
+      "Moses Wright"
+     ],
+     "sixth": "Dain Dainja",
+     "bench": [
+      "Clement Frisch",
+      "Mario Saint-Supery",
+      "Sebastian Herrera",
+      "Nikolaos Rogkavopoulos"
+     ],
+     "captain": "Moses Wright",
+     "mean": 164.0,
+     "p90": 203.2,
+     "p10": 125.4,
+     "p_target": 0.117
+    },
+    {
+     "rd": 25,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Sasha Vezenkov",
+      "Will Clyburn",
+      "Moses Wright"
+     ],
+     "sixth": "Dain Dainja",
+     "bench": [
+      "Clement Frisch",
+      "Mario Saint-Supery",
+      "Nikolaos Rogkavopoulos",
+      "Sebastian Herrera"
+     ],
+     "captain": "Sasha Vezenkov",
+     "mean": 160.6,
+     "p90": 202.3,
+     "p10": 118.3,
+     "p_target": 0.113
+    },
+    {
+     "rd": 26,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Mario Saint-Supery",
+      "Clement Frisch",
+      "Nikolaos Rogkavopoulos",
+      "Dain Dainja"
+     ],
+     "sixth": "Moses Wright",
+     "bench": [
+      "Nadir Hifi",
+      "Sasha Vezenkov",
+      "Sebastian Herrera",
+      "Will Clyburn"
+     ],
+     "captain": "Carlik Jones",
+     "mean": 9.9,
+     "p90": 23.9,
+     "p10": -6.8,
+     "p_target": 0.0
+    }
+   ]
+  }
+ ],
+ "window_before": 24,
+ "window": "16 Jan – 21 Jan"
+}
