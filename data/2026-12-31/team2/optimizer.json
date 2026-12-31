@@ -1,0 +1,1178 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 149.4,
+  "p90": 184.6,
+  "p10": 113.6,
+  "p_target": 0.035
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Alvaro Cardenas",
+     "out_price": 4.7,
+     "in": "Isaia Cordinier",
+     "in_price": 4
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.5,
+     "in": "Chris Jones",
+     "in_price": 14.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.7,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Isaia Cordinier",
+    "Sasha Vezenkov",
+    "Chima Moneke",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Chris Jones",
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Moses Wright",
+   "mean": 173.2,
+   "p90": 214.2,
+   "p10": 129.4,
+   "p_target": 0.204,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Isaia Cordinier",
+      "Chris Jones",
+      18.0
+     ],
+     [
+      "Cory Joseph",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Carlik Jones",
+      "Clement Frisch",
+      8.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Sasha Vezenkov",
+     "out_price": 19.9,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Alvaro Cardenas",
+     "out_price": 4.7,
+     "in": "Darius Thompson",
+     "in_price": 8.3
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Azuolas Tubelis",
+     "in_price": 13.9
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 2.1,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Theo Maledon",
+    "Chima Moneke",
+    "Azuolas Tubelis",
+    "Moses Wright"
+   ],
+   "sixth": "Darius Thompson",
+   "bench": [
+    "Kenan Kamenjas",
+    "Cory Joseph",
+    "Clement Frisch",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Moses Wright",
+   "mean": 174.0,
+   "p90": 213.7,
+   "p10": 132.6,
+   "p_target": 0.201,
+   "nights": {
+    "count": {
+     "2": 7,
+     "3": 3
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 3"
+    ],
+    "plan": [
+     [
+      "Darius Thompson",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Azuolas Tubelis",
+      "Clement Frisch",
+      8.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Sasha Vezenkov",
+     "out_price": 19.9,
+     "in": "Azuolas Tubelis",
+     "in_price": 13.9
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Cory Joseph",
+     "out_price": 7.4,
+     "in": "Elie Okobo",
+     "in_price": 12.3
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.8,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Azuolas Tubelis",
+    "Chima Moneke",
+    "Moses Wright"
+   ],
+   "sixth": "Elie Okobo",
+   "bench": [
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Nikolaos Rogkavopoulos",
+    "Alvaro Cardenas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 173.6,
+   "p90": 213.9,
+   "p10": 131.9,
+   "p_target": 0.2,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Azuolas Tubelis",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Theo Maledon",
+      "Clement Frisch",
+      8.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Alvaro Cardenas",
+     "out_price": 4.7,
+     "in": "Isaia Cordinier",
+     "in_price": 4
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.7,
+     "in": "Ognjen Dobric",
+     "in_price": 4.6
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Chima Moneke",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Ognjen Dobric",
+    "Isaia Cordinier"
+   ],
+   "captain": "Moses Wright",
+   "mean": 173.6,
+   "p90": 212.2,
+   "p10": 132.0,
+   "p_target": 0.2,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Cory Joseph",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Theo Maledon",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Sasha Vezenkov",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Sasha Vezenkov",
+     "out_price": 19.9,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Cory Joseph",
+     "out_price": 7.4,
+     "in": "Evan Fournier",
+     "in_price": 11.7
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Azuolas Tubelis",
+     "in_price": 13.9
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.4,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Theo Maledon",
+    "Chima Moneke",
+    "Azuolas Tubelis",
+    "Moses Wright"
+   ],
+   "sixth": "Evan Fournier",
+   "bench": [
+    "Kenan Kamenjas",
+    "Clement Frisch",
+    "Nikolaos Rogkavopoulos",
+    "Alvaro Cardenas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 173.9,
+   "p90": 212.2,
+   "p10": 134.3,
+   "p_target": 0.195,
+   "nights": {
+    "count": {
+     "2": 7,
+     "3": 3
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 3"
+    ],
+    "plan": [
+     [
+      "Evan Fournier",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Azuolas Tubelis",
+      "Clement Frisch",
+      8.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Alvaro Cardenas",
+     "out_price": 4.7,
+     "in": "Sergio Llull",
+     "in_price": 4.1
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.7,
+     "in": "Ognjen Dobric",
+     "in_price": 4.6
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.4,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Chima Moneke",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Ognjen Dobric",
+    "Sergio Llull"
+   ],
+   "captain": "Moses Wright",
+   "mean": 172.9,
+   "p90": 211.6,
+   "p10": 131.4,
+   "p_target": 0.193,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Cory Joseph",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Theo Maledon",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Sasha Vezenkov",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Cory Joseph",
+     "out_price": 7.4,
+     "in": "Isaia Cordinier",
+     "in_price": 4
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.7,
+     "in": "Semi Ojeleye",
+     "in_price": 7.4
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.4,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Chima Moneke",
+    "Moses Wright"
+   ],
+   "sixth": "Isaia Cordinier",
+   "bench": [
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Semi Ojeleye",
+    "Alvaro Cardenas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 172.4,
+   "p90": 211.3,
+   "p10": 130.4,
+   "p_target": 0.187,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Isaia Cordinier",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Theo Maledon",
+      "Semi Ojeleye",
+      9.2
+     ],
+     [
+      "Sasha Vezenkov",
+      "Clement Frisch",
+      8.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Azuolas Tubelis",
+     "in_price": 13.9
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Alvaro Cardenas",
+     "out_price": 4.7,
+     "in": "Isaia Cordinier",
+     "in_price": 4
+    },
+    {
+     "out": "Cory Joseph",
+     "out_price": 7.4,
+     "in": "Darius Thompson",
+     "in_price": 8.3
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.7,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Azuolas Tubelis",
+    "Moses Wright"
+   ],
+   "sixth": "Darius Thompson",
+   "bench": [
+    "Kenan Kamenjas",
+    "Clement Frisch",
+    "Nikolaos Rogkavopoulos",
+    "Isaia Cordinier"
+   ],
+   "captain": "Moses Wright",
+   "mean": 172.2,
+   "p90": 211.3,
+   "p10": 133.2,
+   "p_target": 0.179,
+   "nights": {
+    "count": {
+     "2": 8,
+     "3": 2
+    },
+    "starters": {
+     "2": 5,
+     "3": 0
+    },
+    "balanced": false,
+    "reasons": [
+     "only 2 of 10 play on night 3",
+     "no starter or 6th man on a later night (no armband switch)"
+    ],
+    "plan": [
+     [
+      "Darius Thompson",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Azuolas Tubelis",
+      "Clement Frisch",
+      8.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Alvaro Cardenas",
+     "out_price": 4.7,
+     "in": "Isaia Cordinier",
+     "in_price": 4
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.7,
+     "in": "Leopold Cavaliere",
+     "in_price": 4.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.9,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Theo Maledon",
+    "Sasha Vezenkov",
+    "Chima Moneke",
+    "Moses Wright"
+   ],
+   "sixth": "Kenan Kamenjas",
+   "bench": [
+    "Cory Joseph",
+    "Clement Frisch",
+    "Isaia Cordinier",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Moses Wright",
+   "mean": 171.5,
+   "p90": 210.4,
+   "p10": 130.5,
+   "p_target": 0.178,
+   "nights": {
+    "count": {
+     "2": 7,
+     "3": 3
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 3",
+     "no later-night bench player to replace Wright"
+    ],
+    "plan": [
+     [
+      "Theo Maledon",
+      "Clement Frisch",
+      8.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Cory Joseph",
+     "out_price": 7.4,
+     "in": "Isaia Cordinier",
+     "in_price": 4
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.7,
+     "in": "Oscar Da Silva",
+     "in_price": 7.3
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Chima Moneke",
+    "Moses Wright"
+   ],
+   "sixth": "Isaia Cordinier",
+   "bench": [
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Oscar Da Silva",
+    "Alvaro Cardenas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 171.8,
+   "p90": 210.1,
+   "p10": 131.2,
+   "p_target": 0.176,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Isaia Cordinier",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Theo Maledon",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Sasha Vezenkov",
+      "Oscar Da Silva",
+      8.1
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.5,
+     "in": "Chris Jones",
+     "in_price": 14.2
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    },
+    {
+     "out": "Alvaro Cardenas",
+     "out_price": 4.7,
+     "in": "Mario Saint-Supery",
+     "in_price": 4.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.9,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Cory Joseph",
+    "Sasha Vezenkov",
+    "Nikolaos Rogkavopoulos",
+    "Moses Wright"
+   ],
+   "sixth": "Chima Moneke",
+   "bench": [
+    "Chris Jones",
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Mario Saint-Supery"
+   ],
+   "captain": "Moses Wright",
+   "mean": 173.0,
+   "p90": 214.3,
+   "p10": 129.5,
+   "p_target": 0.206,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 5,
+     "3": 0
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Nikolaos Rogkavopoulos",
+      "Chris Jones",
+      18.0
+     ],
+     [
+      "Cory Joseph",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Carlik Jones",
+      "Clement Frisch",
+      8.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Alvaro Cardenas",
+     "out_price": 4.7,
+     "in": "Isaia Cordinier",
+     "in_price": 4
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    },
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.5,
+     "in": "Chris Jones",
+     "in_price": 14.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.7,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Isaia Cordinier",
+    "Sasha Vezenkov",
+    "Chima Moneke",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Chris Jones",
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Nikolaos Rogkavopoulos"
+   ],
+   "captain": "Moses Wright",
+   "mean": 173.2,
+   "p90": 214.2,
+   "p10": 129.4,
+   "p_target": 0.204,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Isaia Cordinier",
+      "Chris Jones",
+      18.0
+     ],
+     [
+      "Cory Joseph",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Carlik Jones",
+      "Clement Frisch",
+      8.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Theo Maledon",
+     "out_price": 15.5,
+     "in": "Chris Jones",
+     "in_price": 14.2
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    },
+    {
+     "out": "Alvaro Cardenas",
+     "out_price": 4.7,
+     "in": "Daniel Hackett",
+     "in_price": 4.5
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.2,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Cory Joseph",
+    "Sasha Vezenkov",
+    "Nikolaos Rogkavopoulos",
+    "Moses Wright"
+   ],
+   "sixth": "Chima Moneke",
+   "bench": [
+    "Chris Jones",
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Daniel Hackett"
+   ],
+   "captain": "Moses Wright",
+   "mean": 172.8,
+   "p90": 214.0,
+   "p10": 129.1,
+   "p_target": 0.203,
+   "nights": {
+    "count": {
+     "2": 5,
+     "3": 5
+    },
+    "starters": {
+     "2": 5,
+     "3": 0
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Nikolaos Rogkavopoulos",
+      "Chris Jones",
+      18.0
+     ],
+     [
+      "Cory Joseph",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Carlik Jones",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Sasha Vezenkov",
+      "Daniel Hackett",
+      5.9
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Alvaro Cardenas",
+     "out_price": 4.7,
+     "in": "Isaia Cordinier",
+     "in_price": 4
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos",
+     "out_price": 4.7,
+     "in": "Ognjen Dobric",
+     "in_price": 4.6
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Chima Moneke",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Ognjen Dobric",
+    "Isaia Cordinier"
+   ],
+   "captain": "Moses Wright",
+   "mean": 173.6,
+   "p90": 212.2,
+   "p10": 132.0,
+   "p_target": 0.2,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Cory Joseph",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Theo Maledon",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Sasha Vezenkov",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Sasha Vezenkov",
+     "out_price": 19.9,
+     "in": "Azuolas Tubelis",
+     "in_price": 13.9
+    },
+    {
+     "out": "Coach HTA",
+     "out_price": 6.6,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Cory Joseph",
+     "out_price": 7.4,
+     "in": "Elie Okobo",
+     "in_price": 12.3
+    },
+    {
+     "out": "Dario Saric",
+     "out_price": 14.8,
+     "in": "Chima Moneke",
+     "in_price": 15.1
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.8,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Azuolas Tubelis",
+    "Chima Moneke",
+    "Moses Wright"
+   ],
+   "sixth": "Elie Okobo",
+   "bench": [
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Nikolaos Rogkavopoulos",
+    "Alvaro Cardenas"
+   ],
+   "captain": "Moses Wright",
+   "mean": 173.6,
+   "p90": 213.9,
+   "p10": 131.9,
+   "p_target": 0.2,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Azuolas Tubelis",
+      "Kenan Kamenjas",
+      11.5
+     ],
+     [
+      "Theo Maledon",
+      "Clement Frisch",
+      8.9
+     ]
+    ]
+   }
+  }
+ ]
+}

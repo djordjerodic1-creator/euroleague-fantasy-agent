@@ -1,0 +1,1225 @@
+{
+ "target": 200.0,
+ "current_best_lineup": {
+  "mean": 131.5,
+  "p90": 169.3,
+  "p10": 94.1,
+  "p_target": 0.011
+ },
+ "plans": [
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Clement Frisch",
+     "in_price": 5.0
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Semi Ojeleye",
+     "in_price": 7.4
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.4,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Chris Jones",
+    "Nikolaos Rogkavopoulos",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Semi Ojeleye",
+    "Aliou Diarra",
+    "Clement Frisch",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 165.5,
+   "p90": 205.7,
+   "p10": 124.7,
+   "p_target": 0.136,
+   "nights": {
+    "count": {
+     "2": 5,
+     "3": 5
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Nikolaos Rogkavopoulos",
+      "Semi Ojeleye",
+      9.2
+     ],
+     [
+      "Cory Joseph",
+      "Aliou Diarra",
+      15.9
+     ],
+     [
+      "Theo Maledon",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Carlik Jones",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Leopold Cavaliere",
+     "in_price": 4.2
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Semi Ojeleye",
+     "in_price": 7.4
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.2,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Cory Joseph",
+    "Nikolaos Rogkavopoulos",
+    "Moses Wright"
+   ],
+   "sixth": "Chris Jones",
+   "bench": [
+    "Semi Ojeleye",
+    "Aliou Diarra",
+    "Leopold Cavaliere",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 163.5,
+   "p90": 204.3,
+   "p10": 121.5,
+   "p_target": 0.124,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 5,
+     "3": 0
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Nikolaos Rogkavopoulos",
+      "Semi Ojeleye",
+      9.2
+     ],
+     [
+      "Cory Joseph",
+      "Aliou Diarra",
+      15.9
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Clement Frisch",
+     "in_price": 5.0
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Gabriele Procida",
+     "in_price": 6.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.0,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Cory Joseph",
+    "Gabriele Procida",
+    "Moses Wright"
+   ],
+   "sixth": "Chris Jones",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Aliou Diarra",
+    "Clement Frisch",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 164.9,
+   "p90": 203.1,
+   "p10": 125.8,
+   "p_target": 0.123,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 5,
+     "3": 0
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Gabriele Procida",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Cory Joseph",
+      "Aliou Diarra",
+      15.9
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Stefan Joksimovic",
+     "in_price": 4.9
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Semi Ojeleye",
+     "in_price": 7.4
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Chris Jones",
+    "Nikolaos Rogkavopoulos",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Semi Ojeleye",
+    "Aliou Diarra",
+    "Stefan Joksimovic",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 163.9,
+   "p90": 204.1,
+   "p10": 122.9,
+   "p_target": 0.123,
+   "nights": {
+    "count": {
+     "2": 5,
+     "3": 5
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Nikolaos Rogkavopoulos",
+      "Semi Ojeleye",
+      9.2
+     ],
+     [
+      "Cory Joseph",
+      "Aliou Diarra",
+      15.9
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      6.4
+     ],
+     [
+      "Carlik Jones",
+      "Stefan Joksimovic",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Clement Frisch",
+     "in_price": 5.0
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Santi Yusta",
+     "in_price": 7.3
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Cory Joseph",
+    "Santi Yusta",
+    "Moses Wright"
+   ],
+   "sixth": "Chris Jones",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Aliou Diarra",
+    "Clement Frisch",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 165.0,
+   "p90": 202.9,
+   "p10": 125.7,
+   "p_target": 0.119,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 5,
+     "3": 0
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Santi Yusta",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Cory Joseph",
+      "Aliou Diarra",
+      15.9
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Clement Frisch",
+     "in_price": 5.0
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Oscar Da Silva",
+     "in_price": 7.3
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Chris Jones",
+    "Nikolaos Rogkavopoulos",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Oscar Da Silva",
+    "Aliou Diarra",
+    "Clement Frisch",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 164.7,
+   "p90": 203.3,
+   "p10": 126.2,
+   "p_target": 0.118,
+   "nights": {
+    "count": {
+     "2": 5,
+     "3": 5
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Nikolaos Rogkavopoulos",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Cory Joseph",
+      "Aliou Diarra",
+      15.9
+     ],
+     [
+      "Theo Maledon",
+      "Oscar Da Silva",
+      8.1
+     ],
+     [
+      "Carlik Jones",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Leopold Cavaliere",
+     "in_price": 4.2
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Marius Grigonis",
+     "in_price": 8.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.4,
+   "formation": "2-1-2",
+   "starters": [
+    "Carlik Jones",
+    "Theo Maledon",
+    "Marius Grigonis",
+    "Moses Wright",
+    "Aliou Diarra"
+   ],
+   "sixth": "Chris Jones",
+   "bench": [
+    "Cory Joseph",
+    "Nikolaos Rogkavopoulos",
+    "Ognjen Dobric",
+    "Leopold Cavaliere"
+   ],
+   "captain": "Moses Wright",
+   "mean": 163.1,
+   "p90": 202.6,
+   "p10": 123.5,
+   "p_target": 0.116,
+   "nights": {
+    "count": {
+     "2": 7,
+     "3": 3
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": false,
+    "reasons": [
+     "only 3 of 10 play on night 3"
+    ],
+    "plan": [
+     [
+      "Marius Grigonis",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Clement Frisch",
+     "in_price": 5.0
+    },
+    {
+     "out": "Aliou Diarra",
+     "out_price": 14.4,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Semi Ojeleye",
+     "in_price": 7.4
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.3,
+   "formation": "2-1-2",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Nikolaos Rogkavopoulos",
+    "Dan Oturu",
+    "Moses Wright"
+   ],
+   "sixth": "Chris Jones",
+   "bench": [
+    "Semi Ojeleye",
+    "Cory Joseph",
+    "Clement Frisch",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 163.2,
+   "p90": 202.4,
+   "p10": 121.4,
+   "p_target": 0.114,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 5,
+     "3": 0
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Nikolaos Rogkavopoulos",
+      "Semi Ojeleye",
+      9.2
+     ],
+     [
+      "Dan Oturu",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Clement Frisch",
+     "in_price": 5.0
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Rodions Kurucs",
+     "in_price": 5.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 2.0,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Chris Jones",
+    "Nikolaos Rogkavopoulos",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Rodions Kurucs",
+    "Aliou Diarra",
+    "Clement Frisch",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 164.1,
+   "p90": 202.1,
+   "p10": 125.5,
+   "p_target": 0.113,
+   "nights": {
+    "count": {
+     "2": 5,
+     "3": 5
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Nikolaos Rogkavopoulos",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Cory Joseph",
+      "Aliou Diarra",
+      15.9
+     ],
+     [
+      "Theo Maledon",
+      "Rodions Kurucs",
+      7.0
+     ],
+     [
+      "Carlik Jones",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Clement Frisch",
+     "in_price": 5.0
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Dejan Davidovac",
+     "in_price": 5.2
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 2.6,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Chris Jones",
+    "Nikolaos Rogkavopoulos",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Dejan Davidovac",
+    "Aliou Diarra",
+    "Clement Frisch",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 163.6,
+   "p90": 202.4,
+   "p10": 124.5,
+   "p_target": 0.113,
+   "nights": {
+    "count": {
+     "2": 5,
+     "3": 5
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Nikolaos Rogkavopoulos",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Cory Joseph",
+      "Aliou Diarra",
+      15.9
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      6.4
+     ],
+     [
+      "Carlik Jones",
+      "Dejan Davidovac",
+      6.0
+     ]
+    ]
+   }
+  }
+ ],
+ "balanced_plans": [
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Clement Frisch",
+     "in_price": 5.0
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Semi Ojeleye",
+     "in_price": 7.4
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.4,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Chris Jones",
+    "Nikolaos Rogkavopoulos",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Semi Ojeleye",
+    "Aliou Diarra",
+    "Clement Frisch",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 165.5,
+   "p90": 205.7,
+   "p10": 124.7,
+   "p_target": 0.136,
+   "nights": {
+    "count": {
+     "2": 5,
+     "3": 5
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Nikolaos Rogkavopoulos",
+      "Semi Ojeleye",
+      9.2
+     ],
+     [
+      "Cory Joseph",
+      "Aliou Diarra",
+      15.9
+     ],
+     [
+      "Theo Maledon",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Carlik Jones",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Leopold Cavaliere",
+     "in_price": 4.2
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Semi Ojeleye",
+     "in_price": 7.4
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.2,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Cory Joseph",
+    "Nikolaos Rogkavopoulos",
+    "Moses Wright"
+   ],
+   "sixth": "Chris Jones",
+   "bench": [
+    "Semi Ojeleye",
+    "Aliou Diarra",
+    "Leopold Cavaliere",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 163.5,
+   "p90": 204.3,
+   "p10": 121.5,
+   "p_target": 0.124,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 5,
+     "3": 0
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Nikolaos Rogkavopoulos",
+      "Semi Ojeleye",
+      9.2
+     ],
+     [
+      "Cory Joseph",
+      "Aliou Diarra",
+      15.9
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Clement Frisch",
+     "in_price": 5.0
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Gabriele Procida",
+     "in_price": 6.8
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 1.0,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Cory Joseph",
+    "Gabriele Procida",
+    "Moses Wright"
+   ],
+   "sixth": "Chris Jones",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Aliou Diarra",
+    "Clement Frisch",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 164.9,
+   "p90": 203.1,
+   "p10": 125.8,
+   "p_target": 0.123,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 5,
+     "3": 0
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Gabriele Procida",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Cory Joseph",
+      "Aliou Diarra",
+      15.9
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Stefan Joksimovic",
+     "in_price": 4.9
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Semi Ojeleye",
+     "in_price": 7.4
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Chris Jones",
+    "Nikolaos Rogkavopoulos",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Semi Ojeleye",
+    "Aliou Diarra",
+    "Stefan Joksimovic",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 163.9,
+   "p90": 204.1,
+   "p10": 122.9,
+   "p_target": 0.123,
+   "nights": {
+    "count": {
+     "2": 5,
+     "3": 5
+    },
+    "starters": {
+     "2": 4,
+     "3": 1
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Nikolaos Rogkavopoulos",
+      "Semi Ojeleye",
+      9.2
+     ],
+     [
+      "Cory Joseph",
+      "Aliou Diarra",
+      15.9
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      6.4
+     ],
+     [
+      "Carlik Jones",
+      "Stefan Joksimovic",
+      5.8
+     ]
+    ]
+   }
+  },
+  {
+   "trades": [
+    {
+     "out": "Coach ULK",
+     "out_price": 9.0,
+     "in": "Coach RED",
+     "in_price": 7.2
+    },
+    {
+     "out": "Reginald Perry",
+     "out_price": 7.6,
+     "in": "Clement Frisch",
+     "in_price": 5.0
+    },
+    {
+     "out": "Dan Oturu",
+     "out_price": 14.5,
+     "in": "Moses Wright",
+     "in_price": 17.8
+    },
+    {
+     "out": "Mikael Jantunen",
+     "out_price": 6.7,
+     "in": "Santi Yusta",
+     "in_price": 7.3
+    }
+   ],
+   "coach": "RED",
+   "bank_after": 0.5,
+   "formation": "3-1-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Cory Joseph",
+    "Santi Yusta",
+    "Moses Wright"
+   ],
+   "sixth": "Chris Jones",
+   "bench": [
+    "Nikolaos Rogkavopoulos",
+    "Aliou Diarra",
+    "Clement Frisch",
+    "Ognjen Dobric"
+   ],
+   "captain": "Moses Wright",
+   "mean": 165.0,
+   "p90": 202.9,
+   "p10": 125.7,
+   "p_target": 0.119,
+   "nights": {
+    "count": {
+     "2": 6,
+     "3": 4
+    },
+    "starters": {
+     "2": 5,
+     "3": 0
+    },
+    "balanced": true,
+    "reasons": [],
+    "plan": [
+     [
+      "Santi Yusta",
+      "Clement Frisch",
+      8.9
+     ],
+     [
+      "Cory Joseph",
+      "Aliou Diarra",
+      15.9
+     ],
+     [
+      "Theo Maledon",
+      "Ognjen Dobric",
+      6.4
+     ]
+    ]
+   }
+  }
+ ]
+}

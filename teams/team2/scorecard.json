@@ -3567,6 +3567,485 @@
      }
     ]
    }
+  },
+  "20": {
+   "round": 20,
+   "report_date": "2026-12-27",
+   "variations": [
+    {
+     "total": 215.3,
+     "coach_pts": 10,
+     "players": [
+      {
+       "name": "Theo Maledon",
+       "pir": 21,
+       "mult": 1.0,
+       "pts": 21.0
+      },
+      {
+       "name": "Carlik Jones",
+       "pir": 25,
+       "mult": 2.0,
+       "pts": 55.0
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": 33,
+       "mult": 1.0,
+       "pts": 36.3
+      },
+      {
+       "name": "Clement Frisch",
+       "pir": 28,
+       "mult": 1.0,
+       "pts": 28.0
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 28,
+       "mult": 1.0,
+       "pts": 30.8
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 9,
+       "mult": 1.0,
+       "pts": 9.0
+      },
+      {
+       "name": "Cory Joseph",
+       "pir": 20,
+       "mult": 0.5,
+       "pts": 11.0
+      },
+      {
+       "name": "Dario Saric",
+       "pir": 14,
+       "mult": 0.5,
+       "pts": 7.7
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 2,
+       "mult": 0.5,
+       "pts": 1.0
+      },
+      {
+       "name": "Alvaro Cardenas",
+       "pir": 10,
+       "mult": 0.5,
+       "pts": 5.5
+      }
+     ],
+     "captain": "Carlik Jones",
+     "captain_pir": 25,
+     "best_captain": "Sasha Vezenkov",
+     "best_captain_pir": 33,
+     "key": "A",
+     "name": "Keep Maledon: Carlik Jones captain, Frisch, Cardenas and Scariolo (HTA)",
+     "recommended": true,
+     "pred_mean": 170.1,
+     "pred_p90": 210.3,
+     "pred_p_target": 0.171
+    },
+    {
+     "total": 223.4,
+     "coach_pts": 25,
+     "players": [
+      {
+       "name": "Carlik Jones",
+       "pir": 25,
+       "mult": 2.0,
+       "pts": 55.0
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": 33,
+       "mult": 1.0,
+       "pts": 36.3
+      },
+      {
+       "name": "Dario Saric",
+       "pir": 14,
+       "mult": 1.0,
+       "pts": 15.4
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 28,
+       "mult": 1.0,
+       "pts": 30.8
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 9,
+       "mult": 1.0,
+       "pts": 9.0
+      },
+      {
+       "name": "Clement Frisch",
+       "pir": 28,
+       "mult": 1.0,
+       "pts": 28.0
+      },
+      {
+       "name": "Cory Joseph",
+       "pir": 20,
+       "mult": 0.5,
+       "pts": 11.0
+      },
+      {
+       "name": "Marc-Owen Fodzo Dada",
+       "pir": 4,
+       "mult": 0.5,
+       "pts": 2.0
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 2,
+       "mult": 0.5,
+       "pts": 1.0
+      },
+      {
+       "name": "Evan Fournier",
+       "pir": 18,
+       "mult": 0.5,
+       "pts": 9.9
+      }
+     ],
+     "captain": "Carlik Jones",
+     "captain_pir": 25,
+     "best_captain": "Sasha Vezenkov",
+     "best_captain_pir": 33,
+     "key": "B",
+     "name": "The model's pick: Maledon out for Carlik Jones, Bartzokas (OLY)",
+     "recommended": false,
+     "pred_mean": 169.9,
+     "pred_p90": 213.5,
+     "pred_p_target": 0.195
+    },
+    {
+     "total": 190.3,
+     "coach_pts": 10,
+     "players": [
+      {
+       "name": "Carlik Jones",
+       "pir": 25,
+       "mult": 1.0,
+       "pts": 27.5
+      },
+      {
+       "name": "Vasilije Micic",
+       "pir": 17,
+       "mult": 1.0,
+       "pts": 18.7
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": 33,
+       "mult": 2.0,
+       "pts": 72.6
+      },
+      {
+       "name": "Lamar Stevens",
+       "pir": null,
+       "mult": 1.0,
+       "pts": 0.0
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 28,
+       "mult": 1.0,
+       "pts": 30.8
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 9,
+       "mult": 1.0,
+       "pts": 9.0
+      },
+      {
+       "name": "Cory Joseph",
+       "pir": 20,
+       "mult": 0.5,
+       "pts": 11.0
+      },
+      {
+       "name": "Marc-Owen Fodzo Dada",
+       "pir": 4,
+       "mult": 0.5,
+       "pts": 2.0
+      },
+      {
+       "name": "Dario Saric",
+       "pir": 14,
+       "mult": 0.5,
+       "pts": 7.7
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 2,
+       "mult": 0.5,
+       "pts": 1.0
+      }
+     ],
+     "captain": "Sasha Vezenkov",
+     "captain_pir": 33,
+     "best_captain": "Sasha Vezenkov",
+     "best_captain_pir": 33,
+     "key": "C",
+     "name": "Moonshot: Vezenkov captain from the start, Micic and Stevens",
+     "recommended": false,
+     "pred_mean": 166.4,
+     "pred_p90": 209.3,
+     "pred_p_target": 0.158
+    }
+   ],
+   "team": {
+    "total": 191.6,
+    "coach_pts": 10,
+    "players": [
+     {
+      "name": "Justin Robinson",
+      "pir": 5,
+      "mult": 1.0,
+      "pts": 5.0
+     },
+     {
+      "name": "Theo Maledon",
+      "pir": 21,
+      "mult": 1.0,
+      "pts": 21.0
+     },
+     {
+      "name": "Sasha Vezenkov",
+      "pir": 33,
+      "mult": 2.0,
+      "pts": 72.6
+     },
+     {
+      "name": "Both Gach",
+      "pir": 15,
+      "mult": 1.0,
+      "pts": 15.0
+     },
+     {
+      "name": "Moses Wright",
+      "pir": 28,
+      "mult": 1.0,
+      "pts": 30.8
+     },
+     {
+      "name": "Cory Joseph",
+      "pir": 20,
+      "mult": 1.0,
+      "pts": 22.0
+     },
+     {
+      "name": "Marc-Owen Fodzo Dada",
+      "pir": 4,
+      "mult": 0.5,
+      "pts": 2.0
+     },
+     {
+      "name": "Dario Saric",
+      "pir": 14,
+      "mult": 0.5,
+      "pts": 7.7
+     },
+     {
+      "name": "Nikolaos Rogkavopoulos",
+      "pir": 2,
+      "mult": 0.5,
+      "pts": 1.0
+     },
+     {
+      "name": "Kenan Kamenjas",
+      "pir": 9,
+      "mult": 0.5,
+      "pts": 4.5
+     }
+    ],
+    "captain": "Sasha Vezenkov",
+    "captain_pir": 33,
+    "best_captain": "Sasha Vezenkov",
+    "best_captain_pir": 33,
+    "source": "assumed: report 2026-12-22 variation A"
+   },
+   "projections": {
+    "n": 218,
+    "bias": 0.4,
+    "mae": 5.62,
+    "inside_p10_p90": 0.835,
+    "below_p10": 18,
+    "above_p90": 18,
+    "by_tier": {
+     "15+": {
+      "n": 11,
+      "bias": 0.88
+     },
+     "8-15": {
+      "n": 94,
+      "bias": -0.06
+     },
+     "<8": {
+      "n": 113,
+      "bias": 0.73
+     }
+    },
+    "site_mae": 5.63,
+    "site_n": 218,
+    "minutes_mae": 4.3,
+    "minutes_bias": 0.1,
+    "by_pos": {
+     "Forward": {
+      "n": 78,
+      "bias": 0.62
+     },
+     "Center": {
+      "n": 43,
+      "bias": 0.19
+     },
+     "Guard": {
+      "n": 97,
+      "bias": 0.31
+     }
+    },
+    "upside_misses": [
+     {
+      "name": "Jimmy Clark III",
+      "t": "TEL",
+      "price": 10.0,
+      "owned": null,
+      "proj": 9.7,
+      "pir": 31,
+      "min": 24.8,
+      "kind": "upside"
+     },
+     {
+      "name": "Clement Frisch",
+      "t": "BAS",
+      "price": 4.9,
+      "owned": null,
+      "proj": 6.7,
+      "pir": 28,
+      "min": 22.5,
+      "kind": "upside"
+     },
+     {
+      "name": "Tornike Shengelia",
+      "t": "DUB",
+      "price": 11.0,
+      "owned": null,
+      "proj": 9.6,
+      "pir": 28,
+      "min": 21.9,
+      "kind": "upside"
+     },
+     {
+      "name": "Zach Leday",
+      "t": "HTA",
+      "price": 13.1,
+      "owned": null,
+      "proj": 13.5,
+      "pir": 31,
+      "min": 25.0,
+      "kind": "upside"
+     },
+     {
+      "name": "Kai Jones",
+      "t": "IST",
+      "price": 7.6,
+      "owned": null,
+      "proj": 6.5,
+      "pir": 24,
+      "min": 22.4,
+      "kind": "upside"
+     },
+     {
+      "name": "Devon Hall",
+      "t": "MIL",
+      "price": 9.3,
+      "owned": null,
+      "proj": 8.9,
+      "pir": 26,
+      "min": 28.9,
+      "kind": "upside"
+     },
+     {
+      "name": "Matthew Strazel",
+      "t": "IST",
+      "price": 12.0,
+      "owned": null,
+      "proj": 13.1,
+      "pir": 30,
+      "min": 23.3,
+      "kind": "upside"
+     },
+     {
+      "name": "Pj Dozier",
+      "t": "IST",
+      "price": 5.3,
+      "owned": null,
+      "proj": 6.0,
+      "pir": 21,
+      "min": 26.3,
+      "kind": "upside"
+     }
+    ],
+    "downside_misses": [
+     {
+      "name": "Sylvain Francisco",
+      "t": "PAN",
+      "price": 14.0,
+      "owned": null,
+      "proj": 14.0,
+      "pir": -4,
+      "min": 2.8,
+      "kind": "downside"
+     },
+     {
+      "name": "Duane Washington",
+      "t": "MUN",
+      "price": 10.6,
+      "owned": null,
+      "proj": 12.5,
+      "pir": -5,
+      "min": 12.7,
+      "kind": "downside"
+     },
+     {
+      "name": "Wendell Moore",
+      "t": "VIR",
+      "price": 10.5,
+      "owned": null,
+      "proj": 11.4,
+      "pir": -6,
+      "min": 11.7,
+      "kind": "downside"
+     },
+     {
+      "name": "Dan Oturu",
+      "t": "HTA",
+      "price": 14.4,
+      "owned": null,
+      "proj": 16.0,
+      "pir": 0,
+      "min": 19.5,
+      "kind": "downside"
+     },
+     {
+      "name": "Jared Rhoden",
+      "t": "PRS",
+      "price": 9.2,
+      "owned": null,
+      "proj": 7.9,
+      "pir": -8,
+      "min": 12.1,
+      "kind": "downside"
+     }
+    ]
+   }
   }
  }
 }

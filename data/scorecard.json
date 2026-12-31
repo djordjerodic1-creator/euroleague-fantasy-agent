@@ -3780,6 +3780,485 @@
      }
     ]
    }
+  },
+  "20": {
+   "round": 20,
+   "report_date": "2026-12-27",
+   "variations": [
+    {
+     "total": 180.3,
+     "coach_pts": 25,
+     "players": [
+      {
+       "name": "Theo Maledon",
+       "pir": 21,
+       "mult": 1.0,
+       "pts": 21.0
+      },
+      {
+       "name": "Carlik Jones",
+       "pir": 25,
+       "mult": 2.0,
+       "pts": 55.0
+      },
+      {
+       "name": "Tyson Ward",
+       "pir": 23,
+       "mult": 1.0,
+       "pts": 25.3
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 28,
+       "mult": 1.0,
+       "pts": 30.8
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 9,
+       "mult": 1.0,
+       "pts": 9.0
+      },
+      {
+       "name": "Talen Horton Tucker",
+       "pir": -1,
+       "mult": 1.0,
+       "pts": -1.1
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 2,
+       "mult": 0.5,
+       "pts": 1.0
+      },
+      {
+       "name": "Cory Joseph",
+       "pir": 20,
+       "mult": 0.5,
+       "pts": 11.0
+      },
+      {
+       "name": "Reginald Perry",
+       "pir": -3,
+       "mult": 0.5,
+       "pts": -1.7
+      },
+      {
+       "name": "Ognjen Dobric",
+       "pir": 9,
+       "mult": 0.5,
+       "pts": 5.0
+      }
+     ],
+     "captain": "Carlik Jones",
+     "captain_pir": 25,
+     "best_captain": "Moses Wright",
+     "best_captain_pir": 28,
+     "key": "A",
+     "name": "Carlik Jones as Tuesday captain, Ward and Bartzokas (OLY)",
+     "recommended": true,
+     "pred_mean": 157.7,
+     "pred_p90": 197.4,
+     "pred_p_target": 0.085
+    },
+    {
+     "total": 174.1,
+     "coach_pts": 10,
+     "players": [
+      {
+       "name": "Theo Maledon",
+       "pir": 21,
+       "mult": 1.0,
+       "pts": 21.0
+      },
+      {
+       "name": "Carlik Jones",
+       "pir": 25,
+       "mult": 2.0,
+       "pts": 55.0
+      },
+      {
+       "name": "Will Clyburn",
+       "pir": 14,
+       "mult": 1.0,
+       "pts": 15.4
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 28,
+       "mult": 1.0,
+       "pts": 30.8
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 9,
+       "mult": 1.0,
+       "pts": 9.0
+      },
+      {
+       "name": "Chris Jones",
+       "pir": 16,
+       "mult": 1.0,
+       "pts": 17.6
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 2,
+       "mult": 0.5,
+       "pts": 1.0
+      },
+      {
+       "name": "Cory Joseph",
+       "pir": 20,
+       "mult": 0.5,
+       "pts": 11.0
+      },
+      {
+       "name": "Reginald Perry",
+       "pir": -3,
+       "mult": 0.5,
+       "pts": -1.7
+      },
+      {
+       "name": "Ognjen Dobric",
+       "pir": 9,
+       "mult": 0.5,
+       "pts": 5.0
+      }
+     ],
+     "captain": "Carlik Jones",
+     "captain_pir": 25,
+     "best_captain": "Moses Wright",
+     "best_captain_pir": 28,
+     "key": "B",
+     "name": "Keep Chris Jones: Horton-Tucker out for Carlik Jones, Scariolo (HTA)",
+     "recommended": false,
+     "pred_mean": 157.1,
+     "pred_p90": 195.2,
+     "pred_p_target": 0.076
+    },
+    {
+     "total": 180.0,
+     "coach_pts": -5,
+     "players": [
+      {
+       "name": "Theo Maledon",
+       "pir": 21,
+       "mult": 1.0,
+       "pts": 21.0
+      },
+      {
+       "name": "Vasilije Micic",
+       "pir": 17,
+       "mult": 1.0,
+       "pts": 18.7
+      },
+      {
+       "name": "Sasha Vezenkov",
+       "pir": 33,
+       "mult": 2.0,
+       "pts": 72.6
+      },
+      {
+       "name": "Moses Wright",
+       "pir": 28,
+       "mult": 1.0,
+       "pts": 30.8
+      },
+      {
+       "name": "Kenan Kamenjas",
+       "pir": 9,
+       "mult": 1.0,
+       "pts": 9.0
+      },
+      {
+       "name": "Chris Jones",
+       "pir": 16,
+       "mult": 1.0,
+       "pts": 17.6
+      },
+      {
+       "name": "Nikolaos Rogkavopoulos",
+       "pir": 2,
+       "mult": 0.5,
+       "pts": 1.0
+      },
+      {
+       "name": "Cory Joseph",
+       "pir": 20,
+       "mult": 0.5,
+       "pts": 11.0
+      },
+      {
+       "name": "Reginald Perry",
+       "pir": -3,
+       "mult": 0.5,
+       "pts": -1.7
+      },
+      {
+       "name": "Ognjen Dobric",
+       "pir": 9,
+       "mult": 0.5,
+       "pts": 5.0
+      }
+     ],
+     "captain": "Sasha Vezenkov",
+     "captain_pir": 33,
+     "best_captain": "Sasha Vezenkov",
+     "best_captain_pir": 33,
+     "key": "C",
+     "name": "Moonshot: Vezenkov captain at ASVEL, Micic and Gavel (MUN)",
+     "recommended": false,
+     "pred_mean": 151.9,
+     "pred_p90": 193.9,
+     "pred_p_target": 0.071
+    }
+   ],
+   "team": {
+    "total": 135.2,
+    "coach_pts": 10,
+    "players": [
+     {
+      "name": "Dan Oturu",
+      "pir": 0,
+      "mult": 1.0,
+      "pts": 0.0
+     },
+     {
+      "name": "Mikael Jantunen",
+      "pir": 4,
+      "mult": 1.0,
+      "pts": 4.0
+     },
+     {
+      "name": "Nikolaos Rogkavopoulos",
+      "pir": 2,
+      "mult": 1.0,
+      "pts": 2.0
+     },
+     {
+      "name": "Theo Maledon",
+      "pir": 21,
+      "mult": 1.0,
+      "pts": 21.0
+     },
+     {
+      "name": "Carlik Jones",
+      "pir": 25,
+      "mult": 2.0,
+      "pts": 55.0
+     },
+     {
+      "name": "Cory Joseph",
+      "pir": 20,
+      "mult": 1.0,
+      "pts": 22.0
+     },
+     {
+      "name": "Aliou Diarra",
+      "pir": 15,
+      "mult": 0.5,
+      "pts": 7.5
+     },
+     {
+      "name": "Reggie Perry",
+      "pir": null,
+      "mult": 0.5,
+      "pts": 0.0
+     },
+     {
+      "name": "Chris Jones",
+      "pir": 16,
+      "mult": 0.5,
+      "pts": 8.8
+     },
+     {
+      "name": "Ognjen Dobric",
+      "pir": 9,
+      "mult": 0.5,
+      "pts": 5.0
+     }
+    ],
+    "captain": "Carlik Jones",
+    "captain_pir": 25,
+    "best_captain": "Carlik Jones",
+    "best_captain_pir": 25,
+    "source": "screenshot 29 Dec (final R20 squad, locked)"
+   },
+   "projections": {
+    "n": 218,
+    "bias": 0.4,
+    "mae": 5.62,
+    "inside_p10_p90": 0.835,
+    "below_p10": 18,
+    "above_p90": 18,
+    "by_tier": {
+     "15+": {
+      "n": 11,
+      "bias": 0.88
+     },
+     "8-15": {
+      "n": 94,
+      "bias": -0.06
+     },
+     "<8": {
+      "n": 113,
+      "bias": 0.73
+     }
+    },
+    "site_mae": 5.63,
+    "site_n": 218,
+    "minutes_mae": 4.3,
+    "minutes_bias": 0.1,
+    "by_pos": {
+     "Forward": {
+      "n": 78,
+      "bias": 0.62
+     },
+     "Center": {
+      "n": 43,
+      "bias": 0.19
+     },
+     "Guard": {
+      "n": 97,
+      "bias": 0.31
+     }
+    },
+    "upside_misses": [
+     {
+      "name": "Jimmy Clark III",
+      "t": "TEL",
+      "price": 10.0,
+      "owned": null,
+      "proj": 9.7,
+      "pir": 31,
+      "min": 24.8,
+      "kind": "upside"
+     },
+     {
+      "name": "Clement Frisch",
+      "t": "BAS",
+      "price": 4.9,
+      "owned": null,
+      "proj": 6.7,
+      "pir": 28,
+      "min": 22.5,
+      "kind": "upside"
+     },
+     {
+      "name": "Tornike Shengelia",
+      "t": "DUB",
+      "price": 11.0,
+      "owned": null,
+      "proj": 9.6,
+      "pir": 28,
+      "min": 21.9,
+      "kind": "upside"
+     },
+     {
+      "name": "Zach Leday",
+      "t": "HTA",
+      "price": 13.1,
+      "owned": null,
+      "proj": 13.5,
+      "pir": 31,
+      "min": 25.0,
+      "kind": "upside"
+     },
+     {
+      "name": "Kai Jones",
+      "t": "IST",
+      "price": 7.6,
+      "owned": null,
+      "proj": 6.5,
+      "pir": 24,
+      "min": 22.4,
+      "kind": "upside"
+     },
+     {
+      "name": "Devon Hall",
+      "t": "MIL",
+      "price": 9.3,
+      "owned": null,
+      "proj": 8.9,
+      "pir": 26,
+      "min": 28.9,
+      "kind": "upside"
+     },
+     {
+      "name": "Matthew Strazel",
+      "t": "IST",
+      "price": 12.0,
+      "owned": null,
+      "proj": 13.1,
+      "pir": 30,
+      "min": 23.3,
+      "kind": "upside"
+     },
+     {
+      "name": "Pj Dozier",
+      "t": "IST",
+      "price": 5.3,
+      "owned": null,
+      "proj": 6.0,
+      "pir": 21,
+      "min": 26.3,
+      "kind": "upside"
+     }
+    ],
+    "downside_misses": [
+     {
+      "name": "Sylvain Francisco",
+      "t": "PAN",
+      "price": 14.0,
+      "owned": null,
+      "proj": 14.0,
+      "pir": -4,
+      "min": 2.8,
+      "kind": "downside"
+     },
+     {
+      "name": "Duane Washington",
+      "t": "MUN",
+      "price": 10.6,
+      "owned": null,
+      "proj": 12.5,
+      "pir": -5,
+      "min": 12.7,
+      "kind": "downside"
+     },
+     {
+      "name": "Wendell Moore",
+      "t": "VIR",
+      "price": 10.5,
+      "owned": null,
+      "proj": 11.4,
+      "pir": -6,
+      "min": 11.7,
+      "kind": "downside"
+     },
+     {
+      "name": "Dan Oturu",
+      "t": "HTA",
+      "price": 14.4,
+      "owned": null,
+      "proj": 16.0,
+      "pir": 0,
+      "min": 19.5,
+      "kind": "downside"
+     },
+     {
+      "name": "Jared Rhoden",
+      "t": "PRS",
+      "price": 9.2,
+      "owned": null,
+      "proj": 7.9,
+      "pir": -8,
+      "min": 12.1,
+      "kind": "downside"
+     }
+    ]
+   }
   }
  }
 }
