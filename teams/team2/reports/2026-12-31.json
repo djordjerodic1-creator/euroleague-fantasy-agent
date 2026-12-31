@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31 13:10 UTC",
+ "generated": "2026-12-31 17:12 UTC",
  "round": 21,
  "budget": {
   "total": 121.7,
@@ -205,7 +205,7 @@
  "alerts": [
   {
    "level": "",
-   "text": "No news since 10:30 (Budapest) — checked 14:10: Barcelona's decision on Sekulic isn't reported yet (Thursday board meeting; dismissal still the likeliest, Galbiati the name); no new injury word on Moneke (still doubtful per your note, no source confirms it), Luwawu-Cabarrot and Larkin (both still uncertain for R21), Melli, Campazzo; Maledon, Procida and Chris Jones are on no injury list. No transfer or locker-room rumours beyond those below. Variations unchanged."
+   "text": "No news since 14:10 (Budapest) — checked 18:10: Barcelona's board has not announced a decision on Sekulic (dismissal still the likeliest, Galbiati the name, not yet contacted); Moneke: Serbian media (kurir, max-sport) confirm he left the Paris game late holding his side/thigh, still no official diagnosis, so he stays doubtful; Luwawu-Cabarrot (ankle) still doubtful/unconfirmed, Larkin uncertain; Basketnews tracker adds only coach's-decision doubtfuls (Fenemen, Flaccadori, Aksu) who are not in your squad or buys; nothing new on Melli, Campazzo, Maledon, Procida or Chris Jones. Rumours: Nick Smith Jr. (Real Madrid) reportedly out of the rotation, but the Dec 28 deadline means he can't join another EuroLeague club this season; Satoransky reportedly leaving Hapoel (Sport5). Variations unchanged."
   },
   {
    "level": "",
@@ -229,6 +229,13 @@
   }
  ],
  "rumours": [
+  {
+   "kind": "report",
+   "team": "Real Madrid",
+   "text": "Nick Smith Jr. was left out of the squad against Valencia and has scored 12 points in his last four EuroLeague games; Diario AS says his continuity isn't guaranteed.",
+   "impact": "After the 28 Dec deadline he can't play for another EuroLeague club this season; no effect on your squads.",
+   "source": "https://www.gigantes.com/euroliga/la-situacion-del-madridista-nick-smith-jr-y-otros-nombres-propios-en-la-euroliga-tras-el-plazo-expirado/"
+  },
   {
    "kind": "report",
    "team": "Barcelona",
