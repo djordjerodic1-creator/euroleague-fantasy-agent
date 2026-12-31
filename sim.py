@@ -331,7 +331,7 @@ def simulate(starters, sixth, bench, captain, coach_code, games, target, n=4000,
             pir = p["_m"] + p["_s"] * (TEAM_LOAD * tz + math.sqrt(1 - TEAM_LOAD ** 2) * rnd.gauss(0, 1))
             pir = max(pir, -6.0)
             won = g is not None and (g.get("margin", 0) + GAME_SD * tz) > 0
-            score[p["name"]] = pir * (1.1 if won else 1.0)
+            score[p["name"]] = pir + (0.1 * abs(pir) if won else 0.0)  # the app adds 10% on a win, also to a negative PIR (-3 -> -2.7)
         if subs:
             mult, _, _ = later_subs(starters, sixth, bench, captain, score, games)
         else:

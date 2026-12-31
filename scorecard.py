@@ -42,7 +42,7 @@ def lineup_score(lu, actual, results):
         if not a:
             rows.append({"name": name, "pir": None, "mult": mult, "pts": 0.0})
             return 0.0
-        v = a["pir"] * (1.1 if a["won"] else 1.0) * mult
+        v = (a["pir"] + (0.1 * abs(a["pir"]) if a["won"] else 0.0)) * mult
         rows.append({"name": name, "pir": a["pir"], "mult": mult, "pts": round(v, 1)})
         return v
     for n in lu.get("starters", []):

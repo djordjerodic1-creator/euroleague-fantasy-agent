@@ -148,7 +148,7 @@ function drawSquad(){const L=$("list");L.replaceChildren();let tot=0,left=0,live
   for(const p of S.players.filter(p=>p.slot===slot)){const i=info(p.club),cap=p.id===S.cap,mult=cap?2:slot==="bench"?.5:1,s=i.b?.pl[p.id],tags=cap?[["C"]]:[];
    if(i.wait)left++;if(i.b&&!i.b.final)live++;
    if(!i.b){L.append(row(p.name,tags,i,"–","","",cap?"×2":slot==="bench"?"×0.5":""));continue}
-   const pir=s?s.Valuation:0,win=i.m>0,pts=pir*(win?1.1:1)*mult;tot+=pts;
+   const pir=s?s.Valuation:0,win=i.m>0,pts=(pir+(win?Math.abs(pir)*.1:0))*mult;tot+=pts;
    if(s?.IsPlaying&&!i.b.final)tags.push(["On court","on"]);
    const st=line(s);
    L.append(addStats(row(p.name,tags,i,String(pir),"PIR",fmt(pts),(cap?"×2 ":slot==="bench"?"×0.5 ":"")+(win?"+10%":""),st,cls(p.id)),s))}}
