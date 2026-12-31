@@ -61,17 +61,18 @@ border-radius:12px;padding:10px 14px;margin-bottom:8px}
 </div><script>
 "use strict";
 const API="https://api-live.euroleague.net/v2/competitions/E/seasons/E2026",LIVE="https://live.euroleague.net/api",KEY="elf-live-v1",$=i=>document.getElementById(i);
-const DEF={rev:"r20-t2",round:20,coach:"ULK",cap:"013369",players:[["013369","Carlik Jones","PAR","start"],["007027","Theo Maledon","MAD","start"],["012613","Mikael Jantunen","MAD","bench"],
-["011085","Nikolaos Rogkavopoulos","PAN","bench"],["012788","Dan Oturu","HTA","bench"],["014108","Aliou Diarra","VIR","start"],["010568","Chris Jones","RED","start"],
-["014316","Cory Joseph","OLY","six"],["015181","Reginald Perry","BES","start"],["004007","Ognjen Dobric","RED","bench"]].map(([id,name,club,slot])=>({id,name,club,slot}))};
+const DEF={rev:"r21",round:21,coach:"RED",cap:"012878",players:[["012878","Moses Wright","MIL","start"],["011217","Kameron Taylor","PAM","start"],["011078","Darius Thompson","MIL","start"],
+["007027","Theo Maledon","MAD","start"],["014316","Cory Joseph","OLY","start"],["012613","Mikael Jantunen","MAD","six"],["014108","Aliou Diarra","VIR","bench"],
+["011085","Nikolaos Rogkavopoulos","PAN","bench"],["010568","Chris Jones","RED","bench"],["004007","Ognjen Dobric","RED","bench"]].map(([id,name,club,slot])=>({id,name,club,slot}))};
+// the squad published before this one: anyone still on exactly these ten moves to the new squad
+const PREV=["013369","007027","012613","011085","012788","014108","010568","014316","015181","004007"],ours=l=>[PREV,DEF.players.map(p=>p.id)].some(t=>l.length===10&&l.every(p=>t.includes(p.id)));
 let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch{}
-if(!S||!S.players||S.players.length!==10)S=structuredClone(DEF);
-// Same ten players saved before the latest published lineup: take the new roles. Other people's squads are left alone.
-else if(S.rev!==DEF.rev&&S.players.every(p=>DEF.players.some(d=>d.id===p.id)))S=structuredClone(DEF);
+if(!S||!S.players||S.players.length!==10||(S.rev!==DEF.rev&&ours(S.players)))S=structuredClone(DEF);
+else if(S.rev!==DEF.rev){S.rev=DEF.rev;S.round=Math.max(S.round,DEF.round)} // someone's own squad: keep it, just move to the new round
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 let games=[],box={},dir={},people=null,timer,nextAt=0,last="",run=0,view="all",picks;
 try{view=localStorage.getItem(KEY+"-view")||"all";picks=JSON.parse(localStorage.getItem(KEY+"-picks"))}catch{}
-if(!Array.isArray(picks))picks=S.players.map(({id,name,club})=>({id,name,club}));
+if(!Array.isArray(picks)||(picks.length===10&&picks.every(p=>PREV.includes(p.id))))picks=S.players.map(({id,name,club})=>({id,name,club}));
 const keep=()=>{try{localStorage.setItem(KEY+"-view",view);localStorage.setItem(KEY+"-picks",JSON.stringify(picks))}catch{}};
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const get=async u=>{const r=await fetch(u,{cache:"no-store",signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error("HTTP "+r.status);const t=await r.text();return t?JSON.parse(t):null};
@@ -79,7 +80,8 @@ const coachPts=m=>m>20?25:m>10?20:m>0?10:m<-20?-20:m<-10?-10:m<0?-5:0;
 const nice=n=>{const[a,b]=n.split(",");const c=s=>s.trim().toLowerCase().replace(/(^|[\s'-])\p{L}/gu,x=>x.toUpperCase());return b?c(b)+" "+c(a):c(a)};
 const gameOf=c=>games.find(g=>g.h===c||g.a===c);
 
-async function loadRound(){const r=await get(`${API}/games?roundNumber=${S.round}&limit=40`);
+// the feed's shared cache sometimes holds a copy browsers may not read; a different limit gets another copy
+async function loadRound(){let r;for(const n of[40,41,42])try{r=await get(`${API}/games?roundNumber=${S.round}&limit=${n}`);break}catch(e){if(n===42)throw e}
  games=(r.data||[]).filter(g=>g.round===S.round).map(g=>({code:g.gameCode,t:new Date(g.utcDate),h:g.local.club.code,a:g.road.club.code,hn:g.local.club.tvCode,an:g.road.club.tvCode,played:g.played}))}
 
 async function tick(){clearTimeout(timer);const me=++run;let fail=0;nextAt=Date.now();
@@ -142,7 +144,7 @@ function drawAll(){const L=$("list"),f=$("gf"),begun=games.filter(g=>box[g.code]
  for(const g of use)for(const[id,p]of Object.entries(box[g.code].pl))out.push({id,name:nice(p.Player),club:p.Team.trim()});
  if(q){const have=new Set(out.map(p=>p.id));people?.forEach(p=>have.has(p.id)||out.push(p));out=out.filter(p=>norm(p.name).includes(q));if(!out.length)L.append(el("p","muted",people?"No player matches that name.":"Loading the player list…"))}
  L.append(...out.sort(byPir).slice(0,q?40:400).map(prow))}
-async function loadPeople(){if(people)return;const r=await get(`${API}/people?personType=J&limit=1000`);people=new Map((r.data||[]).filter(x=>x.active).map(x=>{const p={id:x.person.code,name:nice(x.person.name),club:x.club.code};return[`${p.name} (${p.club})`,p]}))}
+async function loadPeople(){if(people)return;const r=await get(`${API}/people?personType=J&limit=1000`).catch(()=>get(`${API}/people?personType=J&limit=999`));people=new Map((r.data||[]).filter(x=>x.active).map(x=>{const p={id:x.person.code,name:nice(x.person.name),club:x.club.code};return[`${p.name} (${p.club})`,p]}))}
 function drawSquad(){const L=$("list");L.replaceChildren();let tot=0,left=0,live=0;
  for(const[slot,title]of[["start","Starters"],["six","6th man"],["bench","Bench (half points)"]]){L.append(el("h2","",title));
   for(const p of S.players.filter(p=>p.slot===slot)){const i=info(p.club),cap=p.id===S.cap,mult=cap?2:slot==="bench"?.5:1,s=i.b?.pl[p.id],tags=cap?[["C"]]:[];
