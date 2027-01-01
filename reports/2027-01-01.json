@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated": "2027-01-01 10:20 UTC",
+ "generated": "2027-01-01 13:10 UTC",
  "round": 21,
  "budget": {
   "total": 115.2,
@@ -204,6 +204,10 @@
  "alerts": [
   {
    "level": "",
+   "text": "News update 14:09 (Budapest): Barcelona officially dismissed Sekulic (after 8 defeats in 9) and are set to appoint Paolo Galbiati (reported deal to 2029, formal announcement pending) — still avoid BAR as a coach pick; it doesn't touch any squad player or recommended buy. Checked injury/lineup news for the squad, captains, buys and coach picks plus a rumours sweep: no new injury news on Wright, Maledon, Jantunen, Thompson, Taylor, Chris Jones, Navarro's Zvezda or the buys; Moneke still has no official update. Variations unchanged."
+  },
+  {
+   "level": "",
    "text": "Daily run 1 Jan (11:20 Budapest). What changed since the 31 Dec report: your fourth R21 draft (Oturu→Wright, Carlik Jones→Thompson, Perry→Taylor, Jasikevicius→Navarro) is in the file, and the official R21 prices are now imported, so budgets are exact. At those prices the 31 Dec Variation A (Frisch + Procida) is 1.3 credits short, and your draft scores better in the sim anyway (11.2% vs 9.3% for the best alternative), so it's today's A."
   },
   {
@@ -229,11 +233,11 @@
  ],
  "rumours": [
   {
-   "kind": "report",
+   "kind": "confirmed",
    "team": "Barcelona",
-   "text": "SPORT: Paolo Galbiati has agreed to coach Barcelona for the rest of this season and two more (to 2029); Sekulic's dismissal and the appointment were expected to be announced on 1 Jan. Mundo Deportivo hasn't confirmed.",
+   "text": "Barcelona dismissed Sekulic on 1 Jan after eight defeats in nine games; Paolo Galbiati is the reported replacement (deal to 2029, formal announcement pending; Ara, Basketnews, Sportando).",
    "impact": "A new coach for the round's first game (v Besiktas, Wed): Dainja's, Parra's and Punter's minutes could move either way. Avoid Sekulic (BAR) as a coach pick.",
-   "source": "https://www.eurohoops.net/en/euroleague/2057837/sekulics-future-will-be-decided-in-the-coming-hours/"
+   "source": "https://basketnews.com/news-262207-barcelona-fire-aleksander-sekulic-hire-paolo-galbiati.html"
   },
   {
    "kind": "report",
