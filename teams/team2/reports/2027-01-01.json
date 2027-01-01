@@ -1,360 +1,360 @@
 {
-  "date": "2027-01-01",
-  "generated": "2027-01-01 17:10 UTC",
-  "round": 21,
-  "budget": {
-    "total": 123.9,
-    "bank": 0.6
+ "date": "2027-01-01",
+ "generated": "2027-01-01 21:10 UTC",
+ "round": 21,
+ "budget": {
+  "total": 123.9,
+  "bank": 0.6
+ },
+ "window": "Normal round, 4 trades. R21 is Wed 6 – Fri 8 Jan (one game Wednesday, six Thursday, three Friday); trades lock at the first tip-off, Barcelona–Besiktas, Wed 6 Jan 21:30 Athens. Official R21 prices are now in (imported from the game), so budgets are exact.",
+ "bottom_line": "For R21, make Wright captain and swap the coach from Scariolo (HTA), who is at Wright's Milan, to Navarro (RED) at home to ASVEL. Also sell Saric for Tubelis, Maledon for Chris Jones (so you stop holding both sides of Madrid–Olympiacos) and Joseph for Tyson Carter. That's about 1 in 5 for 200, against 1 in 30 with no trades.",
+ "current_fix": "With no trades: 2-2-1 Maledon, Carlik Jones / Vezenkov, Saric / Wright (C); 6th Kamenjas; bench Joseph, Frisch, Rogkavopoulos, Cardenas. Change the coach at least: Scariolo (HTA) plays at Milan, against your captain.",
+ "variations": [
+  {
+   "key": "A",
+   "name": "Wright captain, Chris Jones for Maledon, Tubelis, Navarro (RED)",
+   "recommended": true,
+   "risk": "Medium",
+   "tagline": "Wright (C) on Thursday with Carlik Jones, Vezenkov and Tubelis; Chris Jones starts on Friday v ASVEL with Tyson Carter, Frisch and Kamenjas on the Friday bench.",
+   "trades": [
+    {
+     "out": "Coach Scariolo (HTA) (6.7)",
+     "in": "Coach Navarro (RED) (7.3)",
+     "credits": "−0.6",
+     "why": "Hapoel play at Milan against your captain; Zvezda (WWWWW) host ASVEL (LLLLL), the round's likeliest +20."
+    },
+    {
+     "out": "Dario Saric (14.7)",
+     "in": "Azuolas Tubelis (13.5)",
+     "credits": "+1.2",
+     "why": "Tubelis is Zalgiris's top PIR (16.0) at home to Paris in the round's fastest game (projected pace 79), with Butkevicius out. Saric faces Fenerbahce's frontcourt. [dom: LKL unverified after 2 searches]"
+    },
+    {
+     "out": "Theo Maledon (15.6)",
+     "in": "Chris Jones (14.3)",
+     "credits": "+1.3",
+     "why": "Maledon plays Olympiacos, your Vezenkov's team; Chris Jones has 25.6 over his last five and hosts ASVEL on Friday, which gives you a late-night star for swaps and the armband. [dom: ABA 27 Dec @Slovan unverified after 2 searches]"
+    },
+    {
+     "out": "Cory Joseph (7.8)",
+     "in": "Tyson Carter (9.7)",
+     "credits": "−1.9",
+     "why": "Zvezda's scoring guard (15.6 PIR over five, 25') on Friday v ASVEL; Joseph loses shots to Loyd's debut and is on the other side of Vezenkov's game. [dom: ABA unverified after 2 searches]"
+    }
+   ],
+   "bank_after": 0.6,
+   "formation": "2-2-1",
+   "starters": [
+    "Chris Jones",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Azuolas Tubelis",
+    "Moses Wright"
+   ],
+   "sixth": "Nikolaos Rogkavopoulos",
+   "bench": [
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Tyson Carter",
+    "Alvaro Cardenas"
+   ],
+   "coach": "Crvena Zvezda",
+   "captain": "Moses Wright",
+   "vice": "Chris Jones",
+   "captain_note": "Wright on Thursday at home to Hapoel. If he's under ~20, move the armband to Chris Jones on Friday.",
+   "captain_plan": "Wright (C) on Thursday. Friday: Rogkavopoulos under ~12 → Tyson Carter; Tubelis under ~12 → Kamenjas; if Wright is under ~20, armband to Chris Jones.",
+   "reasoning": [
+    "Fantasy lens: the optimiser's best balanced plan (19.3%, mean ~173); every top plan starts with Navarro (RED) and Wright as captain.",
+    "Coach lens: Carlik Jones and Vezenkov stay; they're the two stars with 30+ nights. Maledon goes only because he plays against Vezenkov, and you can buy him back in the R24 unlimited window.",
+    "Correlation: Navarro (RED), Chris Jones and Tyson Carter ride one Zvezda win; it's the round's biggest favourite (I'd say ~80%) and no Zvezda star is sold for it, but one upset hurts three slots.",
+    "Night shape: six on Thursday, four on Friday, with a Friday bench player for each Thursday active.",
+    "Cheap upside watch: Kamenjas stays as the Friday big (Perrin still out); Frisch too. Mckissic (OLY) didn't fit: same game as Vezenkov."
+   ],
+   "cancel_if": [
+    "If Tubelis isn't in Zalgiris's 12, keep Saric and leave the other three trades as they are.",
+    "If Chris Jones picks up a knock before Wednesday's deadline, switch to Variation B (keeps Maledon and Joseph; the money doesn't work for Tyson Carter without the Maledon sale)."
+   ]
   },
-  "window": "Normal round, 4 trades. R21 is Wed 6 – Fri 8 Jan (one game Wednesday, six Thursday, three Friday); trades lock at the first tip-off, Barcelona–Besiktas, Wed 6 Jan 21:30 Athens. Official R21 prices are now in (imported from the game), so budgets are exact.",
-  "bottom_line": "For R21, make Wright captain and swap the coach from Scariolo (HTA), who is at Wright's Milan, to Navarro (RED) at home to ASVEL. Also sell Saric for Tubelis, Maledon for Chris Jones (so you stop holding both sides of Madrid–Olympiacos) and Joseph for Tyson Carter. That's about 1 in 5 for 200, against 1 in 30 with no trades.",
-  "current_fix": "With no trades: 2-2-1 Maledon, Carlik Jones / Vezenkov, Saric / Wright (C); 6th Kamenjas; bench Joseph, Frisch, Rogkavopoulos, Cardenas. Change the coach at least: Scariolo (HTA) plays at Milan, against your captain.",
-  "variations": [
+  {
+   "key": "B",
+   "name": "Keep all the stars: Tubelis, Hackett, Dobric, Navarro (RED)",
+   "recommended": false,
+   "risk": "Low",
+   "tagline": "Keeps Maledon, Carlik Jones, Vezenkov and Wright; only Saric and the cheap bench change.",
+   "trades": [
     {
-      "key": "A",
-      "name": "Wright captain, Chris Jones for Maledon, Tubelis, Navarro (RED)",
-      "recommended": true,
-      "risk": "Medium",
-      "tagline": "Wright (C) on Thursday with Carlik Jones, Vezenkov and Tubelis; Chris Jones starts on Friday v ASVEL with Tyson Carter, Frisch and Kamenjas on the Friday bench.",
-      "trades": [
-        {
-          "out": "Coach Scariolo (HTA) (6.7)",
-          "in": "Coach Navarro (RED) (7.3)",
-          "credits": "−0.6",
-          "why": "Hapoel play at Milan against your captain; Zvezda (WWWWW) host ASVEL (LLLLL), the round's likeliest +20."
-        },
-        {
-          "out": "Dario Saric (14.7)",
-          "in": "Azuolas Tubelis (13.5)",
-          "credits": "+1.2",
-          "why": "Tubelis is Zalgiris's top PIR (16.0) at home to Paris in the round's fastest game (projected pace 79), with Butkevicius out. Saric faces Fenerbahce's frontcourt. [dom: LKL unverified after 2 searches]"
-        },
-        {
-          "out": "Theo Maledon (15.6)",
-          "in": "Chris Jones (14.3)",
-          "credits": "+1.3",
-          "why": "Maledon plays Olympiacos, your Vezenkov's team; Chris Jones has 25.6 over his last five and hosts ASVEL on Friday, which gives you a late-night star for swaps and the armband. [dom: ABA 27 Dec @Slovan unverified after 2 searches]"
-        },
-        {
-          "out": "Cory Joseph (7.8)",
-          "in": "Tyson Carter (9.7)",
-          "credits": "−1.9",
-          "why": "Zvezda's scoring guard (15.6 PIR over five, 25') on Friday v ASVEL; Joseph loses shots to Loyd's debut and is on the other side of Vezenkov's game. [dom: ABA unverified after 2 searches]"
-        }
-      ],
-      "bank_after": 0.6,
-      "formation": "2-2-1",
-      "starters": [
-        "Chris Jones",
-        "Carlik Jones",
-        "Sasha Vezenkov",
-        "Azuolas Tubelis",
-        "Moses Wright"
-      ],
-      "sixth": "Nikolaos Rogkavopoulos",
-      "bench": [
-        "Clement Frisch",
-        "Kenan Kamenjas",
-        "Tyson Carter",
-        "Alvaro Cardenas"
-      ],
-      "coach": "Crvena Zvezda",
-      "captain": "Moses Wright",
-      "vice": "Chris Jones",
-      "captain_note": "Wright on Thursday at home to Hapoel. If he's under ~20, move the armband to Chris Jones on Friday.",
-      "captain_plan": "Wright (C) on Thursday. Friday: Rogkavopoulos under ~12 → Tyson Carter; Tubelis under ~12 → Kamenjas; if Wright is under ~20, armband to Chris Jones.",
-      "reasoning": [
-        "Fantasy lens: the optimiser's best balanced plan (19.3%, mean ~173); every top plan starts with Navarro (RED) and Wright as captain.",
-        "Coach lens: Carlik Jones and Vezenkov stay; they're the two stars with 30+ nights. Maledon goes only because he plays against Vezenkov, and you can buy him back in the R24 unlimited window.",
-        "Correlation: Navarro (RED), Chris Jones and Tyson Carter ride one Zvezda win; it's the round's biggest favourite (I'd say ~80%) and no Zvezda star is sold for it, but one upset hurts three slots.",
-        "Night shape: six on Thursday, four on Friday, with a Friday bench player for each Thursday active.",
-        "Cheap upside watch: Kamenjas stays as the Friday big (Perrin still out); Frisch too. Mckissic (OLY) didn't fit: same game as Vezenkov."
-      ],
-      "cancel_if": [
-        "If Tubelis isn't in Zalgiris's 12, keep Saric and leave the other three trades as they are.",
-        "If Chris Jones picks up a knock before Wednesday's deadline, switch to Variation B (keeps Maledon and Joseph; the money doesn't work for Tyson Carter without the Maledon sale)."
-      ]
+     "out": "Coach Scariolo (HTA) (6.7)",
+     "in": "Coach Navarro (RED) (7.3)",
+     "credits": "−0.6",
+     "why": "Same as A."
     },
     {
-      "key": "B",
-      "name": "Keep all the stars: Tubelis, Hackett, Dobric, Navarro (RED)",
-      "recommended": false,
-      "risk": "Low",
-      "tagline": "Keeps Maledon, Carlik Jones, Vezenkov and Wright; only Saric and the cheap bench change.",
-      "trades": [
-        {
-          "out": "Coach Scariolo (HTA) (6.7)",
-          "in": "Coach Navarro (RED) (7.3)",
-          "credits": "−0.6",
-          "why": "Same as A."
-        },
-        {
-          "out": "Dario Saric (14.7)",
-          "in": "Azuolas Tubelis (13.5)",
-          "credits": "+1.2",
-          "why": "Same as A."
-        },
-        {
-          "out": "Alvaro Cardenas (4.9)",
-          "in": "Daniel Hackett (4.6)",
-          "credits": "+0.3",
-          "why": "A Friday guard (Virtus at Baskonia) for 16' to sub for a quiet Thursday guard; Cardenas plays Thursday off Valencia's bench. [dom: LBA unverified after 2 searches]"
-        },
-        {
-          "out": "Nikolaos Rogkavopoulos (4.5)",
-          "in": "Ognjen Dobric (4.8)",
-          "credits": "−0.3",
-          "why": "Same price, but on Friday v ASVEL, so he can replace a Thursday forward. [dom: ABA 27 Dec @Slovan 14 pts, b92.net]"
-        }
-      ],
-      "bank_after": 1.2,
-      "formation": "2-2-1",
-      "starters": [
-        "Theo Maledon",
-        "Carlik Jones",
-        "Sasha Vezenkov",
-        "Azuolas Tubelis",
-        "Moses Wright"
-      ],
-      "sixth": "Cory Joseph",
-      "bench": [
-        "Clement Frisch",
-        "Kenan Kamenjas",
-        "Ognjen Dobric",
-        "Daniel Hackett"
-      ],
-      "coach": "Crvena Zvezda",
-      "captain": "Moses Wright",
-      "vice": "Carlik Jones",
-      "captain_note": "Wright on Thursday. All five starters play Thursday, so the armband can't move on Friday: it's Wright or nothing.",
-      "reasoning": [
-        "Fantasy lens: keeps the template core (Maledon, Carlik Jones, Vezenkov, Wright), so a normal night from them holds your rank.",
-        "Coach lens: you hold Maledon against Vezenkov and Joseph in one game; only one side can win the +10%.",
-        "Night shape: six on Thursday, four on Friday; Joseph under ~12 → Hackett, Tubelis under ~10 → Kamenjas or Dobric.",
-        "Cheap upside watch: Kamenjas and Frisch stay; Hackett and Dobric are Friday minutes, not ceiling."
-      ],
-      "cancel_if": [
-        "If Hackett isn't in Virtus's 12 (Alston is back), take Mario Saint-Supery (PAM) instead."
-      ]
+     "out": "Dario Saric (14.7)",
+     "in": "Azuolas Tubelis (13.5)",
+     "credits": "+1.2",
+     "why": "Same as A."
     },
     {
-      "key": "C",
-      "name": "Moonshot: Chris Jones captain, Zvezda stack with Moneke",
-      "recommended": false,
-      "risk": "High",
-      "tagline": "Captain Chris Jones on Friday with Moneke, Dobric and Navarro (RED) on the same Zvezda blowout.",
-      "trades": [
-        {
-          "out": "Coach Scariolo (HTA) (6.7)",
-          "in": "Coach Navarro (RED) (7.3)",
-          "credits": "−0.6",
-          "why": "The Zvezda blowout is the whole bet."
-        },
-        {
-          "out": "Theo Maledon (15.6)",
-          "in": "Chris Jones (14.3)",
-          "credits": "+1.3",
-          "why": "Same as A; here he's the captain."
-        },
-        {
-          "out": "Dario Saric (14.7)",
-          "in": "Chima Moneke (15.1)",
-          "credits": "−0.4",
-          "why": "Moneke has 29 and 23 PIR nights lately and ASVEL can't defend the post without Dossou-Yovo; he's doubtful (hurt at Paris), which is why it's the moonshot. [dom: ABA 27 Dec @Slovan unverified after 2 searches]"
-        },
-        {
-          "out": "Nikolaos Rogkavopoulos (4.5)",
-          "in": "Ognjen Dobric (4.8)",
-          "credits": "−0.3",
-          "why": "Same as B."
-        }
-      ],
-      "bank_after": 0.6,
-      "formation": "2-2-1",
-      "starters": [
-        "Carlik Jones",
-        "Chris Jones",
-        "Sasha Vezenkov",
-        "Chima Moneke",
-        "Moses Wright"
-      ],
-      "sixth": "Cory Joseph",
-      "bench": [
-        "Clement Frisch",
-        "Kenan Kamenjas",
-        "Ognjen Dobric",
-        "Alvaro Cardenas"
-      ],
-      "coach": "Crvena Zvezda",
-      "captain": "Chris Jones",
-      "vice": "Moses Wright",
-      "captain_note": "A differential Friday captain in the round's biggest favourite; 34 PIR v Besiktas is his blowout ceiling.",
-      "captain_plan": "Chris Jones (C) on Friday from the start; after Thursday, bring Frisch or Kamenjas in only for a starter who scores under ~6.",
-      "reasoning": [
-        "Fantasy lens: four Zvezda assets (coach, Chris Jones, Moneke, Dobric) on one result: max variance for a climb.",
-        "Coach lens: Moneke's fitness is the key unknown; if Zvezda rest him, Dobric and Ojeleye get the minutes.",
-        "Night shape: five on Thursday, five on Friday.",
-        "Risk: blowout rest in the 4th quarter caps Zvezda's starters if they lead by 20."
-      ],
-      "cancel_if": [
-        "If Moneke isn't cleared by Friday's injury report, make trade 3 Saric → Azuolas Tubelis (ZAL) instead."
-      ]
+     "out": "Alvaro Cardenas (4.9)",
+     "in": "Daniel Hackett (4.6)",
+     "credits": "+0.3",
+     "why": "A Friday guard (Virtus at Baskonia) for 16' to sub for a quiet Thursday guard; Cardenas plays Thursday off Valencia's bench. [dom: LBA unverified after 2 searches]"
+    },
+    {
+     "out": "Nikolaos Rogkavopoulos (4.5)",
+     "in": "Ognjen Dobric (4.8)",
+     "credits": "−0.3",
+     "why": "Same price, but on Friday v ASVEL, so he can replace a Thursday forward. [dom: ABA 27 Dec @Slovan 14 pts, b92.net]"
     }
-  ],
-  "alerts": [
+   ],
+   "bank_after": 1.2,
+   "formation": "2-2-1",
+   "starters": [
+    "Theo Maledon",
+    "Carlik Jones",
+    "Sasha Vezenkov",
+    "Azuolas Tubelis",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Ognjen Dobric",
+    "Daniel Hackett"
+   ],
+   "coach": "Crvena Zvezda",
+   "captain": "Moses Wright",
+   "vice": "Carlik Jones",
+   "captain_note": "Wright on Thursday. All five starters play Thursday, so the armband can't move on Friday: it's Wright or nothing.",
+   "reasoning": [
+    "Fantasy lens: keeps the template core (Maledon, Carlik Jones, Vezenkov, Wright), so a normal night from them holds your rank.",
+    "Coach lens: you hold Maledon against Vezenkov and Joseph in one game; only one side can win the +10%.",
+    "Night shape: six on Thursday, four on Friday; Joseph under ~12 → Hackett, Tubelis under ~10 → Kamenjas or Dobric.",
+    "Cheap upside watch: Kamenjas and Frisch stay; Hackett and Dobric are Friday minutes, not ceiling."
+   ],
+   "cancel_if": [
+    "If Hackett isn't in Virtus's 12 (Alston is back), take Mario Saint-Supery (PAM) instead."
+   ]
+  },
+  {
+   "key": "C",
+   "name": "Moonshot: Chris Jones captain, Zvezda stack with Moneke",
+   "recommended": false,
+   "risk": "High",
+   "tagline": "Captain Chris Jones on Friday with Moneke, Dobric and Navarro (RED) on the same Zvezda blowout.",
+   "trades": [
     {
-      "level": "",
-      "text": "No news since 14:09 (checked 18:09 Budapest): no new injury, illness, rest or lineup news found for the squad players, captains, buys or coach picks (Wright, Maledon, Thompson, Taylor, Jantunen, Chris Jones, Vezenkov, Carlik Jones, Tubelis, Navarro's Zvezda); Moneke still has no official update (stays doubtful in overrides.json); Barcelona's Sekulic/Galbiati change is unchanged and no other rumours turned up. Variations unchanged."
+     "out": "Coach Scariolo (HTA) (6.7)",
+     "in": "Coach Navarro (RED) (7.3)",
+     "credits": "−0.6",
+     "why": "The Zvezda blowout is the whole bet."
     },
     {
-      "level": "",
-      "text": "Daily run 1 Jan (11:40 Budapest). Official R21 prices are now in: at those prices this squad + coach is worth 123.3, so with the 0.6 bank your budget is 123.9 (the file said 121.7 at pre-R20 prices; I updated it). What changed since 31 Dec: Moneke still has no official update (the 31 Dec A bought him), so today's A takes Tubelis and Chris Jones instead."
+     "out": "Theo Maledon (15.6)",
+     "in": "Chris Jones (14.3)",
+     "credits": "+1.3",
+     "why": "Same as A; here he's the captain."
     },
     {
-      "level": "",
-      "text": "Nothing applied: the team inbox is empty and R21 hasn't started. The file still holds the R20 squad assumed from the 29 Dec Variation A; if you made different R20 or R21 moves in the app, write them in teams/team2/inbox.md."
+     "out": "Dario Saric (14.7)",
+     "in": "Chima Moneke (15.1)",
+     "credits": "−0.4",
+     "why": "Moneke has 29 and 23 PIR nights lately and ASVEL can't defend the post without Dossou-Yovo; he's doubtful (hurt at Paris), which is why it's the moonshot. [dom: ABA 27 Dec @Slovan unverified after 2 searches]"
     },
     {
-      "level": "",
-      "text": "Bank is assumed (0.6, from the 29 Dec plan). Check it in the app before you trade: A leaves 0.6, so a bank that is lower by more than that would make A short."
-    },
-    {
-      "level": "",
-      "text": "Barcelona: SPORT reports Galbiati has agreed to replace Sekulic through 2029, with an announcement expected today; not confirmed by the club yet. Barcelona–Besiktas opens R21, so Dainja's and Parra's roles are uncertain; none of your variations hold a Barcelona player."
-    },
-    {
-      "level": "",
-      "text": "Domestic leagues play again on 2–4 Jan, after this report; the reads use the 26–28 Dec games. The 4-hourly news check will add the weekend box scores and any injury news before the deadline."
-    },
-    {
-      "level": "",
-      "text": "Betting lines: no ODDS_API_KEY and no posted line yet for Zvezda–ASVEL (8 Jan). The site's 90% looks high for a 14-point projection; I treat it as about 80%, still the round's best coach spot."
+     "out": "Nikolaos Rogkavopoulos (4.5)",
+     "in": "Ognjen Dobric (4.8)",
+     "credits": "−0.3",
+     "why": "Same as B."
     }
-  ],
-  "rumours": [
-    {
-      "kind": "confirmed",
-      "team": "Barcelona",
-      "text": "Barcelona dismissed Sekulic on 1 Jan after eight defeats in nine games; Paolo Galbiati is the reported replacement (deal to 2029, formal announcement pending; Ara, Basketnews, Sportando).",
-      "impact": "A new coach for the round's first game (v Besiktas, Wed): Dainja's, Parra's and Punter's minutes could move either way. Avoid Sekulic (BAR) as a coach pick.",
-      "source": "https://basketnews.com/news-262207-barcelona-fire-aleksander-sekulic-hire-paolo-galbiati.html"
-    },
-    {
-      "kind": "report",
-      "team": "Crvena Zvezda",
-      "text": "No official word on Moneke since he left the 80-73 win at Paris holding his side/thigh (Serbian media, 30 Dec).",
-      "impact": "If he's out on Friday, Ojeleye and Dobric get more minutes v ASVEL; keep him out of plans until Zvezda say he's fine.",
-      "source": ""
-    },
-    {
-      "kind": "report",
-      "team": "Olimpia Milano",
-      "text": "Bolmaro was discharged after negative concussion tests (24 Dec) and started a period of rest; the club gave no return date.",
-      "impact": "Thompson keeps the 26–29' starting role while Bolmaro is out; A's cancel_if covers a return.",
-      "source": "https://www.eurohoops.net/en/euroleague/2054921/leandro-bolmaro-injury-update-milan-italy/"
-    },
-    {
-      "kind": "confirmed",
-      "team": "Partizan",
-      "text": "Lauvergne needs arthroscopic knee surgery; Marinkovic (knee) and Stevens are still out, Vildoza only back in light training.",
-      "impact": "Carlik Jones carries an even thinner Partizan at Valencia: big usage, but a likely loss. Good for Taylor's matchup.",
-      "source": "https://www.eurohoops.net/en/euroleague/2056639/joffrey-lauvergne-injury-update-knee-surgery-partizan-euroleague/"
-    },
-    {
-      "kind": "confirmed",
-      "team": "Real Madrid",
-      "text": "Campazzo (fractured left rib) still has no return date; Luwawu-Cabarrot is also still out.",
-      "impact": "Maledon keeps running Madrid alone; Procida and Jantunen keep their minutes.",
-      "source": "https://www.eurohoops.net/en/euroleague/2054988/facundo-campazzo-sidelined-with-fractured-left-tenth-rib/"
-    },
-    {
-      "kind": "confirmed",
-      "team": "Olympiacos",
-      "text": "Jordan Loyd (signed from Efes) targets his debut at Real Madrid on 7 Jan.",
-      "impact": "Fewer shots for Joseph and Mckissic; Joseph is the first Thursday player to bench if quiet.",
-      "source": "https://www.eurohoops.net/en/euroleague/2055586/jordan-loyd-to-olympiacos-euroleague/"
-    },
-    {
-      "kind": "confirmed",
-      "team": "Maccabi Tel Aviv",
-      "text": "Kamar Baldwin is out for 6–8 weeks.",
-      "impact": "Maccabi are even weaker at home to Panathinaikos; helps Rogkavopoulos's minutes in a likely PAO win.",
-      "source": "https://www.eurohoops.net/en/euroleague/2055892/kamar-baldwin-sidelined-for-6-8-weeks/"
-    },
-    {
-      "kind": "report",
-      "team": "Panathinaikos",
-      "text": "Yabusele (knee bone bruise) and Hayes-Davis (back) still have no return timetable.",
-      "impact": "Rogkavopoulos keeps 16–27'; a return would cut him to garbage time.",
-      "source": "https://www.eurohoops.net/tr/euroleague-tr/2053183/panathinaikosa-iki-onemli-yildizindan-kotu-haber/"
-    }
-  ],
-  "players": [
-    {
-      "name": "Theo Maledon",
-      "verdict": "SELL",
-      "read": "21 PIR v Dubai, 20+ in every game since R16, but he hosts Olympiacos, your Vezenkov's team. Sold only for this round's matchup; buy him back in the R24 window. [dom: ACB 27 Dec @Barca 20' PIR 18, acb.com]"
-    },
-    {
-      "name": "Carlik Jones",
-      "verdict": "KEEP",
-      "read": "25 PIR v Zalgiris (19 pts 8 ast), 32' a night; Partizan's whole offence with Lauvergne, Marinkovic and Stevens out. At Valencia on Thursday (27% for Partizan): big usage, likely loss. Conviction: high. [dom: ABA 26 Dec @Cluj 17 pts 7 reb, mediafax.ro]"
-    },
-    {
-      "name": "Sasha Vezenkov",
-      "verdict": "KEEP",
-      "read": "33 PIR at ASVEL; 22–24 a game over his last five. At Madrid on Thursday; never sell his ceiling for depth (the 30 Dec lesson). Conviction: high. [dom: GBL 27 Dec v Mykonos 25' PIR 19, esake.gr]"
-    },
-    {
-      "name": "Clement Frisch",
-      "verdict": "KEEP",
-      "read": "28 PIR v Valencia, but only 13' a night over the last three. Baskonia still have no fit centre; home to Virtus on Friday as bench cover. [dom: ACB 27 Dec v Breogan 10' PIR 7, acb.com]"
-    },
-    {
-      "name": "Moses Wright",
-      "verdict": "KEEP/CAPTAIN",
-      "read": "28 PIR at Virtus, 21+ every game since R15; home to Hapoel on Thursday. Captain. Conviction: high. [dom: LBA 27 Dec v Roma 11 pts 7 reb, ilgiorno.it]"
-    },
-    {
-      "name": "Kenan Kamenjas",
-      "verdict": "KEEP",
-      "read": "9 PIR in 14' v Valencia; minutes are down (12' L3) as Baskonia go small, but he's the Friday big v Virtus while Perrin is out. [dom: ACB 27 Dec v Breogan 11' PIR 5, acb.com]"
-    },
-    {
-      "name": "Cory Joseph",
-      "verdict": "SELL",
-      "read": "20 PIR at ASVEL, but Loyd debuts at Madrid on Thursday and it's the same game as Vezenkov. Funding for Tyson Carter. [dom: GBL 27 Dec v Mykonos DNP, eurohoops.net]"
-    },
-    {
-      "name": "Dario Saric",
-      "verdict": "SELL",
-      "read": "14 PIR in 23' in the rout of Barcelona; 14–23 a night. Home to Fenerbahce, a tough frontcourt (0.89 vs forwards). Tubelis has the better matchup for less. [dom: BSL 26 Dec @Çayırova 11 pts 8 reb, eurohoops.net/tr]"
-    },
-    {
-      "name": "Nikolaos Rogkavopoulos",
-      "verdict": "KEEP",
-      "read": "2 PIR in 16' at Fenerbahce; 6th man in A as the cheapest Thursday active to swap for Tyson Carter. [dom: GBL 27 Dec @PAOK 7 pts, eurohoops.net]"
-    },
-    {
-      "name": "Alvaro Cardenas",
-      "verdict": "KEEP",
-      "read": "10 PIR in 14' at Baskonia; backup guard at Valencia, home to Partizan on Thursday. Bench filler. [dom: ACB 27 Dec @Girona 15' PIR 5, acb.com]"
-    }
-  ],
-  "watchlist": [
-    {
-      "name": "Shaquielle Mckissic (OLY, 6.7)",
-      "why": "Minutes 9 → 19 with Montero and Dorsey out (17.5 PIR over two). Buy for Joseph only if Loyd's debut is delayed."
-    },
-    {
-      "name": "Chima Moneke (RED, 15.1)",
-      "why": "29 and 23 PIR nights before his knock at Paris; buy for Saric (C's route) only once Zvezda confirm he's fit."
-    },
-    {
-      "name": "Mario Saint-Supery (PAM, 4.8)",
-      "why": "In the R24 rebuild; a cheap guard to buy now if his minutes hold."
-    }
-  ],
-  "review": "Scorecard: no new round finished since the last report. R20 (recap): the applied Variation A scored 215.3 (predicted ~170), a 200+ round: Carlik Jones (C) 25, Wright 28, Frisch 28, Vezenkov 33. Yesterday's A bought Moneke; he's still doubtful with no update, so today's A moves to Tubelis (the optimiser's best balanced plan, 19.3%). Research: shared with the main team (27 searches, 3 pages read); new for this team: Tubelis, Tyson Carter, Hackett, Saric; 5 players unverified (Tubelis, Tyson Carter, Chris Jones, Moneke, Hackett domestic lines).",
-  "window_plan": "The unlimited window before R24 (16–21 Jan) comes after the two double weeks. The model's best rebuild keeps Maledon, Carlik Jones, Wright, Frisch and Rogkavopoulos and adds Diarra, Hifi, Clyburn, Saint-Supery and Osetkowski with Albert (PAM) as coach. A sells Maledon for one round only, so plan to buy him back in the window; I'd keep Vezenkov if Olympiacos's R24–26 fixtures are good, and pick the coach from the R24 games."
+   ],
+   "bank_after": 0.6,
+   "formation": "2-2-1",
+   "starters": [
+    "Carlik Jones",
+    "Chris Jones",
+    "Sasha Vezenkov",
+    "Chima Moneke",
+    "Moses Wright"
+   ],
+   "sixth": "Cory Joseph",
+   "bench": [
+    "Clement Frisch",
+    "Kenan Kamenjas",
+    "Ognjen Dobric",
+    "Alvaro Cardenas"
+   ],
+   "coach": "Crvena Zvezda",
+   "captain": "Chris Jones",
+   "vice": "Moses Wright",
+   "captain_note": "A differential Friday captain in the round's biggest favourite; 34 PIR v Besiktas is his blowout ceiling.",
+   "captain_plan": "Chris Jones (C) on Friday from the start; after Thursday, bring Frisch or Kamenjas in only for a starter who scores under ~6.",
+   "reasoning": [
+    "Fantasy lens: four Zvezda assets (coach, Chris Jones, Moneke, Dobric) on one result: max variance for a climb.",
+    "Coach lens: Moneke's fitness is the key unknown; if Zvezda rest him, Dobric and Ojeleye get the minutes.",
+    "Night shape: five on Thursday, five on Friday.",
+    "Risk: blowout rest in the 4th quarter caps Zvezda's starters if they lead by 20."
+   ],
+   "cancel_if": [
+    "If Moneke isn't cleared by Friday's injury report, make trade 3 Saric → Azuolas Tubelis (ZAL) instead."
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "",
+   "text": "No news since 18:09 (checked 22:09 Budapest, 1 Jan): 6 searches found no new injury, illness, rest or lineup news for the squad players, captains, buys or coach picks (Wright, Maledon, Vezenkov, Thompson, Taylor, Chris Jones, Carlik Jones, Tubelis, Navarro's Zvezda). Moneke still has no official update (stays doubtful in overrides.json). Search results on the Barcelona coach change were stale, so the Sekulic/Galbiati report stays as it was. Variations unchanged."
+  },
+  {
+   "level": "",
+   "text": "Daily run 1 Jan (11:40 Budapest). Official R21 prices are now in: at those prices this squad + coach is worth 123.3, so with the 0.6 bank your budget is 123.9 (the file said 121.7 at pre-R20 prices; I updated it). What changed since 31 Dec: Moneke still has no official update (the 31 Dec A bought him), so today's A takes Tubelis and Chris Jones instead."
+  },
+  {
+   "level": "",
+   "text": "Nothing applied: the team inbox is empty and R21 hasn't started. The file still holds the R20 squad assumed from the 29 Dec Variation A; if you made different R20 or R21 moves in the app, write them in teams/team2/inbox.md."
+  },
+  {
+   "level": "",
+   "text": "Bank is assumed (0.6, from the 29 Dec plan). Check it in the app before you trade: A leaves 0.6, so a bank that is lower by more than that would make A short."
+  },
+  {
+   "level": "",
+   "text": "Barcelona: SPORT reports Galbiati has agreed to replace Sekulic through 2029, with an announcement expected today; not confirmed by the club yet. Barcelona–Besiktas opens R21, so Dainja's and Parra's roles are uncertain; none of your variations hold a Barcelona player."
+  },
+  {
+   "level": "",
+   "text": "Domestic leagues play again on 2–4 Jan, after this report; the reads use the 26–28 Dec games. The 4-hourly news check will add the weekend box scores and any injury news before the deadline."
+  },
+  {
+   "level": "",
+   "text": "Betting lines: no ODDS_API_KEY and no posted line yet for Zvezda–ASVEL (8 Jan). The site's 90% looks high for a 14-point projection; I treat it as about 80%, still the round's best coach spot."
+  }
+ ],
+ "rumours": [
+  {
+   "kind": "confirmed",
+   "team": "Barcelona",
+   "text": "Barcelona dismissed Sekulic on 1 Jan after eight defeats in nine games; Paolo Galbiati is the reported replacement (deal to 2029, formal announcement pending; Ara, Basketnews, Sportando).",
+   "impact": "A new coach for the round's first game (v Besiktas, Wed): Dainja's, Parra's and Punter's minutes could move either way. Avoid Sekulic (BAR) as a coach pick.",
+   "source": "https://basketnews.com/news-262207-barcelona-fire-aleksander-sekulic-hire-paolo-galbiati.html"
+  },
+  {
+   "kind": "report",
+   "team": "Crvena Zvezda",
+   "text": "No official word on Moneke since he left the 80-73 win at Paris holding his side/thigh (Serbian media, 30 Dec).",
+   "impact": "If he's out on Friday, Ojeleye and Dobric get more minutes v ASVEL; keep him out of plans until Zvezda say he's fine.",
+   "source": ""
+  },
+  {
+   "kind": "report",
+   "team": "Olimpia Milano",
+   "text": "Bolmaro was discharged after negative concussion tests (24 Dec) and started a period of rest; the club gave no return date.",
+   "impact": "Thompson keeps the 26–29' starting role while Bolmaro is out; A's cancel_if covers a return.",
+   "source": "https://www.eurohoops.net/en/euroleague/2054921/leandro-bolmaro-injury-update-milan-italy/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Partizan",
+   "text": "Lauvergne needs arthroscopic knee surgery; Marinkovic (knee) and Stevens are still out, Vildoza only back in light training.",
+   "impact": "Carlik Jones carries an even thinner Partizan at Valencia: big usage, but a likely loss. Good for Taylor's matchup.",
+   "source": "https://www.eurohoops.net/en/euroleague/2056639/joffrey-lauvergne-injury-update-knee-surgery-partizan-euroleague/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Real Madrid",
+   "text": "Campazzo (fractured left rib) still has no return date; Luwawu-Cabarrot is also still out.",
+   "impact": "Maledon keeps running Madrid alone; Procida and Jantunen keep their minutes.",
+   "source": "https://www.eurohoops.net/en/euroleague/2054988/facundo-campazzo-sidelined-with-fractured-left-tenth-rib/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Olympiacos",
+   "text": "Jordan Loyd (signed from Efes) targets his debut at Real Madrid on 7 Jan.",
+   "impact": "Fewer shots for Joseph and Mckissic; Joseph is the first Thursday player to bench if quiet.",
+   "source": "https://www.eurohoops.net/en/euroleague/2055586/jordan-loyd-to-olympiacos-euroleague/"
+  },
+  {
+   "kind": "confirmed",
+   "team": "Maccabi Tel Aviv",
+   "text": "Kamar Baldwin is out for 6–8 weeks.",
+   "impact": "Maccabi are even weaker at home to Panathinaikos; helps Rogkavopoulos's minutes in a likely PAO win.",
+   "source": "https://www.eurohoops.net/en/euroleague/2055892/kamar-baldwin-sidelined-for-6-8-weeks/"
+  },
+  {
+   "kind": "report",
+   "team": "Panathinaikos",
+   "text": "Yabusele (knee bone bruise) and Hayes-Davis (back) still have no return timetable.",
+   "impact": "Rogkavopoulos keeps 16–27'; a return would cut him to garbage time.",
+   "source": "https://www.eurohoops.net/tr/euroleague-tr/2053183/panathinaikosa-iki-onemli-yildizindan-kotu-haber/"
+  }
+ ],
+ "players": [
+  {
+   "name": "Theo Maledon",
+   "verdict": "SELL",
+   "read": "21 PIR v Dubai, 20+ in every game since R16, but he hosts Olympiacos, your Vezenkov's team. Sold only for this round's matchup; buy him back in the R24 window. [dom: ACB 27 Dec @Barca 20' PIR 18, acb.com]"
+  },
+  {
+   "name": "Carlik Jones",
+   "verdict": "KEEP",
+   "read": "25 PIR v Zalgiris (19 pts 8 ast), 32' a night; Partizan's whole offence with Lauvergne, Marinkovic and Stevens out. At Valencia on Thursday (27% for Partizan): big usage, likely loss. Conviction: high. [dom: ABA 26 Dec @Cluj 17 pts 7 reb, mediafax.ro]"
+  },
+  {
+   "name": "Sasha Vezenkov",
+   "verdict": "KEEP",
+   "read": "33 PIR at ASVEL; 22–24 a game over his last five. At Madrid on Thursday; never sell his ceiling for depth (the 30 Dec lesson). Conviction: high. [dom: GBL 27 Dec v Mykonos 25' PIR 19, esake.gr]"
+  },
+  {
+   "name": "Clement Frisch",
+   "verdict": "KEEP",
+   "read": "28 PIR v Valencia, but only 13' a night over the last three. Baskonia still have no fit centre; home to Virtus on Friday as bench cover. [dom: ACB 27 Dec v Breogan 10' PIR 7, acb.com]"
+  },
+  {
+   "name": "Moses Wright",
+   "verdict": "KEEP/CAPTAIN",
+   "read": "28 PIR at Virtus, 21+ every game since R15; home to Hapoel on Thursday. Captain. Conviction: high. [dom: LBA 27 Dec v Roma 11 pts 7 reb, ilgiorno.it]"
+  },
+  {
+   "name": "Kenan Kamenjas",
+   "verdict": "KEEP",
+   "read": "9 PIR in 14' v Valencia; minutes are down (12' L3) as Baskonia go small, but he's the Friday big v Virtus while Perrin is out. [dom: ACB 27 Dec v Breogan 11' PIR 5, acb.com]"
+  },
+  {
+   "name": "Cory Joseph",
+   "verdict": "SELL",
+   "read": "20 PIR at ASVEL, but Loyd debuts at Madrid on Thursday and it's the same game as Vezenkov. Funding for Tyson Carter. [dom: GBL 27 Dec v Mykonos DNP, eurohoops.net]"
+  },
+  {
+   "name": "Dario Saric",
+   "verdict": "SELL",
+   "read": "14 PIR in 23' in the rout of Barcelona; 14–23 a night. Home to Fenerbahce, a tough frontcourt (0.89 vs forwards). Tubelis has the better matchup for less. [dom: BSL 26 Dec @Çayırova 11 pts 8 reb, eurohoops.net/tr]"
+  },
+  {
+   "name": "Nikolaos Rogkavopoulos",
+   "verdict": "KEEP",
+   "read": "2 PIR in 16' at Fenerbahce; 6th man in A as the cheapest Thursday active to swap for Tyson Carter. [dom: GBL 27 Dec @PAOK 7 pts, eurohoops.net]"
+  },
+  {
+   "name": "Alvaro Cardenas",
+   "verdict": "KEEP",
+   "read": "10 PIR in 14' at Baskonia; backup guard at Valencia, home to Partizan on Thursday. Bench filler. [dom: ACB 27 Dec @Girona 15' PIR 5, acb.com]"
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Shaquielle Mckissic (OLY, 6.7)",
+   "why": "Minutes 9 → 19 with Montero and Dorsey out (17.5 PIR over two). Buy for Joseph only if Loyd's debut is delayed."
+  },
+  {
+   "name": "Chima Moneke (RED, 15.1)",
+   "why": "29 and 23 PIR nights before his knock at Paris; buy for Saric (C's route) only once Zvezda confirm he's fit."
+  },
+  {
+   "name": "Mario Saint-Supery (PAM, 4.8)",
+   "why": "In the R24 rebuild; a cheap guard to buy now if his minutes hold."
+  }
+ ],
+ "review": "Scorecard: no new round finished since the last report. R20 (recap): the applied Variation A scored 215.3 (predicted ~170), a 200+ round: Carlik Jones (C) 25, Wright 28, Frisch 28, Vezenkov 33. Yesterday's A bought Moneke; he's still doubtful with no update, so today's A moves to Tubelis (the optimiser's best balanced plan, 19.3%). Research: shared with the main team (27 searches, 3 pages read); new for this team: Tubelis, Tyson Carter, Hackett, Saric; 5 players unverified (Tubelis, Tyson Carter, Chris Jones, Moneke, Hackett domestic lines).",
+ "window_plan": "The unlimited window before R24 (16–21 Jan) comes after the two double weeks. The model's best rebuild keeps Maledon, Carlik Jones, Wright, Frisch and Rogkavopoulos and adds Diarra, Hifi, Clyburn, Saint-Supery and Osetkowski with Albert (PAM) as coach. A sells Maledon for one round only, so plan to buy him back in the window; I'd keep Vezenkov if Olympiacos's R24–26 fixtures are good, and pick the coach from the R24 games."
 }
