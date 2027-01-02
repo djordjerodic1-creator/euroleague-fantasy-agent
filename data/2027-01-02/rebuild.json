@@ -1,0 +1,356 @@
+{
+ "budget": 115.2,
+ "rounds": [
+  24,
+  25,
+  26
+ ],
+ "current": [
+  {
+   "rd": 24,
+   "mean": 151.5,
+   "p90": 192.3,
+   "p10": 109.9,
+   "p_target": 0.066
+  },
+  {
+   "rd": 25,
+   "mean": 148.6,
+   "p90": 190.3,
+   "p10": 105.3,
+   "p_target": 0.057
+  },
+  {
+   "rd": 26,
+   "mean": 8.3,
+   "p90": 23.8,
+   "p10": -7.7,
+   "p_target": 0.0
+  }
+ ],
+ "plans": [
+  {
+   "players": [
+    "Aliou Diarra",
+    "Carlik Jones",
+    "Clement Frisch",
+    "Cory Joseph",
+    "Marc-Owen Fodzo Dada",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Nikolaos Rogkavopoulos",
+    "Stefan Joksimovic",
+    "Will Clyburn"
+   ],
+   "coach": "ULK",
+   "cost": 115.2,
+   "bank_after": 0.0,
+   "sell": [
+    "Mikael Jantunen",
+    "Theo Maledon",
+    "Darius Thompson",
+    "Kameron Taylor",
+    "Chris Jones",
+    "Ognjen Dobric"
+   ],
+   "buy": [
+    "Carlik Jones",
+    "Clement Frisch",
+    "Marc-Owen Fodzo Dada",
+    "Nadir Hifi",
+    "Stefan Joksimovic",
+    "Will Clyburn"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.055,
+   "avg_mean": 107.4,
+   "rounds": [
+    {
+     "rd": 24,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Will Clyburn",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Cory Joseph",
+     "bench": [
+      "Clement Frisch",
+      "Nikolaos Rogkavopoulos",
+      "Stefan Joksimovic",
+      "Marc-Owen Fodzo Dada"
+     ],
+     "captain": "Moses Wright",
+     "mean": 158.4,
+     "p90": 198.4,
+     "p10": 118.2,
+     "p_target": 0.093
+    },
+    {
+     "rd": 25,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Will Clyburn",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Cory Joseph",
+     "bench": [
+      "Clement Frisch",
+      "Marc-Owen Fodzo Dada",
+      "Nikolaos Rogkavopoulos",
+      "Stefan Joksimovic"
+     ],
+     "captain": "Moses Wright",
+     "mean": 155.4,
+     "p90": 194.7,
+     "p10": 114.6,
+     "p_target": 0.071
+    },
+    {
+     "rd": 26,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Cory Joseph",
+      "Clement Frisch",
+      "Nikolaos Rogkavopoulos",
+      "Aliou Diarra"
+     ],
+     "sixth": "Marc-Owen Fodzo Dada",
+     "bench": [
+      "Moses Wright",
+      "Nadir Hifi",
+      "Stefan Joksimovic",
+      "Will Clyburn"
+     ],
+     "captain": "Carlik Jones",
+     "mean": 8.3,
+     "p90": 22.6,
+     "p10": -6.9,
+     "p_target": 0.0
+    }
+   ]
+  },
+  {
+   "players": [
+    "Aliou Diarra",
+    "Carlik Jones",
+    "Clement Frisch",
+    "Darius Thompson",
+    "Marc-Owen Fodzo Dada",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Nikolaos Rogkavopoulos",
+    "Stefan Joksimovic",
+    "Will Clyburn"
+   ],
+   "coach": "PAM",
+   "cost": 115.0,
+   "bank_after": 0.2,
+   "sell": [
+    "Mikael Jantunen",
+    "Theo Maledon",
+    "Cory Joseph",
+    "Kameron Taylor",
+    "Chris Jones",
+    "Ognjen Dobric"
+   ],
+   "buy": [
+    "Carlik Jones",
+    "Clement Frisch",
+    "Marc-Owen Fodzo Dada",
+    "Nadir Hifi",
+    "Stefan Joksimovic",
+    "Will Clyburn"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.053,
+   "avg_mean": 108.5,
+   "rounds": [
+    {
+     "rd": 24,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Will Clyburn",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Darius Thompson",
+     "bench": [
+      "Clement Frisch",
+      "Nikolaos Rogkavopoulos",
+      "Stefan Joksimovic",
+      "Marc-Owen Fodzo Dada"
+     ],
+     "captain": "Moses Wright",
+     "mean": 160.8,
+     "p90": 199.4,
+     "p10": 123.6,
+     "p_target": 0.096
+    },
+    {
+     "rd": 25,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Will Clyburn",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Darius Thompson",
+     "bench": [
+      "Clement Frisch",
+      "Marc-Owen Fodzo Dada",
+      "Nikolaos Rogkavopoulos",
+      "Stefan Joksimovic"
+     ],
+     "captain": "Moses Wright",
+     "mean": 154.7,
+     "p90": 192.8,
+     "p10": 116.4,
+     "p_target": 0.064
+    },
+    {
+     "rd": 26,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Darius Thompson",
+      "Clement Frisch",
+      "Nikolaos Rogkavopoulos",
+      "Aliou Diarra"
+     ],
+     "sixth": "Marc-Owen Fodzo Dada",
+     "bench": [
+      "Moses Wright",
+      "Nadir Hifi",
+      "Stefan Joksimovic",
+      "Will Clyburn"
+     ],
+     "captain": "Carlik Jones",
+     "mean": 9.9,
+     "p90": 23.8,
+     "p10": -6.6,
+     "p_target": 0.0
+    }
+   ]
+  },
+  {
+   "players": [
+    "Aliou Diarra",
+    "Carlik Jones",
+    "Cory Joseph",
+    "Gabriele Procida",
+    "Marc-Owen Fodzo Dada",
+    "Moses Wright",
+    "Nadir Hifi",
+    "Nikolaos Rogkavopoulos",
+    "Stefan Joksimovic",
+    "Will Clyburn"
+   ],
+   "coach": "PAM",
+   "cost": 115.1,
+   "bank_after": 0.1,
+   "sell": [
+    "Mikael Jantunen",
+    "Theo Maledon",
+    "Darius Thompson",
+    "Kameron Taylor",
+    "Chris Jones",
+    "Ognjen Dobric"
+   ],
+   "buy": [
+    "Carlik Jones",
+    "Gabriele Procida",
+    "Marc-Owen Fodzo Dada",
+    "Nadir Hifi",
+    "Stefan Joksimovic",
+    "Will Clyburn"
+   ],
+   "coach_change": true,
+   "avg_p_target": 0.05,
+   "avg_mean": 108.2,
+   "rounds": [
+    {
+     "rd": 24,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Will Clyburn",
+      "Gabriele Procida",
+      "Moses Wright"
+     ],
+     "sixth": "Aliou Diarra",
+     "bench": [
+      "Cory Joseph",
+      "Nikolaos Rogkavopoulos",
+      "Stefan Joksimovic",
+      "Marc-Owen Fodzo Dada"
+     ],
+     "captain": "Moses Wright",
+     "mean": 160.1,
+     "p90": 198.4,
+     "p10": 122.5,
+     "p_target": 0.09
+    },
+    {
+     "rd": 25,
+     "formation": "2-1-2",
+     "starters": [
+      "Carlik Jones",
+      "Nadir Hifi",
+      "Will Clyburn",
+      "Moses Wright",
+      "Aliou Diarra"
+     ],
+     "sixth": "Cory Joseph",
+     "bench": [
+      "Gabriele Procida",
+      "Marc-Owen Fodzo Dada",
+      "Nikolaos Rogkavopoulos",
+      "Stefan Joksimovic"
+     ],
+     "captain": "Moses Wright",
+     "mean": 154.5,
+     "p90": 192.2,
+     "p10": 117.0,
+     "p_target": 0.061
+    },
+    {
+     "rd": 26,
+     "formation": "2-2-1",
+     "starters": [
+      "Carlik Jones",
+      "Cory Joseph",
+      "Gabriele Procida",
+      "Nikolaos Rogkavopoulos",
+      "Aliou Diarra"
+     ],
+     "sixth": "Marc-Owen Fodzo Dada",
+     "bench": [
+      "Moses Wright",
+      "Nadir Hifi",
+      "Stefan Joksimovic",
+      "Will Clyburn"
+     ],
+     "captain": "Carlik Jones",
+     "mean": 10.0,
+     "p90": 24.2,
+     "p10": -6.7,
+     "p_target": 0.0
+    }
+   ]
+  }
+ ],
+ "window_before": 24,
+ "window": "16 Jan – 21 Jan"
+}
