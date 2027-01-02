@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated": "2027-01-01 21:10 UTC",
+ "generated": "2027-01-02 01:10 UTC",
  "round": 21,
  "budget": {
   "total": 115.2,
@@ -204,7 +204,7 @@
  "alerts": [
   {
    "level": "",
-   "text": "No news since 18:09 (checked 22:09 Budapest, 1 Jan): 6 searches found no new injury, illness, rest or lineup news for the squad players, captains, buys or coach picks (Wright, Maledon, Vezenkov, Thompson, Taylor, Chris Jones, Carlik Jones, Tubelis, Navarro's Zvezda). Moneke still has no official update (stays doubtful in overrides.json). Search results on the Barcelona coach change were stale, so the Sekulic/Galbiati report stays as it was. Variations unchanged."
+   "text": "News update 02:10 (Budapest, 2 Jan): no news since 22:09 that changes a squad player, captain, buy or coach pick (7 searches: EuroLeague R21 injury reports, Moneke, Thompson/Bolmaro, Olympiacos/Hapoel players, Wright/Maledon/Tubelis, Barcelona coach). Moneke still has no official update (stays doubtful in overrides.json). Barcelona have now made Galbiati's appointment official (Sekulic out 1 Jan); one report says Galbiati can't be registered in time for the next game, so Sekulic may still be on the bench there. Variations unchanged."
   },
   {
    "level": "",
@@ -235,9 +235,9 @@
   {
    "kind": "confirmed",
    "team": "Barcelona",
-   "text": "Barcelona dismissed Sekulic on 1 Jan after eight defeats in nine games; Paolo Galbiati is the reported replacement (deal to 2029, formal announcement pending; Ara, Basketnews, Sportando).",
+   "text": "Barcelona officially parted with Sekulic on 1 Jan (eight defeats in nine games) and named Paolo Galbiati head coach (deal to mid-2029; Eurohoops, Sportando, EuroLeague). One report says he can't be registered in time for the next game, so Sekulic may still coach it.",
    "impact": "A new coach for the round's first game (v Besiktas, Wed): Dainja's, Parra's and Punter's minutes could move either way. Avoid Sekulic (BAR) as a coach pick.",
-   "source": "https://basketnews.com/news-262207-barcelona-fire-aleksander-sekulic-hire-paolo-galbiati.html"
+   "source": "https://www.eurohoops.net/en/euroleague/2058186/paolo-galbiati-has-been-officially-announced-as-barcas-head-coach/"
   },
   {
    "kind": "report",
